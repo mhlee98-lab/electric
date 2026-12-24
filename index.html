@@ -268,7 +268,7 @@
       let loadedCount = 0;
       for (const s of SUBJECTS) {
         try {
-          const res = await fetch(`./data/${s.code}/${s.code}_questions.json`);
+          const res = await fetch(`./${s.code}/${s.code}_questions.json`);
           if (res.ok) {
             const arr = await res.json();
             questionsBySubj[s.code] = Array.isArray(arr) ? arr : [];
@@ -376,7 +376,7 @@
       if (q.image) {
         const imgPath = q.image.startsWith("./") || q.image.startsWith("http")
           ? q.image
-          : `./data/${currentSubj}/${q.image}`;
+          : `./${currentSubj}/${q.image}`;
         $("q-img").src = imgPath;
         $("q-diagram").classList.remove("hidden");
       } else {
