@@ -1,0 +1,5612 @@
+[
+  {
+    "id": "CE-001",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 중 개루프시스템의 주된 장점이 아닌 것은?",
+    "options": [
+      "원하는 출력을 얻기 위해 보정해 줄 필요가 없다.",
+      "구성하기 쉽다.",
+      "구성 단가가 낮다.",
+      "보수 및 유지가 간단하다."
+    ],
+    "answer": 1,
+    "explanation": "개루프시스템은 원하는 출력을 얻기 위하여 보정해 주어야 하지만, 피드백제어는 입력과 출력을 자동으로 비교하여 원하는 출력을 얻는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-002",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "폐루프시스템의 특징으로 틀린 것은?",
+    "options": [
+      "정확성이 증가한다.",
+      "감쇠폭이 증가한다.",
+      "발진을 일으키고 불안정한 상태로 되어갈 가능성이 있다.",
+      "계의 특성 변화에 대한 입력 대 출력비의 감도가 증가한다."
+    ],
+    "answer": 4,
+    "explanation": "시스템 특성 변화, 즉 계의 특성 변화에 대한 입력 대 출력의 감도가 감소한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-003",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "궤환(feedback)제어계의 특징이 아닌 것은?",
+    "options": [
+      "정확성이 증가한다.",
+      "대역폭이 증가한다.",
+      "구조가 간단하고 설치비가 저렴하다.",
+      "계(系)의 특성 변화에 대한 입력 대 출력비의 감도가 감소한다."
+    ],
+    "answer": 3,
+    "explanation": "궤환제어계는 제어계가 복잡해지고 제어기의 가격이 비싸다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-004",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "피드백제어에서 반드시 필요한 장치는 어느 것인가?",
+    "options": [
+      "구동장치",
+      "응답속도를 빠르게 하는 장치",
+      "안정도를 좋게 하는 장치",
+      "입력과 출력을 비교하는 장치"
+    ],
+    "answer": 4,
+    "explanation": "피드백제어에서는 입력(목표값)과 출력(제어량)을 비교하여 제어동작을 일으키는 데 필요한 신호를 만드는 비교부가 반드시 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-005",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어계를 동작시키는 기준으로서 직접 제어계에 가해지는 신호는?",
+    "options": [
+      "기준입력신호",
+      "동작신호",
+      "조절신호",
+      "주피드백신호"
+    ],
+    "answer": 1,
+    "explanation": "기준입력신호는 제어계를 동작시키는 기준으로 직접 제어계에 가해지는 입력신호이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-006",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림에서 ㉠에 알맞은 신호의 이름은?",
+    "options": [
+      "조작량",
+      "제어량",
+      "기준입력",
+      "동작신호"
+    ],
+    "answer": 4,
+    "explanation": "일반적으로 궤환제어계는 제어장치와 제어대상으로부터 형성되는 폐회계로 구성되며 그 기본적인 구성은 다음과 같다.",
+    "has_diagram": true,
+    "bbox": [
+      418,
+      205,
+      760,
+      735
+    ],
+    "image": "CE/images/CE-006.webp"
+  },
+  {
+    "id": "CE-007",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "기준입력과 주궤환량과의 차로서, 제어계의 동작을 일으키는 원인이 되는 신호는?",
+    "options": [
+      "조작신호",
+      "동작신호",
+      "주궤환신호",
+      "기준입력신호"
+    ],
+    "answer": 2,
+    "explanation": "동작신호란 기준입력과 주피드백신호와의 차로서 제어동작을 일으키는 신호로 편차라고도 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-008",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어계를 동작시키는 기준으로서 직접 제어계에 가해지는 신호는?",
+    "options": [
+      "기준입력신호",
+      "동작신호",
+      "조절신호",
+      "주피드백신호"
+    ],
+    "answer": 1,
+    "explanation": "기준입력신호는 제어계를 동작시키는 기준으로 직접 제어계에 가해지는 입력 신호이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-009",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어요소는 무엇으로 구성되는가?",
+    "options": [
+      "비교부와 검출부",
+      "검출부와 조작부",
+      "검출부와 조절부",
+      "조절부와 조작부"
+    ],
+    "answer": 4,
+    "explanation": "제어요소는 조절부와 조작부로 이루어진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-010",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어장치가 제어대상에 가하는 제어신호로 제어장치의 출력인 동시에 제어대상의 입력인 신호는?",
+    "options": [
+      "목표값",
+      "조작량",
+      "제어량",
+      "동작신호"
+    ],
+    "answer": 2,
+    "explanation": "궤환제어계\n\n[그림 해설 참조]",
+    "has_diagram": true,
+    "bbox": [
+      561,
+      194,
+      693,
+      620
+    ],
+    "image": "CE/images/CE-010.webp"
+  },
+  {
+    "id": "CE-011",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 용어 설명 중 옳지 않은 것은?",
+    "options": [
+      "목표값을 제어할 수 있는 신호로 변환하는 장치를 기준입력장치라 한다.",
+      "목표값을 제어할 수 있는 신호로 변환하는 장치를 조작부라 한다.",
+      "제어량을 설정값과 비교하여 오차를 계산하는 장치를 오차검출기라 한다.",
+      "제어량을 측정하는 장치를 검출단이라 한다."
+    ],
+    "answer": 2,
+    "explanation": "조작부는 조절부로부터 받은 신호를 조작량으로 바꾸어 제어대상에 보내주는 부분이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-012",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "블록선도에서 ⓐ에 해당하는 신호는?",
+    "options": [
+      "조작량",
+      "제어량",
+      "기준입력",
+      "동작신호"
+    ],
+    "answer": 2,
+    "explanation": "제어량\n제어를 받는 제어계의 출력량으로 제어대상에 속하는 양이다.",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      375,
+      257,
+      690
+    ],
+    "image": "CE/images/CE-012.webp"
+  },
+  {
+    "id": "CE-013",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "전기로의 온도를 900[℃]로 일정하게 유지시키기 위하여, 열전온도계의 지시값을 보면서 전압조정기로 전기로에 대한 인가전압을 조절하는 장치가 있다. 이 경우, 열전온도계는 어느 용어에 해당하는가?",
+    "options": [
+      "검출부",
+      "조작량",
+      "조작부",
+      "제어량"
+    ],
+    "answer": 1,
+    "explanation": "검출부는 제어량을 검출하고 기준입력신호와 비교시키는 부분이다. 여기서 온도는 제어량, 900[℃]는 목표값, 전압조정기는 제어요소, 열전온도계는 검출부가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-014",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어량의 종류에 따른 분류가 아닌 것은?",
+    "options": [
+      "자동조정제어",
+      "서보기구",
+      "적응제어",
+      "프로세스제어"
+    ],
+    "answer": 3,
+    "explanation": "자동제어의 제어량 성질에 의한 분류\n• 프로세스제어\n• 서보기구\n• 자동조정제어",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-015",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "서보기구에서 직접 제어되는 제어량은 주로 어느 것인가?",
+    "options": [
+      "압력, 유량, 액위, 온도",
+      "수분, 화학 성분",
+      "위치, 각도",
+      "전압, 전류, 회전속도, 회전력"
+    ],
+    "answer": 3,
+    "explanation": "서보기구는 물체의 위치, 방위, 자세 등의 기계적 변위를 제어량으로 해서 목표값의 임의 변화에 추종하도록 구성된 제어계를 말하며, 비행기 및 선박의 방향 제어계, 미사일 발사대의 자동 위치 제어계, 추적용 레이더, 자동 평형 기록계 등이 이에 속한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-016",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "프로세스제어의 제어량이 아닌 것은?",
+    "choices": [
+      "물체의 자세",
+      "액위면",
+      "유량",
+      "온도"
+    ],
+    "answer": 1,
+    "explanation": "프로세스제어는 제어량인 온도, 유량, 압력, 액위, 농도, 밀도 등의 플랜트나 생산 공정 중의 상태량을 제어량으로 하는 제어이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-017",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "프로세스제어에 속하는 것은?",
+    "choices": [
+      "전압",
+      "압력",
+      "주파수",
+      "장력"
+    ],
+    "answer": 2,
+    "explanation": "프로세스제어는 온도, 유량, 압력, 액위, 농도, 밀도 등을 제어량으로 하는 제어이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-018",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "온도, 유량, 압력 등의 공업 프로세스 상태량을 제어량으로 하는 제어로서 프로세스에 가해지는 외란의 억제를 주목적으로 하는 것은?",
+    "choices": [
+      "프로세스제어",
+      "자동조정",
+      "서보기구",
+      "정치제어"
+    ],
+    "answer": 1,
+    "explanation": "프로세스제어는 플랜트나 생산 공정 중의 상태량인 온도, 유량, 압력, 액위, 농도, 밀도 등을 제어량으로 하는 제어로서 프로세스에 가해지는 외란의 억제를 주목적으로 한다. 그 예로는 온도·압력 제어 장치 등이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-019",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "자동제어의 추치제어 3종이 아닌 것은?",
+    "choices": [
+      "프로세스제어",
+      "추종제어",
+      "비율제어",
+      "프로그램제어"
+    ],
+    "answer": 1,
+    "explanation": "추치제어에는 추종제어, 프로그램제어, 비율제어가 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-020",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 제어량에서 추종제어에 속하지 않는 것은?",
+    "choices": [
+      "유량",
+      "위치",
+      "방위",
+      "자세"
+    ],
+    "answer": 1,
+    "explanation": "추종제어는 목표값이 시간적으로 임의로 변하는 경우의 제어로 서보기구인 물체의 위치·방위·자세가 모두 여기에 속한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-021",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "무조종사인 엘리베이터의 자동제어는?",
+    "choices": [
+      "정치제어",
+      "추종제어",
+      "프로그램제어",
+      "비율제어"
+    ],
+    "answer": 3,
+    "explanation": "프로그램제어는 미리 정해진 프로그램에 따라 제어량을 변화시키는 것을 목적으로 하는 제어법이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-022",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "열차의 무인운전을 위한 제어는 어느 것에 속하는가?",
+    "choices": [
+      "정치제어",
+      "추종제어",
+      "비율제어",
+      "프로그램제어"
+    ],
+    "answer": 4,
+    "explanation": "프로그램제어는 목표값의 변화가 미리 정하여져 있어 그 정하여진 대로 변화하는 것이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-023",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "일정 입력에 대해 잔류편차가 있는 제어계는 무엇인가?",
+    "choices": [
+      "비례제어계",
+      "적분제어계",
+      "비례적분제어계",
+      "비례적분미분제어계"
+    ],
+    "answer": 1,
+    "explanation": "잔류편차(offset)는 정상상태에서의 오차를 뜻하며 비례제어(P동작)의 경우에 발생한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-024",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어기에서 적분제어의 영향으로 가장 적합한 것은?",
+    "choices": [
+      "대역폭이 증가한다.",
+      "응답 속응성을 개선시킨다.",
+      "작동오차의 변화율에 반응하여 동작한다.",
+      "정상상태의 오차를 줄이는 효과를 갖는다."
+    ],
+    "answer": 4,
+    "explanation": "적분동작은 잔류편차(offset)를 없앨 수 있으나 비례동작보다 안정도 가 나쁘므로 단독으로 쓰이는 경우는 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-025",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어오차가 검출될 때 오차가 변화하는 속도에 비례하여 조작량을 조절하는 동작으로 오차가 커지는 것을 사전에 방지하는 제어동작은?",
+    "choices": [
+      "미분동작제어",
+      "비례동작제어",
+      "적분동작제어",
+      "온-오프(on-off)제어"
+    ],
+    "answer": 1,
+    "explanation": "미분동작제어\n레이트동작 또는 단순히 D동작이라 하며 단독으로 쓰이지 않고 비례 또는 비례+적분동작과 함께 쓰인다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-026",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어기에서 미분제어의 특성으로 가장 적합한 것은?",
+    "options": [
+      "대역폭이 감소한다.",
+      "제동을 감소시킨다.",
+      "작동오차의 변화율에 반응하여 동작한다.",
+      "정상상태의 오차를 줄이는 효과를 갖는다."
+    ],
+    "answer": 3,
+    "explanation": "미분동작은 자동제어에서 조작부를 편차의 시간 미분값, 즉 편차가 변화하는 빈도에 비례하여 움직이는 작용을 말하며 D동작이라고도 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-027",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "PI 제어동작은 공정 제어계의 무엇을 개선하기 위해 쓰이고 있는가?",
+    "options": [
+      "속응성",
+      "정상특성",
+      "이득",
+      "안정도"
+    ],
+    "answer": 2,
+    "explanation": "PI 제어동작은 정상특성, 즉 제어의 정도를 개선하는 지상요소이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-028",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "PD 제어동작은 공정제어계의 무엇을 개선하기 위하여 쓰이고 있는가?",
+    "options": [
+      "정밀성",
+      "속응성",
+      "안정성",
+      "이득"
+    ],
+    "answer": 2,
+    "explanation": "PD 제어동작은 진상요소이므로 응답 속응성의 개선에 쓰인다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-029",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "비례적분동작을 하는 PI 조절계의 전달함수는?",
+    "options": [
+      "K_p (1 + 1 / (T_I s))",
+      "K_p + 1 / (T_I s)",
+      "1 + 1 / (T_I s)",
+      "K_p / (T_I s)"
+    ],
+    "answer": 1,
+    "explanation": "x_o(t) = K_p { x_i(t) + 1/T_I ∫ x_i(t) dt }\nX_o(s) = K_p ( 1 + 1/(T_I s) ) X_i(s)\n∴ G(s) = X_o(s) / X_i(s) = K_p ( 1 + 1/(T_I s) )",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-030",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "적분시간이 2분, 비례감도가 5인 PI 조절계의 전달함수는?",
+    "options": [
+      "(1 + 5s) / (0.4s)",
+      "(1 + 2s) / (0.4s)",
+      "(1 + 5s) / (2s)",
+      "(1 + 0.4s) / (2s)"
+    ],
+    "answer": 2,
+    "explanation": "PI동작이므로\n∴ G(s) = K_p ( 1 + 1/(T_I s) ) = 5 ( 1 + 1/(2s) ) = (1 + 2s)/(0.4s)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-031",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "PD 제어계는 제어계의 과도특성개선을 위해 흔히 사용된다. 이것에 대응하는 보상기는?",
+    "options": [
+      "지·진상 보상기",
+      "지상 보상기",
+      "진상 보상기",
+      "동상 보상기"
+    ],
+    "answer": 3,
+    "explanation": "PD동작은 진상요소(진상 보상기)에 대응한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-032",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "PI 제어동작은 프로세스제어계의 정상특성개선에 흔히 쓰인다. 이것에 대응하는 보상 요소는?",
+    "options": [
+      "지상 보상요소",
+      "진상 보상요소",
+      "지·진상 보상요소",
+      "동상 보상요소"
+    ],
+    "answer": 1,
+    "explanation": "PI 제어동작은 정상 특성, 즉 제어의 정도를 개선하는 지상요소이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-033",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "PD 조절기와 전달함수 G(s) = 1.2 + 0.02s의 영점은?",
+    "options": [
+      "-60",
+      "-50",
+      "50",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "영점은 전달함수가 0이 되는 s의 근이다.\n∴ s = -1.2 / 0.02 = -60",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-034",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "정상특성과 응답 속응성을 동시에 개선시키려면 다음 어느 제어를 사용해야 하는가?",
+    "options": [
+      "P제어",
+      "PI제어",
+      "PD제어",
+      "PID제어"
+    ],
+    "answer": 4,
+    "explanation": "PID제어는 사이클링과 오프셋도 제거되고 응답속도도 빠르며 안정성도 좋다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-035",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "조작량 $y(t) = 4x(t) + \\frac{d}{dt}x(t) + 2\\int x(t)dt$ 로 표시되는 PID동작에 있어서 미분시간과 적분시간은?",
+    "options": [
+      "4, 2",
+      "\\frac{1}{4}, 2",
+      "\\frac{1}{2}, 4",
+      "\\frac{1}{4}, 4"
+    ],
+    "answer": 2,
+    "explanation": "해설\n$y(t) = 4x(t) + \\frac{d}{dt}x(t) + 2\\int x(t)dt$\n$= 4\\left[ x(t) + \\frac{1}{2}\\int x(t)dt + \\frac{1}{4}\\frac{d}{dt}x(t) \\right]$\n비례적분미분 동작(PID동작)의 조작량 $y(t) = K_p\\left( x(t) + \\frac{1}{T_I}\\int x(t)dt + T_D\\frac{dx(t)}{dt} \\right)$에서\n$\\therefore K_p=4,\\; T_I=2,\\; T_D=\\frac{1}{4}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-036",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 중 불연속 제어에 속하는 것은?",
+    "options": [
+      "on-off제어",
+      "비례제어",
+      "미분제어",
+      "적분제어"
+    ],
+    "answer": 1,
+    "explanation": "해설 온·오프제어(2위치 제어)는 불연속 동작의 대표적인 것으로 제어량이 목표값에서 어떤 양만큼 벗어나면 미리 정해진 일정한 조작량이 대상에 가해지는 단속적인 제어동작이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-037",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 중 온도를 전압으로 변환시키는 요소는?",
+    "options": [
+      "차동변압기",
+      "열전대",
+      "측온저항",
+      "광전지"
+    ],
+    "answer": 2,
+    "explanation": "해설 ② 열전대 : 온도를 전압으로 변환시키는 요소\n③ 측온저항 : 온도를 임피던스로 변환시키는 요소\n④ 광전지 : 광을 전압으로 변환시키는 요소",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-038",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "변위 $\\rightarrow$ 압력으로 변환시키는 장치는?",
+    "options": [
+      "벨로스",
+      "가변 저항기",
+      "다이어프램",
+      "유압 분사관"
+    ],
+    "answer": 4,
+    "explanation": "해설 ① 압력 $\\rightarrow$ 변위\n② 변위 $\\rightarrow$ 임피던스\n③ 압력 $\\rightarrow$ 변위\n④ 변위 $\\rightarrow$ 압력",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-039",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 요소는 제어계의 어떤 요소인가?",
+    "options": [
+      "적분요소",
+      "미분요소",
+      "1차 지연요소",
+      "1차 지연 미분요소"
+    ],
+    "answer": 4,
+    "explanation": "해설 전달함수 $G(s) = \\frac{R}{\\frac{1}{Cs} + R} = \\frac{RCs}{RCs + 1}$\n$RC \\ll 1$인 경우 $G(s) \\fallingdotseq RCs$\n따라서 1차 지연요소를 포함한 미분요소의 전달함수가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      179,
+      432,
+      257,
+      651
+    ],
+    "image": "CE/images/CE-039.webp"
+  },
+  {
+    "id": "CE-040",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "질량, 속도, 힘을 전기계로 유추(analogy)하는 경우 옳은 것은?",
+    "options": [
+      "질량 = 임피던스, 속도 = 전류, 힘 = 전압",
+      "질량 = 인덕턴스, 속도 = 전류, 힘 = 전압",
+      "질량 = 저항, 속도 = 전류, 힘 = 전압",
+      "질량 = 용량, 속도 = 전류, 힘 = 전압"
+    ],
+    "answer": 2,
+    "explanation": "해설 병진운동계를 전기계로 유추하면 다음과 같다.\n• 변위 $\\rightarrow$ 전기량, 힘 $\\rightarrow$ 전압, 속도 $\\rightarrow$ 전류\n• 점성마찰계수 $\\rightarrow$ 전기저항, 스프링강도 $\\rightarrow$ 정전용량, 질량 $\\rightarrow$ 인덕턴스",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-041",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림과 같은 스프링 시스템을 전기적 시스템으로 변환했을 때 이에 대응하는 회로는?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      700,
+      170,
+      928,
+      855
+    ],
+    "image": "CE/images/CE-041.webp"
+  },
+  {
+    "id": "CE-042",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음과 같은 계통 방정식을 가진 제어계의 시정수는? (단, $J$: 관성 능률, $f$: 마찰 제동 계수, $T$: 회전력, $\\omega$: 각속도이다.)\n$$J\\frac{d\\omega}{dt} + f\\omega = T$$",
+    "options": [
+      "\\frac{f}{J}",
+      "\\frac{T}{J}",
+      "\\frac{J}{f}",
+      "\\frac{\\omega}{f}"
+    ],
+    "answer": 3,
+    "explanation": "모든 초기값을 0으로 하고 라플라스 변환하면\n$Js\\,\\omega(s) + f\\omega(s) = T(s)$, $(Js + f)\\omega(s) = T(s)$\n\n$\\therefore$ 전달함수 $G(s) = \\frac{\\omega(s)}{T(s)} = \\frac{1}{Js + f} = \\frac{\\frac{1}{f}}{\\frac{J}{f}s + 1} = \\frac{\\frac{1}{f}}{Ts + 1}$\n\n1차 지연요소의 전달함수 $G(s) = \\frac{K}{Ts + 1}$이다.\n$\\therefore$ 시정수 $T = \\frac{J}{f}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-043",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 기계적인 회전운동계에서 토크 $T(t)$를 입력으로, 변위 $\\theta(t)$를 출력으로 하였을 때의 전달함수는?",
+    "options": [
+      "\\frac{1}{Js^2 + Bs + K}",
+      "Js^2 + Bs + K",
+      "\\frac{s}{Js^2 + Bs + K}",
+      "\\frac{Js^2 + Bs + K}{s}"
+    ],
+    "answer": 1,
+    "explanation": "토크 $T(t)$와 변위 $\\theta(t)$ 사이의 관계\n$$J\\frac{d^2}{dt^2}\\theta(t) + B\\frac{d}{dt}\\theta(t) + K\\theta(t) = T(t)$$\n초기값을 0으로 하고 라플라스 변환하면\n$$Js^2\\theta(s) + Bs\\theta(s) + K\\theta(s) = T(s)$$\n$$\\therefore G(s) = \\frac{\\theta(s)}{T(s)} = \\frac{1}{Js^2 + Bs + K}$$",
+    "has_diagram": true,
+    "bbox": [
+      746,
+      429,
+      828,
+      626
+    ],
+    "image": "CE/images/CE-043.webp"
+  },
+  {
+    "id": "CE-044",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "자동제어의 각 요소를 블록선도로 표시할 때에 각 요소를 전달함수로 표시하고 신호의 전달경로는 무엇으로 표시하는가?",
+    "options": [
+      "전달함수",
+      "단자",
+      "화살표",
+      "출력"
+    ],
+    "answer": 3,
+    "explanation": "신호의 흐르는 방향, 즉 신호의 전달경로는 화살표로 표시한다.\n$A(s) \\longrightarrow G(s) \\longrightarrow B(s)$\n$A(s)$는 입력, $B(s)$는 출력이므로 $B(s) = G(s) \\cdot A(s)$이다.",
+    "has_diagram": true,
+    "bbox": [
+      388,
+      203,
+      410,
+      382
+    ],
+    "image": "CE/images/CE-044.webp"
+  },
+  {
+    "id": "CE-045",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 시스템의 등가 합성 전달함수는?",
+    "options": [
+      "G_1 + G_2",
+      "G_1 G_2",
+      "G_1 \\sqrt{G_2}",
+      "G_1 - G_2"
+    ],
+    "answer": 2,
+    "explanation": "$XG_1 G_2 = Y$\n$$\\therefore G(s) = \\frac{Y}{X} = G_1 G_2$$",
+    "has_diagram": true,
+    "bbox": [
+      523,
+      442,
+      547,
+      631
+    ],
+    "image": "CE/images/CE-045.webp"
+  },
+  {
+    "id": "CE-046",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 피드백 회로의 종합 전달함수는?",
+    "options": [
+      "\\frac{1}{G_1} + \\frac{1}{G_2}",
+      "\\frac{G_1}{1 - G_1 G_2}",
+      "\\frac{G_1}{1 + G_1 G_2}",
+      "\\frac{G_1 G_2}{1 + G_1 G_2}"
+    ],
+    "answer": 3,
+    "explanation": "블록선도의 등가변환(피드백 접속)\n피드백 경로의 부호가 $(+)$이므로 종합 전달함수는\n$$\\frac{G_1}{1 + G_1 G_2}$$",
+    "has_diagram": true,
+    "bbox": [
+      730,
+      429,
+      788,
+      648
+    ],
+    "image": "CE/images/CE-046.webp"
+  },
+  {
+    "id": "CE-047",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 시스템의 전달함수 $\\frac{C}{R}$는?",
+    "options": [
+      "① $\\frac{C}{R} = \\frac{G_1 G_2}{1 + G_1 G_2}$",
+      "② $\\frac{C}{R} = \\frac{G_1 G_2}{1 - G_1 G_2}$",
+      "③ $\\frac{C}{R} = \\frac{1 + G_1 G_2}{G_1 G_2}$",
+      "④ $\\frac{C}{R} = \\frac{1 - G_1 G_2}{G_1 G_2}$"
+    ],
+    "answer": 1,
+    "explanation": "$(R - C) G_1 G_2 = C$\n$R G_1 G_2 - C G_1 G_2 = C$\n$R G_1 G_2 = C(1 + G_1 G_2)$\n$\\therefore G(s) = \\frac{C}{R} = \\frac{G_1 G_2}{1 + G_1 G_2}$",
+    "has_diagram": true,
+    "bbox": [
+      267,
+      301,
+      332,
+      744
+    ],
+    "image": "CE/images/CE-047.webp"
+  },
+  {
+    "id": "CE-048",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 블록선도에서 $H = 0.1$이면 오차 $E[\\text{V}]$는?",
+    "options": [
+      "① $-6$",
+      "② $6$",
+      "③ $-40$",
+      "④ $40$"
+    ],
+    "answer": 4,
+    "explanation": "$E = R - CH = 100 - 600 \\times 0.1 = 40 [\\text{V}]$",
+    "has_diagram": true,
+    "bbox": [
+      576,
+      338,
+      664,
+      706
+    ],
+    "image": "CE/images/CE-048.webp"
+  },
+  {
+    "id": "CE-049",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 블록선도의 전달함수는?",
+    "options": [
+      "① $\\frac{G_1 G_2}{1 - G_1 G_2 G_3}$",
+      "② $\\frac{G_1 G_2}{1 + G_1 G_2 G_3}$",
+      "③ $\\frac{G_1}{1 - G_1 G_2 G_3}$",
+      "④ $\\frac{G_2}{1 + G_1 G_2 G_3}$"
+    ],
+    "answer": 2,
+    "explanation": "$(A - CG_3) G_1 G_2 = C$\n$A G_1 G_2 = C(1 + G_1 G_2 G_3)$\n$\\therefore \\text{전달함수 } G(s) = \\frac{C}{A} = \\frac{G_1 G_2}{1 + G_1 G_2 G_3}$",
+    "has_diagram": true,
+    "bbox": [
+      808,
+      368,
+      882,
+      672
+    ],
+    "image": "CE/images/CE-049.webp"
+  },
+  {
+    "id": "CE-050",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 두 블록선도가 등가인 경우, $A$요소의 전달함수는?",
+    "options": [
+      "① $\\frac{-1}{s+4}$",
+      "② $\\frac{-2}{s+4}$",
+      "③ $\\frac{-3}{s+4}$",
+      "④ $\\frac{-4}{s+4}$"
+    ],
+    "answer": 1,
+    "explanation": "그림 (a)에서 $R \\cdot \\frac{s+3}{s+4} = C \\quad \\therefore \\frac{C}{R} = \\frac{s+3}{s+4}$\n그림 (b)에서 $RA + R = C, R(A+1) = C \\quad \\therefore \\frac{C}{R} = A+1$\n$\\frac{s+3}{s+4} = A+1 \\quad \\therefore A = \\frac{s+3}{s+4} - 1 = \\frac{-1}{s+4}$",
+    "has_diagram": true,
+    "bbox": [
+      280,
+      312,
+      355,
+      764
+    ],
+    "image": "CE/images/CE-050.webp"
+  },
+  {
+    "id": "CE-051",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "블록선도 변환이 틀린 것은?",
+    "options": [
+      "① ",
+      "② ",
+      "③ ",
+      "④ "
+    ],
+    "answer": 4,
+    "explanation": "각 블록선도의 출력을 구하면 다음과 같다.\n① $(X_1 + X_2)G = X_3$\n② $X_1 G = X_2$\n③ $X_1 G = X_2$\n④ $X_1 G + X_2 = X_3$",
+    "has_diagram": true,
+    "bbox": [
+      596,
+      163,
+      792,
+      514
+    ],
+    "image": "CE/images/CE-051.webp"
+  },
+  {
+    "id": "CE-052",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음의 블록선도와 같은 것은?\n\n[문제 이미지 참조]",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "explanation": "A → [P] → (±) → B\n           ↑\n           C\n블록선도와 같은 것을 찾기 위해 위와 같이 A, B, C로 놓고 해석하면 AP ± C = B\n① A → (±) → [P] → B     (A ± C/P) · P = B\n        ↑                 ∴ AP ± C = B\n       [1/P]\n        ↑\n        C\n② A → (±) → [P] → B     (A ± PC) · P = B\n        ↑                 ∴ AP ± CP² = B\n       [P]\n        ↑\n        C\n③ A → (∓) → [P] → B     (A ∓ C/P) · P = B\n        ↑                 ∴ AP ∓ C = B\n       [1/P]\n        ↑\n        C\n④ A → (∓) → [P] → B     (A ∓ PC) · P = B\n        ↑                 ∴ AP ∓ CP² = B",
+    "has_diagram": true,
+    "bbox": [
+      155,
+      138,
+      644,
+      800
+    ],
+    "image": "CE/images/CE-052.webp"
+  },
+  {
+    "id": "CE-053",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 블록선도를 옳게 등가변환한 것은?\n\n[문제 이미지 참조]",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 4,
+    "explanation": "전달함수 b/a = G₁ ± G₂\n④번 블록선도 해석\na · G₂ · (1/G₂) · G₁ ± a · G₂ = b,  a(G₁ ± G₂) = b  ∴ b/a = G₁ ± G₂",
+    "has_diagram": true,
+    "bbox": [
+      717,
+      140,
+      947,
+      860
+    ],
+    "image": "CE/images/CE-053.webp"
+  },
+  {
+    "id": "CE-054",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "G(s) = \\frac{s+1}{s^2+2s-3}의 특성방정식의 근은 얼마인가?",
+    "options": [
+      "① -2, 3",
+      "② 1, -3",
+      "③ 1, 2",
+      "④ 1"
+    ],
+    "answer": 2,
+    "explanation": "특성방정식은 전달함수의 분모=0의 방정식이므로\ns² + 2s - 3 = (s - 1)(s + 3) = 0\n∴ s = 1, -3",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-055",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수가 G(s) = \\frac{s+2}{s(s+1)}일 때, 폐루프 전달함수는?",
+    "options": [
+      "① \\frac{s+2}{s^2+s}",
+      "② \\frac{s+2}{s^2+2s+2}",
+      "③ \\frac{s+2}{s^2+s+2}",
+      "④ \\frac{s+2}{s^2+2s+4}"
+    ],
+    "answer": 2,
+    "explanation": "폐루프 전달함수\nG(s) = \\frac{C(s)}{R(s)} = \\frac{G(s)}{1+G(s)} = \\frac{\\frac{s+2}{s(s+1)}}{1+\\frac{s+2}{s(s+1)}} = \\frac{\\frac{s+2}{s(s+1)}}{\\frac{s(s+1)+s+2}{s(s+1)}} = \\frac{s+2}{s^2+2s+2}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-056",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "단위 피드백계에서 입력과 출력이 같으면 G(전향전달함수)의 값은 얼마인가?",
+    "options": [
+      "① |G| = 1",
+      "② |G| = 0",
+      "③ |G| = \\infty",
+      "④ |G| = 0.707"
+    ],
+    "answer": 3,
+    "explanation": "전달함수 \\frac{C}{R} = \\frac{G}{1+G} = \\frac{1}{\\frac{1}{G}+1}\n입력과 출력이 같으면 전달함수 G(s) = 1이 되므로 전향전달함수 G = ∞이어야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-057",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 계통의 전달함수는?",
+    "options": [
+      "① 1 + G_1 G_2",
+      "② 1 + G_2 + G_1 G_2",
+      "③ \\frac{G_1 G_2}{1 - G_1 G_2}",
+      "④ \\frac{G_1 G_2}{1 - G_1 - G_2}"
+    ],
+    "answer": 2,
+    "explanation": "(R G_1 + R) G_2 + R = C\nR (G_1 G_2 + G_2 + 1) = C\n∴ G(s) = \\frac{C}{R} = G_1 G_2 + G_2 + 1",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      383,
+      246,
+      656
+    ],
+    "image": "CE/images/CE-057.webp"
+  },
+  {
+    "id": "CE-058",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림에서 x를 입력, y를 출력으로 했을 때 전달함수는? (단, A ≫ 1이다.)",
+    "options": [
+      "① G(s) = 1 + \\frac{1}{RCs}",
+      "② G(s) = \\frac{RCs}{1 + RCs}",
+      "③ G(s) = 1 + RCs",
+      "④ G(s) = \\frac{1}{1 + RCs}"
+    ],
+    "answer": 1,
+    "explanation": "전달함수 G(s) = \\frac{R}{R + \\frac{1}{Cs}} = \\frac{RCs}{RCs + 1}\n따라서\nG(s) = \\frac{Y(s)}{X(s)} = \\frac{A}{1 + A G_f(s)} = \\frac{A}{1 + A \\cdot \\frac{RCs}{1 + RCs}}\nA ≫ 1이므로\n∴ G(s) = \\frac{Y(s)}{X(s)} = \\frac{1 + RCs}{RCs} = 1 + \\frac{1}{RCs}",
+    "has_diagram": true,
+    "bbox": [
+      468,
+      388,
+      563,
+      649
+    ],
+    "image": "CE/images/CE-058.webp"
+  },
+  {
+    "id": "CE-059",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같이 2중 입력으로 된 블록선도의 출력 C는?",
+    "options": [
+      "① \\left( \\frac{G_2}{1 - G_1 G_2} \\right) (G_1 R + u)",
+      "② \\left( \\frac{G_2}{1 + G_1 G_2} \\right) (G_1 R + u)",
+      "③ \\left( \\frac{G_2}{1 - G_1 G_2} \\right) (G_1 R - u)",
+      "④ \\left( \\frac{G_2}{1 + G_1 G_2} \\right) (G_1 R - u)"
+    ],
+    "answer": 2,
+    "explanation": "외란이 있는 경우이므로 입력에서부터 해석해 간다.\n{(R - C) G_1 + u} G_2 = C\nR G_1 G_2 - C G_1 G_2 + u G_2 = C\nR G_1 G_2 + u G_2 = C(1 + G_1 G_2)\n∴ C = \\frac{G_1 G_2}{1 + G_1 G_2} R + \\frac{G_2}{1 + G_1 G_2} u = \\frac{G_2}{1 + G_1 G_2} (G_1 R + u)",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      367,
+      260,
+      706
+    ],
+    "image": "CE/images/CE-059.webp"
+  },
+  {
+    "id": "CE-060",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 전체 전달함수는?",
+    "options": [
+      "① 0.22",
+      "② 0.33",
+      "③ 1.22",
+      "④ 3.1"
+    ],
+    "answer": 2,
+    "explanation": "그림에서 3 = G_1, 5 = G_2, 4 = H_1이라 하면\n{(R - C H_1) G_1 + D} G_2 = C\nR G_1 G_2 - C H_1 G_2 G_1 + D G_2 = C\nR G_1 G_2 + D G_2 = C(1 + H_1 G_1 G_2)\n∴ 출력 C = \\frac{G_1 G_2 + G_2}{1 + H_1 G_1 G_2} R\nG_1 = 3, G_2 = 5, H_1 = 4를 대입하면\n∴ 출력 C = \\frac{3 \\cdot 5 + 5}{1 + 4 \\cdot 3 \\cdot 5} = \\frac{20}{61} = 0.33",
+    "has_diagram": true,
+    "bbox": [
+      558,
+      361,
+      663,
+      710
+    ],
+    "image": "CE/images/CE-060.webp"
+  },
+  {
+    "id": "CE-061",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 블록선도의 변환에서 ( )에 맞는 것은?",
+    "options": [
+      "① $s+2$",
+      "② $(s+1)(s+2)$",
+      "③ $s$",
+      "④ $s(s+1)(s+2)$"
+    ],
+    "answer": 1,
+    "explanation": "전달함수 $G(s) = \\frac{C}{R} = \\frac{\\frac{1}{s(s+1)}}{1+\\frac{1}{s(s+1)(s+2)}}$\n전달함수 $G(s) = \\frac{C}{R} = \\frac{(\\quad) \\times \\frac{1}{s(s+1)(s+2)}}{1+\\frac{1}{s(s+1)(s+2)}}$ 이므로\n전달함수 $G(s)$가 같기 위해서는 $(\\quad) = s+2$가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      183,
+      219,
+      248,
+      818
+    ],
+    "image": "CE/images/CE-061.webp"
+  },
+  {
+    "id": "CE-062",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$r(t)=2$, $G_1=100$, $H_1=0.01$일 때 $c(t)$를 구하면?",
+    "options": [
+      "① 2",
+      "② 5",
+      "③ 9",
+      "④ 10"
+    ],
+    "answer": 1,
+    "explanation": "$[r(t) + c(t)H_1 - c(t)]G_1 = c(t)$\n$r(t)G_1 + c(t)G_1 H_1 - c(t)G_1 = c(t)$\n$r(t)G_1 = c(t)(1+G_1-G_1 H_1)$\n$\\therefore$ 출력 $c(t) = \\frac{r(t)G_1}{1+G_1-G_1 H_1}$\n입력 $r(t)=2$, 전달요소 $G_1=100$, $H_1=0.01$을 대입하면\n$\\therefore c(t) = \\frac{2 \\times 100}{1+100-100 \\times 0.01} = 2$",
+    "has_diagram": true,
+    "bbox": [
+      561,
+      386,
+      668,
+      654
+    ],
+    "image": "CE/images/CE-062.webp"
+  },
+  {
+    "id": "CE-063",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 블록선도에서 등가합성전달함수 $\\frac{C}{R}$는?",
+    "options": [
+      "① $\\frac{H_1 + H_2}{1+G}$",
+      "② $\\frac{H_1}{1+H_1 H_2 G}$",
+      "③ $\\frac{G}{1+H_1 + H_2}$",
+      "④ $\\frac{G}{1+H_1 G + H_2 G}$"
+    ],
+    "answer": 4,
+    "explanation": "$(R - C H_1 - C H_2)G = C$\n$RG = C(1+H_1 G + H_2 G)$\n합성전달함수 $G(s) = \\frac{C}{R} = \\frac{G}{1+H_1 G + H_2 G}$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      439,
+      281,
+      645
+    ],
+    "image": "CE/images/CE-063.webp"
+  },
+  {
+    "id": "CE-064",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 블록선도에서 등가전달함수는?",
+    "options": [
+      "① $\\frac{G_1 G_2}{1+G_2 + G_1 G_2 G_3}$",
+      "② $\\frac{G_1 G_2}{1-G_2 + G_1 G_2 G_3}$",
+      "③ $\\frac{G_1 G_3}{1-G_2 + G_1 G_2 G_3}$",
+      "④ $\\frac{G_1 G_3}{1+G_2 + G_1 G_2 G_3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\{(R-C G_3)G_1 + C\\}G_2 = C$\n$R G_1 G_2 - C G_1 G_2 G_3 + C G_2 = C$\n$R G_1 G_2 = C(1 - G_2 + G_1 G_2 G_3)$\n$\\therefore$ 전달함수 $G(s) = \\frac{C}{R} = \\frac{G_1 G_2}{1 - G_2 + G_1 G_2 G_3}$",
+    "has_diagram": true,
+    "bbox": [
+      538,
+      396,
+      634,
+      693
+    ],
+    "image": "CE/images/CE-064.webp"
+  },
+  {
+    "id": "CE-065",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 블록선도에 대한 등가전달함수를 구하면?",
+    "options": [
+      "\\frac{G_1 G_2 G_3}{1 + G_2 G_3 + G_1 G_2 G_4}",
+      "\\frac{G_1 G_2 G_3}{1 + G_1 G_2 + G_1 G_2 G_3}",
+      "\\frac{G_1 G_2 G_3}{1 + G_1 G_2 + G_1 G_2 G_4}",
+      "\\frac{G_1 G_2 G_3}{1 + G_2 G_3 + G_1 G_2 G_3}"
+    ],
+    "answer": 1,
+    "explanation": "$G_3$ 앞의 인출점을 $G_3$ 뒤로 이동하면 다음과 같다.\n\n\\{ \\left( R - C \\frac{G_4}{G_3} \\right) G_1 - C \\} G_2 G_3 = C\nR G_1 G_2 G_3 - C G_1 G_2 G_4 - C(G_2 G_3) = C\nR G_1 G_2 G_3 = C(1 + G_2 G_3 + G_1 G_2 G_4)\n∴ G(s) = \\frac{C}{R} = \\frac{G_1 G_2 G_3}{1 + G_2 G_3 + G_1 G_2 G_4}",
+    "has_diagram": true,
+    "bbox": [
+      185,
+      360,
+      275,
+      706
+    ],
+    "image": "CE/images/CE-065.webp"
+  },
+  {
+    "id": "CE-066",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 피드백 회로의 종합전달함수는?",
+    "options": [
+      "\\frac{G_1 G_2}{1 + G_1 G_2 + G_3 G_4}",
+      "\\frac{G_1 + G_2}{1 + G_1 G_3 G_4 + G_2 G_3 G_4}",
+      "\\frac{G_1 + G_2}{1 + G_1 G_2 G_3 G_4}",
+      "\\frac{G_1 G_2}{1 + G_4 G_2 + G_3 G_1}"
+    ],
+    "answer": 2,
+    "explanation": "전달함수 $\\frac{C}{R}$를 구하면\n$(R - C G_4 G_3) G_1 + (R - C G_4 G_3) G_2 = C$\n$R G_1 - C G_1 G_3 G_4 + R G_2 - C G_2 G_3 G_4 = C$\n$R(G_1 + G_2) - C(G_1 G_3 G_4 + G_2 G_3 G_4) = C$\n$R(G_1 + G_2) = C(1 + G_1 G_3 G_4 + G_2 G_3 G_4)$\n∴ 전달함수 $G(s) = \\frac{C}{R} = \\frac{G_1 + G_2}{1 + G_1 G_3 G_4 + G_2 G_3 G_4}$",
+    "has_diagram": true,
+    "bbox": [
+      675,
+      415,
+      770,
+      640
+    ],
+    "image": "CE/images/CE-066.webp"
+  },
+  {
+    "id": "CE-067",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 블록선도의 전달함수 (\\frac{C(s)}{R(s)})는?",
+    "options": [
+      "\\frac{10}{9}",
+      "\\frac{10}{13}",
+      "\\frac{12}{9}",
+      "\\frac{12}{13}"
+    ],
+    "answer": 2,
+    "explanation": "전달함수 $\\frac{C(s)}{R(s)} = \\frac{\\text{전향경로이득의 합}}{1 - \\text{loop이득의 합}}$\n• 전향경로이득의 합 : \\{(1 × 2 × 3) + (1 × 2 × 2)\\} = 10\n• 1 - loop이득의 합 : 1 - \\{-(1 × 2 × 1) - (1 × 2 × 3 × 1) - (1 × 2 × 2 × 1)\\} = 13\n∴ 전달함수 $\\frac{C(s)}{R(s)} = \\frac{10}{13}$",
+    "has_diagram": true,
+    "bbox": [
+      265,
+      365,
+      395,
+      698
+    ],
+    "image": "CE/images/CE-067.webp"
+  },
+  {
+    "id": "CE-068",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음의 신호흐름선도를 메이슨의 공식을 이용하여 전달함수를 구하고자 한다. 이 신호흐름선도에서 루프(loop)는 몇 개인가?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "루프(loop)는 다음과 같다.\n\n∴ 루프(loop) 2개",
+    "has_diagram": true,
+    "bbox": [
+      685,
+      422,
+      765,
+      655
+    ],
+    "image": "CE/images/CE-068.webp"
+  },
+  {
+    "id": "CE-069",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$\\frac{k}{s+a}$ 인 전달함수를 신호흐름선도로 표시하면?",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 3,
+    "explanation": "① 전달함수 : $\\frac{-ks}{1-as}$\n② 전달함수 : $\\frac{sk}{1+ak}$\n③ 전달함수 : $\\frac{k}{s+a}$\n④ 전달함수 : $\\frac{-sk}{1-ak}$",
+    "has_diagram": true,
+    "bbox": [
+      194,
+      153,
+      271,
+      718
+    ],
+    "image": "CE/images/CE-069.webp"
+  },
+  {
+    "id": "CE-070",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 $\\frac{C(s)}{R(s)}$ 를 구하면?",
+    "choices": [
+      "① $\\frac{G(s)}{1+G(s)H(s)}$",
+      "② $\\frac{G(s)H(s)}{1+G(s)H(s)}$",
+      "③ $\\frac{G(s)}{1-G(s)H(s)}$",
+      "④ $\\frac{G(s)H(s)}{1-G(s)H(s)}$"
+    ],
+    "answer": 3,
+    "explanation": "$G_1 = G(s), \\; \\Delta_1 = 1$\n$L_{11} = G(s)H(s)$\n$\\Delta = 1 - L_{11} = 1 - G(s)H(s)$\n$\\therefore$ 전달함수 $G(s) = \\frac{C(s)}{R(s)} = \\frac{G_1\\Delta_1}{\\Delta} = \\frac{G(s)}{1-G(s)H(s)}$",
+    "has_diagram": true,
+    "bbox": [
+      462,
+      396,
+      513,
+      649
+    ],
+    "image": "CE/images/CE-070.webp"
+  },
+  {
+    "id": "CE-071",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 $\\frac{C}{R}$는?",
+    "choices": [
+      "① $\\frac{ac}{1-b}$",
+      "② $\\frac{a+c}{1-b}$",
+      "③ $\\frac{ab}{1-c}$",
+      "④ $\\frac{a+b}{1-c}$"
+    ],
+    "answer": 4,
+    "explanation": "메이슨의 공식\n$G(s) = \\frac{\\sum_{k=1}^n G_k\\Delta_k}{\\Delta}$\n$\\Delta = 1 - \\sum L_{n1} + \\sum L_{n2} - \\sum L_{n3} + \\cdots$\n그림에서 $G_1 = a, \\; \\Delta_1 = 1, \\; G_2 = b, \\; \\Delta_2 = 1, \\; \\Delta = 1 - c$\n$\\therefore G = \\frac{C}{R} = \\frac{G_1\\Delta_1 + G_2\\Delta_2}{\\Delta} = \\frac{a+b}{1-c}$",
+    "has_diagram": true,
+    "bbox": [
+      761,
+      417,
+      827,
+      626
+    ],
+    "image": "CE/images/CE-071.webp"
+  },
+  {
+    "id": "CE-072",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 $\\frac{C}{R}$ 값은?",
+    "choices": [
+      "① $a+2$",
+      "② $a+3$",
+      "③ $a+5$",
+      "④ $a+6$"
+    ],
+    "answer": 3,
+    "explanation": "$G_1 = a, \\; \\Delta_1 = 1$\n$G_2 = 2, \\; \\Delta_2 = 1$\n$G_3 = 3, \\; \\Delta_3 = 1$\n$\\Delta = 1$\n$\\therefore$ 전달함수 $G = \\frac{C}{R} = \\frac{G_1\\Delta_1 + G_2\\Delta_2 + G_3\\Delta_3}{\\Delta} = \\frac{a+2+3}{1} = a+2+3 = a+5$",
+    "has_diagram": true,
+    "bbox": [
+      292,
+      404,
+      347,
+      672
+    ],
+    "image": "CE/images/CE-072.webp"
+  },
+  {
+    "id": "CE-073",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 $\\frac{C}{R}$는?",
+    "choices": [
+      "① $\\frac{ab}{1+b-abc}$",
+      "② $\\frac{ab}{1-b-abc}$",
+      "③ $\\frac{ab}{1-b+abc}$",
+      "④ $\\frac{ab}{1-ab+abc}$"
+    ],
+    "answer": 2,
+    "explanation": "$G_1 = ab, \\; \\Delta_1 = 1, \\; L_{11} = b, \\; L_{21} = abc$\n$\\Delta = 1 - (L_{11} + L_{21}) = 1 - (b+abc) = 1 - b - abc$\n$\\therefore$ 전달함수 $G = \\frac{C}{R} = \\frac{G_1\\Delta_1}{\\Delta} = \\frac{ab}{1-b-abc}$",
+    "has_diagram": true,
+    "bbox": [
+      617,
+      382,
+      673,
+      695
+    ],
+    "image": "CE/images/CE-073.webp"
+  },
+  {
+    "id": "CE-074",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 $\\frac{C}{R}$를 구하면?",
+    "options": [
+      "(s+a)(s^2+s+0.1K)",
+      "(s+a)(s^2-s-0.1K)",
+      "\\frac{K}{(s+a)(s^2-s-0.1K)}",
+      "\\frac{K}{(s+a)(s^2+s+0.1K)}"
+    ],
+    "answer": 4,
+    "explanation": "$G_1 = \\left(\\frac{1}{s+a}\\right) \\cdot \\left(\\frac{1}{s}\\right) \\cdot K = \\frac{K}{s(s+a)}, \\quad \\Delta_1 = 1$\n$L_{11} = \\left(\\frac{1}{s}\\right) \\cdot (-s^2) = -s$\n$L_{21} = \\left(\\frac{1}{s}\\right) \\cdot K(-0.1) = -\\frac{0.1K}{s}$\n$\\Delta = 1 - (L_{11} + L_{21}) = \\frac{s^2+s+0.1K}{s}$\n$\\therefore$ 전달함수 $G = \\frac{C}{R} = \\frac{G_1\\Delta_1}{\\Delta} = \\frac{K}{(s+a)(s^2+s+0.1K)}$",
+    "has_diagram": true,
+    "bbox": [
+      193,
+      381,
+      268,
+      663
+    ],
+    "image": "CE/images/CE-074.webp"
+  },
+  {
+    "id": "CE-075",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 신호흐름선도의 전달함수는?",
+    "options": [
+      "\\frac{G_1G_2+G_3}{1-(G_1H_1+G_2H_2)-(G_3H_1H_2)}",
+      "\\frac{G_1G_2+G_3}{1-(G_2H_1-G_2H_2)}",
+      "\\frac{G_1G_2-G_3}{1-(G_2H_1-G_2H_2)}",
+      "\\frac{G_1G_2-G_3}{1-(G_2H_1+G_2H_2)}"
+    ],
+    "answer": 1,
+    "explanation": "$G_1 = G_1G_2, \\quad \\Delta_1 = 1$\n$G_2 = G_3, \\quad \\Delta_2 = 1$\n$L_{11} = G_1H_1, \\quad L_{21} = G_2H_2, \\quad L_{31} = G_3H_1H_2$\n$\\Delta = 1 - (L_{11} + L_{21} + L_{31}) = 1 - (G_1H_1 + G_2H_2 + G_3H_1H_2)$\n$\\therefore$ 전달함수 $G = \\frac{C}{R} = \\frac{G_1\\Delta_1 + G_2\\Delta_2}{\\Delta} = \\frac{G_1G_2+G_3}{1-(G_1H_1+G_2H_2+G_3H_1H_2)}$\n$= \\frac{G_1G_2+G_3}{1-(G_1H_1+G_2H_2)-(G_3H_1H_2)}$",
+    "has_diagram": true,
+    "bbox": [
+      605,
+      376,
+      680,
+      672
+    ],
+    "image": "CE/images/CE-075.webp"
+  },
+  {
+    "id": "CE-076",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 신호흐름선도에서 전달함수 $\\frac{C}{R}$는?",
+    "options": [
+      "\\frac{G_1G_4(G_2+G_3)}{1+G_1G_4H_1+G_1G_4(G_2+G_3)H_2}",
+      "\\frac{G_1G_4(G_2+G_3)}{1-G_1G_4H_1+G_1G_4(G_2+G_3)H_2}",
+      "\\frac{G_1G_2+G_3G_4}{1+G_1G_2G_4H_2+G_1G_4H_1}",
+      "\\frac{G_1G_2+G_3G_4}{1-G_1G_4H_1+G_1G_2G_3H_2}"
+    ],
+    "answer": 2,
+    "explanation": "$G_1 = G_1G_2G_4, \\quad \\Delta_1 = 1$\n$G_2 = G_1G_4G_3, \\quad \\Delta_2 = 1$\n$\\Delta = 1 - (L_{11} + L_{21} + L_{31}) = 1 - G_1G_4H_1 + G_1G_2G_4H_2 + G_1G_3G_4H_2$\n$\\therefore$ 전달함수 $G(s) = \\frac{C}{R} = \\frac{G_1\\Delta_1 + G_2\\Delta_2}{\\Delta} = \\frac{G_1G_2G_4+G_1G_3G_4}{1-G_1G_4H_1+G_1G_2G_4H_2+G_1G_3G_4H_2}$\n$= \\frac{G_1G_4(G_2+G_3)}{1-G_1G_4H_1+G_1G_4(G_2+G_3)H_2}$",
+    "has_diagram": true,
+    "bbox": [
+      197,
+      391,
+      260,
+      678
+    ],
+    "image": "CE/images/CE-076.webp"
+  },
+  {
+    "id": "CE-077",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 $\\frac{C(s)}{R(s)}$의 값은?",
+    "options": [
+      "\\frac{ab+c(1-e)}{1-e}",
+      "\\frac{ab+c}{1-e}",
+      "ab+c",
+      "\\frac{ab+c(1+e)}{1+e}"
+    ],
+    "answer": 1,
+    "explanation": "전향경로 $n = 2$\n$G_1 = 1 \\times a \\times b \\times 1 = ab \\quad \\Delta_1 = 1$\n$G_2 = 1 \\times c \\times 1 = c \\quad \\Delta_2 = 1 - e$\n$\\Delta = 1 - e$\n$\\therefore G(s) = \\frac{ab+c(1-e)}{1-e}$",
+    "has_diagram": true,
+    "bbox": [
+      598,
+      426,
+      660,
+      646
+    ],
+    "image": "CE/images/CE-077.webp"
+  },
+  {
+    "id": "CE-078",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 신호흐름선도에서 $\\frac{C}{R}$값은?",
+    "options": [
+      "$\\frac{1+G_1+G_1 G_2}{1+G_1 G_2}$",
+      "$\\frac{1+G_1-G_1 G_2}{1-G_1 G_2}$",
+      "$\\frac{1+G_1 G_2}{1+G_1+G_1 G_2}$",
+      "$\\frac{1-G_1 G_2}{1+G_1-G_1 G_2}$"
+    ],
+    "answer": 2,
+    "explanation": "$G_1 = G_1, \\ \\Delta_1 = 1$\n$G_2 = 1, \\ \\Delta_2 = 1 - G_1 G_2$\n$\\Delta = 1 - L_{11} = 1 - G_1 G_2$\n$\\therefore$ 전달함수 $\\frac{C}{R} = \\frac{G_1 \\Delta_1 + G_2 \\Delta_2}{\\Delta} = \\frac{G_1 + (1 - G_1 G_2)}{1 - G_1 G_2} = \\frac{1 + G_1 - G_1 G_2}{1 - G_1 G_2}$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      359,
+      258,
+      676
+    ],
+    "image": "CE/images/CE-078.webp"
+  },
+  {
+    "id": "CE-079",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 신호흐름선도에서 전달함수 $\\frac{C(s)}{R(s)}$는?",
+    "options": [
+      "$-\\frac{8}{9}$",
+      "$\\frac{4}{5}$",
+      "$-\\frac{105}{77}$",
+      "$-\\frac{105}{78}$"
+    ],
+    "answer": 3,
+    "explanation": "$G_1 = 1 \\cdot 3 \\cdot 5 \\cdot 7 = 105, \\ \\Delta_1 = 1, \\ L_{11} = 3 \\cdot 11 = 33, \\ L_{21} = 5 \\cdot 9 = 45$\n$\\Delta = 1 - (L_{11} + L_{21}) = 1 - (33 + 45) = -77$\n$\\therefore$ 전달함수 $G(s) = \\frac{C(s)}{R(s)} = \\frac{G_1 \\Delta_1}{\\Delta} = \\frac{105}{-77} = -\\frac{105}{77}$",
+    "has_diagram": true,
+    "bbox": [
+      514,
+      386,
+      567,
+      650
+    ],
+    "image": "CE/images/CE-079.webp"
+  },
+  {
+    "id": "CE-080",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 전달함수 $\\frac{C(s)}{R(s)}$는 어느 것인가?",
+    "options": [
+      "$\\frac{a^3}{(1-ab)^3}$",
+      "$\\frac{a^3}{1-3ab+a^2b^2}$",
+      "$\\frac{a^3}{1-3ab}$",
+      "$\\frac{a^3}{1-3ab+2a^2b^2}$"
+    ],
+    "answer": 2,
+    "explanation": "• 전향경로 $n = 1$\n• 전향경로이득 $G_1 = a \\times a \\times a = a^3$\n• $\\Delta_1 = 1$\n• $\\Delta = 1 - \\sum L_{n1} + \\sum L_{n2}$\n• $\\sum L_{n1} = ab + ab + ab = 3ab$\n  $\\sum L_{n2} = ab \\times ab = a^2 b^2$\n$\\therefore$ 전달함수 $M = \\frac{C(s)}{R(s)} = \\frac{a^3}{1 - 3ab + a^2 b^2}$",
+    "has_diagram": true,
+    "bbox": [
+      798,
+      362,
+      850,
+      672
+    ],
+    "image": "CE/images/CE-080.webp"
+  },
+  {
+    "id": "CE-081",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 $\\frac{y_2}{y_1}$의 값은?",
+    "options": [
+      "$\\frac{a^3}{(1-ab)^3}$",
+      "$\\frac{a^3}{(1-3ab+a^2b^2)}$",
+      "$\\frac{a^3}{1-3ab}$",
+      "$\\frac{a^3}{1-3ab+2a^2b^2}$"
+    ],
+    "answer": 1,
+    "explanation": "$G_1 = a \\cdot a \\cdot a = a^3, \\ \\Delta_1 = 1$\n$\\sum L_{n1} = ab + ab + ab = 3ab$\n$\\sum L_{n2} = ab \\times ab + ab \\times ab + ab \\times ab = 3a^2 b^2$\n$\\sum L_{n3} = ab \\times ab \\times ab = a^3 b^3$\n$\\Delta = 1 - 3ab + 3a^2 b^2 - a^3 b^3 = (1 - ab)^3$\n$\\therefore$ 전달함수 $G(s) = \\frac{y_2}{y_1} = \\frac{G_1 \\Delta_1}{\\Delta} = \\frac{a^3}{(1 - ab)^3}$",
+    "has_diagram": true,
+    "bbox": [
+      333,
+      313,
+      381,
+      755
+    ],
+    "image": "CE/images/CE-081.webp"
+  },
+  {
+    "id": "CE-082",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도에서 전달함수 $\\frac{C(s)}{R(s)}$는?",
+    "options": [
+      "$\\frac{a^3}{(1-ab)^3}$",
+      "$\\frac{a^3}{1-3ab+a^2b^2}$",
+      "$\\frac{a^3}{1-3ab}$",
+      "$\\frac{a^3}{1-3ab+2a^2b^2}$"
+    ],
+    "answer": 4,
+    "explanation": "전향경로 $n = 1$\n$G_1 = 1 \\times a \\times a \\times 1 \\times a \\times 1 = a^3, \\ \\Delta_1 = 1$\n$\\sum L_{n_1} = ab + ab + ab = 3ab$\n$\\sum L_{n_2} = (ab \\times ab) + (ab \\times ab) = 2a^2 b^2$\n$\\Delta = 1 - \\sum L_{n_1} + \\sum L_{n_2} = 1 - 3ab + 2a^2 b^2$\n$\\therefore$ 전달함수 $\\frac{C(s)}{R(s)} = \\frac{G_1 \\Delta_1}{\\Delta} = \\frac{a^3}{1 - 3ab + 2a^2 b^2}$",
+    "has_diagram": true,
+    "bbox": [
+      685,
+      365,
+      735,
+      701
+    ],
+    "image": "CE/images/CE-082.webp"
+  },
+  {
+    "id": "CE-083",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 신호흐름선도를 미분방정식으로 표현한 것으로 옳은 것은? (단, 모든 초기값은 0이다.)",
+    "choices": [
+      "\\frac{d^2c(t)}{dt^2} + 3\\frac{dc(t)}{dt} + 2c(t) = r(t)",
+      "\\frac{d^2c(t)}{dt^2} + 2\\frac{dc(t)}{dt} + 3c(t) = r(t)",
+      "\\frac{d^2c(t)}{dt^2} - 3\\frac{dc(t)}{dt} - 2c(t) = r(t)",
+      "\\frac{d^2c(t)}{dt^2} - 2\\frac{dc(t)}{dt} - 3c(t) = r(t)"
+    ],
+    "answer": 1,
+    "explanation": "전달함수 $\\frac{C(s)}{R(s)} = \\frac{\\sum_{k=1}^n G_k\\Delta_k}{\\Delta} = \\frac{G_1\\Delta_1}{\\Delta}$\n전향경로 $n = 1$\n$G_1 = 1 \\times \\frac{1}{s} \\times \\frac{1}{s} \\times 1 = \\frac{1}{s^2}$\n$\\Delta_1 = 1$\n$\\Delta = 1 - \\left(-\\frac{3}{s} - \\frac{2}{s^2}\\right) = 1 + \\frac{3}{s} + \\frac{2}{s^2}$\n$\\therefore \\frac{C(s)}{R(s)} = \\frac{\\frac{1}{s^2}}{1 + \\frac{3}{s} + \\frac{2}{s^2}} = \\frac{1}{s^2 + 3s + 2}$\n$(s^2 + 3s + 2)C(s) = R(s)$\n역라플라스 변환으로 미분방정식을 구하면 $\\frac{d^2c(t)}{dt^2} + 3\\frac{dc(t)}{dt} + 2c(t) = r(t)$",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      360,
+      252,
+      680
+    ],
+    "image": "CE/images/CE-083.webp"
+  },
+  {
+    "id": "CE-084",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 단위 궤환제어계의 미분방정식은?",
+    "choices": [
+      "\\frac{d^2c(t)}{dt^2} + \\frac{dc(t)}{dt} + c(t) = 2u(t)",
+      "\\frac{d^2c(t)}{dt^2} + \\frac{dc(t)}{dt} + 2c(t) = u(t)",
+      "\\frac{d^2c(t)}{dt^2} + \\frac{dc(t)}{dt} + 2c(t) = 5u(t)",
+      "\\frac{d^2c(t)}{dt^2} + \\frac{dc(t)}{dt} + 2c(t) = 2u(t)"
+    ],
+    "answer": 4,
+    "explanation": "전달함수 $G(s) = \\frac{C(s)}{U(s)} = \\frac{\\frac{2}{s(s+1)}}{1 + \\frac{2}{s(s+1)}} = \\frac{2}{s^2 + s + 2}$\n$\\therefore (s^2 + s + 2)C(s) = 2U(s)$\n미분방정식으로 표시하면 다음과 같다.\n$\\frac{d^2c(t)}{dt^2} + \\frac{dc(t)}{dt} + 2c(t) = 2u(t)$",
+    "has_diagram": true,
+    "bbox": [
+      720,
+      350,
+      795,
+      695
+    ],
+    "image": "CE/images/CE-084.webp"
+  },
+  {
+    "id": "CE-085",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음의 회로를 블록선도로 그린 것 중 옳은 것은?",
+    "choices": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "explanation": "출력 $E = RI + L\\frac{dI}{dt}$\n라플라스 변환하면 $E(s) = RI(s) + Ls I(s)$\n블록선도로 나타내면 다음과 같다.",
+    "has_diagram": true,
+    "bbox": [
+      350,
+      163,
+      535,
+      745
+    ],
+    "image": "CE/images/CE-085.webp"
+  },
+  {
+    "id": "CE-086",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "연산증폭기의 성질에 관한 설명 중 옳지 않은 것은?",
+    "choices": [
+      "전압이득이 매우 크다.",
+      "입력 임피던스가 매우 작다.",
+      "전력이득이 매우 크다.",
+      "입력 임피던스가 매우 크다."
+    ],
+    "answer": 2,
+    "explanation": "연산증폭기의 입력 임피던스 $Z_i = \\infty$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-087",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같이 연산증폭기를 사용한 연산회로의 출력항은 어느 것인가?",
+    "options": [
+      "① $E_o = Z_0 \\left( \\frac{E_1}{Z_1} + \\frac{E_2}{Z_2} \\right)$",
+      "② $E_o = - Z_0 \\left( \\frac{E_1}{Z_1} + \\frac{E_2}{Z_2} \\right)$",
+      "③ $E_o = Z_0 \\left( \\frac{E_1}{Z_2} + \\frac{E_2}{Z_2} \\right)$",
+      "④ $E_o = - Z_0 \\left( \\frac{E_1}{Z_2} + \\frac{E_2}{Z_2} \\right)$"
+    ],
+    "answer": 2,
+    "explanation": "가산기의 출력 $E_o = - Z_0 i$ ($i$ : 입력전류)\n입력전류 $i = \\frac{E_1}{Z_1} + \\frac{E_2}{Z_2}$\n$\\therefore E_o = - Z_0 \\left( \\frac{E_1}{Z_1} + \\frac{E_2}{Z_2} \\right)$",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      404,
+      269,
+      670
+    ],
+    "image": "CE/images/CE-087.webp"
+  },
+  {
+    "id": "CE-088",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같이 연산증폭기에서 출력전압 $V_o$를 나타낸 것은? (단, $V_1$, $V_2$, $V_3$는 입력신호이고, $A$는 연산증폭기의 이득이다.)",
+    "options": [
+      "① $V_o = \\frac{R_0}{3R}(V_1 + V_2 + V_3)$",
+      "② $V_o = \\frac{R}{R_0}(V_1 + V_2 + V_3)$",
+      "③ $V_o = \\frac{R_0}{R}(V_1 + V_2 + V_3)$",
+      "④ $V_o = -\\frac{R_0}{R}(V_1 + V_2 + V_3)$"
+    ],
+    "answer": 4,
+    "explanation": "출력전압 $V_o = - R_0 i$ ($i$ : 입력전류)\n입력전류 $i = \\frac{V_1}{R_1} + \\frac{V_2}{R_2} + \\frac{V_3}{R_3}$ ($R_1 = R_2 = R_3 = R$이므로)\n$= \\frac{1}{R}(V_1 + V_2 + V_3)$\n$\\therefore V_o = - R_0 \\cdot \\frac{1}{R}(V_1 + V_2 + V_3) = -\\frac{R_0}{R}(V_1 + V_2 + V_3)$",
+    "has_diagram": true,
+    "bbox": [
+      570,
+      404,
+      672,
+      668
+    ],
+    "image": "CE/images/CE-088.webp"
+  },
+  {
+    "id": "CE-089",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "이득이 $10^7$인 연산증폭기 회로에서 출력전압 $V_o$를 나타내는 식은? (단, $V_i$는 입력신호이다.)",
+    "options": [
+      "① $V_o = -12 \\frac{d V_i}{dt}$",
+      "② $V_o = -8 \\frac{d V_i}{dt}$",
+      "③ $V_o = -0.5 \\frac{d V_i}{dt}$",
+      "④ $V_o = -\\frac{1}{8} \\frac{d V_i}{dt}$"
+    ],
+    "answer": 1,
+    "explanation": "출력전압 $V_o = - RC \\frac{d V_i}{dt} = -6 \\times 2 \\frac{d V_i}{dt} = -12 \\frac{d V_i}{dt}$",
+    "has_diagram": true,
+    "bbox": [
+      179,
+      417,
+      252,
+      670
+    ],
+    "image": "CE/images/CE-089.webp"
+  },
+  {
+    "id": "CE-090",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림의 연산증폭기를 사용한 회로의 기능은?",
+    "options": [
+      "① 가산기",
+      "② 미분기",
+      "③ 적분기",
+      "④ 제한기"
+    ],
+    "answer": 3,
+    "explanation": "적분기 출력 $e_o = -\\frac{1}{C}\\int i dt$ ($i$ : 입력전류)\n입력전류 $i = \\frac{e_i}{R}$\n$\\therefore e_o = -\\frac{1}{RC}\\int e_i dt$",
+    "has_diagram": true,
+    "bbox": [
+      471,
+      452,
+      532,
+      629
+    ],
+    "image": "CE/images/CE-090.webp"
+  },
+  {
+    "id": "CE-091",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어시스템에서 출력이 얼마나 목표값을 잘 추종하는지를 알아볼 때, 시험용으로 많이 사용되는 신호로 다음 식의 조건을 만족하는 것은?\n\n$$u(t-a) = \\begin{cases} 0, & t < a \\\\ 1, & t \\ge a \\end{cases}$$",
+    "options": [
+      "① 사인 함수",
+      "② 임펄스 함수",
+      "③ 램프 함수",
+      "④ 단위 계단 함수"
+    ],
+    "answer": 4,
+    "explanation": "단위 계단 함수는 $f(t) = u(t) = 1$로 표현하며 $t > 0$에서 1을 계속 유지하는 함수이다.\n$u(t-a)$의 함수는 $u(t)$가 $t=a$만큼 평행 이동된 함수를 말한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-092",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "시간영역에서 자동제어계를 해석할 때 기본 시험 입력에 보통 사용되지 않는 입력은?",
+    "options": [
+      "① 정속도 입력",
+      "② 정현파 입력",
+      "③ 단위 계단 입력",
+      "④ 정가속도 입력"
+    ],
+    "answer": "②",
+    "explanation": "시간영역해석 시 시험 입력\n• 계단 입력=위치 입력\n• 램프 입력=속도 입력\n• 포물선 입력=가속도 입력\n정현파 입력은 주파수영역에서 사용될 수 있는 입력이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-093",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어계의 입력이 단위 계단 신호일 때 출력응답은?",
+    "options": [
+      "① 임펄스응답",
+      "② 인디셜응답",
+      "③ 노멀응답",
+      "④ 램프응답"
+    ],
+    "answer": "②",
+    "explanation": "• 임펄스응답 : 입력에 단위 임펄스 함수 신호를 가했을 때의 응답\n• 인디셜응답 : 입력에 단위 계단 함수 신호를 가했을 때의 응답\n• 경사(램프)응답 : 입력에 단위 램프 함수 신호를 가했을 때의 응답",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-094",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수 $G(s)=\\frac{1}{s+a}$ 일 때, 이 계의 임펄스응답 $c(t)$를 나타내는 것은? (단, $a$는 상수이다.)",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": "②",
+    "explanation": "입력 $r(t)=\\delta(t)$, $R(s)=1$\n전달함수 $G(s)=\\frac{C(s)}{R(s)}=C(s)$\n$\\therefore c(t)=\\mathcal{L}^{-1}[G(s)]=\\mathcal{L}^{-1}\\left[\\frac{1}{s+a}\\right]=e^{-at}$\n임펄스응답 $c(t)$는 지수 감쇠 함수이다.",
+    "has_diagram": true,
+    "bbox": [
+      570,
+      166,
+      655,
+      878
+    ],
+    "image": "CE/images/CE-094.webp"
+  },
+  {
+    "id": "CE-095",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수 $G(s)=\\frac{C(s)}{R(s)}=\\frac{1}{(s+a)^2}$ 인 제어계의 임펄스응답 $c(t)$는?",
+    "options": [
+      "① $e^{-at}$",
+      "② $1-e^{-at}$",
+      "③ $te^{-at}$",
+      "④ $\\frac{1}{2}t^2$"
+    ],
+    "answer": "③",
+    "explanation": "입력 라플라스 변환 $R(s)=\\mathcal{L}[r(t)]=\\mathcal{L}[\\delta(t)]=1$\n출력 라플라스 변환 $G(s)=\\frac{C(s)}{R(s)}=\\frac{1}{(s+a)^2}$\n$C(s)=\\frac{1}{(s+a)^2}R(s)=\\frac{1}{(s+a)^2}\\cdot 1=\\frac{1}{(s+a)^2}$\n$\\therefore$ 임펄스응답 $c(t)=\\mathcal{L}^{-1}[C(s)]=te^{-at}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-096",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수가 $G(s)=\\frac{Y(s)}{X(s)}=\\frac{1}{s^2(s+1)}$로 주어진 시스템의 단위 임펄스응답은?",
+    "options": [
+      "① $y(t)=1-t+e^{-t}$",
+      "② $y(t)=1+t+e^{-t}$",
+      "③ $y(t)=t-1+e^{-t}$",
+      "④ $y(t)=t-1-e^{-t}$"
+    ],
+    "answer": "③",
+    "explanation": "임펄스응답은 입력에 단위 임펄스, 즉 $\\delta(t)$를 가할 때의 계의 응답이므로 입력에 따라서 $X(t)=\\delta(t)$이다.\n따라서 $X(s)=1$이므로 전달함수 $G(s)=Y(s)$\n$Y(s)=G(s)=\\frac{1}{s^2(s+1)}=\\frac{k_{11}}{s^2}+\\frac{k_{12}}{s}+\\frac{k_2}{s+1}$\n$k_{11}=\\left.\\frac{1}{s+1}\\right|_{s=0}=1$\n$k_{12}=\\left.\\frac{d}{ds}\\frac{1}{s+1}\\right|_{s=0}=-1$\n$k_2=\\left.\\frac{1}{s^2}\\right|_{s=-1}=1$\n$\\therefore Y(s)=\\frac{1}{s^2}-\\frac{1}{s}+\\frac{1}{s+1}$\n역라플라스 변환하면 $y(t)=t-1+e^{-t}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-097",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "어떤 계의 단위 임펄스 입력이 가하여질 경우, 출력이 $te^{-3t}$로 나타났다. 이 계의 전달함수는?",
+    "options": [
+      "① $\\frac{t}{(s+1)(s+2)}$",
+      "② $t(s+2)$",
+      "③ $\\frac{1}{(s+3)^2}$",
+      "④ $\\frac{1}{(s-3)^2}$"
+    ],
+    "answer": "③",
+    "explanation": "입력 라플라스 변환 $R(s)=\\mathcal{L}[r(t)]=\\mathcal{L}[\\delta(t)]=1$\n출력 라플라스 변환 $C(s)=\\mathcal{L}[c(t)]=\\mathcal{L}[e^{-3t}]=\\frac{1}{(s+3)^2}$\n전달함수 $G(s)=\\frac{C(s)}{R(s)}=C(s)=\\frac{1}{(s+3)^2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-098",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "어떤 제어계에 단위 계단 입력을 가하였더니 출력이 $1-e^{-2t}$로 나타났다. 이 계의 전달함수는?",
+    "options": [
+      "\\frac{1}{s+2}",
+      "\\frac{2}{s+2}",
+      "\\frac{1}{s(s+2)}",
+      "\\frac{2}{s(s+2)}"
+    ],
+    "answer": 2,
+    "explanation": "$R(s) = \\mathcal{L}[r(t)] = \\mathcal{L}[u(t)] = \\frac{1}{s}$\n$C(s) = \\mathcal{L}[c(t)] = \\mathcal{L}[1-e^{-2t}] = \\frac{1}{s} - \\frac{1}{s+2}$\n$\\therefore G(s) = \\frac{C(s)}{R(s)} = \\frac{\\frac{1}{s} - \\frac{1}{s+2}}{\\frac{1}{s}} = 1 - \\frac{s}{s+2} = \\frac{2}{s+2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-099",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "단위 계단 입력에 대한 응답특성이 $c(t) = 1 - e^{-\\frac{1}{T}t}$로 나타나는 제어계는?",
+    "options": [
+      "비례제어계",
+      "적분제어계",
+      "1차 지연제어계",
+      "2차 지연제어계"
+    ],
+    "answer": 3,
+    "explanation": "단위 계단 입력이므로 $r(t) = u(t)$, $R(s) = \\frac{1}{s}$\n응답, 즉 출력은 $c(t) = 1 - e^{-\\frac{1}{T}t}$이므로 $C(s) = \\frac{1}{s} - \\frac{1}{s+\\frac{1}{T}}$\n전달함수 $G(s) = \\frac{C(s)}{R(s)} = \\frac{\\frac{1}{s} - \\frac{1}{s+\\frac{1}{T}}}{\\frac{1}{s}} = \\frac{1}{Ts+1}$\n$\\therefore$ 1차 지연제어계이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-100",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "응답이 최초로 희망값의 50[%]까지 도달하는 데 요하는 시간을 무엇이라고 하는가?",
+    "options": [
+      "상승시간(rising time)",
+      "지연시간(delay time)",
+      "응답시간(response time)",
+      "정정시간(settling time)"
+    ],
+    "answer": 2,
+    "explanation": "지연시간\n응답이 희망값의 50[%]에 도달하는 데 요하는 시간",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-101",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음과 같은 시스템에 단위 계단 입력신호가 가해졌을 때 지연시간에 가장 가까운 값[s]은?\n$$\\frac{C(s)}{R(s)} = \\frac{1}{s+1}$$",
+    "options": [
+      "0.5",
+      "0.7",
+      "0.9",
+      "1.2"
+    ],
+    "answer": 2,
+    "explanation": "단위 계단 입력신호 응답\n$C(s) = \\frac{1}{s+1} \\cdot R(s) = \\frac{1}{s(s+1)} = \\frac{1}{s} - \\frac{1}{s+1}$\n$\\therefore c(t) = 1 - e^{-t}$\n지연시간 $T_d$는 응답이 최종값의 50[%]에 도달하는 데 요하는 시간은 다음과 같다.\n$0.5 = 1 - e^{-T_d}$\n$\\frac{1}{2} = e^{-T_d}$\n$\\ln \\frac{1}{2} = -T_d$\n$\\ln 1 - \\ln 2 = -T_d$\n$\\therefore$ 지연시간 $T_d = \\ln 2 = 0.693[\\text{s}] \\fallingdotseq 0.7[\\text{s}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-102",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "과도응답에서 상승시간 $t_r$은 응답이 최종값의 몇 [%]까지의 시간으로 정의되는가?",
+    "options": [
+      "1 ~ 100",
+      "10 ~ 90",
+      "20 ~ 80",
+      "30 ~ 70"
+    ],
+    "answer": 2,
+    "explanation": "상승시간\n응답이 희망값의 10 ~ 90[%]까지 도달하는 데 요하는 시간",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-103",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "과도응답이 소멸되는 정도를 나타내는 감쇠비(decay ratio)는?",
+    "options": [
+      "\\frac{\\text{최대 오버슈트}}{\\text{제2오버슈트}}",
+      "\\frac{\\text{제3오버슈트}}{\\text{제2오버슈트}}",
+      "\\frac{\\text{제2오버슈트}}{\\text{최대 오버슈트}}",
+      "\\frac{\\text{제2오버슈트}}{\\text{제3오버슈트}}"
+    ],
+    "answer": 3,
+    "explanation": "감쇠비는 과도응답이 소멸되는 속도를 나타내는 양으로 최대 오버슈트와 다음 주기에 오는 오버슈트의 비이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-109",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수가 $\\frac{(s+2)}{(s+1)(s+3)}$인 부귀환 제어계의 특성방정식은?",
+    "options": [
+      "① $s^2+5s+5=0$",
+      "② $s^2+5s+6=0$",
+      "③ $s^2+6s+5=0$",
+      "④ $s^2+4s-3=0$"
+    ],
+    "answer": 1,
+    "explanation": "부귀환 제어계의 폐루프 전달함수는\n$\\frac{C(s)}{R(s)} = \\frac{G(s)}{1+G(s)H(s)}$\n여기서, $G(s)$ : 전향 전달함수, $H(s)$ : 피드백 전달함수\n전달함수의 분모 $1+G(s)H(s)=0$ : 특성방정식\n$1+\\frac{(s+2)}{(s+1)(s+3)} = 0$\n$(s+1)(s+3) + (s+2) = 0$\n$\\therefore s^2+5s+5=0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-110",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수 $\\frac{1}{1+6j\\omega+9(j\\omega)^2}$의 고유 각주파수는?",
+    "options": [
+      "① 9",
+      "② 3",
+      "③ 1",
+      "④ 0.33"
+    ],
+    "answer": 4,
+    "explanation": "전달함수 $G(s) = \\frac{\\omega_n^2}{s^2+2\\delta\\omega_n s+\\omega_n^2} = \\frac{1}{9s^2+6s+1} = \\frac{\\frac{1}{9}}{s^2+\\frac{2}{3}s+\\left(\\frac{1}{9}\\right)}$\n$\\therefore \\omega_n^2 = \\frac{1}{9}$\n$\\therefore \\omega_n = \\frac{1}{3} = 0.33$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-111",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s) = \\frac{\\omega_n^2}{s^2+2\\delta\\omega_n s+\\omega_n^2}$인 제어계에서 $\\omega_n = 2$, $\\delta = 0$으로 할 때의 단위 임펄스응답은?",
+    "options": [
+      "① $2\\sin 2t$",
+      "② $2\\cos 2t$",
+      "③ $\\sin 4t$",
+      "④ $\\cos \\frac{1}{4}t$"
+    ],
+    "answer": 1,
+    "explanation": "임펄스응답이므로 입력\n$R(s) = \\mathcal{L}[r(t)] = \\mathcal{L}[\\delta(t)] = 1$\n전달함수 $G(s) = \\frac{C(s)}{R(s)} = \\frac{\\omega_n^2}{s^2+2\\delta\\omega_n s+\\omega_n^2} = \\frac{2^2}{s^2+2^2}$\n$C(s) = \\frac{2^2}{s^2+2^2} R(s) = \\frac{2^2}{s^2+2^2} \\cdot 1 = 2 \\cdot \\frac{2}{s^2+2^2}$\n단위 임펄스응답 $c(t) = \\mathcal{L}^{-1}[C(s)] = 2\\sin 2t$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-112",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "특성방정식 $s^2+2\\zeta\\omega_n s+\\omega_n^2 = 0$에서 감쇠진동을 하는 제동비 $\\zeta$의 값은?",
+    "options": [
+      "① $\\zeta > 1$",
+      "② $\\zeta = 1$",
+      "③ $\\zeta = 0$",
+      "④ $0 < \\zeta < 1$"
+    ],
+    "answer": 4,
+    "explanation": "2차계의 과도응답\n$G(s) = \\frac{C(s)}{R(s)} = \\frac{\\omega_n^2}{s^2+2\\zeta\\omega_n s+\\omega_n^2}$\n• 특성방정식 : $s^2+2\\zeta\\omega_n s+\\omega_n^2 = 0$\n근 $s = -\\zeta\\omega_n \\pm j\\omega_n\\sqrt{1-\\zeta^2}$\n• $0 < \\zeta < 1$이면 근 $s = -\\zeta\\omega_n \\pm j\\omega_n\\sqrt{1-\\zeta^2}$으로 공액복소수근을 가지므로 감쇠진동, 부족제동을 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-113",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "2차계의 감쇠비 $\\delta$가 $\\delta > 1$이면 어떤 경우인가?",
+    "options": [
+      "① 비제동",
+      "② 과제동",
+      "③ 부족제동",
+      "④ 발산"
+    ],
+    "answer": 2,
+    "explanation": "2차계의 과도응답\n$G(s) = \\frac{C(s)}{R(s)} = \\frac{\\omega_n^2}{s^2+2\\delta\\omega_n s+\\omega_n^2}$\n• 특성방정식 : $s^2+2\\delta\\omega_n s+\\omega_n^2 = 0$\n근 $s = -\\delta\\omega_n \\pm j\\omega_n\\sqrt{1-\\delta^2}$\n• $\\delta > 1$이면 근 $s = -\\delta\\omega_n \\pm \\omega_n\\sqrt{\\delta^2-1}$으로 서로 다른 2개의 실근을 가지므로 비진동, 과제동이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-114",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "2차계 과도응답에 대한 특성방정식의 근은 $s_1,\\, s_2 = -\\zeta\\omega_n \\pm j\\omega_n\\sqrt{1-\\zeta^2}$이다. 감쇠비 $\\zeta$가 $0 < \\zeta < 1$ 사이에 존재할 때 나타나는 현상은?",
+    "options": [
+      "① 과제동",
+      "② 무제동",
+      "③ 부족제동",
+      "④ 임계제동"
+    ],
+    "answer": 3,
+    "explanation": "감쇠비 $\\zeta$가 $0 < \\zeta < 1$이면 $s_1,\\, s_2 = -\\zeta\\omega_n \\pm j\\omega_n\\sqrt{1-\\zeta^2}$\n공액복소수근을 가지므로 감쇠진동, 부족제동을 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-115",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "2차계 과도응답의 특성방정식이 $s^2 + 2\\delta\\omega_n s + \\omega_n^2 = 0$인 경우, $s$가 서로 다른 2개의 실근을 가졌을 때의 제동은?",
+    "options": [
+      "과제동",
+      "부족제동",
+      "임계제동",
+      "무제동"
+    ],
+    "answer": 1,
+    "explanation": "서로 다른 2개의 실근을 가지므로 과제동 비진동한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-116",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "단위부궤환 계통에서 $G(s)$가 다음과 같을 때, $K=2$이면 무슨 제동인가?\n$$G(s) = \\frac{K}{s(s+2)}$$",
+    "options": [
+      "무제동",
+      "임계제동",
+      "과제동",
+      "부족제동"
+    ],
+    "answer": 4,
+    "explanation": "$K=2$일 때, 특성방정식은 $1 + G(s) = 0$, $1 + \\frac{K}{s(s+2)} = 0$\n$s(s+2) + K = s^2 + 2s + 2 = 0$\n2차계의 특성방정식 $s^2 + 2\\delta\\omega_n s + \\omega_n^2 = 0$\n$\\omega_n = \\sqrt{2}$, $2\\delta\\omega_n = 2$\n$\\therefore$ 제동비 $\\delta = \\frac{2}{2\\sqrt{2}} = \\frac{1}{\\sqrt{2}} = 0.707$\n$\\because 0 < \\delta < 1$인 경우이므로 부족제동 감쇠진동한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-117",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 미분방정식으로 표시되는 2차계가 있다. 감쇠율 $\\delta$는 얼마인가? (단, $y$는 출력, $x$는 입력이다.)\n$$\\frac{d^2 y}{dt^2} + 5\\frac{dy}{dt} + 9y = 9x$$",
+    "options": [
+      "5",
+      "6",
+      "$\\frac{6}{5}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": 4,
+    "explanation": "초깃값을 0으로 하고 미분방정식의 양변을 라플라스 변환하면\n$(s^2 + 5s + 9)Y(s) = 9X(s)$\n$G(s) = \\frac{Y(s)}{X(s)} = \\frac{9}{s^2 + 5s + 9}$\n$\\omega_n^2 = 9$\n$\\therefore \\omega_n = 3\\,[\\text{rad/s}]$\n$2\\delta\\omega_n = 5$\n$\\therefore \\delta = \\frac{5}{2\\omega_n} = \\frac{2}{2 \\times 3} = \\frac{5}{6}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-118",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 귀환계의 감쇠계수(제동비)는?",
+    "options": [
+      "1",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 4,
+    "explanation": "2차계의 전달함수 $G(s) = \\frac{K\\omega_n^2}{s^2 + 2\\delta\\omega_n s + \\omega_n^2}$\n여기서, $\\omega_n$ : 고유 주파수, $\\delta$ : 제동비(감쇠율)\n폐회로 전달함수 $\\frac{C(s)}{R(s)} = \\frac{\\frac{4}{s+(s+1)}}{1 + \\frac{4}{s+(s+1)}} = \\frac{4}{s^2 + s + 4}$ 와 $\\frac{C(s)}{R(s)} = \\frac{\\omega_n^2}{s^2 + 2\\delta\\omega_n s + \\omega_n^2}$ 을 비교하면\n$\\omega_n^2 = 4$\n$\\therefore \\omega_n = 2$\n$2\\delta\\omega_n = 1$\n$\\therefore \\delta = \\frac{1}{2\\omega_n} = \\frac{1}{2 \\times 2} = \\frac{1}{4}$",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      345,
+      252,
+      724
+    ],
+    "image": "CE/images/CE-118.webp"
+  },
+  {
+    "id": "CE-119",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "계의 특성상 감쇠계수가 크면 위상여유가 크고 감쇠성이 강하여 ( A )는 좋으나, ( B )는(은) 나쁘다. A, B를 올바르게 묶은 것은?",
+    "options": [
+      "이득여유, 안정도",
+      "오프셋, 안정도",
+      "응답성, 이득여유",
+      "안정도, 응답성"
+    ],
+    "answer": 4,
+    "explanation": "계의 감쇠계수가 크면 이득여유 및 위상여유가 크고 큰 이득여유 및 위상여유를 가진 계는 적은 이득여유 및 위상여유를 가진 계보다 상대적으로 안정도가 좋은 것으로 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-120",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어시스템의 정상상태오차에서 포물선함수 입력에 의한 정상상태오차상수 $K_a = \\lim_{s \\to 0} s^2 G(s)H(s)$로 표현된다. 이때 $K_a$를 무엇이라고 부르는가?",
+    "options": [
+      "위치오차상수",
+      "속도오차상수",
+      "가속도오차상수",
+      "평균오차상수"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-121",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수 $G(s) = \\frac{1}{s(s^2+5s+6)}$인 단위 귀환계에서 단위 계단 입력을 가하였을 때의 잔류편차(offset)는?",
+    "options": [
+      "0",
+      "\\frac{1}{6}",
+      "6",
+      "\\infty"
+    ],
+    "answer": "1",
+    "explanation": "위치편차상수 $K_p = \\lim_{s \\to 0} G(s) = \\lim_{s \\to 0} \\frac{1}{s(s^2+5s+6)} = \\infty$\n정상위치편차 $e_{ssp} = \\frac{1}{1+K_p} = \\frac{1}{1+\\infty} = 0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-122",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "단위 피드백 제어계에서 개루프 전달함수 $G(s)$가 다음과 같이 주어지는 계의 단위 계단 입력에 대한 정상편차는?\n$$G(s) = \\frac{10}{(s+1)(s+2)}$$",
+    "options": [
+      "\\frac{1}{3}",
+      "\\frac{1}{4}",
+      "\\frac{1}{5}",
+      "\\frac{1}{6}"
+    ],
+    "answer": "4",
+    "explanation": "$K_p = \\lim_{s \\to 0} G(s) = \\lim_{s \\to 0} \\frac{10}{(s+1)(s+2)} = 5$\n$\\therefore$ 정상위치편차 $e_{ssp} = \\frac{1}{1+K_p} = \\frac{1}{1+5} = \\frac{1}{6}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-123",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "단위 피드백제어계의 개루프 전달함수가 $G(s) = \\frac{1}{(s+1)(s+2)}$일 때 단위 계단 입력에 대한 정상편차는?",
+    "options": [
+      "\\frac{1}{3}",
+      "\\frac{2}{3}",
+      "1",
+      "\\frac{4}{3}"
+    ],
+    "answer": "2",
+    "explanation": "위치편차상수 $K_p = \\lim_{s \\to 0} G(s) = \\lim_{s \\to 0} \\frac{1}{(s+1)(s+2)} = \\frac{1}{2}$\n$\\therefore$ 정상위치편차 $e_{ssp} = \\frac{1}{1+K_p} = \\frac{1}{1+\\frac{1}{2}} = \\frac{2}{3}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-124",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수 $G(s)$가 다음과 같이 주어지는 단위 부궤환계가 있다. 단위 계단 입력이 주어졌을 때, 정상상태편차가 0.05가 되기 위해서는 $K$의 값은 얼마인가?\n$$G(s) = \\frac{6K(s+1)}{(s+2)(s+3)}$$",
+    "options": [
+      "19",
+      "20",
+      "0.95",
+      "0.05"
+    ],
+    "answer": "1",
+    "explanation": "• 정상위치편차 $e_{ssp} = \\frac{1}{1+K_p}$\n• 정상위치편차상수 $K_p = \\lim_{s \\to 0} G(s)$\n$0.05 = \\frac{1}{1+K_p}$\n$K_p = \\lim_{s \\to 0} \\frac{6K(s+1)}{(s+2)(s+3)} = K$\n$0.05 = \\frac{1}{1+K}$\n$\\therefore K = 19$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-125",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 그림에서 전달함수가 0형일 때, 정상위치오차 $e_{ssp}$는? (단, $K_p$는 위치오차상수이다.)",
+    "options": [
+      "e_{sp} = \\frac{R}{1+K_p}",
+      "e_{sp} = \\frac{R}{1-K_p}",
+      "e_{sp} = \\frac{1}{1-K_p}",
+      "e_{sp} = \\frac{1}{1+K_p}"
+    ],
+    "answer": "1",
+    "explanation": "정상위치편차\n$e_{ssp} = \\lim_{s \\to 0} \\frac{s R(s)}{1+G(s)} = \\lim_{s \\to 0} \\frac{R}{1+G(s)} = \\frac{R}{1+\\lim_{s \\to 0} G(s)} = \\frac{R}{1+K_p}$",
+    "has_diagram": true,
+    "bbox": [
+      674,
+      446,
+      739,
+      624
+    ],
+    "image": "CE/images/CE-125.webp"
+  },
+  {
+    "id": "CE-126",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수 $G(s)$가 다음과 같이 주어지는 단위 피드백계에서 단위 속도 입력에 대한 정상편차는?\n\n$$G(s) = \\frac{10}{s(s+1)(s+2)}$$",
+    "options": [
+      "0.5",
+      "0.33",
+      "0.25",
+      "0.2"
+    ],
+    "answer": 4,
+    "explanation": "$$K_v = \\lim_{s \\to 0} s G(s) = \\lim_{s \\to 0} s \\cdot \\frac{10}{s(s+1)(s+2)} = 5$$\n$$\\therefore \\text{정상속도편차 } e_{ssv} = \\frac{1}{K_v} = \\frac{1}{5} = 0.2$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-127",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림에서 블록선도로 보인 안정한 제어계의 단위 경사 입력에 대한 정상상태오차는?",
+    "options": [
+      "0",
+      "\\frac{1}{4}",
+      "\\frac{1}{2}",
+      "\\infty"
+    ],
+    "answer": 3,
+    "explanation": "$$K_v = \\lim_{s \\to 0} s G(s) = \\lim_{s \\to 0} s \\cdot \\frac{4(s+2)}{s(s+1)(s+4)} = 2$$\n$$\\therefore \\text{정상속도편차 } e_{ssv} = \\frac{1}{K_v} = \\frac{1}{2}$$",
+    "has_diagram": true,
+    "bbox": [
+      472,
+      339,
+      536,
+      709
+    ],
+    "image": "CE/images/CE-127.webp"
+  },
+  {
+    "id": "CE-128",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음에서 입력이 $r(t) = 5t$ 일 때, 정상편차는 얼마인가?",
+    "options": [
+      "e_{ssp} = 2",
+      "e_{ssp} = 4",
+      "e_{ssp} = 6",
+      "e_{ssp} = \\infty"
+    ],
+    "answer": 3,
+    "explanation": "정상속도편차 $e_{ssv} = \\frac{R}{K_v}$\n여기서, $K_v$ : 속도편차상수\n$$K_v = \\lim_{s \\to 0} s G(s) = \\lim_{s \\to 0} s \\cdot \\frac{5}{s(s+6)} = \\frac{5}{6}$$\n$r(t) = 5t$, $R=5$이므로\n$$\\therefore e_{ssp} = \\frac{R}{K_v} = \\frac{5}{\\frac{5}{6}} = 6$$",
+    "has_diagram": true,
+    "bbox": [
+      789,
+      394,
+      839,
+      651
+    ],
+    "image": "CE/images/CE-128.webp"
+  },
+  {
+    "id": "CE-129",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G_{c1}(s) = K$, $G_{c2}(s) = \\frac{1+0.1s}{1+0.2s}$, $G_p(s) = \\frac{200}{s(s+1)(s+2)}$ 인 그림과 같은 제어계에 단위 램프 입력을 가할 때, 정상편차가 0.01이라면 $K$의 값은?",
+    "options": [
+      "0.1",
+      "1",
+      "10",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "$$e_{ssv} = \\frac{1}{\\lim_{s \\to 0} s R(s)} = \\frac{1}{K_v}$$\n$$K_v = \\lim_{s \\to 0} s G(s) = \\lim_{s \\to 0} s \\cdot \\frac{200K(1+0.1s)}{s(1+0.2s)(s+1)(s+2)} = 100K$$\n정상편차가 0.01인 경우 $K$의 값은 $\\frac{1}{100K} = 0.01$\n$$\\therefore K = 1$$",
+    "has_diagram": true,
+    "bbox": [
+      393,
+      333,
+      459,
+      733
+    ],
+    "image": "CE/images/CE-129.webp"
+  },
+  {
+    "id": "CE-130",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 제어계에서 단위 계단 입력 $D$가 인가될 때, 외란 $D$에 의한 정상편차는?",
+    "options": [
+      "20",
+      "21",
+      "\\frac{1}{20}",
+      "\\frac{1}{21}"
+    ],
+    "answer": 4,
+    "explanation": "$R(s) = 0$, $D(s) = \\frac{1}{s}$ 일 때\n$$E(s) = -\\left\\{ D(s) + \\frac{20}{1+s} E(s) \\right\\}$$\n$$E(s) \\left( 1 + \\frac{20}{1+s} \\right) = -D(s)$$",
+    "has_diagram": true,
+    "bbox": [
+      712,
+      390,
+      789,
+      674
+    ],
+    "image": "CE/images/CE-130.webp"
+  },
+  {
+    "id": "CE-131",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(s)H(s) = \\frac{K}{Ts+1}$일 때, 이 계통은 어떤 형인가?",
+    "options": [
+      "① 0형",
+      "② 1형",
+      "③ 2형",
+      "④ 3형"
+    ],
+    "answer": "①",
+    "explanation": "제어계의 형은 개루프 전달함수의 원점에서의 극점의 수이고, 원점에 극점이 존재하지 않으므로 0형 제어계에 해당한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-132",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(s)H(s) = \\frac{K(s+1)}{s(s+2)(s+4)}$일 때, 이 계통은 어떤 형인가?",
+    "options": [
+      "① 0형",
+      "② 1형",
+      "③ 2형",
+      "④ 3형"
+    ],
+    "answer": "②",
+    "explanation": "제어계의 형은 개루프의 전달함수의 원점에서의 극점의 수이므로 1형 제어계이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-133",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 블록선도로 표시되는 제어계는 무슨 형인가?",
+    "options": [
+      "① 0형",
+      "② 1형",
+      "③ 2형",
+      "④ 3형"
+    ],
+    "answer": "③",
+    "explanation": "$G(s)H(s) = \\frac{2}{s^2(s+1)(s+3)}$\n제어계의 형은 원점에서의 극점의 수이므로 2형 제어계이다.",
+    "has_diagram": true,
+    "bbox": [
+      620,
+      380,
+      680,
+      677
+    ],
+    "image": "CE/images/CE-133.webp"
+  },
+  {
+    "id": "CE-134",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 블록선도로 표시되는 제어계는 무슨 형인가?",
+    "options": [
+      "① 0",
+      "② 1",
+      "③ 2",
+      "④ 3"
+    ],
+    "answer": "②",
+    "explanation": "$G(s)H(s) = \\frac{1}{s(s+1)}$\n제어계의 형은 개루프 전달함수의 원점에서의 극점의 수이므로 1형 제어계이다.",
+    "has_diagram": true,
+    "bbox": [
+      862,
+      412,
+      918,
+      653
+    ],
+    "image": "CE/images/CE-134.webp"
+  },
+  {
+    "id": "CE-135",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "표준 귀환이 그림과 같이 주어질 때, 계의 형은?\n$$G(s) = \\frac{24}{(2s+1)(4s+1)}, \\quad H(s) = \\frac{4}{4s(3s+1)}$$",
+    "options": [
+      "① 0",
+      "② 1",
+      "③ 2",
+      "④ 3"
+    ],
+    "answer": "②",
+    "explanation": "$G(s)H(s) = \\frac{96}{4s(2s+1)(4s+1)(3s+1)} = \\frac{24}{s(2s+1)(4s+1)(3s+1)}$\n제어계의 형은 개루프 전달함수의 원점에서의 극점의 수이므로 1형 제어계가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      261,
+      408,
+      331,
+      658
+    ],
+    "image": "CE/images/CE-135.webp"
+  },
+  {
+    "id": "CE-136",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "단위 램프 입력에 대하여 속도편차상수가 유한값을 갖는 제어계의 형은?",
+    "options": [
+      "① 0형",
+      "② 1형",
+      "③ 2형",
+      "④ 3형"
+    ],
+    "answer": "②",
+    "explanation": "• 위치편차상수는 0형 제어계에서 유한값\n• 속도편차상수는 1형 제어계에서 유한값\n• 가속도편차상수는 2형 제어계에서 유한값",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-137",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "어떤 제어계에서 단위 계단 입력에 대한 정상편차가 유한값이다. 이 계는 무슨 형인가?",
+    "options": [
+      "① 0형",
+      "② 1형",
+      "③ 2형",
+      "④ 3형"
+    ],
+    "answer": "①",
+    "explanation": "단위 계단 입력이므로 정상위치편차이다. 정상위치편차는 0형 제어계에서 유한값을 갖는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-138",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 블록선도에서 폐루프 전달함수 $T = \\frac{C}{R}$에서 $H$에 대한 감도 $S_H^T$는?",
+    "options": [
+      "① $-\\frac{GH}{1 + GH}$",
+      "② $-\\frac{H}{(1 + GH)^2}$",
+      "③ $\\frac{H}{1 + GH}$",
+      "④ $-\\frac{H}{1 + GH}$"
+    ],
+    "answer": 1,
+    "explanation": "감도 $S_H^T = \\frac{H}{T} \\cdot \\frac{dT}{dH} = \\frac{H}{\\frac{G}{1 + GH}} \\cdot \\frac{d}{dH}\\left(\\frac{G}{1 + GH}\\right) = -\\frac{GH}{1 + GH}$",
+    "has_diagram": true,
+    "bbox": [
+      194,
+      411,
+      269,
+      629
+    ],
+    "image": "CE/images/CE-138.webp"
+  },
+  {
+    "id": "CE-139",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 블록선도의 제어계에서 $K_1$에 대한 $T = \\frac{C}{R}$의 감도 $S_{K_1}^T$는?",
+    "options": [
+      "① 0.2",
+      "② 0.4",
+      "③ 0.8",
+      "④ 1"
+    ],
+    "answer": 4,
+    "explanation": "감도 $S_{K_1}^T = \\frac{K_1}{T} \\cdot \\frac{dT}{dK_1} = \\frac{1 + GK_2}{G} \\cdot \\frac{d}{dK_1}\\left(\\frac{GK_1}{1 + GK_2}\\right) = 1$",
+    "has_diagram": true,
+    "bbox": [
+      478,
+      387,
+      546,
+      650
+    ],
+    "image": "CE/images/CE-139.webp"
+  },
+  {
+    "id": "CE-140",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림의 블록선도에서 $K$에 대한 폐루프 전달함수 $T = \\frac{C(s)}{R(s)}$의 감도 $S_K^T$는?",
+    "options": [
+      "① -1",
+      "② -0.5",
+      "③ 0.5",
+      "④ 1"
+    ],
+    "answer": 4,
+    "explanation": "전달함수 $T = \\frac{C(s)}{R(s)} = \\frac{KG}{1 + KG \\cdot \\frac{1}{K}} = \\frac{KG}{1 + G}$\n$\\therefore$ 감도 $S_K^T = \\frac{K}{T}\\frac{dT}{dK} = \\frac{K}{\\frac{KG}{1 + G}} \\cdot \\frac{d}{dK}\\left(\\frac{KG}{1 + G}\\right) = \\frac{1 + G}{G} \\cdot \\frac{G}{1 + G} = 1$",
+    "has_diagram": true,
+    "bbox": [
+      727,
+      375,
+      807,
+      663
+    ],
+    "image": "CE/images/CE-140.webp"
+  },
+  {
+    "id": "CE-141",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 계에서 $K_1 = K_2 = 100$일 때, 전달함수 $T = \\frac{C}{R}$의 $K_1$에 대한 감도를 구하면?",
+    "options": [
+      "① 0.01",
+      "② 0.1",
+      "③ 1",
+      "④ 0.001"
+    ],
+    "answer": 1,
+    "explanation": "전달함수 $T = \\frac{C}{R} = \\frac{K_1 K_2}{1 + 0.0099 K_1 K_2}$\n$\\therefore$ 감도 $S_{K_1}^T = \\frac{K_1}{T} \\cdot \\frac{dT}{dK_1} = \\frac{1 + 0.0099 K_1 K_2}{K_2} \\cdot \\frac{d}{dK_1}\\left(\\frac{K_1 K_2}{1 + 0.0099 K_1 K_2}\\right)$\n$= \\frac{1 + 0.0099 K_1 K_2}{K_2} \\cdot \\frac{K_2(1 + 0.0099 K_1 K_2) - 0.0099 K_2(K_1 K_2)}{(1 + 0.0099 K_1 K_2)^2}$\n$= \\frac{1}{1 + 0.0099 K_1 K_2} = \\frac{1}{1 + 0.0099 \\times 100 \\times 100}$\n$= \\frac{1}{100} = 0.01$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      396,
+      269,
+      674
+    ],
+    "image": "CE/images/CE-141.webp"
+  },
+  {
+    "id": "CE-142",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주파수 전달함수 $G(s) = s$인 미분요소가 있을 때, 이 시스템의 벡터궤적은?",
+    "options": [
+      "① \\n(그림 참조: 실수축 양의 방향 직선, $\\omega=0$에서 $K$방향)",
+      "② \\n(그림 참조: 허수축 음의 방향 직선, $\\omega=0$에서 $\\omega=\\infty$로 아래 방향)",
+      "③ \\n(그림 참조: 허수축 양의 방향 직선, $\\omega=0$에서 $\\omega=\\infty$로 위 방향)",
+      "④ \\n(그림 참조: $R=1$에서 허수축 양의 방향 아래로 향하는 직선)"
+    ],
+    "answer": 3,
+    "explanation": "미분요소 $G(s) = s$\n$\\therefore G(j\\omega) = j\\omega$\n$\\omega = 0$에서는 $G(j\\omega) = 0$이지만 $\\omega$가 점점 증가함에 따라 $j\\omega$는 허수축상에서 위로 올라가는 직선이 된다.",
+    "has_diagram": true,
+    "bbox": [
+      595,
+      163,
+      882,
+      814
+    ],
+    "image": "CE/images/CE-142.webp"
+  },
+  {
+    "id": "CE-143",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(j\\omega) = \\frac{1}{j\\omega T + 1}$의 크기와 위상각은?",
+    "options": [
+      "① $G(j\\omega) = \\sqrt{\\omega^2 T^2 + 1} / \\tan^{-1}\\omega T$",
+      "② $G(j\\omega) = \\sqrt{\\omega^2 T^2 + 1} / -\\tan^{-1}\\omega T$",
+      "③ $G(j\\omega) = \\frac{1}{\\sqrt{\\omega^2 T^2 + 1}} / \\tan^{-1}\\omega T$",
+      "④ $G(j\\omega) = \\frac{1}{\\sqrt{\\omega^2 T^2 + 1}} / -\\tan^{-1}\\omega T$"
+    ],
+    "answer": 4,
+    "explanation": "• 크기 $|G(j\\omega)| = \\left|\\frac{1}{1 + j\\omega T}\\right| = \\frac{1}{\\sqrt{1 + (\\omega T)^2}}$\n• 위상각 $\\theta = -\\tan^{-1}\\frac{\\omega T}{1} = -\\tan^{-1}\\omega T$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-144",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(j\\omega) = \\frac{1}{1 + j2T}$이고, $T = 2[\\text{s}]$일 때 크기 $|G(j\\omega)|$와 위상 $\\angle G(j\\omega)$는 각각 얼마인가?",
+    "options": [
+      "① 0.44, -36°",
+      "② 0.44, 36°",
+      "③ 0.24, -76°",
+      "④ 0.24, 76°"
+    ],
+    "answer": 3,
+    "explanation": "크기 $G(j\\omega) = \\frac{1}{1 + j4}$\n$|G(j\\omega)| = \\frac{1}{\\sqrt{1 + 4^2}} = 0.24$\n위상각 $\\theta = \\angle G(j\\omega) = -\\tan^{-1} 4 = -76°$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-145",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림과 같은 궤적(주파수응답)을 나타내는 계의 전달함수는?",
+    "options": [
+      "① $s$",
+      "② $\\frac{1}{s}$",
+      "③ $\\frac{1}{1 + Ts}$",
+      "④ $\\frac{\\omega_n^2}{s^2 + 2\\delta\\omega_n s + \\omega_n^2}$"
+    ],
+    "answer": 3,
+    "explanation": "1차 지연요소\n• 전달함수 $G(s) = \\frac{1}{1 + Ts},\\; G(j\\omega) = \\frac{1}{1 + j\\omega T}$\n• 크기 $|G(j\\omega)| = \\frac{1}{\\sqrt{1 + (\\omega T)^2}}$\n• 위상각 $\\theta = -\\tan^{-1}\\omega T$\n  - $\\omega = 0$인 경우 : 크기$= 1$, 위상각 $\\theta = 0°$\n  - $\\omega = \\infty$인 경우 : 크기$= 0$, 위상각 $\\theta = -90°$",
+    "has_diagram": true,
+    "bbox": [
+      677,
+      426,
+      773,
+      619
+    ],
+    "image": "CE/images/CE-145.webp"
+  },
+  {
+    "id": "CE-146",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "벡터궤적이 다음과 같이 표시되는 요소는?",
+    "options": [
+      "① 비례요소",
+      "② 1차 지연요소",
+      "③ 2차 지연요소",
+      "④ 부동작시간 요소"
+    ],
+    "answer": 4,
+    "explanation": "부동작시간 요소의 전달함수\n$G(j\\omega) = e^{-j\\omega L} = \\cos\\omega L - j\\sin\\omega L$\n크기 $|G(j\\omega)| = \\sqrt{(\\cos\\omega L)^2 + (\\sin\\omega L)^2} = 1$\n∴ 반지름 1인 원",
+    "has_diagram": true,
+    "bbox": [
+      344,
+      458,
+      450,
+      619
+    ],
+    "image": "CE/images/CE-146.webp"
+  },
+  {
+    "id": "CE-147",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림의 벡터궤적을 갖는 계의 주파수 전달함수는?",
+    "options": [
+      "① $\\frac{1}{j\\omega + 1}$",
+      "② $\\frac{1}{j2\\omega + 1}$",
+      "③ $\\frac{j\\omega + 1}{j2\\omega + 1}$",
+      "④ $\\frac{j2\\omega + 1}{j\\omega + 1}$"
+    ],
+    "answer": 4,
+    "explanation": "$G(j\\omega) = \\frac{1 + j\\omega T_2}{1 + j\\omega T_1}$에서 $\\omega = 0$인 경우 $|G(j\\omega)| = 1$, $\\omega = \\infty$인 경우 $|G(j\\omega)| = \\frac{T_2}{T_1} = 2$이므로\n$T_1 < T_2$이고, 위상각은 (+)값으로 되어 $G(j\\omega) = \\frac{j2\\omega + 1}{j\\omega + 1}$이다.",
+    "has_diagram": true,
+    "bbox": [
+      672,
+      449,
+      755,
+      626
+    ],
+    "image": "CE/images/CE-147.webp"
+  },
+  {
+    "id": "CE-148",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(j\\omega) = \\frac{K}{j\\omega(j\\omega+1)}$의 나이퀴스트선도는? (단, $K > 0$이다.)",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 4,
+    "explanation": "$G(j\\omega) = \\frac{K}{j\\omega(1+j\\omega)}$의 크기 $|G(j\\omega)| = \\frac{K}{\\omega\\sqrt{1+\\omega^2}}$\n위상각 $\\angle\\theta = -(90^{\\circ} + \\tan^{-1}\\omega)$\n• $\\omega=0$인 경우: 크기 $\\frac{K}{0} = \\infty$, 위상각 $\\angle\\theta = -90^{\\circ}$\n• $\\omega=\\infty$인 경우: 크기 $\\frac{K}{\\infty} = 0$, 위상각 $\\angle\\theta = -180^{\\circ}$\n∴ 나이퀴스트선도는 제3상한에 그려지게 된다.",
+    "has_diagram": true,
+    "bbox": [
+      188,
+      147,
+      388,
+      700
+    ],
+    "image": "CE/images/CE-148.webp"
+  },
+  {
+    "id": "CE-149",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(j\\omega) = \\frac{K}{j\\omega(j\\omega+1)}$에 있어서 진폭 $A$ 및 위상각 $\\theta$는?\n$$\\lim_{\\omega \\to \\infty} G(j\\omega) = A\\angle\\theta$$",
+    "options": [
+      "① $A=0$, $\\theta=-90^{\\circ}$",
+      "② $A=0$, $\\theta=-180^{\\circ}$",
+      "③ $A=\\infty$, $\\theta=-90^{\\circ}$",
+      "④ $A=\\infty$, $\\theta=-180^{\\circ}$"
+    ],
+    "answer": 2,
+    "explanation": "진폭 $A$는 $G(j\\omega)$의 크기이므로 $A = |G(j\\omega)| = \\frac{K}{\\omega\\sqrt{\\omega^2+1}}$\n∴ $\\omega=\\infty$인 경우\n$A = |G(j\\omega)| = \\left. \\frac{K}{\\omega\\sqrt{\\omega^2+1}} \\right|_{\\omega=\\infty} = 0$\n$\\angle\\theta = \\left. -(90^{\\circ} + \\tan^{-1}\\omega) \\right|_{\\omega=\\infty} = -180^{\\circ}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-150",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(s) = \\frac{K}{(1+T_1s)(1+T_2s)(1+T_3s)}$의 벡터궤적은?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 4,
+    "explanation": "$G(j\\omega) = \\frac{K}{(1+j\\omega T_1)(1+j\\omega T_2)(1+j\\omega T_3)}$\n㉠ 크기 $|G(j\\omega)| = \\frac{K}{\\sqrt{1+(\\omega T_1)^2} \\cdot \\sqrt{1+(\\omega T_2)^2} \\cdot \\sqrt{1+(\\omega T_3)^2}}$\n㉡ 위상각 $\\angle\\theta = -(\\tan^{-1}\\omega T_1 + \\tan^{-1}\\omega T_2 + \\tan^{-1}\\omega T_3)$\n• $\\omega=0$인 경우: 크기 $\\frac{K}{1} = K$, 위상각 $\\angle\\theta = 0^{\\circ}$\n• $\\omega=\\infty$인 경우: 크기 $\\frac{K}{\\infty} = 0$, 위상각 $\\angle\\theta = -270^{\\circ}$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      165,
+      365,
+      722
+    ],
+    "image": "CE/images/CE-150.webp"
+  },
+  {
+    "id": "CE-151",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(j\\omega) = j0.01\\omega$에서 $\\omega=0.01[\\text{rad/s}]$일 때, 이득[dB]은?",
+    "options": [
+      "① $-20$",
+      "② $-80$",
+      "③ $40$",
+      "④ $20$"
+    ],
+    "answer": 2,
+    "explanation": "이득 $g = 20\\log |G(j\\omega)| = 20\\log |j0.01\\omega| = 20\\log |0.0001j| \\fallingdotseq 20\\log\\frac{1}{10^4} = -80[\\text{dB}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-152",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s) = \\frac{1}{s}$에서 $\\omega=10[\\text{rad/s}]$일 때, 이득[dB]은?",
+    "options": [
+      "① $-50$",
+      "② $-40$",
+      "③ $-30$",
+      "④ $-20$"
+    ],
+    "answer": 4,
+    "explanation": "이득 $g = 20\\log |G(j\\omega)| = 20\\log \\left|\\frac{1}{j\\omega}\\right| = 20\\log \\left|\\frac{1}{j10}\\right| \\fallingdotseq 20\\log\\frac{1}{10} = -20[\\text{dB}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-153",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주파수 전달함수 $G(j\\omega) = \\frac{1}{j 100\\omega}$인 계산에서 $\\omega = 0.1[\\text{rad/s}]$일 때, 이득[dB]과 위상각은?",
+    "options": [
+      "-20, -90°",
+      "-40, -90°",
+      "20, -90°",
+      "40, -90°"
+    ],
+    "answer": 1,
+    "explanation": "이득 $g = 20\\log |G(j\\omega)| = 20\\log \\left|\\frac{1}{j 100\\omega}\\right| = 20\\log \\left|\\frac{1}{j 10}\\right| \\fallingdotseq 20\\log \\frac{1}{10} = -20\\,[\\text{dB}]$\n위상각 $\\angle\\theta = \\angle G(j\\omega) = \\angle\\frac{1}{j 100\\omega} = \\angle\\frac{1}{j 10} = -90^\\circ$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-154",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s) = \\frac{1}{s(s+1)}$인 선형 제어계에서 $\\omega = 10$일 때, 주파수 전달함수의 이득[dB]은?",
+    "options": [
+      "-10",
+      "-20",
+      "-30",
+      "-40"
+    ],
+    "answer": 4,
+    "explanation": "이득 $g = 20\\log |G(j\\omega)|$\n$= 20\\log \\left|\\frac{1}{j\\omega(j\\omega+1)}\\right| = 20\\log \\frac{1}{\\omega\\sqrt{\\omega^2+1^2}}$\n$= 20\\log \\frac{1}{10\\sqrt{10^2+1}} \\fallingdotseq 20\\log \\frac{1}{100} = -40\\,[\\text{dB}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-155",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s) = \\frac{1}{s(s+10)}$인 선형 제어계에서 $\\omega = 0.1$일 때, 주파수 전달함수의 이득[dB]은?",
+    "options": [
+      "-20",
+      "0",
+      "20",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "이득 $g = 20\\log |G(j\\omega)| = 20\\log \\left|\\frac{1}{j\\omega(j\\omega+10)}\\right| = 20\\log \\left|\\frac{1}{\\omega\\sqrt{\\omega^2+10^2}}\\right|$\n$= 20\\log \\frac{1}{0.1\\sqrt{0.1^2+10^2}} \\fallingdotseq 20\\log 1$\n$= 0\\,[\\text{dB}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-156",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(s) = s$의 보드선도는?",
+    "options": [
+      "+20[dB/sec]의 경사를 가지며 위상각 90°",
+      "-20[dB/sec]의 경사를 가지며 위상각 -90°",
+      "+40[dB/sec]의 경사를 가지며 위상각 180°",
+      "-40[dB/sec]의 경사를 가지며 위상각 -180°"
+    ],
+    "answer": 1,
+    "explanation": "보드선도는 가로축에 주파수 $\\omega$를 로그 눈금으로 취하고 세로축에 이득 $|G(j\\omega)|$의 데시벨값, 혹은 위상각을 취하여 표시한 이득 곡선과 위상 곡선으로 구성된다.\n이득 $g = 20\\log |G(j\\omega)| = 20\\log |j\\omega| = 20\\log \\omega\\,[\\text{dB}]$\n• $\\omega = 0.1$일 때 $g = -20\\,[\\text{dB}]$\n• $\\omega = 1$일 때 $g = 0\\,[\\text{dB}]$\n• $\\omega = 10$일 때 $g = 20\\,[\\text{dB}]$\n$\\therefore$ 이득 $20\\,[\\text{dB/sec}]$의 경사를 가지며,\n위상각 $\\angle\\theta = \\angle G(j\\omega) = \\angle(j\\omega) = 90^\\circ$",
+    "has_diagram": true,
+    "bbox": [
+      151,
+      620,
+      270,
+      902
+    ],
+    "image": "CE/images/CE-156.webp"
+  },
+  {
+    "id": "CE-157",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(j\\omega) = K(j\\omega)^2$의 보드선도는?",
+    "options": [
+      "-40[dB/dec]의 경사를 가지며 위상각 -180°",
+      "40[dB/dec]의 경사를 가지며 위상각 180°",
+      "-20[dB/dec]의 경사를 가지며 위상각 -90°",
+      "20[dB/dec]의 경사를 가지며 위상각 90°"
+    ],
+    "answer": 2,
+    "explanation": "이득 $g = 20\\log |G(j\\omega)| = 20\\log |K(j\\omega)^2|$\n$= 20\\log K\\omega^2 = 20\\log K + 40\\log \\omega\\,[\\text{dB}]$\n• $\\omega = 0.1$일 때 $g = 20\\log K - 40\\,[\\text{dB}]$\n• $\\omega = 1$일 때 $g = 20\\log K\\,[\\text{dB}]$\n• $\\omega = 10$일 때 $g = 20\\log K + 40\\,[\\text{dB}]$\n$\\therefore$ 이득 $40\\,[\\text{dB/dec}]$의 경사를 가지며,\n위상각 $\\angle\\theta = \\angle G(j\\omega) = \\angle(j\\omega)^2 = 180^\\circ$",
+    "has_diagram": true,
+    "bbox": [
+      448,
+      653,
+      573,
+      902
+    ],
+    "image": "CE/images/CE-157.webp"
+  },
+  {
+    "id": "CE-158",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(j\\omega) = K(j\\omega)^3$의 보드선도는?",
+    "options": [
+      "20[dB/dec]의 경사를 가지며 위상각 90°",
+      "40[dB/dec]의 경사를 가지며 위상각 -90°",
+      "60[dB/dec]의 경사를 가지며 위상각 -90°",
+      "60[dB/dec]의 경사를 가지며 위상각 270°"
+    ],
+    "answer": 4,
+    "explanation": "$g = 20\\log |G(j\\omega)| = 20\\log |K(j\\omega)^3|$\n$= 20\\log K\\omega^3 = 20\\log K + 60\\log \\omega$\n• $\\omega = 0.1$일 때 $g = 20\\log K - 60\\,[\\text{dB}]$\n• $\\omega = 1$일 때 $g = 20\\log K\\,[\\text{dB}]$\n• $\\omega = 10$일 때 $g = 20\\log K + 60\\,[\\text{dB}]$\n$\\therefore 60\\,[\\text{dB/dec}]$의 경사를 가지며,\n위상각 $\\angle\\theta = \\angle G(j\\omega) = \\angle(j\\omega)^3 = 270^\\circ$이다.",
+    "has_diagram": true,
+    "bbox": [
+      769,
+      651,
+      892,
+      902
+    ],
+    "image": "CE/images/CE-158.webp"
+  },
+  {
+    "id": "CE-159",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(s) = \\frac{K}{s}$의 적분 요소의 보드선도에서 이득 곡선의 1[dec]당 기울기는?",
+    "options": [
+      "+20[dB/sec]의 경사를 가지며 위상각 90°",
+      "-20[dB/sec]의 경사를 가지며 위상각 -90°",
+      "+40[dB/sec]의 경사를 가지며 위상각 180°",
+      "-40[dB/sec]의 경사를 가지며 위상각 -180°"
+    ],
+    "answer": 2,
+    "explanation": "이득 $g = 20\\log |G(j\\omega)| = 20\\log \\left|\\frac{K}{j\\omega}\\right| = 20\\log\\frac{K}{\\omega}$\n$= 20\\log K - 20\\log\\omega [\\text{dB}]$\n• $\\omega = 0.1$일 때 $g = 20\\log K + 20[\\text{dB}]$\n• $\\omega = 1$일 때 $g = 20\\log K[\\text{dB}]$\n• $\\omega = 10$일 때 $g = 20\\log K - 20[\\text{dB}]$\n$\\therefore$ 이득 $-20[\\text{dB/sec}]$의 경사를 가지며,\n위상각 $\\angle\\theta = \\angle G(j\\omega) = \\angle\\frac{K}{j\\omega} = -90^\\circ$",
+    "has_diagram": true,
+    "bbox": [
+      287,
+      608,
+      417,
+      888
+    ],
+    "image": "CE/images/CE-159.webp"
+  },
+  {
+    "id": "CE-160",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 보드선도의 이득선도를 갖는 제어시스템의 전달함수는?",
+    "options": [
+      "$G(s) = \\frac{10}{(s+1)(s+10)}$",
+      "$G(s) = \\frac{10}{(s+1)(10s+1)}$",
+      "$G(s) = \\frac{20}{(s+1)(s+10)}$",
+      "$G(s) = \\frac{20}{(s+1)(10s+1)}$"
+    ],
+    "answer": 2,
+    "explanation": "절점주파수 $\\omega_c = \\frac{1}{T}[\\text{rad/s}]$\n\n보드선도의 절점주파수 $\\omega_1 = 0.1$, $\\omega_2 = 1$이므로 $G(j\\omega) = \\frac{K}{(1+j10\\omega_1)(1+j\\omega_2)}$\n$\\therefore G(s) = \\frac{K}{(1+10s)(1+s)} = \\frac{K}{(s+1)(10s+1)}$\n\n보드선도이득 근사값에 의해 $G(s) = \\frac{10}{(s+1)(10s+1)}$",
+    "has_diagram": true,
+    "bbox": [
+      542,
+      368,
+      712,
+      674
+    ],
+    "image": "CE/images/CE-160.webp"
+  },
+  {
+    "id": "CE-161",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(s) = 1 + 10s$의 보드선도에서 이득곡선은?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 2,
+    "explanation": "$g = 20\\log |G(j\\omega)| = 20\\log |j 10\\omega + 1| = 20\\log \\sqrt{(10\\omega)^2 + 1}$\n• $\\omega \\ll 0.1$일 때 $g = 20\\log 1 = 0[\\text{dB}]$\n• $\\omega \\gg 0.1$일 때 $g = 20\\log 10\\omega[\\text{dB}]$\n$\\therefore$ 기울기는 $20[\\text{dB/dec}]$이고 절점주파수 $\\omega_c = \\frac{1}{10} = 0.1[\\text{rad/s}]$이다.",
+    "has_diagram": true,
+    "bbox": [
+      176,
+      169,
+      372,
+      796
+    ],
+    "image": "CE/images/CE-161.webp"
+  },
+  {
+    "id": "CE-162",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(j\\omega) = \\frac{1}{1 + j10\\omega}$로 주어지는 절점주파수[rad/s]는?",
+    "options": [
+      "0.1",
+      "1",
+      "10",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "$G(j\\omega) = \\frac{1}{1 + j10\\omega}$, $10\\omega_c = 1$\n$\\therefore \\omega_c = \\frac{1}{10} = 0.1[\\text{rad/s}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-163",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s) = \\frac{1}{1 + 5s}$일 때, 절점에서 절점주파수 $\\omega_c$[rad/s]를 구하면?",
+    "options": [
+      "0.1",
+      "0.5",
+      "0.2",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "$G(j\\omega) = \\frac{1}{1 + j5\\omega}$, $5\\omega_c = 1$\n$\\therefore \\omega_c = \\frac{1}{5} = 0.2[\\text{rad/s}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-164",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(j\\omega) = \\frac{1}{1 + j\\omega T}$인 제어계에서 절점주파수일 때의 이득[dB]은?",
+    "options": [
+      "약 -1",
+      "약 -2",
+      "약 -3",
+      "약 -4"
+    ],
+    "answer": 3,
+    "explanation": "절점주파수 $\\omega_c = \\frac{1}{T}$\n$\\therefore G(j\\omega) = \\frac{1}{1+j}$\n이득 $g = 20\\log_{10}\\left|\\frac{1}{1+j}\\right| = 20\\log_{10}\\frac{1}{\\sqrt{2}} = -3[\\text{dB}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-165",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "어떤 계통의 보드선도 중 이득선도가 그림과 같을 때, 이에 해당하는 계통의 전달함수는?",
+    "options": [
+      "\\frac{20}{5s + 1}",
+      "\\frac{10}{2s + 1}",
+      "\\frac{10}{5s + 1}",
+      "\\frac{20}{2s + 1}"
+    ],
+    "answer": 2,
+    "explanation": "1차 지연요소의 전달함수\n$G(s) = \\frac{K}{1 + Ts}$, $G(j\\omega) = \\frac{K}{1 + j\\omega T}$에서\n절점주파수 $\\omega_c = 0.5$이므로 $0.5 = \\frac{1}{T}$\n따라서 $T = 2$이고 이득 $g = 20[\\text{dB}]$이므로 $K = 10$이 된다.",
+    "has_diagram": true,
+    "bbox": [
+      441,
+      408,
+      545,
+      667
+    ],
+    "image": "CE/images/CE-165.webp"
+  },
+  {
+    "id": "CE-166",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주파수특성에 관한 정수 가운데 첨두공진점 $M_p$ 값은 대략 어느 정도로 설계하는 것이 가장 좋은가?",
+    "options": [
+      "0.1 이하",
+      "0.1 ~ 1.0",
+      "1.1 ~ 1.5",
+      "1.5 ~ 2.0"
+    ],
+    "answer": 3,
+    "explanation": "$M_p$가 크면 과도응답 시 오버슈트가 커진다. 제어계에서 최적한 $M_p$의 값은 대략 1.1 ~ 1.5이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-167",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "폐루프 전달함수 $G(s) = \\frac{1}{2s + 1}$인 계의 대역폭($BW$)은 몇 [rad]인가?",
+    "options": [
+      "0.5",
+      "1",
+      "1.5",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "$G(j\\omega) = \\frac{1}{2j\\omega + 1}$\n$|G(j\\omega)| = \\frac{1}{\\sqrt{(2\\omega)^2 + 1}}$\n대역폭을 구하기 위하여 차단주파수를 $\\omega_c$라 하면 $\\frac{1}{\\sqrt{(2\\omega_c)^2 + 1}} = \\frac{1}{\\sqrt{2}}$\n$\\therefore BW = \\omega_c = 0.5[\\text{rad}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-168",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$s^2 + 5s + 25 = 0$의 특성방정식을 갖는 시스템에서 단위 계단 함수 입력 시 최대 오버슈트(maximum overshoot)가 발생하는 시간은 약 몇 [sec]인가?",
+    "options": [
+      "0.726",
+      "1.451",
+      "2.902",
+      "0.363"
+    ],
+    "answer": 1,
+    "explanation": "최대 오버슈트 발생 시간 $t_p = \\frac{\\pi}{\\omega_n \\sqrt{1 - \\delta^2}}[\\text{sec}]$\n특성방정식 $s^2 + 5s + 25 = 0$의 $\\omega_n = 5[\\text{rad/sec}]$, $\\delta = \\frac{1}{2}$\n$\\therefore t_p = \\frac{\\pi}{5\\sqrt{1 - 0.5^2}} = 0.726[\\text{sec}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-169",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "2차 제어계에 있어서 공진정점 $M_p$가 너무 크면 제어계의 안정도는 어떻게 되는가?",
+    "options": [
+      "불안정하게 된다.",
+      "안정하게 된다.",
+      "불변이다.",
+      "조건부 안정이 된다."
+    ],
+    "answer": 1,
+    "explanation": "공진정점 $M_p$가 너무 크면 과도응답 시 오버슈트가 커지므로 불안정하게 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-170",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "분리도가 예리(sharp)해질수록 나타나는 현상은?",
+    "options": [
+      "정상오차가 감소한다.",
+      "응답속도가 빨라진다.",
+      "$M_p$의 값이 감소한다.",
+      "제어계가 불안정해진다."
+    ],
+    "answer": 4,
+    "explanation": "분리도가 예리할수록 큰 공진정점($M_p$)을 동반하므로 불안정하기 쉽다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-171",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "전달함수의 크기가 주파수 0에서 최댓값을 갖는 저역 통과 필터가 있다. 최댓값의 70.7[%] 또는 -3[dB]로 되는 크기까지의 주파수로 정의되는 것은?",
+    "options": [
+      "공진주파수",
+      "첨두공진점",
+      "대역폭",
+      "분리도"
+    ],
+    "answer": 3,
+    "explanation": "대역폭(band width)\n대역폭의 크기가 0.707M_0 또는 20\\log M_0 - 3[dB]에서의 주파수로 정의한다. 물리적 의미는 입력신호가 30[%]까지 감소되는 주파수범위이다. 대역폭이 넓으면 넓을수록 응답속도가 빠르다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-172",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주파수특성의 정수 중 대역폭이 좁으면 좁을수록 이때의 응답속도는 어떻게 되는가?",
+    "options": [
+      "빨라진다.",
+      "늦어진다.",
+      "빨라졌다 늦어진다.",
+      "늦어졌다 빨라진다."
+    ],
+    "answer": 2,
+    "explanation": "대역폭이 넓으면 응답은 빨라지고, 대역폭이 좁으면 응답은 느려진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-173",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "폐루프 전달함수 $G(s) = \\frac{\\omega_n^2}{s^2 + 2\\delta\\omega_n s + \\omega_n^2}$인 2차계에 대해서 공진치 $M_p$는?",
+    "options": [
+      "$M_p = \\omega_n \\sqrt{1 - 2\\delta^2}$",
+      "$M_p = \\frac{1}{2\\delta\\sqrt{1 - \\delta^2}}$",
+      "$M_p = \\omega_n \\sqrt{1 + \\delta^2}$",
+      "$M_p = \\frac{1}{\\delta\\sqrt{1 - 2\\delta^2}}$"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-174",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "2차계의 주파수 응답과 시간 응답 간의 관계 중 잘못된 것은?",
+    "options": [
+      "안정된 제어계에서 높은 대역폭은 큰 공진 첨두값과 대응된다.",
+      "최대 오버슈트와 공진 첨두값은 $\\delta$(감쇠율)만의 함수로 나타낼 수 있다.",
+      "$\\omega_n$이 일정 시 $\\delta$가 증가하면 상승 시간과 대역폭은 증가한다.",
+      "대역폭은 영 주파수 이득보다 3[dB] 떨어지는 주파수로 정의된다."
+    ],
+    "answer": 3,
+    "explanation": "$\\delta$가 증가하면 대역폭은 감소한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-175",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어계의 특성방정식이 $a_0 s^n + a_1 s^{n-1} + \\cdots + a_{n-1} s + a_n = 0$으로 했을 때 이 방정식의 근이 전부 복소평면의 좌반 평면에 있고 제어계가 안정하기 위한 필요 충분 조건이 아닌 것은?",
+    "options": [
+      "계수 $a_0$, $a_1$, $\\cdots$, $a_n$이 모두 존재할 것",
+      "계수가 모두 동부호일 것",
+      "후르비츠의 행렬식이 전부 정(正)일 것",
+      "라우스(Routh)의 행렬식이 전부 정(正)일 것"
+    ],
+    "answer": 4,
+    "explanation": "제어계가 안정될 때 필요조건\n특성방정식이 모든 차수가 존재하고 각 계수의 부호가 같아야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-176",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "특성방정식의 모든 근이 $s$ 복소평면의 좌반면에 있으면 이 계는 어떠한가?",
+    "options": [
+      "안정",
+      "준안정",
+      "불안정",
+      "조건부안정"
+    ],
+    "answer": 1,
+    "explanation": "제어계가 안정하려면 특성방정식의 근이 $s$ 평면상(복소평면)의 좌반부에 존재하여야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-177",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "특성방정식의 근이 $s$ 복소평면의 음의 반평면에 있으면 이 계는 어떠한가?",
+    "options": [
+      "안정",
+      "증안정",
+      "조건부안정",
+      "불안정"
+    ],
+    "answer": 4,
+    "explanation": "제어계가 안정하려면 특성방정식의 근이 $s$ 복소평면의 좌반(음) 평면에 존재해야 한다. 즉, 양의 실수부를 갖는 근이 되어야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-178",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식 중에서 안정된 시스템인 것은?",
+    "options": [
+      "$2s^3 + 3s^2 + 4s + 5 = 0$",
+      "$s^4 + 3s^3 - s^2 + s + 10 = 0$",
+      "$s^5 + s^3 + 2s^2 + 4s + 3 = 0$",
+      "$s^4 - 2s^3 - 3s^2 + 4s + 5 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "제어계가 안정될 때 필요조건\n특성방정식의 모든 차수가 존재하고 각 계수의 부호가 같아야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-179",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "일반적인 제어시스템에서 안정이 조건은?",
+    "options": [
+      "입력이 있는 경우 초기값에 관계없이 출력이 0으로 간다.",
+      "입력이 없는 경우 초기값에 관계없이 출력이 무한대로 간다.",
+      "시스템이 유한한 입력에 대해서 무한한 출력을 얻는 경우",
+      "시스템이 유한한 입력에 대해서 유한한 출력을 얻는 경우"
+    ],
+    "answer": null,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-180",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "Routh-Hurwitz 표에서 제1열의 부호가 변하는 횟수로부터 알 수 있는 것은?",
+    "options": [
+      "① $s$평면의 좌반면에 존재하는 근의 수",
+      "② $s$평면의 우반면에 존재하는 근의 수",
+      "③ $s$평면의 허수축에 존재하는 근의 수",
+      "④ $s$평면의 원점에 존재하는 근의 수"
+    ],
+    "answer": 2,
+    "explanation": "제1열의 요소 중에 부호의 변화가 있으면 부호의 변화만큼 $s$평면의 우반부에 불안정근이 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-181",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "Routh 안정 판별표에서 수열의 제1열이 다음과 같을 때 이 계통의 특성방정식에 양의 실수부를 갖는 근이 몇 개인가?\n\n| 1 |\n| :---: |\n| 2 |\n| -1 |\n| 3 |\n| 1 |",
+    "options": [
+      "① 전혀 없다.",
+      "② 1개 있다.",
+      "③ 2개 있다.",
+      "④ 3개 있다."
+    ],
+    "answer": 3,
+    "explanation": "제1열의 부호 변환의 수가 우반평면에 존재하는 근의 수, 즉 양의 실수부의 근, 불안정근의 수가 된다. 2에서 -1과 -1에서 3으로 부호 변화가 2번 있으므로 양의 실수부를 갖는 근은 2개 존재한다.",
+    "has_diagram": true,
+    "bbox": [
+      435,
+      497,
+      513,
+      545
+    ],
+    "image": "CE/images/CE-181.webp"
+  },
+  {
+    "id": "CE-182",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$s^3 + 11s^2 + 2s + 40 = 0$에는 양의 실수부를 갖는 근은 몇 개 있는가?",
+    "options": [
+      "① 1",
+      "② 2",
+      "③ 3",
+      "④ 없다."
+    ],
+    "answer": 2,
+    "explanation": "라우스의 표\n| $s^3$ | 1 | 2 |\n| $s^2$ | 11 | 40 |\n| $s^1$ | $\\frac{22-40}{11}$ | 0 |\n| $s^0$ | 40 | |\n\n제1열의 부호 변화가 2번 있으므로 양의 실수부를 갖는 불안정근이 2개가 있다.",
+    "has_diagram": true,
+    "bbox": [
+      778,
+      193,
+      873,
+      355
+    ],
+    "image": "CE/images/CE-182.webp"
+  },
+  {
+    "id": "CE-183",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식이 $s^4 + s^3 + 2s^2 + 3s + 2 = 0$인 경우 불안정한 근의 수는?",
+    "options": [
+      "① 0개",
+      "② 1개",
+      "③ 2개",
+      "④ 3개"
+    ],
+    "answer": 3,
+    "explanation": "라우스(Routh)의 표\n| $s^4$ | 1 | 2 | 2 |\n| $s^3$ | 1 | 3 | 0 |\n| $s^2$ | $\\frac{2-3}{1}$ | $\\frac{2-0}{1}$ | |\n| $s^1$ | $\\frac{-3-2}{-1}$ | 0 | |\n| $s^0$ | 2 | | |\n\n∴ 제1열의 부호 변화가 2번 있으므로 불안정한 근의 수가 2개 있다.",
+    "has_diagram": true,
+    "bbox": [
+      242,
+      226,
+      368,
+      447
+    ],
+    "image": "CE/images/CE-183.webp"
+  },
+  {
+    "id": "CE-184",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식 $s^5 + 2s^4 + 2s^3 + 3s^2 + 4s + 1$을 Routh-Hurwitz 판별법으로 분석한 결과로 옳은 것은?",
+    "options": [
+      "① $s$평면의 우반면에 근이 존재하지 않기 때문에 안정한 시스템이다.",
+      "② $s$평면의 우반면에 근이 1개 존재하기 때문에 불안정한 시스템이다.",
+      "③ $s$평면의 우반면에 근이 2개 존재하기 때문에 불안정한 시스템이다.",
+      "④ $s$평면의 우반면에 근이 3개 존재하기 때문에 불안정한 시스템이다."
+    ],
+    "answer": 3,
+    "explanation": "라우스의 표\n| $s^5$ | 1 | 2 | 4 |\n| $s^4$ | 2 | 3 | 1 |\n| $s^3$ | 0.5 | 3.5 | |\n| $s^2$ | -11 | 1 | |\n| $s^1$ | 3.55 | 0 | |\n| $s^0$ | 1 | | |\n\n제1열의 부호 변화가 2번 있으므로 계는 불안정하며 우반면의 근이 2개 존재한다.",
+    "has_diagram": true,
+    "bbox": [
+      604,
+      226,
+      720,
+      416
+    ],
+    "image": "CE/images/CE-184.webp"
+  },
+  {
+    "id": "CE-185",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$2s^3 + 5s^2 + 5s + 1 = 0$으로 주어진 계의 안정도를 판별하고 우반 평면상의 근을 구하면?",
+    "options": [
+      "① 임계 상태이며 허수축상에 근이 2개 존재한다.",
+      "② 안정하고 우반 평면에 근이 없다.",
+      "③ 불안정하며 우반 평면상에 근이 2개이다.",
+      "④ 불안정하며 우반 평면상에 근이 1개이다."
+    ],
+    "answer": 2,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-186",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$s^5 + 2s^4 + 3s^3 + 4s^2 + 5s + 6 = 0$은 양의 실수부를 갖는 근이 몇 개 있는가?",
+    "options": [
+      "① 0",
+      "② 1",
+      "③ 2",
+      "④ 3"
+    ],
+    "answer": 3,
+    "explanation": "라우스의 표\n| 차수 | 1열 | 2열 | 3열 | 비고 |\n| :---: | :---: | :---: | :---: | :--- |\n| $s^5$ | 1 | 3 | 5 | |\n| $s^4$ | (2) 1 | (4) 2 | (6) 3 | $\\leftarrow$ (2로 나누면) |\n| $s^3$ | 1 | 2 | 0 | |\n| $s^2$ | (0) $e$ | (3) 3 | (0) 0 | $\\leftarrow$ 제1열의 원소만 0인 경우 0을 미소양의 실수 $\\varepsilon$으로 대치 |\n| $s^1$ | $\\frac{2e-3}{e}$ | 0 | | |\n| $s^0$ | 3 | | | |\n\n제1열의 부호 변화가 2번 있으므로 양(+)의 실수부를 가진 근이 2개 있으며 불안정하다.",
+    "has_diagram": true,
+    "bbox": [
+      363,
+      198,
+      549,
+      878
+    ],
+    "image": "CE/images/CE-186.webp"
+  },
+  {
+    "id": "CE-187",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식이 다음과 같이 주어질 때, 불안정근의 수는?\n$$s^4 + s^3 - 3s^2 - s + 2 = 0$$",
+    "options": [
+      "① 0",
+      "② 1",
+      "③ 2",
+      "④ 3"
+    ],
+    "answer": 3,
+    "explanation": "라우스의 표\n| 차수 | 1열 | 2열 | 3열 | 비고 |\n| :---: | :---: | :---: | :---: | :--- |\n| $s^4$ | 1 | -3 | 2 | |\n| $s^3$ | 1 | -1 | 0 | |\n| $s^2$ | -2 | 2 | | (보조 방정식) |\n| $s^1$ | 0 | 0 | | |\n\n보조 방정식 $f(s)$는 $f(s) = -2s^2 + 2$\n보조 방정식을 $s$에 관해서 미분하면\n$$\\frac{df(s)}{ds} = -4s$$\n\n라우스의 표에서 0인 행에 $\\frac{df(s)}{ds}$의 계수로 대치하면\n| 차수 | 1열 | 2열 | 3열 | 비고 |\n| :---: | :---: | :---: | :---: | :--- |\n| $s^4$ | 1 | -3 | 2 | |\n| $s^3$ | 1 | -1 | | |\n| $s^2$ | -2 | 2 | | (보조 방정식) |\n| $s^1$ | -4 | 0 | | |\n| $s^0$ | 2 | 0 | | |\n\n제1열의 부호 변화가 2번 있으므로 $s$평면의 우반부에 2개의 근($s=1$의 중근)을 가진다.",
+    "has_diagram": true,
+    "bbox": [
+      752,
+      196,
+      922,
+      477
+    ],
+    "image": "CE/images/CE-187.webp"
+  },
+  {
+    "id": "CE-188",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "어떤 제어계의 전달함수인 $G(s) = \\frac{s}{(s+2)(s^2 + 2s + 2)}$에서 안정성을 판정하면?",
+    "options": [
+      "① 임계상태",
+      "② 불안정",
+      "③ 안정",
+      "④ 알 수 없다."
+    ],
+    "answer": 3,
+    "explanation": "• 특성방정식\n$(s+2)(s^2 + 2s + 2) = 0$\n$s^3 + 4s^2 + 6s + 4 = 0$\n• 라우스의 표\n| 차수 | 1열 | 2열 |\n| :---: | :---: | :---: |\n| $s^3$ | 1 | 6 |\n| $s^2$ | 4 | 4 |\n| $s^1$ | $\\frac{24-4}{4}$ | 0 |\n| $s^0$ | 4 | |\n\n$\\therefore$ 제1열의 부호 변화가 없으므로 제어계는 안정하다.",
+    "has_diagram": true,
+    "bbox": [
+      490,
+      219,
+      582,
+      386
+    ],
+    "image": "CE/images/CE-188.webp"
+  },
+  {
+    "id": "CE-189",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식 $s^3 + 2s^2 + Ks + 5 = 0$이 안정하기 위한 $K$의 값은?",
+    "options": [
+      "① $K > 0$",
+      "② $K < 0$",
+      "③ $K > \\frac{5}{2}$",
+      "④ $K < \\frac{5}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "라우스의 표\n| 차수 | 1열 | 2열 |\n| :---: | :---: | :---: |\n| $s^3$ | 1 | $K$ |\n| $s^2$ | 2 | 5 |\n| $s^1$ | $\\frac{2K-5}{2}$ | 0 |\n| $s^0$ | 5 | |\n\n제1열의 부호 변화가 없으려면 $\\frac{2K-5}{2} > 0$\n$\\therefore K > \\frac{5}{2}$",
+    "has_diagram": true,
+    "bbox": [
+      756,
+      211,
+      847,
+      372
+    ],
+    "image": "CE/images/CE-189.webp"
+  },
+  {
+    "id": "CE-190",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식 $s^3 + 2s^2 + (k+3)s + 10 = 0$에서 Routh 안정도 판별법으로 판별 시 안정하기 위한 $k$의 범위는?",
+    "choices": [
+      "① $k > 2$",
+      "② $k < 2$",
+      "③ $k > 1$",
+      "④ $k < 1$"
+    ],
+    "answer": 1,
+    "explanation": "라우우스의 표\n| $s^3$ | 1 | $k+3$ |\n| :--- | :--- | :--- |\n| $s^2$ | 2 | 10 |\n| $s^1$ | $\\frac{2(k+3)-10}{2}$ | 0 |\n| $s^0$ | 10 | |\n\n제1열의 부호 변화가 없으려면 $\\frac{2(k+3)-10}{2} > 0 \\quad \\therefore k > 2$",
+    "has_diagram": true,
+    "bbox": [
+      237,
+      208,
+      334,
+      418
+    ],
+    "image": "CE/images/CE-190.webp"
+  },
+  {
+    "id": "CE-191",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$F(s) = s^3 + 4s^2 + 2s + K = 0$에서 시스템이 안정하기 위한 $K$의 범위는?",
+    "choices": [
+      "① $0 < K < 8$",
+      "② $-8 < K < 0$",
+      "③ $1 < K < 8$",
+      "④ $-1 < K < 8$"
+    ],
+    "answer": 1,
+    "explanation": "라우우스의 표\n| $s^3$ | 1 | 2 |\n| :--- | :--- | :--- |\n| $s^2$ | 4 | $K$ |\n| $s^1$ | $\\frac{8-K}{4}$ | 0 |\n| $s^0$ | $K$ | |\n\n제1열의 부호 변화가 없으려면 $\\frac{8-K}{4} > 0, K > 0$\n$\\therefore 0 < K < 8$",
+    "has_diagram": true,
+    "bbox": [
+      502,
+      208,
+      598,
+      376
+    ],
+    "image": "CE/images/CE-191.webp"
+  },
+  {
+    "id": "CE-192",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "단위궤환제어시스템의 전향경로 전달함수가 $G(s) = \\frac{K}{s(s^2+5s+4)}$일 때, 이 시스템이 안정하기 위한 $K$의 범위는?",
+    "choices": [
+      "① $K < -20$",
+      "② $-20 < K < 0$",
+      "③ $0 < K < 20$",
+      "④ $20 < K$"
+    ],
+    "answer": 3,
+    "explanation": "단위궤환제어이므로 $H(s)=1$이므로 특성방정식은\n$$1 + \\frac{K}{s(s^2+5s+4)} = 0$$\n$$s(s^2+5s+4) + K = 0$$\n$$s^3 + 5s^2 + 4s + K = 0$$\n\n라우우스의 표\n| $s^3$ | 1 | 4 |\n| :--- | :--- | :--- |\n| $s^2$ | 5 | $K$ |\n| $s^1$ | $\\frac{20-K}{5}$ | 0 |\n| $s^0$ | $K$ | |\n\n제1열의 부호 변화가 없어야 안정하므로\n$$\\frac{20-K}{5} > 0, K > 0$$\n$$\\therefore 0 < K < 20$$",
+    "has_diagram": true,
+    "bbox": [
+      118,
+      211,
+      212,
+      378
+    ],
+    "image": "CE/images/CE-192.webp"
+  },
+  {
+    "id": "CE-193",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 그림과 같은 제어계가 안정하기 위한 $K$의 범위는?",
+    "choices": [
+      "① $K > 0$",
+      "② $K > 6$",
+      "③ $0 < K < 6$",
+      "④ $1 < K < 8$"
+    ],
+    "answer": 3,
+    "explanation": "제어계가 안정하기 위해서는 라우스 표를 작성, 제1열의 부호 변화가 없으면 된다.\n특성방정식은\n$$1 + G(s)H(s) = 1 + \\frac{K}{s(s+1)(s+2)} = 0$$\n$$s(s+1)(s+2) + K = s^3 + 3s^2 + 2s + K = 0$$\n라우우스의 표\n| $s^3$ | 1 | 2 |\n| :--- | :--- | :--- |\n| $s^2$ | 3 | $K$ |\n| $s^1$ | $\\frac{6-K}{3}$ | 0 |\n| $s^0$ | $K$ | |\n\n제1열의 부호 변화가 없어야 안정 $\\frac{6-K}{3} > 0, K > 0$\n$\\therefore 0 < K < 6$",
+    "has_diagram": true,
+    "bbox": [
+      372,
+      377,
+      436,
+      704
+    ],
+    "image": "CE/images/CE-193.webp"
+  },
+  {
+    "id": "CE-194",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음과 같은 단위 궤환 제어계가 안정하기 위한 $K$의 범위를 구하면?",
+    "choices": [
+      "① $K > 0$",
+      "② $K < 1$",
+      "③ $0 < K < 1$",
+      "④ $0 < K < 2$"
+    ],
+    "answer": 4,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 1 + \\frac{K}{s(s+1)^2} = 0$\n$$s(s+1)^2 + K = s^3 + 2s^2 + s + K = 0$$",
+    "has_diagram": true,
+    "bbox": [
+      807,
+      406,
+      861,
+      673
+    ],
+    "image": "CE/images/CE-194.webp"
+  },
+  {
+    "id": "CE-195",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 폐루프 제어계의 안정도는?",
+    "options": [
+      "안정",
+      "불안정",
+      "임계안정",
+      "조건부안정"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식\n1 + G(s)H(s) = 1 + \\frac{3(1+3s)}{s^2 + 3s + 29} = 0\n(s^2 + 3s + 29) + 3(1+3s) = s^2 + 12s + 32 = 0\n라우스의 표\n| $s^2$ | 1 | 32 |\n| $s^1$ | 12 | 0 |\n| $s^0$ | 32 | |\n제1열의 모든 요소가 같은 부호이므로 안정하다.",
+    "has_diagram": true,
+    "bbox": [
+      363,
+      381,
+      428,
+      680
+    ],
+    "image": "CE/images/CE-195.webp"
+  },
+  {
+    "id": "CE-196",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음은 시스템의 블록선도이다. 이 시스템이 안정한 시스템이 되기 위한 $K$의 범위는?",
+    "options": [
+      "-6 < K < 60",
+      "0 < K < 60",
+      "-1 < K < 3",
+      "0 < K < 3"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 : 1 + G(s)H(s) = 0\n1 + \\frac{K}{(s+1)(s+2)(s+3)} = 0\ns^3 + 6s^2 + 11s + 6 + K = 0\n라우스의 표\n| $s^3$ | 1 | 11 |\n| $s^2$ | 6 | 6 + K |\n| $s^1$ | \\frac{66 - (6+K)}{6} | 0 |\n| $s^0$ | 6 + K | |\n제1열의 부호 변화가 없어야 안정하므로\n\\frac{66 - (6+K)}{6} > 0, K < 60\n6 + K > 0\nK > -6\n∴ -6 < K < 60",
+    "has_diagram": true,
+    "bbox": [
+      721,
+      335,
+      800,
+      731
+    ],
+    "image": "CE/images/CE-196.webp"
+  },
+  {
+    "id": "CE-197",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "단위궤환제어계의 개루프 전달함수가 $G(s) = \\frac{K}{s(s+2)}$일 때, $K$가 $-\\infty$로부터 $+\\infty$까지 변하는 경우 특성방정식의 근에 대한 설명으로 틀린 것은?",
+    "options": [
+      "$-\\infty < K < 0$에 대하여 근은 모두 실근이다.",
+      "$0 < K < 1$에 대하여 2개의 근은 모두 음의 실근이다.",
+      "$K = 0$에 대하여 $s_1 = 0$, $s_2 = -2$의 근은 $G(s)$의 극점과 일치한다.",
+      "$1 < K < \\infty$에 대하여 2개의 근은 음의 실수부 중근이다."
+    ],
+    "answer": 4,
+    "explanation": "• 특성방정식 : $s(s+2) + K = s^2 + 2s + K = 0$\n• 특성방정식의 근 : $s = \\frac{-1 \\pm \\sqrt{1^2 - 1 \\times K}}{1} = -1 \\pm \\sqrt{1-K}$\n- $-\\infty < K < 0$이면 특성근 2개가 모두 실근이며, 하나는 양의 실근이고 다른 하나는 음의 실근이다.\n- $0 < K < 1$이면 2개의 특성근은 모두 음의 실근이다.\n- $K = 0$이면 특성근 $s_1 = 0$, $s_2 = -2$이므로 특성근은 극점과 일치한다.\n- $1 < K < \\infty$이면 2개의 특성근은 음의 실수부를 가지는 공액복소근이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-198",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "Nyquist 판정법의 설명으로 틀린 것은?",
+    "options": [
+      "안정성을 판정하는 동시에 안정도를 제시해준다.",
+      "계의 안정도를 개선하는 방법에 대한 정보를 제시해준다.",
+      "Nyquist선도는 제어계의 오차응답에 관한 정보를 준다.",
+      "Routh-Hurwitz 판정법과 같이 계의 안정 여부를 직접 판정해준다."
+    ],
+    "answer": 3,
+    "explanation": "나이퀴스트선도의 특징\n• Routh-Hurwitz 판별법과 같이 계의 안정도에 관한 정보를 제공한다.\n• 시스템의 안정도를 개선할 수 있는 방법을 제시한다.\n• 시스템의 주파수응답에 대한 정보를 제시한다.\n③ 나이퀴스트선도에서 오차응답에 관한 정보를 얻을 수는 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-199",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트(Nyquist) 선도에서 얻을 수 있는 자료 중 틀린 것은?",
+    "options": [
+      "① 계통의 안정도 개선법을 알 수 있다.",
+      "② 상대 안정도를 알 수 있다.",
+      "③ 정상 오차를 알 수 있다.",
+      "④ 절대 안정도를 알 수 있다."
+    ],
+    "answer": "③",
+    "explanation": "해설\n라우스-후르비츠 판별법은 계통의 안정, 불안정만을 가려내는 데는 편리하지만 안정성의 양부, 안정도의 평가, 비교 등에 대해서는 전혀 정보를 제공하지 않는다. 그러나 나이퀴스트 판별법은 다음과 같은 특징이 있다.\n• 절대 안정도에 관하여 라우스-후르비츠 판별법과 같은 정보를 제공한다.\n• 시스템의 안정도를 개선할 수 있는 방법을 제시한다.\n• 시스템의 주파수 영역 응답에 대한 정보를 제공한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-200",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음의 나이퀴스트선도 중에서 가장 안정한 것은?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": "④",
+    "explanation": "해설\n나이퀴스트 벡터도에서 시스템이 안정하기 위한 조건은 (-1, j0)점이 나이퀴스트 벡터도의 왼쪽에 있어야 한다.",
+    "has_diagram": true,
+    "bbox": [
+      422,
+      162,
+      606,
+      745
+    ],
+    "image": "CE/images/CE-200.webp"
+  },
+  {
+    "id": "CE-201",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 (   ) 안에 알맞은 것은?\n\n계의 이득여유는 보드선도에서 위상곡선이 (   )의 점에서의 이득값이 된다.",
+    "options": [
+      "① 90°",
+      "② 120°",
+      "③ -90°",
+      "④ -180°"
+    ],
+    "answer": "④",
+    "explanation": "해설\n위상여유는 단위원과 나이퀴스트선도와의 교점을 표시하는 벡터가 부(-)의 실축과 만드는 각이며 이득여유(GM) = 20log₁₀ 1/|GH_c| [dB]이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-202",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "G(s)H(s) = 2 / ((s + 1)(s + 2)) 의 이득여유[dB]를 구하면?",
+    "options": [
+      "① 20",
+      "② -20",
+      "③ 0",
+      "④ 무한대"
+    ],
+    "answer": "③",
+    "explanation": "해설\nG(jω)H(jω) = 2 / ((jω + 1)(jω + 2)) = 2 / (-ω² + 2 + j3ω)\n|G(jω)H(jω)|_{ω_c = 0} = | 2 / (-ω² + 2) |_{ω_c = 0} = 2/2 = 1\n∴ GM = 20log 1/|GH_c| = 20log 1/1 = 0[dB]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-203",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "G(s)H(s) = 20 / (s(s - 1)(s + 2)) 인 계의 이득여유[dB]는?",
+    "options": [
+      "① 10",
+      "② 1",
+      "③ -20",
+      "④ -10"
+    ],
+    "answer": "③",
+    "explanation": "해설\nG(jω)H(jω) = 20 / (jω(jω - 1)(jω + 2)) = 20 / (-ω² + jω(-ω² - 2))\n위 식의 허수부를 0으로 놓으면\nω(-ω² - 2) = 0\nω_c ≠ 0이므로 ω_c² = -2의 값을 대입하면\n|G(jω)H(jω)|_{ω_c² = -2} = | 20 / (-ω²) |_{ω_c² = -2} = | 20 / 2 | = 10\n∴ GM = 20log 1/|GH_c| = 20log 1/10 = -20[dB]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-204",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "G(s)H(s)가 다음과 같이 주어지는 계가 있다. 이득여유가 40[dB]이면 이때의 K의 값은?\n\nG(s)H(s) = K / ((s + 1)(s - 2))",
+    "options": [
+      "① 1/20",
+      "② 1/30",
+      "③ 1/40",
+      "④ 1/50"
+    ],
+    "answer": "",
+    "explanation": "해설\nGM = 20log 1/|GH_c| = 40[dB]\nlog 1/|GH_c| = 2\n∴ |GH_c| = 1/100",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-205",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "단위부궤환제어시스템의 루프전달함수 $G(s)H(s)$가 다음과 같이 주어져 있다. 이득여유가 20[dB]이면 이때의 $K$의 값은?\n$$G(s)H(s) = \\frac{K}{(s+1)(s+3)}$$",
+    "options": [
+      "① \\frac{3}{10}",
+      "② \\frac{3}{20}",
+      "③ \\frac{1}{20}",
+      "④ \\frac{1}{40}"
+    ],
+    "answer": 1,
+    "explanation": "이득여유 $GM = 20\\log\\frac{1}{|G(j\\omega)H(j\\omega)|} = 20\\log\\frac{3}{K}$\n$20\\log\\frac{3}{K} = 20\\log10$\n$\\therefore K = \\frac{3}{10}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-206",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$GH(j\\omega) = \\frac{10}{(j\\omega+1)(j\\omega+T)}$에서 이득여유를 20[dB]보다 크게 하기 위한 $T$의 범위는?",
+    "options": [
+      "① T > 0",
+      "② T > 10",
+      "③ T < 0",
+      "④ T > 100"
+    ],
+    "answer": 4,
+    "explanation": "$G(j\\omega)H(j\\omega) = \\frac{K}{(j\\omega+1)(j\\omega+T)}$\n$|G(j\\omega)H(j\\omega)|_{\\omega_c=0} = \\left| \\frac{10}{-\\omega_c^2+T} \\right|_{\\omega_c=0} = \\frac{10}{T}$\n이득여유 : $GM = 20\\log\\frac{1}{|GH_c|} = 20\\log\\frac{1}{(10/T)}$\n20[dB]보다 크기 위한 조건은\n$20\\log\\frac{T}{10} > 20[\\text{dB}]$, $\\log\\frac{T}{10} > 1$, $\\log\\frac{T}{10} > \\log_{10}10$\n$\\therefore \\frac{T}{10} > 10$\n$\\therefore T > 100$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-207",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "어떤 제어계가 안정하기 위한 이득여유 $g_m$과 위상여유 $\\phi_m$은 각각 어떤 조건을 가져야 하는가?",
+    "options": [
+      "① g_m > 0, \\phi_m > 0",
+      "② g_m < 0, \\phi_m < 0",
+      "③ g_m < 0, \\phi_m > 0",
+      "④ g_m > 0, \\phi_m < 0"
+    ],
+    "answer": 1,
+    "explanation": "안정계에 요구되는 이득여유와 위상여유\n• 이득여유($g_m$) = 4~12[dB]\n• 위상여유($\\phi_m$) = 30~60°",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-208",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "Nyquist선도로부터 결정된 이득여유는 4~12[dB], 위상여유가 30~40°일 때 이 제어계는?",
+    "options": [
+      "① 불안정",
+      "② 임계안정",
+      "③ 인디셜응답 시간이 지날수록 진동은 확대",
+      "④ 안정"
+    ],
+    "answer": 4,
+    "explanation": "나이퀴스트선도에서 안정계에 요구되는 여유\n• 이득여유($G_cM$) = 4~12[dB]\n• 위상여유($P_cM$) = 30~60°",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-209",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트(nyquist)선도에서의 임계점 (-1, j0)에 대응하는 보드선도에서의 이득과 위상은?",
+    "options": [
+      "① 1, 0°",
+      "② 0, -90°",
+      "③ 0, 90°",
+      "④ 0, -180°"
+    ],
+    "answer": 4,
+    "explanation": "• 이득 $g = 20\\log_{10}|G| = 20\\log 1 = 0[\\text{dB}]$\n• 위상 : -180°",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-210",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "보드선도에서 이득여유에 대한 정보를 얻을 수 있는 것은?",
+    "options": [
+      "① 위상곡선 0°에서의 이득과 0[dB]과의 차이",
+      "② 위상곡선 180°에서의 이득과 0[dB]과의 차이",
+      "③ 위상곡선 -90°에서의 이득과 0[dB]과의 차이",
+      "④ 위상곡선 -180°에서의 이득과 0[dB]과의 차이"
+    ],
+    "answer": 4,
+    "explanation": "위상교차점(-180°)에서의 $GH(j\\omega)$의 이득값을 이득여유라 하며, 크기가 [dB]로 음수이면 이득여유는 양수이고 계는 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-211",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "시간 영역에서의 제어계를 해석 설계하는 데 유용한 방법은?",
+    "options": [
+      "① 나이퀴스트선도법",
+      "② 니콜스선도법",
+      "③ 보드선도법",
+      "④ 근궤적법"
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-212",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "폐루프 전달함수 $\\frac{G(s)}{1+G(s)H(s)}$의 극의 위치를 개루프 전달함수 $G(s)H(s)$의 이득상수 $K$의 함수로 나타내는 기법은?",
+    "options": [
+      "① 근궤적법",
+      "② 보드선도법",
+      "③ 이득선도법",
+      "④ Nyquist판정법"
+    ],
+    "answer": 1,
+    "explanation": "근궤적법은 개루프 전달함수의 이득정수 $K$를 0에서 $\\infty$까지 변화시킬 때 특성방정식의 근, 즉 개루프 전달함수의 극 이동궤적을 말한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-213",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "근궤적은 $G(s)H(s)$의 ( ㉠ )에서 출발하여 ( ㉡ )에 종착한다. 다음 중 괄호 안에 알맞은 말은?",
+    "options": [
+      "① ㉠ 영점, ㉡ 극점",
+      "② ㉠ 극점, ㉡ 영점",
+      "③ ㉠ 분지점, ㉡ 극점",
+      "④ ㉠ 극점, ㉡ 분지점"
+    ],
+    "answer": 2,
+    "explanation": "㉠ 근궤적의 출발점($K=0$)\n근궤적은 $G(s)H(s)$의 극으로부터 출발한다.\n㉡ 근궤적의 종착점($K=\\infty$)\n근궤적은 $G(s)H(s)$의 0점에서 끝난다.\n근궤적은 $G(s)H(s)$의 극점에서 출발하고, $G(s)H(s)$의 영점에서 종착한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-214",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수 $G(s)H(s)=\\frac{K(s+1)}{s(s+1)(s+2)}$일 때 근궤적의 수는?",
+    "options": [
+      "① 1",
+      "② 2",
+      "③ 3",
+      "④ 4"
+    ],
+    "answer": 3,
+    "explanation": "영점의 개수 $z=1$이고, 극점의 개수 $p=3$이므로 근궤적의 개수는 3개가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-215",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s)=\\frac{K(s+1)}{s^2(s+2)(s+3)}$에서 근궤적의 수는?",
+    "options": [
+      "① 1",
+      "② 2",
+      "③ 3",
+      "④ 4"
+    ],
+    "answer": 4,
+    "explanation": "• 근궤적의 개수는 $z$와 $p$ 중 큰 것과 일치한다.\n• 영점의 개수 $z=1$, 극점의 개수 $p=4$\n∴ 근궤적의 개수는 극점의 개수인 4개이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-216",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s)=\\frac{K}{s^2(s+1)^2}$에서 근궤적의 수는 몇 개인가?",
+    "options": [
+      "① 4",
+      "② 2",
+      "③ 1",
+      "④ 없다."
+    ],
+    "answer": 1,
+    "explanation": "근궤적의 개수는 $z$와 $p$ 중 큰 것과 일치한다.\n여기서, $z : G(s)H(s)$의 유한 영점(finite zero)의 개수\n$p : G(s)H(s)$의 유한 극점(finite pole)의 개수\n영점의 개수 $z=0$, 극점의 개수 $p=4$이므로 근궤적의 수는 4개이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-217",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "근궤적은 무엇에 대하여 대칭인가?",
+    "options": [
+      "① 원점",
+      "② 허수축",
+      "③ 실수축",
+      "④ 대칭성이 없다."
+    ],
+    "answer": 3,
+    "explanation": "근궤적은 실수축에 대칭이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-218",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s)=\\frac{K(s+1)}{s(s+4)(s^2+2s+2)}$로 주어질 때, 특성방정식 $1+G(s)H(s)=0$인 점근선의 각도를 구하면?",
+    "options": [
+      "① 60°, 180°, 300°",
+      "② 60°, 120°, 300°",
+      "③ 45°, 180°, 310°",
+      "④ 45°, 180°, 315°"
+    ],
+    "answer": 1,
+    "explanation": "실수축상에서 점근선의 수는 $K=p-z=4-1=3$이므로 점근선의 각 $a_k$는 다음과 같다.\n$a_k = \\frac{(2K+1)\\pi}{p-z} \\quad (\\because K=0,\\, 1,\\, 2)$\n• $K=0 : \\frac{(2K+1)\\pi}{p-z} = \\frac{180^\\circ}{4-1} = 60^\\circ$\n• $K=1 : \\frac{(2K+1)\\pi}{p-z} = \\frac{540^\\circ}{4-1} = 180^\\circ$\n• $K=2 : \\frac{(2K+1)\\pi}{p-z} = \\frac{900^\\circ}{4-1} = 300^\\circ$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-219",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수 $G(s)H(s)$가 다음과 같이 주어지는 부궤환계에서 근궤적 점근선의 실수축과의 교차점은?\n\n$$G(s)H(s)=\\frac{K}{s(s+4)(s+5)}$$",
+    "options": [
+      "① 0",
+      "② -1",
+      "③ -2",
+      "④ -3"
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-220",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s) = \\frac{K(s+1)}{s^2(s+2)(s+3)}$에서 점근선의 교차점을 구하면?",
+    "choices": [
+      "$-\\frac{5}{6}$",
+      "$-\\frac{1}{5}$",
+      "$-\\frac{4}{3}$",
+      "$-\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sigma = \\frac{\\sum G(s)H(s)\\text{의 극점} - \\sum G(s)H(s)\\text{의 영점}}{p-z}$\n$= \\frac{(0-2-3)-(-1)}{4-1}$\n$= -\\frac{4}{3}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-221",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 중 개루프 전달함수 $G(s)H(s) = \\frac{K(s-5)}{s(s-1)^2(s+2)^2}$일 때 주어지는 계에서 점근선의 교차점은?",
+    "choices": [
+      "$-\\frac{3}{2}$",
+      "$-\\frac{7}{4}$",
+      "$-\\frac{5}{3}$",
+      "$-\\frac{1}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sigma = \\frac{\\sum G(s)H(s)\\text{의 극점} - \\sum G(s)H(s)\\text{의 영점}}{p-z}$\n$= \\frac{\\{0+1+1+(-2)+(-2)\\}-5}{5-1}$\n$= -\\frac{7}{4}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-222",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s) = \\frac{K(s+1)}{s(s+4)(s^2+2s+2)}$로 주어질 때, 특성방정식 $1+G(s)H(s)=0$인 점근선의 각도와 교차점을 구하면?",
+    "choices": [
+      "$\\sigma = -\\frac{5}{3} : a_k = 60^\\circ,\\ 180^\\circ,\\ 300^\\circ$",
+      "$\\sigma = -\\frac{7}{3} : a_k = 60^\\circ,\\ 180^\\circ,\\ 300^\\circ$",
+      "$\\sigma = -\\frac{5}{3} : a_k = 45^\\circ,\\ 180^\\circ,\\ 310^\\circ$",
+      "$\\sigma = -\\frac{7}{5} : a_k = 45^\\circ,\\ 180^\\circ,\\ 315^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "실수축상에서 점근선의 수는 $K=p-z=4-1=3$이므로 점근선의 각 $a_k$는\n$a_k = \\frac{(2K+1)\\pi}{p-z} \\quad (\\because K=0,\\ 1,\\ 2)\\text{이므로}$\n$K=0 : \\frac{(2K+1)\\pi}{p-z} = \\frac{180^\\circ}{4-1} = 60^\\circ$\n$K=1 : \\frac{(2K+1)\\pi}{p-z} = \\frac{540^\\circ}{4-1} = 180^\\circ$\n$K=2 : \\frac{(2K+1)\\pi}{p-z} = \\frac{900^\\circ}{4-1} = 300^\\circ$\n점근선의 교차점은\n$\\sigma = \\frac{\\sum G(s)H(s)\\text{의 극점} - \\sum G(s)H(s)\\text{의 영점}}{p-z} = \\frac{0-4+(-1+j)+(-1-j)-(-1)}{3} = -\\frac{5}{3}$\n$\\therefore a_k = 60^\\circ,\\ 180^\\circ,\\ 300^\\circ$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-223",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "개루프 전달함수 $G(s)H(s)$가 다음과 같을 때, 실수축상의 근궤적 범위는 어떻게 되는가?\n$$G(s)H(s) = \\frac{K(s+1)}{s(s+2)}$$",
+    "choices": [
+      "원점과 $(-2)$ 사이",
+      "원점에서 점 $(-1)$ 사이와 $(-2)$에서 $(-\\infty)$ 사이",
+      "$(-2)$와 $(+\\infty)$ 사이",
+      "원점에서 $(+2)$ 사이"
+    ],
+    "answer": 2,
+    "explanation": "$G(s)H(s)$의 실극과 실영점으로 실축이 분할될 때 어느 구간에서 오른쪽으로 실축상의 극과 영점을 헤아려 갈 때 만일 총수가 홀수이면 그 구간에 근궤적이 존재하고, 짝수이면 존재하지 않는다.",
+    "has_diagram": true,
+    "bbox": [
+      620,
+      203,
+      716,
+      432
+    ],
+    "image": "CE/images/CE-223.webp"
+  },
+  {
+    "id": "CE-224",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식 $s^3 + 9s^2 + 20s + K = 0$에서 허수축과 교차하는 점 $s$는?",
+    "choices": [
+      "$s = \\pm j\\sqrt{20}$",
+      "$s = \\pm j\\sqrt{30}$",
+      "$s = \\pm j\\sqrt{40}$",
+      "$s = \\pm j\\sqrt{50}$"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-225",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "근궤적이 $s$ 평면의 $j\\omega$ 과 교차할 때 폐루프의 제어계는?",
+    "options": [
+      "① 안정하다.",
+      "② 알 수 없다.",
+      "③ 불안정하다.",
+      "④ 임계상태이다."
+    ],
+    "answer": 4,
+    "explanation": "근궤적이 $K$의 변화에 따라 허수축을 지나 $s$평면의 우반평면으로 들어가는 순간은 계의 안정성이 파괴되는 임계점에 해당한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-226",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s) = \\frac{K}{s(s+1)(s+4)}$의 $K \\geq 0$에서의 분지점(break away point)은?",
+    "options": [
+      "① -2.867",
+      "② 2.867",
+      "③ -0.467",
+      "④ 0.467"
+    ],
+    "answer": 3,
+    "explanation": "이 계의 특성방정식은 다음과 같다.\n$1 + G(s)H(s) = 1 + \\frac{K}{s(s+1)(s+4)} = 0$\n$\\frac{s(s+1)(s+4)+K}{s(s+1)(s+4)} = 0$, $s^3 + 5s^2 + 4s + K = 0$\n$\\therefore K = -(s^3 + 5s^2 + 4s)$\n$s$에 관하여 미분하면 $\\frac{dK}{ds} = -(3s^2 + 10s + 4) = 0 \\quad \\therefore s = \\frac{-5 \\pm \\sqrt{5^2 - 3 \\times 4}}{3} = \\frac{-5 \\pm \\sqrt{13}}{3}$\n그러나 근궤적의 범위가 $0 \\sim -1$, $-4 \\sim -\\infty$이므로\n$s = \\frac{-5 - \\sqrt{13}}{3}$은 근궤적점이 될 수 없으므로 $s = \\frac{-5 + \\sqrt{13}}{3} = -0.467$이 분지점이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-227",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 운동방정식으로 표시되는 계의 계수 행렬 $A$는 어떻게 표시되는가?\n$$\\frac{d^2c(t)}{dt^2} + 3\\frac{dc(t)}{dt} + 2c(t) = r(t)$$",
+    "options": [
+      "① $\\begin{bmatrix} -2 & -3 \\\\ 0 & 1 \\end{bmatrix}$",
+      "② $\\begin{bmatrix} 1 & 0 \\\\ -3 & -2 \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} -3 & -2 \\\\ 1 & 0 \\end{bmatrix}$"
+    ],
+    "answer": 3,
+    "explanation": "상태변수 $x_1(t) = c(t)$\n$x_2(t) = \\frac{dc(t)}{dt}$\n상태방정식 $\\dot{x}_1(t) = x_2(t)$\n$\\dot{x}_2(t) = -2x_1(t) - 3x_2(t) + r(t)$\n$\\begin{bmatrix} \\dot{x}_1(t) \\\\ \\dot{x}_2(t) \\end{bmatrix} = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix} r(t)$\n$\\therefore$ 계수 행렬(시스템 매트릭스) $A = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-228",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 방정식으로 표시되는 제어계가 있다. 이 계를 상태방정식 $\\dot{x}(t) = Ax(t) + Br(t)$로 나타내면 계수 행렬 $A$는 어떻게 되는가?\n$$\\frac{d^3c(t)}{dt^3} + 5\\frac{d^2c(t)}{dt^2} + \\frac{dc(t)}{dt} + 2c(t) = r(t)$$",
+    "options": [
+      "① $\\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix}$",
+      "② $\\begin{bmatrix} 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ 5 & 1 & 2 \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} 0 & 0 & 1 \\\\ 1 & 0 & 0 \\\\ 0 & 5 & 2 \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} 0 & 1 & 0 \\\\ 1 & 0 & 0 \\\\ -2 & -1 & 0 \\end{bmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "상태변수 $x_1(t) = c(t)$\n$x_2(t) = \\frac{dc(t)}{dt} = \\frac{dx_1(t)}{dt} = \\dot{x}_1(t)$\n$x_3(t) = \\frac{d^2c(t)}{dt^2} = \\frac{dx_2(t)}{dt} = \\dot{x}_2(t)$\n상태방정식 $\\dot{x}_3(t) = -2x_1(t) - x_2(t) - 5x_3(t) + r$\n$\\therefore \\begin{bmatrix} \\dot{x}_1(t) \\\\ \\dot{x}_2(t) \\\\ \\dot{x}_3(t) \\end{bmatrix} = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\\\ x_3(t) \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 0 \\\\ 1 \\end{bmatrix} r(t)$\n$\\therefore$ 계수 행렬 $A = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-229",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$\\frac{d^2}{dt^2}c(t) + 5\\frac{d}{dt}c(t) + 4c(t) = r(t)$와 같은 함수를 상태 함수로 변환하였다. 벡터 $A$, $B$의 값으로 적당한 것은?\n\n$$\\frac{d}{dt}X(t) = AX(t) + Br(t)$$",
+    "options": [
+      "A = \\begin{bmatrix} 0 & 1 \\\\ -5 & -4 \\end{bmatrix},\\; B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}",
+      "A = \\begin{bmatrix} 0 & 1 \\\\ 5 & 4 \\end{bmatrix},\\; B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}",
+      "A = \\begin{bmatrix} 0 & 1 \\\\ -4 & -5 \\end{bmatrix},\\; B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}",
+      "A = \\begin{bmatrix} 0 & 1 \\\\ 4 & 5 \\end{bmatrix},\\; B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}"
+    ],
+    "answer": 3,
+    "explanation": "상태변수 $x_1(t) = c(t)$\n$x_2(t) = \\frac{dc(t)}{dt}$\n상태방정식 $\\dot{x}_1(t) = x_2(t)$\n$\\dot{x}_2(t) = -4x_1(t) - 5x_2(t) + r(t)$\n$\\begin{bmatrix} \\dot{x}_1(t) \\\\ \\dot{x}_2(t) \\end{bmatrix} = \\begin{bmatrix} 0 & 1 \\\\ -4 & -5 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix} r(t)$\n$\\therefore A = \\begin{bmatrix} 0 & 1 \\\\ -4 & -5 \\end{bmatrix},\\; B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-230",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 계통의 상태방정식을 유도하면? (단, 상태변수를 $x_1 = x$, $x_2 = \\dot{x}$, $x_3 = \\ddot{x}$로 놓았다.)\n\n$$\\dddot{x} + 5\\ddot{x} + 10\\dot{x} + 5x = 2u$$",
+    "options": [
+      "\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\\\ \\dot{x}_3 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 0 \\\\ 2 \\end{bmatrix} u",
+      "\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\\\ \\dot{x}_3 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -5 & -10 & -5 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 0 \\\\ 2 \\end{bmatrix} u",
+      "\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\\\ \\dot{x}_3 \\end{bmatrix} = \\begin{bmatrix} -5 & 1 & 0 \\\\ -10 & 1 & 0 \\\\ -5 & 0 & 1 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} + \\begin{bmatrix} 2 \\\\ 0 \\\\ 0 \\end{bmatrix} u",
+      "\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\\\ \\dot{x}_3 \\end{bmatrix} = \\begin{bmatrix} -5 & 1 & 0 \\\\ -10 & 1 & 0 \\\\ -5 & 0 & 1 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 2 \\\\ 0 \\end{bmatrix} u"
+    ],
+    "answer": 2,
+    "explanation": "상태변수 $x_1 = x$\n$x_2 = \\dot{x}_1 = \\dot{x}$\n$x_3 = \\dot{x}_2 = \\ddot{x}$\n이들 상태변수를 원래의 식에 대입하면\n$\\dot{x}_3 + 5x_3 + 10x_2 + 5x_1 = 2u$\n상태방정식 $\\dot{x}_1 = x_2$\n$\\dot{x}_2 = x_3$\n$\\dot{x}_3 = -5x_1 - 10x_2 - 5x_3 + 2u$\n$\\therefore \\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\\\ \\dot{x}_3 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -5 & -10 & -5 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 0 \\\\ 2 \\end{bmatrix} u$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-231",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "상태공간 표현식 $\\begin{cases} \\dot{x} = Ax + Bu \\\\ y = Cx \\end{cases}$ 로 표현되는 선형 시스템에서 $A = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -9 & -8 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 \\\\ 0 \\\\ 5 \\end{bmatrix}$, $C = \\begin{bmatrix} 1 & 0 & 0 \\end{bmatrix}$, $D = 0$, $x = \\begin{bmatrix} x_1 \\\\ x_2 \\\\ x_3 \\end{bmatrix}$ 이면 시스템 전달함수 $\\frac{Y(s)}{U(s)}$ 는?",
+    "options": [
+      "\\frac{1}{s^3 + 8s^2 + 9s + 2}",
+      "\\frac{1}{s^3 + 2s^2 + 9s + 8}",
+      "\\frac{5}{s^3 + 8s^2 + 9s + 2}",
+      "\\frac{5}{s^3 + 2s^2 + 9s + 8}"
+    ],
+    "answer": 3,
+    "explanation": "$\\begin{bmatrix} \\dot{x}_1(t) \\\\ \\dot{x}_2(t) \\\\ \\dot{x}_3(t) \\end{bmatrix} = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -9 & -8 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\\\ x_3(t) \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 0 \\\\ 5 \\end{bmatrix} u(t)$\n$\\frac{d^3x(t)}{dt^3} + 8\\frac{d^2x(t)}{dt^2} + 9\\frac{dx(t)}{dt} + 2x(t) = 5u(t)$\n$(s^3 + 8s^2 + 9s + 2)X(s) = 5U(s)$\n$X(s) = \\frac{5U(s)}{s^3 + 8s^2 + 9s + 2}$\n출력 $Y(s) = CX(s) = X(s) = \\frac{5U(s)}{s^3 + 8s^2 + 9s + 2}$\n$\\therefore$ 전달함수: $\\frac{Y(s)}{U(s)} = \\frac{X(s)}{U(s)} = \\frac{5}{s^3 + 8s^2 + 9s + 2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-232",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "천이행렬(transition matrix)에 관한 서술 중 옳지 않은 것은? (단, $\\dot{x} = Ax + Bu$이다.)",
+    "options": [
+      "\\Phi(t) = e^{At}",
+      "\\Phi(t) = \\mathcal{L}^{-1}[sI - A]",
+      "천이행렬은 기본행렬(fundamental matrix)이라고도 한다.",
+      "\\Phi(s) = [sI - A]^{-1}"
+    ],
+    "answer": 2,
+    "explanation": "상태천이행렬\n$\\Phi(t) = \\mathcal{L}^{-1}[sI - A]^{-1}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-233",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "n차 선형 시불변시스템의 상태방정식을 $\\frac{d}{dt}X(t) = AX(t) + Br(t)$로 표시할 때 상태천이행렬 $\\phi(t)(n\\times n \\text{ 행렬})$에 관하여 틀린 것은?",
+    "options": [
+      "① $\\phi(t) = e^{At}$",
+      "② $\\frac{d\\phi(t)}{dt} = A \\cdot \\phi(t)$",
+      "③ $\\phi(t) = \\mathcal{L}^{-1}[(sI - A)^{-1}]$",
+      "④ $\\phi(t)$는 시스템의 정상상태 응답을 나타낸다."
+    ],
+    "answer": "④",
+    "explanation": "$\\\\phi(t)$는 시스템의 과도응답을 나타낸다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-234",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 상태방정식으로 표시되는 제어계의 천이행렬 $\\Phi(t)$는?\n$$\\dot{x} = \\begin{bmatrix} 0 & 1 \\\\ 0 & 0 \\end{bmatrix} x + \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix} u$$",
+    "options": [
+      "① $\\begin{bmatrix} 0 & t \\\\ 1 & 1 \\end{bmatrix}$",
+      "② $\\begin{bmatrix} 0 & 1 \\\\ 0 & t \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} 1 & t \\\\ 0 & 1 \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} 0 & t \\\\ 1 & 0 \\end{bmatrix}$"
+    ],
+    "answer": "③",
+    "explanation": "$[sI - A] = \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ 0 & 0 \\end{bmatrix} = \\begin{bmatrix} s & -1 \\\\ 0 & s \\end{bmatrix}$\n$[sI - A]^{-1} = \\frac{1}{\\begin{vmatrix} s & -1 \\\\ 0 & s \\end{vmatrix}} \\begin{bmatrix} s & 1 \\\\ 0 & s \\end{bmatrix} = \\begin{bmatrix} \\frac{1}{s} & \\frac{1}{s^2} \\\\ 0 & \\frac{1}{s} \\end{bmatrix}$\n$\\therefore$ 상태천이행렬 $\\Phi(t) = \\mathcal{L}^{-1}[sI - A]^{-1} = \\mathcal{L}^{-1} \\begin{bmatrix} \\frac{1}{s} & \\frac{1}{s^2} \\\\ 0 & \\frac{1}{s} \\end{bmatrix} = \\begin{bmatrix} 1 & t \\\\ 0 & 1 \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-235",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음은 어떤 실험계의 상태방정식이다. 상태천이행렬 $\\Phi(t)$는?\n$$\\dot{x}(t) = \\begin{bmatrix} -2 & 0 \\\\ 0 & -2 \\end{bmatrix} x(t) + \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix} u(t)$$",
+    "options": [
+      "① $\\begin{bmatrix} e^{2t} & 0 \\\\ 0 & 0 \\end{bmatrix}$",
+      "② $\\begin{bmatrix} e^{2t} & 0 \\\\ 0 & e^{2t} \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} e^{-2t} & 0 \\\\ 0 & e^{-2t} \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} 0 & e^{-2t} \\\\ e^{-2t} & 0 \\end{bmatrix}$"
+    ],
+    "answer": "③",
+    "explanation": "$\\Phi(t) = \\mathcal{L}^{-1}[sI - A]^{-1}$\n$[sI - A] = \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} -2 & 0 \\\\ 0 & -2 \\end{bmatrix} = \\begin{bmatrix} s + 2 & 0 \\\\ 0 & s + 2 \\end{bmatrix}$\n$[sI - A]^{-1} = \\frac{1}{(s+1)^2} \\begin{bmatrix} s+2 & 0 \\\\ 0 & s+2 \\end{bmatrix} = \\begin{bmatrix} \\frac{1}{s+2} & 0 \\\\ 0 & \\frac{1}{s+2} \\end{bmatrix}$\n$\\therefore \\Phi(t) = \\mathcal{L}^{-1}\\{[sI - A]^{-1}\\} = \\begin{bmatrix} e^{-2t} & 0 \\\\ 0 & e^{-2t} \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-236",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "어떤 선형 시불변계의 상태방정식이 다음과 같다. 상태천이행렬 $\\Phi(t)$는?\n$$A = \\begin{bmatrix} 0 & 0 \\\\ -1 & -2 \\end{bmatrix},\\ B = \\begin{bmatrix} 1 \\\\ 1 \\end{bmatrix},\\ \\dot{x}(t) = Ax(t) + Bu(t)$$",
+    "options": [
+      "① $\\begin{bmatrix} 1 & 0 \\\\ (e^{-2t} - 1) & 1 \\end{bmatrix}$",
+      "② $\\begin{bmatrix} 1 & 0 \\\\ (e^{-2t} - 1) & e^{-2t} \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} 1 & 0 \\\\ 2(e^{-2t} - 1) & e^{-2t} \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} 1 & 0 \\\\ (e^{-2t} - 1)/2 & e^{-2t} \\end{bmatrix}$"
+    ],
+    "answer": "④",
+    "explanation": "상태 천이 행렬 $\\Phi(t) = \\mathcal{L}^{-1}[sI - A]^{-1}$\n$[sI - A] = \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 0 \\\\ -1 & -2 \\end{bmatrix} = \\begin{bmatrix} s & 0 \\\\ 1 & s+2 \\end{bmatrix}$\n$[sI - A]^{-1} = \\frac{1}{\\begin{vmatrix} s & 0 \\\\ 1 & s+2 \\end{vmatrix}} \\begin{bmatrix} s+2 & 0 \\\\ -1 & s \\end{bmatrix} = \\begin{bmatrix} \\frac{1}{s} & 0 \\\\ -\\frac{1}{s(s+2)} & \\frac{1}{s+2} \\end{bmatrix}$\n$\\therefore$ 상태천이행렬 $\\Phi(t) = \\mathcal{L}^{-1}\\{[sI - A]^{-1}\\} = \\begin{bmatrix} 1 & 0 \\\\ (e^{-2t} - 1)/2 & e^{-2t} \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-237",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 계통의 상태천이행렬 $\\Phi(t)$를 구하면?\n$$\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix}$$",
+    "options": [
+      "① $\\begin{bmatrix} 2e^{-t} - e^{2t} & -e^{-t} - e^{-2t} \\\\ -2e^{-t} + 2e^{2t} & -e^t + 2e^{2t} \\end{bmatrix}$",
+      "② $\\begin{bmatrix} 2e^{-t} - e^{2t} & -e^{-t} + e^{-2t} \\\\ 2e^t - 2e^{2t} & e^{-t} + 2e^{-2t} \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\\\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} 2e^{-t} - e^{2t} & -e^{-t} - e^{-2t} \\\\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \\end{bmatrix}$"
+    ],
+    "answer": "③",
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-238",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "State transition matrix(상태천이행렬) $\\Phi(t) = e^{At}$에서 $t=0$의 값은?",
+    "choices": [
+      "① $e$",
+      "② $I$",
+      "③ $e^{-1}$",
+      "④ $0$"
+    ],
+    "answer": 2,
+    "explanation": "$\\Phi(t) = e^{At} = I + At + \\frac{1}{2!}A^2 t^2 + \\cdots$\n$t=0$에서의 $\\phi(0) = I$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-239",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$A = \\begin{bmatrix} 0 & 1 \\\\ -5 & -2 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}$ 인 상태방정식 $\\frac{dx}{dt} = Ax(t) + Br(t)$에서 상태천이행렬 $\\Phi(t)$는?",
+    "choices": [
+      "① $\\begin{bmatrix} e^{-t}(\\cos 2t + \\frac{1}{2}\\sin 2t) & \\frac{1}{2}e^{-t}\\sin 2t \\\\ -\\frac{5}{2}e^{-t}\\sin 2t & e^{-t}(\\cos 2t - \\frac{1}{2}\\sin 2t) \\end{bmatrix}$",
+      "② $\\begin{bmatrix} e^{-t}(\\cos 2t - \\frac{1}{2}\\sin 2t) & \\frac{1}{2}e^{-t}\\sin 2t \\\\ -\\frac{5}{2}e^{-t}\\sin 2t & e^{-t}(\\cos 2t + \\frac{1}{2}\\sin 2t) \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} e^{-t}(\\cos 2t + \\frac{1}{2}\\sin 2t) & -\\frac{2}{5}e^{-t}\\sin 2t \\\\ \\frac{1}{2}e^{-t}\\sin 2t & e^{-t}(\\cos 2t - \\frac{1}{2}\\sin 2t) \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} e^{-t}(\\cos 2t - \\frac{1}{2}\\sin 2t) & -\\frac{2}{5}e^{-t}\\sin 2t \\\\ \\frac{1}{2}e^{-t}\\sin 2t & e^{-t}(\\cos 2t + \\frac{1}{2}\\sin 2t) \\end{bmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "상태천이행렬 $\\Phi(t) = \\mathcal{L}^{-1}[sI-A]^{-1}$\n$[sI-A] = \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -5 & -2 \\end{bmatrix} = \\begin{bmatrix} s & -1 \\\\ 5 & s+2 \\end{bmatrix}$\n$[sI-A]^{-1} = \\frac{1}{\\begin{vmatrix} s & -1 \\\\ 5 & s+2 \\end{vmatrix}} \\begin{bmatrix} s+2 & 1 \\\\ -5 & s \\end{bmatrix} = \\frac{1}{s^2+2s+5} \\begin{bmatrix} s+2 & 1 \\\\ -5 & s \\end{bmatrix}$\n$\\therefore \\Phi(t) = \\mathcal{L}^{-1}\\{[sI-A]^{-1}\\} = \\begin{bmatrix} e^{-t}(\\cos 2t + \\frac{1}{2}\\sin 2t) & \\frac{1}{2}e^{-t}\\sin 2t \\\\ -\\frac{5}{2}e^{-t}\\sin 2t & e^{-t}(\\cos 2t - \\frac{1}{2}\\sin 2t) \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-240",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "상태방정식 $\\dot{x}(t) = Ax(t) + Br(t)$ 인 제어계의 특성방정식은?",
+    "choices": [
+      "① $|sI-A|=0$",
+      "② $|sI-B|=0$",
+      "③ $|s(I-A)|=I$",
+      "④ $|sI-B|=I$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $|sI-A|=0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-241",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "상태방정식 $\\dot{x} = Ax + Bu$에서 $A = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix}$ 일 때, 특성방정식의 근은?",
+    "choices": [
+      "① $-2, -3$",
+      "② $-1, -2$",
+      "③ $-1, -3$",
+      "④ $1, -3$"
+    ],
+    "answer": 2,
+    "explanation": "특성방정식 $|sI-A|=0$\n$|sI-A| = \\begin{vmatrix} s & -1 \\\\ 2 & s+3 \\end{vmatrix} = s(s+3)+2 = s^2+3s+2=0$\n$(s+1)(s+2)=0$\n$\\therefore s = -1, -2$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-242",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$A = \\begin{bmatrix} 0 & 1 \\\\ -3 & -2 \\end{bmatrix}$, $B = \\begin{bmatrix} 4 \\\\ 5 \\end{bmatrix}$ 인 상태방정식 $\\frac{dx}{dt} = Ax + Br$ 에서 제어계의 특성방정식은?",
+    "choices": [
+      "① $s^2+4s+3=0$",
+      "② $s^2+3s+2=0$",
+      "③ $s^2+3s+4=0$",
+      "④ $s^2+2s+3=0$"
+    ],
+    "answer": 4,
+    "explanation": "$\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 \\\\ -3 & -2 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix} + \\begin{bmatrix} 4 \\\\ 5 \\end{bmatrix} r$\n$|sI-A| = \\begin{vmatrix} \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -3 & -2 \\end{bmatrix} \\end{vmatrix} = \\begin{vmatrix} s & -1 \\\\ 3 & s+2 \\end{vmatrix} = s(s+2)+3 = s^2+2s+3 = 0$\n$\\therefore$ 특성방정식 $s^2+2s+3=0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-243",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "상태방정식 $\\dot{x} = Ax + Bu$ 로 표시되는 계의 특성방정식의 근은? (단, $A = \\begin{bmatrix} 0 & 1 \\\\ -2 & 2 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 \\\\ 1 \\end{bmatrix}$ 임)",
+    "choices": [
+      "① $1 \\pm j2$",
+      "② $-1 \\pm j2$",
+      "③ $1 \\pm j$",
+      "④ $-1 \\pm j$"
+    ],
+    "answer": 3,
+    "explanation": "$|sI-A| = \\begin{vmatrix} \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -2 & 2 \\end{bmatrix} \\end{vmatrix} = \\begin{vmatrix} s & -1 \\\\ 2 & s-2 \\end{vmatrix} = s^2-2s+2$\n$\\therefore$ 특성방정식 : $s^2-2s+2 = 0$\n$\\therefore s = 1 \\pm j$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-244",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$\\begin{bmatrix} 3 & 4 \\\\ 1 & 3 \\end{bmatrix}$의 고유값(eigen value)은?",
+    "options": [
+      "2, 2",
+      "1, 5",
+      "1, 3",
+      "2, 1"
+    ],
+    "answer": 2,
+    "explanation": "$|sI - A| = \\begin{vmatrix} s-3 & -4 \\\\ -1 & s-3 \\end{vmatrix} = (s-3)^2 - 4 = s^2 - 6s + 5 = 0$\n$(s-1)(s-5) = 0$\n$\\therefore s = 1,\\; 5$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-245",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음과 같은 상태방정식의 고유값 $\\lambda_1$과 $\\lambda_2$는?\n$$\\begin{bmatrix} \\dot{x}_1 \\\\ \\dot{x}_2 \\end{bmatrix} = \\begin{bmatrix} 1 & -2 \\\\ -3 & 2 \\end{bmatrix} \\begin{bmatrix} x_1 \\\\ x_2 \\end{bmatrix} + \\begin{bmatrix} 2 & -3 \\\\ -4 & 3 \\end{bmatrix} \\begin{bmatrix} r_1 \\\\ r_2 \\end{bmatrix}$$",
+    "options": [
+      "4, -1",
+      "-4, 1",
+      "6, -1",
+      "-6, 1"
+    ],
+    "answer": 1,
+    "explanation": "고유값(eigenvalue)은 특성방정식의 근이므로\n$|sI - A| = 0$ (여기서, $s = \\lambda$)\n$\\left| \\begin{bmatrix} \\lambda & 0 \\\\ 0 & \\lambda \\end{bmatrix} - \\begin{bmatrix} 1 & -2 \\\\ -3 & 2 \\end{bmatrix} \\right| = 0$\n$\\begin{vmatrix} \\lambda-1 & 2 \\\\ 3 & \\lambda-2 \\end{vmatrix} = 0$\n$(\\lambda-1)(\\lambda-2) - 6 = 0$\n$\\lambda^2 - 3\\lambda - 4 = 0$\n$(\\lambda-4)(\\lambda+1) = 0$\n$\\therefore \\lambda = 4, -1$\n즉, 고유값 $\\lambda_1$과 $\\lambda_2$는 4와 -1이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-246",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음과 같은 상태방정식으로 표현되는 제어계에 대한 설명으로 틀린 것은?\n$$\\dot{x} = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} x + \\begin{bmatrix} 1 & 1 \\\\ 0 & -2 \\end{bmatrix} u$$",
+    "options": [
+      "2차 제어계이다.",
+      "$x$는 $(2 \\times 1)$의 벡터이다.",
+      "특성방정식은 $(s+1)(s+2)=0$이다.",
+      "제어계는 부족제동(under damped)된 상태에 있다."
+    ],
+    "answer": 4,
+    "explanation": "특성방정식 $|sI - A| = 0$\n$\\left| \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} \\right| = 0$\n$\\begin{vmatrix} s & -1 \\\\ 2 & s+3 \\end{vmatrix} = 0$\n$\\therefore s(s+3) + 2 = 0$\n$s^2 + 3s + 2 = 0$\n$(s+1)(s+2) = 0$\n근 $s = -1,\\; -2$로 서로 다른 두 실근이므로 과제동한다.\n또는 $2\\delta\\omega_n = 3$에서 $\\delta = \\frac{3}{2\\sqrt{2}} = 1.06$, $\\delta > 1$이므로 제어계는 과제동상태에 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-247",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 중 라플라스 변환값과 $z$ 변환값이 같은 함수는?",
+    "options": [
+      "$t^2$",
+      "$t$",
+      "$u(t)$",
+      "$\\delta(t)$"
+    ],
+    "answer": 4,
+    "explanation": "임펄스함수 $\\delta(t)$는 Laplace 변환값도 1이고 $z$ 변환값도 1이므로 Laplace 변환값과 $z$ 변환값이 같다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-248",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$를 $z$ 변환하면?",
+    "options": [
+      "1",
+      "$\\frac{1}{z}$",
+      "0",
+      "$\\frac{z}{z-1}$"
+    ],
+    "answer": 4,
+    "explanation": "• 라플라스 변환 : $\\mathcal{L}[u(t)] = \\frac{1}{s}$\n• $z$변환 : $\\mathcal{Z}[u(t)] = \\frac{z}{z-1}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-249",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수의 라플라스 변환과 $z$ 변환 함수는?",
+    "options": [
+      "$\\frac{1}{s}$, $\\frac{z}{z-1}$",
+      "$s$, $\\frac{z}{z-1}$",
+      "$\\frac{1}{s}$, $\\frac{z-1}{z}$",
+      "$s$, $\\frac{z-1}{z}$"
+    ],
+    "answer": 1,
+    "explanation": "• 라플라스 변환 : $\\mathcal{L}[u(t)] = \\frac{1}{s}$\n• $z$변환 : $\\mathcal{Z}[u(t)] = \\frac{z}{z-1}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-250",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "함수 $e^{-at}$의 $z$ 변환으로 옳은 것은?",
+    "options": [
+      "$\\frac{z}{z-e^{-aT}}$",
+      "$\\frac{z}{z-a}$",
+      "$\\frac{1}{z-e^{-aT}}$",
+      "$\\frac{1}{z-a}$"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-251",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "시간함수 $f(t)=\\sin\\omega t$의 $z$변환은? (단, $T$는 샘플링 주기이다.)",
+    "options": [
+      "① $\\frac{z\\sin\\omega T}{z^2+2z\\cos\\omega T+1}$",
+      "② $\\frac{z\\sin\\omega T}{z^2-2z\\cos\\omega T+1}$",
+      "③ $\\frac{z\\cos\\omega T}{z^2-2z\\sin\\omega T+1}$",
+      "④ $\\frac{z\\cos\\omega T}{z^2+2z\\sin\\omega T+1}$"
+    ],
+    "answer": "②",
+    "explanation": "정현파 함수 $f(t)=\\sin\\omega t$\n$z$변환 : $F(z)=\\frac{z\\sin\\omega T}{z^2-2z\\cos\\omega T+1}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-252",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$e(t)$의 초기값은 $e(t)$의 $z$변환을 $E(z)$라 했을 때, 다음 어느 방법으로 얻어지는가?",
+    "options": [
+      "① $\\lim_{z\\to 0} E(z)$",
+      "② $\\lim_{z\\to 0} E(z)$",
+      "③ $\\lim_{z\\to \\infty} zE(z)$",
+      "④ $\\lim_{z\\to \\infty} E(z)$"
+    ],
+    "answer": "④",
+    "explanation": "초기값 정리 $\\lim_{t\\to 0} e(t) = \\lim_{z\\to \\infty} E(z)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-253",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 중 $z$변환에서 최종치 정리를 나타낸 것은?",
+    "options": [
+      "① $x(0) = \\lim_{z\\to \\infty} X(z)$",
+      "② $x(0) = \\lim_{z\\to 0} X(z)$",
+      "③ $x(\\infty) = \\lim_{z\\to 1} (1-z)X(z)$",
+      "④ $x(\\infty) = \\lim_{z\\to 1} (1-z^{-1})X(z)$"
+    ],
+    "answer": "④",
+    "explanation": "최종치 정리 $\\lim_{k\\to \\infty} x(kT) = \\lim_{z\\to 1} (1-z^{-1})X(z)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-254",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$z$변환함수 $\\frac{z}{(z-e^{-aT})}$에 대응되는 라플라스 변환과 그에 대응되는 시간함수는?",
+    "options": [
+      "① $\\frac{1}{(s+a)^2}$, $te^{-at}$",
+      "② $\\frac{1}{(1-e^{Ts})}$, $\\sum_{n=0}^{\\infty}\\delta(t-nT)$",
+      "③ $\\frac{a}{s(s+a)}$, $1-e^{-at}$",
+      "④ $\\frac{1}{(s+a)}$, $e^{-at}$"
+    ],
+    "answer": "④",
+    "explanation": "• $\\mathcal{L}\\left[e^{-at}\\right] = \\frac{1}{s+a}$\n• $z\\left[e^{-at}\\right] = \\frac{z}{z-e^{-aT}}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-255",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 중 $z$변환함수 $\\frac{3z}{(z-e^{-3T})}$에 대응되는 라플라스 변환함수는?",
+    "options": [
+      "① $\\frac{1}{(s+3)}$",
+      "② $\\frac{3}{(s-3)}$",
+      "③ $\\frac{1}{(s-3)}$",
+      "④ $\\frac{3}{(s+3)}$"
+    ],
+    "answer": "④",
+    "explanation": "$3e^{-3t}$의 $z$변환 : $z[3e^{-3t}] = \\frac{3z}{z-e^{-3T}}$\n$\\therefore \\mathcal{L}[3e^{-3t}] = \\frac{3}{s+3}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-256",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$R(z) = \\frac{(1-e^{-aT})z}{(z-1)(z-e^{-aT})}$의 역변환은?",
+    "options": [
+      "① $te^{at}$",
+      "② $te^{-at}$",
+      "③ $1-e^{-at}$",
+      "④ $1+e^{-at}$"
+    ],
+    "answer": "③",
+    "explanation": "$\\frac{R(z)}{z}$ 형태로 부분 분수 전개하면\n$\\frac{R(z)}{z} = \\frac{(1-e^{-aT})}{(z-1)(z-e^{-aT})} = \\frac{k_1}{z-1} + \\frac{k_2}{z-e^{-aT}}$\n$k_1 = \\lim_{z\\to 1} \\frac{1-e^{-aT}}{z-e^{-aT}} = 1$\n$k_2 = \\lim_{z\\to e^{-aT}} \\frac{1-e^{-aT}}{z-1} = -1$\n$\\frac{R(z)}{z} = \\frac{1}{z-1} - \\frac{1}{z-e^{-aT}}$\n$R(z) = \\frac{z}{z-1} - \\frac{z}{z-e^{-aT}}$\n$\\therefore r(t) = 1 - e^{-at}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-257",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 이산치계의 $z$ 변환 전달함수 $\\frac{C(z)}{R(z)}$를 구하면? (단, $z\\left[\\frac{1}{s+a}\\right] = \\frac{z}{z-e^{-aT}}$)",
+    "options": [
+      "① $\\frac{2z}{z-e^{-T}} - \\frac{2z}{z-e^{-2T}}$",
+      "② $\\frac{2z^2}{(z-e^{-T})(z-e^{-2T})}$",
+      "③ $\\frac{2z}{z-e^{-2T}} - \\frac{2z}{z-e^{-T}}$",
+      "④ $\\frac{2z}{(z-e^{-T})(z-e^{-2T})}$"
+    ],
+    "answer": 2,
+    "explanation": "$C(z) = G_1(z)G_2(z)R(z)$\n$\\therefore G(z) = \\frac{C(z)}{R(z)} = G_1(z)G_2(z) = z\\left[\\frac{1}{s+1}\\right] z\\left[\\frac{2}{s+2}\\right] = \\frac{2z^2}{(z-e^{-T})(z-e^{-2T})}$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      368,
+      233,
+      678
+    ],
+    "image": "CE/images/CE-257.webp"
+  },
+  {
+    "id": "CE-258",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$z$ 변환법을 사용한 샘플값제어계가 안정하려면 $1 + GH(z) = 0$의 근의 위치는?",
+    "options": [
+      "① $z$평면의 좌반면에 존재하여야 한다.",
+      "② $z$평면의 우반면에 존재하여야 한다.",
+      "③ $|z|=1$인 단위원 내에 존재하여야 한다.",
+      "④ $|z|=1$인 단위원 밖에 존재하여야 한다."
+    ],
+    "answer": 3,
+    "explanation": "$z$ 변환법을 사용한 샘플값제어계 해석\n• $s$평면의 좌반평면(안정) : 특성근이 $z$평면의 원점에 중심을 둔 단위원 내부\n• $s$평면의 우반평면(불안정) : 특성근이 $z$평면의 원점에 중심을 둔 단위원 외부\n• $s$평면의 허수축상(임계안정) : 특성근이 $z$평면의 원점에 중심을 둔 단위원 원주상",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-259",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$z$평면상의 원점에 중심을 둔 단위 원주상에 사상되는 것은 $s$평면의 어느 성분인가?",
+    "options": [
+      "① 양의 반평면",
+      "② 음의 반평면",
+      "③ 실수축",
+      "④ 허수축"
+    ],
+    "answer": 4,
+    "explanation": "임계안정\n$s$평면의 허수축상, $z$평면의 원점에 중심을 둔 단위원 원주상",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-260",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "이산시스템(discrete data system)에서의 안정도 해석에 대한 설명 중 옳은 것은?",
+    "options": [
+      "① 특성방정식의 모든 근이 $z$평면의 음의 반평면에 있으면 안정하다.",
+      "② 특성방정식의 모든 근이 $z$평면의 양의 반평면에 있으면 안정하다.",
+      "③ 특성방정식의 모든 근이 $z$평면의 단위원 내부에 있으면 안정하다.",
+      "④ 특성방정식의 모든 근이 $z$평면의 단위원 외부에 있으면 안정하다."
+    ],
+    "answer": 3,
+    "explanation": "$z$ 변환법을 사용한 샘플값제어계 해석\n• $s$평면의 좌반평면(안정) : 특성근이 $z$평면의 원점에 중심을 둔 단위원 내부\n• $s$평면의 우반평면(불안정) : 특성근이 $z$평면의 원점에 중심을 둔 단위원 외부\n• $s$평면의 허수축상(임계안정) : 특성근이 $z$평면의 원점에 중심을 둔 단위원 원주상",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-261",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "3차인 이산치시스템의 특성방정식의 근이 -0.3, -0.2, +0.5로 주어져 있다. 이 시스템의 안정도는?",
+    "options": [
+      "① 이 시스템은 안정한 시스템이다.",
+      "② 이 시스템은 불안정한 시스템이다.",
+      "③ 이 시스템은 임계안정한 시스템이다.",
+      "④ 위 정보로서는 이 시스템의 안정도를 알 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "특성방정식의 근 -0.3, -0.2, +0.5는 모두 $|z|=1$인 단위원 내에 존재하므로 계는 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-262",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식이 다음과 같다. 이를 $z$ 변환하여 $z$ 평면에 도시할 때 단위원 밖에 놓일 근은 몇 개인가?\n$$(s+1)(s+2)(s-3) = 0$$",
+    "options": [
+      "① 0",
+      "② 1",
+      "③ 2",
+      "④ 3"
+    ],
+    "answer": 2,
+    "explanation": "특성방정식\n$(s+1)(s+2)(s-3) = 0$\n$s^3 - 7s - 6 = 0$\n\n라우드의 표\n| 차수 | 1열 | 2열 |\n| :--- | :--- | :--- |\n| $s^3$ | 1 | -7 |\n| $s^2$ | $(0)\\varepsilon$ | -6 |\n| $s^1$ | $\\frac{-7\\varepsilon + 6}{\\varepsilon}$ | |\n| $s^0$ | -6 | |\n\n0을 미소 양의 실수 $\\varepsilon$으로 대치\n제1열의 부호 변화가 한 번 있으므로 불안정근이 1개 있다.\n$z$평면에 도시할 때 단위원 밖에 놓일 근이 $s$평면의 우반평면, 즉 불안정근이다.",
+    "has_diagram": true,
+    "bbox": [
+      626,
+      206,
+      737,
+      501
+    ],
+    "image": "CE/images/CE-262.webp"
+  },
+  {
+    "id": "CE-263",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 중 시퀀스(sequence)제어에 대한 설명으로 옳지 않은 것은?",
+    "options": [
+      "① 조합 논리회로도 사용된다.",
+      "② 제어용 계전기가 사용된다.",
+      "③ 폐회로 제어계로 사용된다.",
+      "④ 시간 지연요소도 사용된다."
+    ],
+    "answer": 3,
+    "explanation": "시퀀스제어는 미리 정해놓은 순서 또는 일정한 논리에 의하여 정해진 순서에 따라 제어의 각 단계를 순서적으로 진행하는 제어로 개회로 제어계라고 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-264",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 논리회로에 나타내는 출력신호는?",
+    "choices": [
+      "① A + B + C",
+      "② AB + C",
+      "③ (A + B) C",
+      "④ ABC"
+    ],
+    "answer": 4,
+    "explanation": "X = A · B · C",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      386,
+      235,
+      655
+    ],
+    "image": "CE/images/CE-264.webp"
+  },
+  {
+    "id": "CE-265",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 논리심벌이 나타내는 식은?",
+    "choices": [
+      "① X = (A · B) + \\bar{C}",
+      "② X = (A + B) · \\bar{C}",
+      "③ X = (\\overline{A · B}) + C",
+      "④ X + (\\overline{A + B}) + C"
+    ],
+    "answer": 1,
+    "explanation": "X = (A · B) + \\bar{C}",
+    "has_diagram": true,
+    "bbox": [
+      404,
+      412,
+      491,
+      633
+    ],
+    "image": "CE/images/CE-265.webp"
+  },
+  {
+    "id": "CE-266",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 논리회로의 출력 X_o는?",
+    "choices": [
+      "① A · B · \\bar{C}",
+      "② (A + B)\\bar{C}",
+      "③ A + B + \\bar{C}",
+      "④ ABC"
+    ],
+    "answer": 1,
+    "explanation": "기본 논리회로\n㉠ AND 회로, ㉡ NOT 회로, ㉢ OR 회로\n∴ X_o = (A · B) · \\bar{C} = AB\\bar{C}",
+    "has_diagram": true,
+    "bbox": [
+      660,
+      305,
+      856,
+      853
+    ],
+    "image": "CE/images/CE-266.webp"
+  },
+  {
+    "id": "CE-267",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림의 논리회로의 출력 Y를 옳게 나타내지 못한 것은?",
+    "choices": [
+      "① Y = A\\bar{B} + AB",
+      "② Y = A(\\bar{B} + B)",
+      "③ Y = A",
+      "④ Y = B"
+    ],
+    "answer": 4,
+    "explanation": "Y = A · \\bar{B} + A · B = A(\\bar{B} + B) = A",
+    "has_diagram": true,
+    "bbox": [
+      177,
+      414,
+      273,
+      655
+    ],
+    "image": "CE/images/CE-267.webp"
+  },
+  {
+    "id": "CE-268",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음은 2값 논리계를 나타낸 것이다. 출력 Y는?",
+    "choices": [
+      "① Y = A + \\bar{B} · \\bar{C}",
+      "② Y = B + A · C",
+      "③ Y = \\bar{A} + B · C",
+      "④ Y = B + \\bar{A} · C"
+    ],
+    "answer": 1,
+    "explanation": "드모르간의 법칙\n\\overline{A · B} = \\bar{A} + \\bar{B}, \\overline{A + B} = \\bar{A} · \\bar{B}, \\bar{\\bar{A}} = A\n∴ Y = \\overline{(B + C) · \\bar{A}} = \\overline{B + C} + \\bar{\\bar{A}} = A + \\bar{B}\\bar{C}",
+    "has_diagram": true,
+    "bbox": [
+      437,
+      407,
+      492,
+      661
+    ],
+    "image": "CE/images/CE-268.webp"
+  },
+  {
+    "id": "CE-269",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음의 논리회로를 간단히 하면?",
+    "choices": [
+      "① AB",
+      "② \\bar{A}B",
+      "③ \\bar{A}\\bar{B}",
+      "④ A\\bar{B}"
+    ],
+    "answer": 3,
+    "explanation": "X = \\overline{A + B + B} = \\overline{A + B} · \\bar{B} = (\\bar{A} + \\bar{B})\\bar{B} = \\bar{A}\\bar{B} + \\bar{B}\\bar{B} = \\bar{A}\\bar{B}",
+    "has_diagram": true,
+    "bbox": [
+      705,
+      406,
+      762,
+      663
+    ],
+    "image": "CE/images/CE-269.webp"
+  },
+  {
+    "id": "CE-270",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 진리표의 게이트(gate)는?\n\n| 입력 | | 출력 |\n| :---: | :---: | :---: |\n| X | Y | A |\n| 0 | 0 | 1 |\n| 1 | 0 | 1 |\n| 0 | 1 | 1 |\n| 1 | 1 | 0 |",
+    "options": [
+      "AND",
+      "OR",
+      "NOR",
+      "NAND"
+    ],
+    "answer": 4,
+    "explanation": "NAND회로는 AND회로의 부정회로로 입력 X·Y가 모두 ON(“1”)되면 출력이 OFF(“0”)되는 회로",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      151,
+      304,
+      889
+    ],
+    "image": "CE/images/CE-270.webp"
+  },
+  {
+    "id": "CE-271",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 진리표의 논리소자는?\n\n| 입력 | | 출력 |\n| :---: | :---: | :---: |\n| A | B | C |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 0 |",
+    "options": [
+      "NOR",
+      "OR",
+      "AND",
+      "NAND"
+    ],
+    "answer": 1,
+    "explanation": "NOR회로는 OR회로의 부정회로로 입력 A·B 중 어느 하나라도 ON(“1”)되면 출력이 OFF(“0”)되는 회로",
+    "has_diagram": true,
+    "bbox": [
+      472,
+      152,
+      596,
+      889
+    ],
+    "image": "CE/images/CE-271.webp"
+  },
+  {
+    "id": "CE-272",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "논리회로의 종류에 대한 설명이 잘못된 것은?",
+    "options": [
+      "AND회로 : 입력신호 A, B, C의 값이 모두 1일 때에만 출력신호 Z의 값이 1이 되는 회로로, 논리식은 A·B·C=Z로 표시한다.",
+      "OR회로 : 입력신호 A, B, C 중 어느 한 값이 1이면 출력신호 Z의 값이 1이 되는 회로로, 논리식은 A+B+C=Z로 표시한다.",
+      "NOT회로 : 입력신호 A와 출력신호 Z가 서로 반대로 되는 회로로, 논리식은 Ā=Z로 표시한다.",
+      "NOR회로 : AND회로의 부정회로로, 논리식은 A+B=C로 표시한다."
+    ],
+    "answer": 4,
+    "explanation": "• NOR회로 : OR회로의 부정회로로, 논리식은 A+B=C로 표시한다.\n• NAND회로 : AND회로의 부정회로로, 논리식은 AB=C로 표시한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-273",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림과 같은 논리회로는?",
+    "options": [
+      "OR회로",
+      "AND회로",
+      "NOT회로",
+      "NOR회로"
+    ],
+    "answer": 1,
+    "explanation": "X_o = A + B 이므로 OR회로이다.",
+    "has_diagram": true,
+    "bbox": [
+      177,
+      441,
+      286,
+      617
+    ],
+    "image": "CE/images/CE-273.webp"
+  },
+  {
+    "id": "CE-274",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림과 같은 계전기 접점회로의 논리식은?",
+    "options": [
+      "A + B + C",
+      "(A + B) C",
+      "A · B + C",
+      "A · B · C"
+    ],
+    "answer": 3,
+    "explanation": "A와 B는 직렬이므로 AND 회로이고, 이것과 C가 병렬이므로 OR이다.\n논리식=A·B+C",
+    "has_diagram": true,
+    "bbox": [
+      456,
+      426,
+      548,
+      636
+    ],
+    "image": "CE/images/CE-274.webp"
+  },
+  {
+    "id": "CE-275",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 회로는 무엇을 나타낸 것인가?",
+    "options": [
+      "AND",
+      "OR",
+      "Exclusive OR",
+      "NAND"
+    ],
+    "answer": 3,
+    "explanation": "출력식 = A B̄ + Ā B = A ⊕ B\n∴ 입력 A, B가 서로 다른 조건에서 출력이 1되는 Exclusive-OR 회로이다.",
+    "has_diagram": true,
+    "bbox": [
+      730,
+      440,
+      805,
+      628
+    ],
+    "image": "CE/images/CE-275.webp"
+  },
+  {
+    "id": "CE-276",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림과 같은 논리회로의 출력을 구하면?",
+    "options": [
+      "Y = \\bar{A}B + \\bar{A}B",
+      "Y = \\bar{A}\\bar{B} + \\bar{A}B",
+      "Y = A\\bar{B} + \\bar{A}\\bar{B}",
+      "Y = \\bar{A} + \\bar{B}"
+    ],
+    "answer": 1,
+    "explanation": "Y = \\bar{A}B + A\\bar{B} : 반일치회로(Exclusive OR회로)",
+    "has_diagram": true,
+    "bbox": [
+      177,
+      377,
+      287,
+      663
+    ],
+    "image": "CE/images/CE-276.webp"
+  },
+  {
+    "id": "CE-277",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음과 같은 진리표를 갖는 회로의 종류는?\n\n| 입력 A | 입력 B | 출력 |\n| :---: | :---: | :---: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |",
+    "options": [
+      "AND",
+      "NOR",
+      "NAND",
+      "EX-OR"
+    ],
+    "answer": 4,
+    "explanation": "출력식 = \\bar{A}B + A\\bar{B} = A \\oplus B\n입력 A · B 가 서로 다른 조건식에서 출력이 1이 되는 Exclusive OR 회로이다.",
+    "has_diagram": true,
+    "bbox": [
+      554,
+      150,
+      680,
+      887
+    ],
+    "image": "CE/images/CE-277.webp"
+  },
+  {
+    "id": "CE-278",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림과 같은 논리회로에서 A = 1, B = 1인 입력에 대한 출력 x, y는 각각 얼마인가?",
+    "options": [
+      "x = 0, y = 0",
+      "x = 0, y = 1",
+      "x = 1, y = 0",
+      "x = 1, y = 1"
+    ],
+    "answer": 3,
+    "explanation": "그림과 같은 반가산기의 논리식은\ny = \\bar{A} · B + A · \\bar{B} = A \\oplus B\nx = A · B\n자리 올림수 x는 A, B가 모두 1일 때에만 1이고 나머지는 0이 되며, 합(sum) y는 A, B 중 한쪽 입력만 1일 때 출력이 1이 되고 나머지의 경우는 0이 된다.",
+    "has_diagram": true,
+    "bbox": [
+      844,
+      422,
+      927,
+      615
+    ],
+    "image": "CE/images/CE-278.webp"
+  },
+  {
+    "id": "CE-279",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림은 무엇을 나타낸 논리연산회로인가?",
+    "options": [
+      "NAND 회로",
+      "Exclusive OR 회로",
+      "Half-adder 회로",
+      "Full-adder 회로"
+    ],
+    "answer": 3,
+    "explanation": "반가산기 논리식 : C_o = A · B\nS = A\\bar{B} + \\bar{A}B = \\overline{AB}(A + B)",
+    "has_diagram": true,
+    "bbox": [
+      292,
+      396,
+      391,
+      672
+    ],
+    "image": "CE/images/CE-279.webp"
+  },
+  {
+    "id": "CE-280",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 불대수식에서 바르지 못한 것은?",
+    "options": [
+      "A + A = A",
+      "A · A = A",
+      "A · \\bar{A} = 1",
+      "A + \\bar{A} = 1"
+    ],
+    "answer": 3,
+    "explanation": "A · \\bar{A} = 0",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-281",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "논리식 A · (A + B)를 간단히 하면?",
+    "options": [
+      "A",
+      "B",
+      "A · B",
+      "A + B"
+    ],
+    "answer": 1,
+    "explanation": "A · (A + B) = A · A + A · B = A + A · B = A · (1 + B) = A · 1 = A",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-282",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "논리식 A + \\bar{A} · B를 간단히 한 식은?",
+    "options": [
+      "\\bar{A} + \\bar{B}",
+      "A · B",
+      "\\bar{A} · \\bar{B}",
+      "A + B"
+    ],
+    "answer": 4,
+    "explanation": "A + \\bar{A} · B = (A + \\bar{A}) · (A + B) = 1 · (A + B) = A + B",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-283",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "논리식 \\( \\mathrm{L} = \\bar{x} \\cdot y + \\bar{x} \\cdot \\bar{y} \\)를 간단히 한 식은?",
+    "options": [
+      "① \\( \\bar{x} \\)",
+      "② \\( x \\)",
+      "③ \\( \\bar{y} \\)",
+      "④ \\( y \\)"
+    ],
+    "answer": 1,
+    "explanation": "\\( \\mathrm{L} = \\bar{x} \\cdot y + \\bar{x} \\cdot \\bar{y} = \\bar{x}(y + \\bar{y}) = \\bar{x} \\cdot 1 = \\bar{x} \\)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-284",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "논리식 \\( \\mathrm{L} = \\overline{\\mathrm{X}} \\cdot \\overline{\\mathrm{Y}} + \\overline{\\mathrm{X}} \\cdot \\mathrm{Y} + \\mathrm{X} \\cdot \\mathrm{Y} \\)를 간단히 한 것은?",
+    "options": [
+      "① \\( \\mathrm{X} + \\mathrm{Y} \\)",
+      "② \\( \\overline{\\mathrm{X}} + \\mathrm{Y} \\)",
+      "③ \\( \\mathrm{X} + \\overline{\\mathrm{Y}} \\)",
+      "④ \\( \\overline{\\mathrm{X}} + \\overline{\\mathrm{Y}} \\)"
+    ],
+    "answer": 2,
+    "explanation": "\\( \\mathrm{A} + 0 = \\mathrm{A} \\), \\( \\mathrm{A} \\cdot 1 = \\mathrm{A} \\), \\( \\mathrm{A} + \\overline{\\mathrm{A}} = 1 \\), \\( \\mathrm{A} \\cdot 0 = 0 \\), \\( \\mathrm{A} \\cdot \\overline{\\mathrm{A}} = 0 \\)\n\\( \\mathrm{L} = \\overline{\\mathrm{X}} \\cdot \\overline{\\mathrm{Y}} + \\overline{\\mathrm{X}} \\cdot \\mathrm{Y} + \\mathrm{X} \\cdot \\mathrm{Y} = \\overline{\\mathrm{X}}(\\overline{\\mathrm{Y}} + \\mathrm{Y}) + \\mathrm{X} \\cdot \\mathrm{Y} = \\overline{\\mathrm{X}} + \\mathrm{X} \\cdot \\mathrm{Y} \\)\n\\( = (\\overline{\\mathrm{X}} + \\mathrm{X}) \\cdot (\\overline{\\mathrm{X}} + \\mathrm{Y}) = \\overline{\\mathrm{X}} + \\mathrm{Y} \\)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-285",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 논리식 중 다른 값을 나타내는 논리식은?",
+    "options": [
+      "① \\( \\mathrm{X}\\mathrm{Y} + \\mathrm{X}\\overline{\\mathrm{Y}} \\)",
+      "② \\( (\\mathrm{X} + \\mathrm{Y})(\\mathrm{X} + \\overline{\\mathrm{Y}}) \\)",
+      "③ \\( \\mathrm{X}(\\mathrm{X} + \\mathrm{Y}) \\)",
+      "④ \\( \\mathrm{X}(\\overline{\\mathrm{X}} + \\mathrm{Y}) \\)"
+    ],
+    "answer": 4,
+    "explanation": "① \\( \\mathrm{XY} + \\mathrm{X}\\overline{\\mathrm{Y}} = \\mathrm{X}(\\mathrm{Y} + \\overline{\\mathrm{Y}}) = \\mathrm{X} \\cdot 1 = \\mathrm{X} \\)\n② \\( (\\mathrm{X} + \\mathrm{Y})(\\mathrm{X} + \\overline{\\mathrm{Y}}) = \\mathrm{XX} + \\mathrm{X}(\\mathrm{Y} + \\overline{\\mathrm{Y}}) + \\mathrm{Y}\\overline{\\mathrm{Y}} = \\mathrm{X} + \\mathrm{X} \\cdot 1 + 0 = \\mathrm{X} + \\mathrm{X} = \\mathrm{X} \\)\n③ \\( \\mathrm{X}(\\mathrm{X} + \\mathrm{Y}) = \\mathrm{XX} + \\mathrm{XY} = \\mathrm{X} + \\mathrm{XY} = \\mathrm{X}(1 + \\mathrm{Y}) = \\mathrm{X} \\cdot 1 = \\mathrm{X} \\)\n④ \\( \\mathrm{X}(\\overline{\\mathrm{X}} + \\mathrm{Y}) = \\mathrm{X}\\overline{\\mathrm{X}} + \\mathrm{XY} = 0 + \\mathrm{XY} = \\mathrm{XY} \\)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-286",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음의 불대수 계산에서 옳지 않은 것은?",
+    "options": [
+      "① \\( \\overline{\\mathrm{A} \\cdot \\mathrm{B}} = \\overline{\\mathrm{A}} + \\overline{\\mathrm{B}} \\)",
+      "② \\( \\overline{\\mathrm{A} + \\mathrm{B}} = \\overline{\\mathrm{A}} \\cdot \\overline{\\mathrm{B}} \\)",
+      "③ \\( \\mathrm{A} \\cdot \\mathrm{A} = \\mathrm{A} \\)",
+      "④ \\( \\mathrm{A} + \\mathrm{A}\\overline{\\mathrm{B}} = 1 \\)"
+    ],
+    "answer": 4,
+    "explanation": "\\( \\mathrm{A} + \\mathrm{A}\\overline{\\mathrm{B}} = \\mathrm{A}(1 + \\overline{\\mathrm{B}}) = \\mathrm{A} \\cdot 1 = \\mathrm{A} \\)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-287",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 논리회로의 출력 X는?",
+    "options": [
+      "① \\( \\mathrm{A} \\)",
+      "② \\( \\mathrm{B} \\)",
+      "③ \\( \\mathrm{A} + \\mathrm{B} \\)",
+      "④ \\( \\mathrm{A} \\cdot \\mathrm{B} \\)"
+    ],
+    "answer": 2,
+    "explanation": "\\( \\mathrm{X} = (\\mathrm{A} + \\mathrm{B})\\mathrm{B} = \\mathrm{AB} + \\mathrm{BB} = \\mathrm{B}(\\mathrm{A} + 1) = \\mathrm{B} \\)",
+    "has_diagram": true,
+    "bbox": [
+      848,
+      386,
+      898,
+      647
+    ],
+    "image": "CE/images/CE-287.webp"
+  },
+  {
+    "id": "CE-288",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "드모르간의 정리를 나타낸 식은?",
+    "options": [
+      "① \\( \\overline{\\mathrm{A} + \\mathrm{B}} = \\mathrm{A} \\cdot \\mathrm{B} \\)",
+      "② \\( \\overline{\\mathrm{A} + \\mathrm{B}} = \\overline{\\mathrm{A}} + \\overline{\\mathrm{B}} \\)",
+      "③ \\( \\overline{\\mathrm{A} \\cdot \\mathrm{B}} = \\overline{\\mathrm{A}} \\cdot \\overline{\\mathrm{B}} \\)",
+      "④ \\( \\overline{\\mathrm{A} + \\mathrm{B}} = \\overline{\\mathrm{A}} \\cdot \\overline{\\mathrm{B}} \\)"
+    ],
+    "answer": 4,
+    "explanation": "드모르간 정리(De Morgan's theorem)는 임의의 논리식의 보수를 구할 때 다음 순서에 따라 정리하면 된다.\n• 모든 AND연산은 OR연산으로 바꾼다.\n• 모든 OR연산은 AND연산으로 바꾼다.\n• 모든 상수 1은 0으로 바꾼다.\n• 모든 상수 0은 1로 바꾼다.\n• 모든 변수는 그의 보수로 나타낸다.\n• \\( \\overline{\\mathrm{A} + \\mathrm{B}} = \\overline{\\mathrm{A}} \\cdot \\overline{\\mathrm{B}} \\)\n• \\( \\overline{\\mathrm{A} \\cdot \\mathrm{B}} = \\overline{\\mathrm{A}} + \\overline{\\mathrm{B}} \\)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-289",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음의 논리회로를 간단히 하면?",
+    "options": [
+      "① \\( \\overline{\\mathrm{A}} + \\mathrm{B} \\)",
+      "② \\( \\mathrm{A} + \\overline{\\mathrm{B}} \\)",
+      "③ \\( \\overline{\\mathrm{A}} + \\overline{\\mathrm{B}} \\)",
+      "④ \\( \\mathrm{A} + \\mathrm{B} \\)"
+    ],
+    "answer": 2,
+    "explanation": "\\( \\mathrm{X} = \\overline{\\mathrm{A}\\mathrm{B} \\cdot \\mathrm{B}} = \\overline{\\mathrm{AB}} + \\overline{\\mathrm{B}} = \\overline{\\mathrm{AB}} + \\overline{\\mathrm{B}} \\)\n\\( = \\overline{\\mathrm{AB}} + \\overline{\\mathrm{B}}(1 + \\mathrm{A}) \\)\n\\( = \\overline{\\mathrm{AB}} + \\overline{\\mathrm{B}} + \\overline{\\mathrm{A}}\\overline{\\mathrm{B}} = \\mathrm{A}(\\mathrm{B} + \\overline{\\mathrm{B}}) + \\overline{\\mathrm{B}} = \\mathrm{A} + \\overline{\\mathrm{B}} \\)",
+    "has_diagram": true,
+    "bbox": [
+      458,
+      426,
+      508,
+      636
+    ],
+    "image": "CE/images/CE-289.webp"
+  },
+  {
+    "id": "CE-290",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음의 논리회로를 간단히 하면?",
+    "options": [
+      "① \\( \\mathrm{X} = \\mathrm{AB} \\)",
+      "② \\( \\mathrm{X} = \\mathrm{A}\\overline{\\mathrm{B}} \\)",
+      "③ \\( \\mathrm{X} = \\overline{\\mathrm{A}}\\overline{\\mathrm{B}} \\)",
+      "④ \\( \\mathrm{X} = \\overline{\\mathrm{AB}} \\)"
+    ],
+    "answer": 2,
+    "explanation": "\\( \\mathrm{X} = \\overline{\\mathrm{A} + \\mathrm{B} + \\mathrm{B}} = \\overline{\\mathrm{A} + \\mathrm{B}} \\cdot \\overline{\\mathrm{B}} = (\\mathrm{A} + \\mathrm{B})\\overline{\\mathrm{B}} = \\mathrm{A}\\overline{\\mathrm{B}} + \\overline{\\mathrm{B}}\\overline{\\mathrm{B}} = \\mathrm{A}\\overline{\\mathrm{B}} \\)",
+    "has_diagram": true,
+    "bbox": [
+      690,
+      426,
+      740,
+      636
+    ],
+    "image": "CE/images/CE-290.webp"
+  },
+  {
+    "id": "CE-291",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "\\( \\overline{\\mathrm{A} + \\overline{\\mathrm{B}} \\cdot \\overline{\\mathrm{C}}} \\)와 동일한 것은?",
+    "options": [
+      "① \\( \\overline{\\mathrm{A}} + \\mathrm{BC} \\)",
+      "② \\( \\overline{\\mathrm{A}}(\\mathrm{B} + \\mathrm{C}) \\)",
+      "③ \\( \\overline{\\mathrm{A}} \\cdot \\mathrm{B} + \\mathrm{C} \\)",
+      "④ \\( \\mathrm{A} \\cdot \\overline{\\mathrm{B}} + \\mathrm{C} \\)"
+    ],
+    "answer": 2,
+    "explanation": "\\( \\overline{\\mathrm{A}}(\\mathrm{B} + \\mathrm{C}) = \\overline{\\mathrm{A}} + \\overline{(\\mathrm{B} + \\mathrm{C})} = \\overline{\\mathrm{A} + \\overline{\\mathrm{B}} \\cdot \\overline{\\mathrm{C}}} \\)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-292",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 출력 Z를 구하면?",
+    "options": [
+      "① \\bar{A} + \\bar{B} + \\bar{C} + \\bar{D} + \\bar{E} + F",
+      "② A + B + C + D + E + \\bar{F}",
+      "③ \\bar{A} \\bar{B} \\bar{C} \\bar{D} \\bar{E} + \\bar{F}",
+      "④ A B C D E + \\bar{F}"
+    ],
+    "answer": "④",
+    "explanation": "Z = \\overline{\\overline{(ABC + DE)}F} = \\overline{\\overline{(ABC + DE)}} + \\bar{F} = ABC \\cdot DE + \\bar{F}",
+    "has_diagram": true,
+    "bbox": [
+      181,
+      355,
+      252,
+      687
+    ],
+    "image": "CE/images/CE-292.webp"
+  },
+  {
+    "id": "CE-293",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림의 회로는 어느 게이트(gate)에 해당되는가?",
+    "options": [
+      "① OR",
+      "② AND",
+      "③ NOT",
+      "④ NOR"
+    ],
+    "answer": "①",
+    "explanation": "그림은 OR gate이며, 논리심벌과 진리값표는 다음과 같다.\n\n| A | B | X |\n|---|---|---|\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 1 |",
+    "has_diagram": true,
+    "bbox": [
+      426,
+      421,
+      526,
+      622
+    ],
+    "image": "CE/images/CE-293.webp"
+  },
+  {
+    "id": "CE-294",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "그림의 시퀀스회로에서 전자접촉기 X에 의한 a접점(normal open contact)의 사용목적은?",
+    "options": [
+      "① 자기유지회로",
+      "② 지연회로",
+      "③ 우선선택회로",
+      "④ 인터록(interlock)회로"
+    ],
+    "answer": "①",
+    "explanation": "누름단추스위치(PB₁)를 온(on)했을 때 스위치가 닫혀 계전기가 여자되고 그것의 a접점이 닫히기 때문에 누름단추스위치(PB₁)를 오프(off)해도 계전기는 계속 여자상태를 유지한다. 이것을 자기유지회로라고 한다.",
+    "has_diagram": true,
+    "bbox": [
+      763,
+      467,
+      880,
+      570
+    ],
+    "image": "CE/images/CE-294.webp"
+  },
+  {
+    "id": "CE-295",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "타이머에서 입력신호가 주어지면 바로 동작하고, 입력신호가 차단된 후에는 일정 시간이 지난 후에 출력이 소멸되는 동작형태는?",
+    "options": [
+      "① 한시동작 순시복귀",
+      "② 순시동작 순시복귀",
+      "③ 한시동작 한시복귀",
+      "④ 순시동작 한시복귀"
+    ],
+    "answer": "④",
+    "explanation": "순시는 입력신호와 동시에 출력이 나오는 것이고, 한시는 입력신호를 준 후 설정시간이 경과한 후 출력이 나오는 것이므로 순시동작 한시복귀이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-296",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음과 같은 계전기회로는 어떤 회로인가?",
+    "options": [
+      "① 쌍안정회로",
+      "② 단안정회로",
+      "③ 인터록회로",
+      "④ 일치회로"
+    ],
+    "answer": "②",
+    "explanation": "입력 PBS₁을 ON하면 계전기 A가 여자되어 램프가 점등되고 타이머 설정시간 후 T에 b접점이 개로되어 계전기 A가 소자되고 램프가 소등된다. 즉, 입력으로 정해진 일정 시간만큼 동작(on)시켜주는 단안정회로가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      452,
+      381,
+      584,
+      679
+    ],
+    "image": "CE/images/CE-296.webp"
+  },
+  {
+    "id": "CE-297",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 논리식을 간단히 하면?\n$$X = \\bar{A}\\bar{B}C + A\\bar{B}\\bar{C} + A\\bar{B}C$$",
+    "options": [
+      "① \\bar{B}(A+C)",
+      "② \\bar{C}(A+B)",
+      "③ \\bar{A}(B+C)",
+      "④ C(A+\\bar{B})"
+    ],
+    "answer": "①",
+    "explanation": "X = \\bar{A}\\bar{B}C + A\\bar{B}\\bar{C} + A\\bar{B}C\n= \\bar{B} \\cdot (\\bar{A} \\cdot C + A \\cdot \\bar{C} + A \\cdot C)\n= \\bar{B} \\cdot \\{ \\bar{A} \\cdot C + A(\\bar{C} + C) \\}\n= \\bar{B} \\cdot (\\bar{A} \\cdot C + A)\n= \\bar{B} \\cdot (A + \\bar{A}) \\cdot (A + C)\n= \\bar{B} \\cdot (A + C)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-298",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 카르노(Karnaugh)맵을 간략히 하면?\n\n| 구 분 | $\\overline{\\text{C}}\\,\\overline{\\text{D}}$ | $\\overline{\\text{C}}\\,\\text{D}$ | $\\text{C}\\,\\text{D}$ | $\\text{C}\\,\\overline{\\text{D}}$ |\n| :---: | :---: | :---: | :---: | :---: |\n| $\\overline{\\text{A}}\\,\\overline{\\text{B}}$ | 0 | 0 | 0 | 0 |\n| $\\overline{\\text{A}}\\,\\text{B}$ | 1 | 0 | 0 | 1 |\n| $\\text{A}\\,\\text{B}$ | 1 | 0 | 0 | 1 |\n| $\\text{A}\\,\\overline{\\text{B}}$ | 0 | 0 | 0 | 0 |",
+    "choices": [
+      "y = \\text{CD} + \\text{BC}",
+      "y = \\text{B}\\overline{\\text{D}}",
+      "y = \\text{A} + \\overline{\\text{A}}\\text{B}",
+      "y = \\text{A} + \\overline{\\text{B}}\\text{CD}"
+    ],
+    "answer": 2,
+    "explanation": "| 구 분 | $\\overline{\\text{C}}\\,\\overline{\\text{D}}$ | $\\overline{\\text{C}}\\,\\text{D}$ | $\\text{C}\\,\\text{D}$ | $\\text{C}\\,\\overline{\\text{D}}$ |\n| :---: | :---: | :---: | :---: | :---: |\n| $\\overline{\\text{A}}\\,\\overline{\\text{B}}$ | 0 | 0 | 0 | 0 |\n| $\\overline{\\text{A}}\\,\\text{B}$ | 1 | 0 | 0 | 1 |\n| $\\text{A}\\,\\text{B}$ | 1 | 0 | 0 | 1 |\n| $\\text{A}\\,\\overline{\\text{B}}$ | 0 | 0 | 0 | 0 |\n\n맵의 공통변수를 취하면 간이화가 된다.\n$\\therefore y = \\text{B}\\overline{\\text{D}}$",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      150,
+      428,
+      892
+    ],
+    "image": "CE/images/CE-298.webp"
+  },
+  {
+    "id": "CE-299",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "논리식 $\\text{L} = \\overline{\\text{x}} \\cdot \\overline{\\text{y}} \\cdot \\text{z} + \\overline{\\text{x}} \\cdot \\text{y} \\cdot \\text{z} + \\text{x} \\cdot \\overline{\\text{y}} \\cdot \\text{z} + \\text{x} \\cdot \\text{y} \\cdot \\text{z}$를 간략화한 식은?",
+    "choices": [
+      "\\text{z}",
+      "\\text{x} \\cdot \\text{z}",
+      "\\text{y} \\cdot \\text{z}",
+      "\\text{x} \\cdot \\overline{\\text{z}}"
+    ],
+    "answer": 1,
+    "explanation": "㉠ 카르노맵\n| x \\ yz | 00 | 01 | 11 | 10 |\n| :---: | :---: | :---: | :---: | :---: |\n| 0 | 0 | 1 | 1 | 0 |\n| 1 | 0 | 1 | 1 | 0 |\n\n㉡ 맵 구성\n• $2^n$개씩 반드시 크게 묶는다.\n• 맵의 공통변수를 OR해서 취하면 간이화가 된다.\n$\\therefore \\text{L} = \\text{z}$",
+    "has_diagram": true,
+    "bbox": [
+      599,
+      212,
+      667,
+      744
+    ],
+    "image": "CE/images/CE-299.webp"
+  },
+  {
+    "id": "CE-300",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "8개 비트(bit)를 사용한 아날로그-디지털 변환기(analog-to-digital convertor)에 있어서 출력의 종류는 몇 가지가 되는가?",
+    "choices": [
+      "256",
+      "128",
+      "64",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "8비트이기 때문에 디지털 출력의 스텝 수는 $2^8 = 256$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+]
