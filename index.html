@@ -4,13 +4,6 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>전기기사 스마트 학습</title>
-  
-  <!-- 스마트폰 홈 화면 앱(PWA) 설정 -->
-  <link rel="manifest" href="./manifest.json" />
-  <meta name="theme-color" content="#0f172a" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="전기기사" />
 
   <!-- 스마트폰 홈 화면 앱(PWA) 설정 -->
   <link rel="manifest" href="./manifest.json" />
@@ -82,12 +75,12 @@
     .subj-btn .meta { font-size: 12px; color: var(--muted); margin-top: 4px; display: block; }
     .bar-bg { height: 6px; background: #1e293b; border-radius: 99px; margin-top: 8px; overflow: hidden; }
     .bar-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.3s; }
-    .modes { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
-    .mode-chip {
+    .modes { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    .mode-chip, .order-chip {
       padding: 7px 12px; border-radius: 99px; font-size: 13px;
       background: var(--card-sub); border: 1px solid var(--border); color: var(--muted);
     }
-    .mode-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .mode-chip.active, .order-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .q-meta {
       display: flex; justify-content: space-between; align-items: center;
       font-size: 12px; color: var(--muted); margin-bottom: 10px; flex-wrap: wrap; gap: 6px;
@@ -96,6 +89,15 @@
       display: inline-block; padding: 2px 8px; border-radius: 6px;
       background: #0ea5e922; color: var(--accent); font-weight: 600; margin-right: 4px;
     }
+
+    /* 힌트 미리보기 박스 */
+    .hint-box {
+      margin-bottom: 12px; padding: 12px 14px; border-radius: 12px;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a; font-size: 13px; line-height: 1.5;
+    }
+    .hint-box strong { color: #fbbf24; }
 
     /* 필기 툴바 & 캔버스 영역 */
     .ink-toolbar {
@@ -110,8 +112,7 @@
       position: relative;
       border-radius: 12px;
       padding: 6px;
-      padding-bottom: 220px; /* 계산 풀이 기본 여백 */
-      min-height: 460px;
+      padding-bottom: 12px; /* 평소 보기 아래 기본 여백 최소화 */
     }
     #ink-canvas {
       position: absolute;
@@ -134,7 +135,7 @@
     @media (max-width: 640px) {
       body { padding: 8px; }
       .card { padding: 14px; border-radius: 14px; }
-      .draw-stage { padding-bottom: 260px; min-height: 500px; }
+      .draw-stage { padding-bottom: 12px; }
       .ink-toolbar button { flex: 1 1 auto; text-align: center; }
     }
 
@@ -152,7 +153,8 @@
     .opt.correct { border-color: var(--ok); background: #22c55e22; color: #bbf7d0; }
     .opt.wrong { border-color: var(--bad); background: #ef444422; color: #fecaca; }
     .exp-box {
-      margin-top: 14px; padding: 14px; border-radius: 12px;
+      margin-top: 38px; /* 보기와 정답 확인창 사이 약 1cm 간격 */
+      padding: 14px; border-radius: 12px;
       background: var(--card-sub); border: 1px solid var(--border); font-size: 14px;
     }
     .exp-box table {
@@ -198,6 +200,13 @@
         <button class="mode-chip" data-mode="계산">계산 집중</button>
         <button class="mode-chip" data-mode="review">오답·별표</button>
       </div>
+
+      <div style="margin-bottom:6px; font-size:13px; font-weight:700;">출제 방식</div>
+      <div class="modes" id="order-list" style="margin-bottom:14px;">
+        <button class="order-chip active" data-order="random">🎲 랜덤 (오답 가중치)</button>
+        <button class="order-chip" data-order="sequential">🔢 순서대로 풀기</button>
+      </div>
+
       <div class="grid" id="subject-grid"></div>
     </div>
 
@@ -208,13 +217,18 @@
           <span id="q-subj-badge" class="badge"></span>
           <span id="q-type-badge" class="badge"></span>
           <span id="q-id-text"></span>
+          <span id="q-seq-text" style="margin-left:6px; color:var(--accent);"></span>
         </div>
-        <div>
+        <div style="display:flex; gap:4px; flex-wrap:wrap;">
+          <button id="hint-btn" class="small secondary">💡 힌트</button>
           <button id="toggle-ink-btn" class="small secondary">✏️ 필기 OFF</button>
           <button id="star-btn" class="small secondary">☆ 별표</button>
           <button id="back-home-btn" class="small secondary">목록</button>
         </div>
       </div>
+
+      <!-- 힌트 미리보기 박스 -->
+      <div id="hint-box" class="hint-box hidden"></div>
 
       <!-- 필기 도구 모음 (필기 ON일 때 표시) -->
       <div id="ink-toolbar" class="ink-toolbar hidden">
@@ -287,6 +301,8 @@
     let progressMap = {};
     let currentSubj = null;
     let currentMode = "all";
+    let currentOrder = "random"; // "random" | "sequential"
+    let seqIndex = 0;            // 순서대로 풀기 현재 인덱스
     let currentQ = null;
     let answered = false;
 
@@ -296,7 +312,7 @@
     let currentPen = "red";
     let currentStrokes = [];
     let activeStroke = null;
-    let extraPad = 260;
+    let extraPad = 12;
 
     const $ = (id) => document.getElementById(id);
     const canvas = $("ink-canvas");
@@ -395,6 +411,37 @@
       if (!$("view-quiz").classList.contains("hidden")) resizeCanvas();
     });
 
+    // 힌트 미리보기 토글
+    function buildHintText(q) {
+      const parts = [];
+      if (q.chapter) parts.push(`<strong>단원:</strong> ${q.chapter}`);
+      if (q.exam_info) parts.push(`<strong>출제:</strong> ${q.exam_info}`);
+      if (q.explanation) {
+        const rawLines = q.explanation.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("|"));
+        let preview = rawLines.slice(0, 2).join(" / ");
+        if (preview.length > 140) preview = preview.slice(0, 140) + "...";
+        if (preview) parts.push(`<strong>핵심 힌트:</strong> ${preview}`);
+      }
+      return parts.length > 0 ? parts.join("<br/>") : "등록된 힌트(해설/단원 정보)가 없습니다.";
+    }
+
+    $("hint-btn").onclick = () => {
+      if (!currentQ) return;
+      const box = $("hint-box");
+      const willShow = box.classList.contains("hidden");
+      if (willShow) {
+        box.innerHTML = buildHintText(currentQ);
+        box.classList.remove("hidden");
+        $("hint-btn").classList.add("active-tool");
+        renderMath([box]);
+      } else {
+        box.classList.add("hidden");
+        $("hint-btn").classList.remove("active-tool");
+      }
+      resizeCanvas();
+    };
+
+    // 필기 ON/OFF 토글
     $("toggle-ink-btn").onclick = () => {
       inkEnabled = !inkEnabled;
       $("toggle-ink-btn").textContent = inkEnabled ? "✏️ 필기 ON" : "✏️ 필기 OFF";
@@ -446,12 +493,24 @@
       $("img-modal").classList.remove("hidden");
     };
 
+    // 학습 모드 선택
     $("mode-list").querySelectorAll(".mode-chip").forEach((btn) => {
       btn.onclick = () => {
         $("mode-list").querySelectorAll(".mode-chip").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         currentMode = btn.dataset.mode;
+        seqIndex = 0;
         renderDashboard();
+      };
+    });
+
+    // 출제 방식(랜덤 / 순서대로) 선택
+    $("order-list").querySelectorAll(".order-chip").forEach((btn) => {
+      btn.onclick = () => {
+        $("order-list").querySelectorAll(".order-chip").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentOrder = btn.dataset.order;
+        seqIndex = 0;
       };
     });
 
@@ -574,8 +633,21 @@
       return pool[0];
     }
 
+    function pickNextQuestion(pool) {
+      if (currentOrder === "sequential") {
+        if (seqIndex >= pool.length) seqIndex = 0;
+        const q = pool[seqIndex];
+        $("q-seq-text").textContent = `(${seqIndex + 1} / ${pool.length})`;
+        seqIndex++;
+        return q;
+      }
+      $("q-seq-text").textContent = "";
+      return pickWeighted(pool);
+    }
+
     function startSubject(code) {
       currentSubj = code;
+      seqIndex = 0;
       const pool = getFilteredPool(code);
       if (pool.length === 0) {
         alert("선택한 모드에 해당하는 문제가 없습니다.");
@@ -583,7 +655,7 @@
       }
       $("view-home").classList.add("hidden");
       $("view-quiz").classList.remove("hidden");
-      showQuestion(pickWeighted(pool));
+      showQuestion(pickNextQuestion(pool));
     }
 
     function resolveImagePath(subjCode, rawPath) {
@@ -603,8 +675,13 @@
     function showQuestion(q) {
       currentQ = q;
       answered = false;
-      extraPad = window.innerWidth <= 640 ? 260 : 220;
+      extraPad = 12;
       $("draw-stage").style.paddingBottom = `${extraPad}px`;
+
+      // 힌트 박스 초기화
+      $("hint-box").classList.add("hidden");
+      $("hint-box").innerHTML = "";
+      $("hint-btn").classList.remove("active-tool");
 
       const p = progressMap[q.id] || {};
 
@@ -710,7 +787,7 @@
 
     $("next-q-btn").onclick = () => {
       const pool = getFilteredPool(currentSubj);
-      showQuestion(pickWeighted(pool));
+      showQuestion(pickNextQuestion(pool));
     };
 
     onAuthStateChanged(auth, async (user) => {
