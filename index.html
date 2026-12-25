@@ -391,7 +391,10 @@
 
       const optList = $("opt-list");
       optList.innerHTML = "";
-      [q.opt_1, q.opt_2, q.opt_3, q.opt_4].forEach((text, i) => {
+      const opts = Array.isArray(q.options) ? q.options
+           : Array.isArray(q.choices) ? q.choices
+           : [q.opt_1, q.opt_2, q.opt_3, q.opt_4];
+		opts.forEach((text, i) => {
         const num = i + 1;
         const btn = document.createElement("button");
         btn.className = "opt";
