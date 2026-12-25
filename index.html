@@ -236,7 +236,9 @@
         <button class="small secondary" data-pen="blue">파란펜</button>
         <button class="small secondary" data-pen="hl">형광펜</button>
         <button class="small secondary" data-pen="eraser">🧽 지우개</button>
-        <button id="ink-expand-btn" class="small secondary">➕ 여백 늘리기</button>
+        <button id="ink-shrink-btn" class="small secondary">-</button>
+		<span style="font-size:13px; color:var(--muted); padding:0 2px;">여백</span>
+        <button id="ink-expand-btn" class="small secondary">+</button>
         <button id="ink-undo-btn" class="small secondary">↩ 취소</button>
         <button id="ink-clear-btn" class="small secondary">🗑 전체 지움</button>
       </div>
@@ -458,6 +460,12 @@
         currentPen = btn.dataset.pen;
       };
     });
+
+    $("ink-shrink-btn").onclick = () => {
+      extraPad = Math.max(12, extraPad - 180);
+      $("draw-stage").style.paddingBottom = `${extraPad}px`;
+      resizeCanvas();
+    };
 
     $("ink-expand-btn").onclick = () => {
       extraPad += 180;
