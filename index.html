@@ -1,273 +1,306 @@
-<!DOCTYPE html>
+html_content = """<!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>전기기사 스마트 학습</title>
-
-  <!-- 스마트폰 홈 화면 앱(PWA) 설정 -->
-  <link rel="manifest" href="./manifest.json" />
-  <meta name="theme-color" content="#0f172a" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="전기기사" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>전기기사 스마트 학습</title>
 
-  <!-- 수식(LaTeX) 렌더링 엔진: MathJax 3 -->
   <script>
     window.MathJax = {
-      tex: {
-        inlineMath: [['$', '$'], ['\\(', '\\)']],
-        displayMath: [['$$', '$$'], ['\\[', '\\]']]
-      },
+      tex: { inlineMath: [['$', '$'], ['\\\\(', '\\\\)']], displayMath: [['$$', '$$'], ['\\\\[', '\\\\]']] },
       svg: { fontCache: 'global' }
     };
   </script>
-  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
 
   <style>
     :root {
       --bg: #0f172a;
       --card: #1e293b;
-      --card-sub: #0b1220;
+      --card-2: #0b1220;
       --text: #f8fafc;
       --muted: #94a3b8;
-      --accent: #38bdf8;
       --primary: #3b82f6;
-      --ok: #22c55e;
-      --bad: #ef4444;
+      --success: #10b981;
+      --danger: #ef4444;
       --warn: #f59e0b;
       --border: #334155;
     }
-    * { box-sizing: border-box; }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     body {
-      margin: 0; padding: 16px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0; padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
       background: var(--bg); color: var(--text);
-      line-height: 1.55;
+      min-height: 100vh;
     }
-    .container { max-width: 720px; margin: 0 auto; }
-    .header {
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 12px 16px; background: var(--card); border-radius: 14px;
-      margin-bottom: 16px; border: 1px solid var(--border);
+    .container { max-width: 760px; margin: 0 auto; padding: 14px; padding-bottom: 60px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 14px; flex-wrap: wrap;
     }
-    .header h1 { margin: 0; font-size: 18px; }
-    .user-bar { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
-    button {
+    .brand { font-size: 18px; font-weight: 800; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+    .btn {
       border: none; border-radius: 10px; padding: 10px 14px;
-      font-weight: 600; cursor: pointer; font-size: 14px;
-      background: var(--primary); color: #fff;
+      font-weight: 700; font-size: 14px; cursor: pointer;
+      background: var(--primary); color: #fff; transition: opacity .15s;
     }
-    button.secondary { background: #334155; color: var(--text); }
-    button.small { padding: 6px 10px; font-size: 12px; }
-    button.active-tool { outline: 2px solid var(--accent); background: #0ea5e933; }
+    .btn:active { opacity: .8; }
+    .btn-ghost { background: #334155; color: #f8fafc; }
+    .btn-success { background: var(--success); }
+    .btn-danger { background: var(--danger); }
+    .btn-warn { background: var(--warn); color: #0f172a; }
+    .btn-sm { padding: 7px 11px; font-size: 13px; border-radius: 8px; }
+    .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
+    .btn-outline.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+
     .card {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: 16px; padding: 20px; margin-bottom: 16px;
+      border-radius: 16px; padding: 18px; margin-bottom: 14px;
     }
-    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
-    .subj-btn {
-      text-align: left; padding: 14px; border-radius: 12px;
-      background: var(--card-sub); border: 1px solid var(--border); color: var(--text);
+    .error-banner {
+      display: none; background: #450a0a; border: 1px solid #ef4444;
+      color: #fecaca; padding: 12px; border-radius: 10px; margin-bottom: 12px;
+      font-size: 13px; white-space: pre-wrap; word-break: break-all;
     }
-    .subj-btn.disabled { opacity: 0.45; cursor: not-allowed; }
-    .subj-btn .name { font-size: 15px; font-weight: 700; display: block; }
-    .subj-btn .meta { font-size: 12px; color: var(--muted); margin-top: 4px; display: block; }
-    .bar-bg { height: 6px; background: #1e293b; border-radius: 99px; margin-top: 8px; overflow: hidden; }
-    .bar-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.3s; }
-    .modes { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
-    .mode-chip, .order-chip {
-      padding: 7px 12px; border-radius: 99px; font-size: 13px;
-      background: var(--card-sub); border: 1px solid var(--border); color: var(--muted);
-    }
-    .mode-chip.active, .order-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
-    .q-meta {
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 12px; color: var(--muted); margin-bottom: 10px; flex-wrap: wrap; gap: 6px;
-    }
-    .badge {
-      display: inline-block; padding: 2px 8px; border-radius: 6px;
-      background: #0ea5e922; color: var(--accent); font-weight: 600; margin-right: 4px;
+    .status-bar {
+      font-size: 13px; color: #38bdf8; background: var(--card-2);
+      padding: 10px 12px; border-radius: 10px; margin-bottom: 12px;
     }
 
-    /* 힌트 미리보기 박스 */
+    .grid-subjects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    @media (min-width: 540px) { .grid-subjects { grid-template-columns: repeat(3, 1fr); } }
+    .subj-card {
+      background: var(--card-2); border: 1px solid var(--border);
+      border-radius: 12px; padding: 12px; cursor: pointer;
+    }
+    .subj-card.active { border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }
+    .subj-title { font-weight: 800; font-size: 14px; margin-bottom: 4px; }
+    .subj-meta { font-size: 12px; color: var(--muted); }
+    .gauge { height: 6px; background: #1e293b; border-radius: 99px; overflow: hidden; margin-top: 8px; }
+    .gauge-fill { height: 100%; background: var(--primary); width: 0%; transition: width .3s; }
+    .warn-badge {
+      display: inline-block; font-size: 11px; padding: 2px 6px; border-radius: 6px;
+      background: #7f1d1d; color: #fecaca; margin-top: 6px;
+    }
+
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .between { justify-content: space-between; }
+    .section-label { font-size: 13px; font-weight: 700; color: var(--muted); margin: 12px 0 6px; }
+
+    /* 문제 풀이 영역 + 필기 캔버스 */
+    .quiz-stage { position: relative; }
+    .q-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+    .badge { font-size: 12px; padding: 4px 8px; border-radius: 8px; background: #334155; color: #e2e8f0; }
+    .badge-blue { background: #1d4ed8; }
+    .q-text { font-size: 16px; line-height: 1.65; margin: 12px 0; word-break: keep-all; }
+    .q-img { max-width: 100%; border-radius: 10px; margin: 10px 0; border: 1px solid var(--border); cursor: zoom-in; background: #fff; }
+
+    .options { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+    .opt-btn {
+      width: 100%; text-align: left; padding: 13px 14px; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--card-2); color: var(--text);
+      font-size: 15px; line-height: 1.45; cursor: pointer; display: flex; gap: 10px;
+    }
+    .opt-btn.selected { border-color: var(--primary); background: #172554; }
+    .opt-btn.correct { border-color: var(--success); background: #064e3b; }
+    .opt-btn.wrong { border-color: var(--danger); background: #7f1d1d; }
+
+    /* 보기와 정답 확인 버튼 사이 약 1cm(38px) 간격 */
+    .submit-gap { margin-top: 38px; }
+
     .hint-box {
-      margin-bottom: 12px; padding: 12px 14px; border-radius: 12px;
-      background: rgba(245, 158, 11, 0.12);
-      border: 1px solid rgba(245, 158, 11, 0.45);
-      color: #fde68a; font-size: 13px; line-height: 1.5;
+      display: none; background: #172554; border: 1px solid #3b82f6;
+      padding: 12px; border-radius: 10px; margin: 10px 0; font-size: 14px; line-height: 1.55;
     }
-    .hint-box strong { color: #fbbf24; }
-
-    /* 필기 툴바 & 캔버스 영역 */
-    .ink-toolbar {
-      display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
-      margin-bottom: 10px; padding: 10px; border-radius: 10px;
-      background: var(--card-sub); border: 1px solid var(--border);
-    }
-    .ink-toolbar button {
-      padding: 8px 12px; font-size: 13px;
-    }
-    .draw-stage {
-      position: relative;
-      border-radius: 12px;
-      padding: 6px;
-      padding-bottom: 12px; /* 평소 보기 아래 기본 여백 최소화 */
-    }
-    #ink-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      z-index: 10;
-      pointer-events: none;
-      touch-action: none;
-    }
-    #ink-canvas.drawing-mode {
-      pointer-events: auto;
-      cursor: crosshair;
-      background: rgba(56, 189, 248, 0.04);
-      border-radius: 12px;
-      outline: 1px dashed var(--accent);
-    }
-
-    /* 모바일 화면 최적화 */
-    @media (max-width: 640px) {
-      body { padding: 8px; }
-      .card { padding: 14px; border-radius: 14px; }
-      .draw-stage { padding-bottom: 12px; }
-      .ink-toolbar button { flex: 1 1 auto; text-align: center; }
-    }
-
-    .q-text { font-size: 17px; font-weight: 600; margin-bottom: 14px; white-space: pre-wrap; }
-    .diagram-box { text-align: center; margin: 12px 0; }
-    .diagram-box img {
-      max-width: 100%; border-radius: 10px; border: 1px solid var(--border);
-      background: #fff; cursor: zoom-in;
-    }
-    .opt {
-      width: 100%; text-align: left; padding: 13px 14px; margin-bottom: 8px;
-      background: var(--card-sub); border: 1px solid var(--border); color: var(--text);
-      font-weight: 500; font-size: 15px; line-height: 1.5;
-    }
-    .opt.correct { border-color: var(--ok); background: #22c55e22; color: #bbf7d0; }
-    .opt.wrong { border-color: var(--bad); background: #ef444422; color: #fecaca; }
     .exp-box {
-      margin-top: 38px; /* 보기와 정답 확인창 사이 약 1cm 간격 */
-      padding: 14px; border-radius: 12px;
-      background: var(--card-sub); border: 1px solid var(--border); font-size: 14px;
+      display: none; background: var(--card-2); border: 1px solid var(--border);
+      padding: 14px; border-radius: 12px; margin-top: 14px; font-size: 14px; line-height: 1.65;
     }
-    .exp-box table {
-      width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px;
-    }
-    .exp-box th, .exp-box td {
-      border: 1px solid var(--border); padding: 6px 8px; text-align: center;
-    }
-    .exp-box th { background: #1e293b; color: var(--accent); }
+    .exp-box table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
+    .exp-box th, .exp-box td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; }
+    .exp-box th { background: #1e293b; }
+
     textarea {
-      width: 100%; min-height: 64px; margin-top: 8px; padding: 10px;
-      border-radius: 10px; border: 1px solid var(--border);
-      background: #0f172a; color: var(--text); font-size: 13px;
+      width: 100%; min-height: 64px; background: #0f172a; color: var(--text);
+      border: 1px solid var(--border); border-radius: 10px; padding: 10px;
+      font-size: 14px; margin-top: 8px; resize: vertical;
     }
-    .hidden { display: none !important; }
+
+    /* 필기 툴바: 무조건 1줄 + 아이콘 전용 */
+    .ink-toolbar {
+      display: flex; flex-wrap: nowrap; gap: 6px; align-items: center;
+      margin-bottom: 10px; padding: 6px 8px;
+      background: var(--card-2); border-radius: 10px;
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .ink-toolbar::-webkit-scrollbar { display: none; }
+    .ink-toolbar .btn {
+      flex: 0 0 auto;
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 7px 9px; min-width: 36px; height: 34px;
+    }
+    .ink-toolbar .btn svg { width: 18px; height: 18px; display: block; }
+
+    #ink-canvas {
+      position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+      z-index: 20; pointer-events: none; touch-action: none; border-radius: 16px;
+    }
+    #ink-canvas.active { pointer-events: auto; cursor: crosshair; }
+    #pad-spacer { height: 0px; transition: height .2s; }
+
+    /* 이미지 확대 모달 */
     .modal {
-      position: fixed; inset: 0; background: rgba(0,0,0,0.85);
-      display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 99;
+      display: none; position: fixed; inset: 0; z-index: 999;
+      background: rgba(0,0,0,.9); align-items: center; justify-content: center; padding: 16px;
     }
-    .modal img { max-width: 100%; max-height: 92vh; border-radius: 10px; background: #fff; }
+    .modal img { max-width: 100%; max-height: 92vh; border-radius: 8px; background: #fff; }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="header">
-      <h1>⚡ 전기기사 스마트 학습</h1>
-      <div class="user-bar">
-        <span id="user-name"></span>
-        <button id="login-btn" class="small">Google 로그인</button>
-        <button id="logout-btn" class="small secondary hidden">로그아웃</button>
+    <div id="error-banner" class="error-banner"></div>
+
+    <div class="topbar">
+      <div class="brand" id="go-home">⚡ 전기기사 스마트 학습</div>
+      <div class="row">
+        <span id="user-info" style="font-size:12px; color:#94a3b8;">게스트 모드</span>
+        <button id="login-btn" class="btn btn-sm">Google 로그인</button>
+        <button id="logout-btn" class="btn btn-sm btn-ghost" style="display:none;">로그아웃</button>
       </div>
     </div>
 
+    <div id="status-bar" class="status-bar">문제 데이터 불러오는 중...</div>
+
     <!-- 대시보드 화면 -->
-    <div id="view-home" class="card">
-      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-        <strong>학습 모드</strong>
-        <span id="load-status" style="font-size:12px; color:var(--accent);">문제 은행 확인 중...</span>
-      </div>
-      <div class="modes" id="mode-list">
-        <button class="mode-chip active" data-mode="all">전체</button>
-        <button class="mode-chip" data-mode="이론">이론(스피드)</button>
-        <button class="mode-chip" data-mode="계산">계산 집중</button>
-        <button class="mode-chip" data-mode="review">오답·별표</button>
+    <div id="home-view">
+      <div class="card">
+        <div class="row between" style="margin-bottom:8px;">
+          <div style="font-weight:800; font-size:15px;">📚 과목 선택</div>
+          <div id="total-progress" style="font-size:12px; color:#94a3b8;">총 0문제</div>
+        </div>
+        <div id="subject-grid" class="grid-subjects"></div>
       </div>
 
-      <div style="margin-bottom:6px; font-size:13px; font-weight:700;">출제 방식</div>
-      <div class="modes" id="order-list" style="margin-bottom:14px;">
-        <button class="order-chip active" data-order="random">🎲 랜덤 (오답 가중치)</button>
-        <button class="order-chip" data-order="sequential">🔢 순서대로 풀기</button>
-      </div>
+      <div class="card">
+        <div class="section-label" style="margin-top:0;">🎯 학습 모드</div>
+        <div class="row" id="mode-buttons">
+          <button class="btn btn-sm btn-outline active" data-mode="all">전체 (<span id="cnt-all">0</span>)</button>
+          <button class="btn btn-sm btn-outline" data-mode="theory">스피드/이론 (<span id="cnt-theory">0</span>)</button>
+          <button class="btn btn-sm btn-outline" data-mode="calc">실전 계산 (<span id="cnt-calc">0</span>)</button>
+          <button class="btn btn-sm btn-outline" data-mode="wrong">오답·별표 (<span id="cnt-wrong">0</span>)</button>
+        </div>
 
-      <div class="grid" id="subject-grid"></div>
+        <div class="section-label">🔀 출제 방식</div>
+        <div class="row" id="order-buttons">
+          <button class="btn btn-sm btn-outline active" data-order="random">랜덤(오답 가중치)</button>
+          <button class="btn btn-sm btn-outline" data-order="seq">순서대로(1번부터)</button>
+        </div>
+
+        <div style="margin-top:16px;">
+          <button id="start-quiz-btn" class="btn" style="width:100%; padding:14px; font-size:16px;">🚀 학습 시작하기</button>
+        </div>
+      </div>
     </div>
 
     <!-- 문제 풀이 화면 -->
-    <div id="view-quiz" class="card hidden">
-      <div class="q-meta">
-        <div>
-          <span id="q-subj-badge" class="badge"></span>
-          <span id="q-type-badge" class="badge"></span>
-          <span id="q-id-text"></span>
-          <span id="q-seq-text" style="margin-left:6px; color:var(--accent);"></span>
-        </div>
-        <div style="display:flex; gap:4px; flex-wrap:wrap;">
-          <button id="hint-btn" class="small secondary">💡 힌트</button>
-          <button id="toggle-ink-btn" class="small secondary">✏️ 필기 OFF</button>
-          <button id="star-btn" class="small secondary">☆ 별표</button>
-          <button id="back-home-btn" class="small secondary">목록</button>
+    <div id="quiz-view" style="display:none;">
+      <div class="row between" style="margin-bottom:10px;">
+        <button id="back-home-btn" class="btn btn-sm btn-ghost">← 대시보드</button>
+        <div class="row">
+          <span id="seq-indicator" class="badge badge-blue">1 / 0</span>
+          <button id="hint-btn" class="btn btn-sm btn-warn">💡 힌트</button>
+          <button id="star-btn" class="btn btn-sm btn-outline">☆ 별표</button>
         </div>
       </div>
 
-      <!-- 힌트 미리보기 박스 -->
-      <div id="hint-box" class="hint-box hidden"></div>
+      <div class="ink-toolbar">
+        <button id="ink-toggle-btn" class="btn btn-sm btn-outline" title="필기 ON/OFF">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </button>
 
-      <!-- 필기 도구 모음 (필기 ON일 때 표시) -->
-      <div id="ink-toolbar" class="ink-toolbar hidden">
-        <button class="small secondary active-tool" data-pen="red">빨간펜</button>
-        <button class="small secondary" data-pen="blue">파란펜</button>
-        <button class="small secondary" data-pen="hl">형광펜</button>
-        <button class="small secondary" data-pen="eraser">🧽 지우개</button>
-        <button id="ink-expand-btn" class="small secondary">여백늘리기</button>
-        <button id="ink-shrink-btn" class="small secondary">여백줄이기</button>
-        <button id="ink-undo-btn" class="small secondary">↩ 취소</button>
-        <button id="ink-clear-btn" class="small secondary">🗑 전체 지움</button>
+        <button class="btn btn-sm btn-outline ink-color active" data-color="#ef4444" data-width="2.5" title="빨간펜">
+          <svg viewBox="0 0 24 24" fill="#ef4444" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+        </button>
+
+        <button class="btn btn-sm btn-outline ink-color" data-color="#3b82f6" data-width="2.5" title="파랑펜">
+          <svg viewBox="0 0 24 24" fill="#3b82f6" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+        </button>
+
+        <button class="btn btn-sm btn-outline ink-color" data-color="rgba(250,204,21,0.45)" data-width="14" title="형광펜">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#facc15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+        </button>
+
+        <button id="ink-eraser-btn" class="btn btn-sm btn-outline" title="지우개">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg>
+        </button>
+
+        <button id="ink-undo-btn" class="btn btn-sm btn-ghost" title="되돌리기">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+        </button>
+
+        <button id="ink-clear-btn" class="btn btn-sm btn-ghost" title="전체지움">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+        </button>
+
+        <button id="pad-more-btn" class="btn btn-sm btn-ghost" title="여백 늘리기">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+        </button>
       </div>
 
-      <!-- 문제 + 도면 + 보기 + 투명 필기 캔버스 -->
-      <div id="draw-stage" class="draw-stage">
+      <div class="card quiz-stage" id="quiz-card">
         <canvas id="ink-canvas"></canvas>
-        <div id="q-text" class="q-text"></div>
-        <div id="q-diagram" class="diagram-box hidden">
-          <img id="q-img" alt="문제 도면/표" />
-        </div>
-        <div id="opt-list"></div>
-      </div>
 
-      <div id="exp-box" class="exp-box hidden">
-        <div id="result-title" style="font-weight:700; margin-bottom:6px;"></div>
-        <div id="exp-content"></div>
-        <textarea id="memo-input" placeholder="나만의 암기 팁이나 메모를 적어두세요..."></textarea>
-        <div style="display:flex; justify-content:space-between; margin-top:10px;">
-          <button id="save-memo-btn" class="small secondary">메모 저장</button>
-          <button id="next-q-btn">다음 문제 →</button>
+        <div class="q-header">
+          <div class="row">
+            <span id="q-id" class="badge">ID</span>
+            <span id="q-type" class="badge">이론</span>
+            <span id="q-exam" class="badge"></span>
+          </div>
+          <span id="q-weight" style="font-size:12px; color:#94a3b8;">가중치: 10</span>
         </div>
+
+        <div id="hint-box" class="hint-box"></div>
+        <div id="q-text" class="q-text"></div>
+        <img id="q-img" class="q-img" style="display:none;" alt="도면" />
+
+        <div id="options-box" class="options"></div>
+
+        <div class="submit-gap row">
+          <button id="submit-btn" class="btn" style="flex:1; padding:13px;">정답 확인</button>
+          <button id="next-btn" class="btn btn-success" style="flex:1; padding:13px; display:none;">다음 문제 →</button>
+        </div>
+
+        <div id="exp-box" class="exp-box">
+          <div id="exp-result" style="font-weight:800; font-size:16px; margin-bottom:8px;"></div>
+          <div id="exp-body"></div>
+          <div class="section-label">📝 나만의 암기 메모</div>
+          <textarea id="memo-input" placeholder="공식이나 헷갈리는 포인트를 적어두면 자동 저장됩니다."></textarea>
+          <button id="save-memo-btn" class="btn btn-sm btn-ghost" style="margin-top:6px;">메모 저장</button>
+        </div>
+
+        <div id="pad-spacer"></div>
       </div>
     </div>
   </div>
 
-  <!-- 이미지 확대 모달 -->
-  <div id="img-modal" class="modal hidden">
-    <img id="modal-img" alt="확대 도면" />
-  </div>
+  <div id="img-modal" class="modal"><img id="modal-img" src="" alt="확대 도면" /></div>
+
+  <script>
+    window.addEventListener('error', (e) => {
+      const box = document.getElementById('error-banner');
+      if (box) { box.style.display = 'block'; box.textContent = '⚠️ 스크립트 오류: ' + (e.message || e.error); }
+    });
+    window.addEventListener('unhandledrejection', (e) => {
+      const box = document.getElementById('error-banner');
+      if (box) { box.style.display = 'block'; box.textContent = '⚠️ 비동기 오류: ' + (e.reason?.message || e.reason); }
+    });
+  </script>
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
@@ -289,535 +322,489 @@
     const provider = new GoogleAuthProvider();
 
     const SUBJECTS = [
-      { code: "EM", name: "전자기학" },
+      { code: "EM", name: "전기자기학" },
       { code: "PE", name: "전력공학" },
       { code: "MA", name: "전기기기" },
       { code: "CT", name: "회로이론" },
       { code: "CE", name: "제어공학" },
-      { code: "KEC", name: "전기설비(KEC)" }
+      { code: "KEC", name: "전기설비기술기준" }
     ];
 
     let currentUser = null;
+    let allQuestions = [];
     let questionsBySubj = {};
     let progressMap = {};
-    let currentSubj = null;
-    let currentMode = "all";
-    let currentOrder = "random";
+    let selectedSubj = "KEC";
+    let selectedMode = "all";
+    let selectedOrder = "random";
+    let pool = [];
     let seqIndex = 0;
     let currentQ = null;
+    let selectedOpt = null;
     let answered = false;
 
-    // 필기 상태 변수
-    let inkEnabled = false;
-    let isDrawing = false;
-    let currentPen = "red";
-    let currentStrokes = [];
-    let activeStroke = null;
-    let extraPad = 12;
+    const statusBar = document.getElementById("status-bar");
+    const errorBanner = document.getElementById("error-banner");
 
-    const $ = (id) => document.getElementById(id);
-    const canvas = $("ink-canvas");
-    const ctx = canvas.getContext("2d");
+    function showError(msg) {
+      errorBanner.style.display = "block";
+      errorBanner.textContent = "⚠️ " + msg;
+    }
 
-    function renderMath(elements) {
-      if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
-        window.MathJax.typesetPromise(elements).catch(() => {});
+    function cleanOptionText(raw) {
+      if (raw === undefined || raw === null) return "";
+      return String(raw).replace(/^[①②③④1-4]\s*[\)\.]?\s*/, "").trim();
+    }
+
+    function getOptions(q) {
+      const arr = [q.opt_1, q.opt_2, q.opt_3, q.opt_4];
+      if (arr.every(v => v === undefined || v === null) && Array.isArray(q.options)) {
+        return q.options.slice(0, 4).map(cleanOptionText);
+      }
+      return arr.map(cleanOptionText);
+    }
+
+    function getProgress(qid) {
+      if (!progressMap[qid]) {
+        progressMap[qid] = { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: [], last_reviewed: "" };
+      }
+      return progressMap[qid];
+    }
+
+    function renderMarkdownTables(text) {
+      const safe = String(text || "").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      const lines = safe.split("\\n");
+      let out = [];
+      let inTable = false;
+      for (let i = 0; i < lines.length; i++) {
+        const line = lines[i].trim();
+        if (line.startsWith("|") && line.endsWith("|")) {
+          const cells = line.slice(1, -1).split("|").map(c => c.trim());
+          if (cells.every(c => /^[-:\s]+$/.test(c))) continue;
+          if (!inTable) { out.push("<table>"); inTable = true; }
+          const tag = (!lines[i - 1] || !lines[i - 1].trim().startsWith("|")) ? "th" : "td";
+          out.push("<tr>" + cells.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>");
+        } else {
+          if (inTable) { out.push("</table>"); inTable = false; }
+          out.push(lines[i]);
+        }
+      }
+      if (inTable) out.push("</table>");
+      return out.join("<br>").replace(/<table><br>/g, "<table>").replace(/<\/tr><br>/g, "</tr>").replace(/<br><table>/g, "<table>");
+    }
+
+    async function loadAllSubjects() {
+      allQuestions = [];
+      questionsBySubj = {};
+      let loadedCount = 0;
+      for (const s of SUBJECTS) {
+        const candidates = [
+          `./${s.code}/${s.code}_questions.json`,
+          `./data/${s.code}/${s.code}_questions.json`,
+          `./data/${s.code}_questions.json`
+        ];
+        let items = null;
+        let baseDir = `./${s.code}/`;
+        for (const url of candidates) {
+          try {
+            const res = await fetch(url);
+            if (res.ok) {
+              const data = await res.json();
+              if (Array.isArray(data)) {
+                items = data;
+                baseDir = url.substring(0, url.lastIndexOf("/") + 1);
+                break;
+              }
+            }
+          } catch (_) {}
+        }
+        questionsBySubj[s.code] = (items || []).map(q => ({ ...q, _code: s.code, _baseDir: baseDir }));
+        allQuestions.push(...questionsBySubj[s.code]);
+        if (items && items.length) loadedCount += items.length;
+      }
+      if (loadedCount === 0) {
+        statusBar.textContent = "⚠️ 문제 JSON 파일을 찾지 못했습니다. 저장소의 과목 폴더 경로를 확인하세요.";
+      } else {
+        statusBar.textContent = `✅ 총 ${loadedCount}문제 로드 완료! 과목과 모드를 선택하세요.`;
+        if (!questionsBySubj[selectedSubj]?.length) {
+          const first = SUBJECTS.find(s => questionsBySubj[s.code]?.length);
+          if (first) selectedSubj = first.code;
+        }
+      }
+      renderDashboard();
+    }
+
+    async function loadUserProgress(uid) {
+      try {
+        const snap = await getDocs(collection(db, "users", uid, "progress"));
+        progressMap = {};
+        snap.forEach(d => { progressMap[d.id] = d.data(); });
+        statusBar.textContent = `✅ 클라우드 학습 기록 동기화 완료 (${Object.keys(progressMap).length}개 문항)`;
+      } catch (e) {
+        showError("학습 기록 로드 실패: " + e.message);
+      }
+      renderDashboard();
+    }
+
+    async function saveProgress(qid, patch) {
+      const p = { ...getProgress(qid), ...patch };
+      progressMap[qid] = p;
+      try { localStorage.setItem("elec_progress_local", JSON.stringify(progressMap)); } catch (_) {}
+      if (currentUser) {
+        try {
+          await setDoc(doc(db, "users", currentUser.uid, "progress", qid), p, { merge: true });
+        } catch (e) {
+          showError("Firestore 저장 실패: " + e.message);
+        }
       }
     }
 
+    function getFilteredPool(code, mode) {
+      const list = questionsBySubj[code] || [];
+      if (mode === "theory") return list.filter(q => q.q_type === "이론");
+      if (mode === "calc") return list.filter(q => q.q_type === "계산");
+      if (mode === "wrong") return list.filter(q => {
+        const p = progressMap[q.id];
+        return p && (p.wrong > 0 || p.is_starred);
+      });
+      return list;
+    }
+
+    function renderDashboard() {
+      document.getElementById("total-progress").textContent = `총 ${allQuestions.length}문제`;
+      const grid = document.getElementById("subject-grid");
+      grid.innerHTML = "";
+      SUBJECTS.forEach(s => {
+        const list = questionsBySubj[s.code] || [];
+        let attempts = 0, correct = 0;
+        list.forEach(q => {
+          const p = progressMap[q.id];
+          if (p) { attempts += p.attempts || 0; correct += p.correct || 0; }
+        });
+        const acc = attempts > 0 ? Math.round((correct / attempts) * 100) : 0;
+        const div = document.createElement("div");
+        div.className = "subj-card" + (selectedSubj === s.code ? " active" : "");
+        div.innerHTML = `
+          <div class="subj-title">${s.name}</div>
+          <div class="subj-meta">${s.code} · ${list.length}문제 · 정답률 ${acc}%</div>
+          <div class="gauge"><div class="gauge-fill" style="width:${acc}%;"></div></div>
+          ${attempts > 0 && acc < 40 ? `<span class="warn-badge">과락 위험</span>` : ""}
+        `;
+        div.onclick = () => { selectedSubj = s.code; renderDashboard(); };
+        grid.appendChild(div);
+      });
+
+      document.getElementById("cnt-all").textContent = getFilteredPool(selectedSubj, "all").length;
+      document.getElementById("cnt-theory").textContent = getFilteredPool(selectedSubj, "theory").length;
+      document.getElementById("cnt-calc").textContent = getFilteredPool(selectedSubj, "calc").length;
+      document.getElementById("cnt-wrong").textContent = getFilteredPool(selectedSubj, "wrong").length;
+    }
+
+    function pickWeightedRandom(list) {
+      let totalW = 0;
+      const weights = list.map(q => {
+        const w = getProgress(q.id).weight ?? 10;
+        totalW += w;
+        return w;
+      });
+      let r = Math.random() * totalW;
+      for (let i = 0; i < list.length; i++) {
+        r -= weights[i];
+        if (r <= 0) return list[i];
+      }
+      return list[list.length - 1];
+    }
+
+    function typesetMath() {
+      if (window.MathJax && window.MathJax.typesetPromise) {
+        window.MathJax.typesetPromise().catch(() => {});
+      }
+    }
+
+    function showQuestion(q) {
+      currentQ = q;
+      selectedOpt = null;
+      answered = false;
+
+      const p = getProgress(q.id);
+      document.getElementById("q-id").textContent = q.id || "";
+      document.getElementById("q-type").textContent = q.q_type || "이론";
+      document.getElementById("q-exam").textContent = q.exam_info || "";
+      document.getElementById("q-exam").style.display = q.exam_info ? "inline-block" : "none";
+      document.getElementById("q-weight").textContent = `가중치: ${p.weight ?? 10} · 연속정답: ${p.streak ?? 0}`;
+      document.getElementById("seq-indicator").textContent = selectedOrder === "seq"
+        ? `${seqIndex + 1} / ${pool.length}`
+        : `랜덤 · 총 ${pool.length}`;
+
+      document.getElementById("star-btn").textContent = p.is_starred ? "★ 별표됨" : "☆ 별표";
+      document.getElementById("hint-box").style.display = "none";
+      document.getElementById("hint-box").innerHTML = "";
+      document.getElementById("exp-box").style.display = "none";
+      document.getElementById("submit-btn").style.display = "block";
+      document.getElementById("next-btn").style.display = "none";
+      document.getElementById("memo-input").value = p.memo || "";
+
+      document.getElementById("q-text").innerHTML = String(q.question || "").replace(/\\n/g, "<br>");
+
+      const imgEl = document.getElementById("q-img");
+      if (q.image) {
+        imgEl.src = q.image.startsWith("http") || q.image.startsWith("./") ? q.image : (q._baseDir + q.image);
+        imgEl.style.display = "block";
+      } else {
+        imgEl.style.display = "none";
+      }
+
+      const optsBox = document.getElementById("options-box");
+      optsBox.innerHTML = "";
+      const nums = ["①", "②", "③", "④"];
+      getOptions(q).forEach((text, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "opt-btn";
+        btn.innerHTML = `<strong>${nums[idx]}</strong><span>${text}</span>`;
+        btn.onclick = () => {
+          if (answered) return;
+          selectedOpt = idx + 1;
+          optsBox.querySelectorAll(".opt-btn").forEach((b, i) => b.classList.toggle("selected", i === idx));
+        };
+        optsBox.appendChild(btn);
+      });
+
+      strokes = Array.isArray(p.ink) ? JSON.parse(JSON.stringify(p.ink)) : [];
+      document.getElementById("pad-spacer").style.height = "0px";
+      setTimeout(() => { resizeCanvas(); redrawStrokes(); typesetMath(); }, 60);
+    }
+
+    function nextQuestion() {
+      if (!pool.length) return;
+      if (selectedOrder === "seq") {
+        seqIndex = (seqIndex + 1) % pool.length;
+        showQuestion(pool[seqIndex]);
+      } else {
+        showQuestion(pickWeightedRandom(pool));
+      }
+    }
+
+    // 필기 / 형광펜 / 지우개 캔버스
+    const canvas = document.getElementById("ink-canvas");
+    const ctx = canvas.getContext("2d");
+    const quizCard = document.getElementById("quiz-card");
+    let inkEnabled = false;
+    let isDrawing = false;
+    let isEraser = false;
+    let penColor = "#ef4444";
+    let penWidth = 2.5;
+    let strokes = [];
+    let activeStroke = null;
+
     function resizeCanvas() {
-      const stage = $("draw-stage");
-      const rect = stage.getBoundingClientRect();
-      if (rect.width === 0 || rect.height === 0) return;
-      canvas.width = rect.width;
-      canvas.height = rect.height;
-      redrawStrokes();
+      const r = quizCard.getBoundingClientRect();
+      canvas.width = Math.max(1, r.width);
+      canvas.height = Math.max(1, r.height);
     }
 
     function redrawStrokes() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      const w = canvas.width;
-      const h = canvas.height;
-      for (const s of currentStrokes) {
+      for (const s of strokes) {
         if (!s.pts || s.pts.length < 2) continue;
         ctx.save();
-        ctx.globalCompositeOperation = s.mode || "source-over";
-        ctx.strokeStyle = s.color;
-        ctx.globalAlpha = s.alpha;
-        ctx.lineWidth = s.width;
+        ctx.globalCompositeOperation = s.eraser ? "destination-out" : "source-over";
+        ctx.strokeStyle = s.color || "#ef4444";
+        ctx.lineWidth = s.width || 2.5;
         ctx.lineCap = "round";
         ctx.lineJoin = "round";
         ctx.beginPath();
-        ctx.moveTo(s.pts[0].x * w, s.pts[0].y * h);
+        ctx.moveTo(s.pts[0][0] * canvas.width, s.pts[0][1] * canvas.height);
         for (let i = 1; i < s.pts.length; i++) {
-          ctx.lineTo(s.pts[i].x * w, s.pts[i].y * h);
+          ctx.lineTo(s.pts[i][0] * canvas.width, s.pts[i][1] * canvas.height);
         }
         ctx.stroke();
         ctx.restore();
       }
     }
 
-    function getPenStyle(type) {
-      if (type === "blue") return { color: "#38bdf8", width: 2.5, alpha: 0.95, mode: "source-over" };
-      if (type === "hl") return { color: "#facc15", width: 14, alpha: 0.35, mode: "source-over" };
-      if (type === "eraser") return { color: "#000000", width: 24, alpha: 1, mode: "destination-out" };
-      return { color: "#ef4444", width: 2.5, alpha: 0.95, mode: "source-over" };
+    function getPos(e) {
+      const r = canvas.getBoundingClientRect();
+      return [
+        Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)),
+        Math.max(0, Math.min(1, (e.clientY - r.top) / r.height))
+      ];
     }
 
-    function getNormPos(e) {
-      const rect = canvas.getBoundingClientRect();
-      return {
-        x: Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)),
-        y: Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height))
-      };
-    }
-
-    async function saveInkData() {
-      if (!currentQ) return;
-      const prev = progressMap[currentQ.id] || {
-        attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: ""
-      };
-      const inkJson = currentStrokes.length > 0 ? JSON.stringify(currentStrokes) : "";
-      progressMap[currentQ.id] = { ...prev, ink: inkJson };
-      if (currentUser) {
-        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { ink: inkJson }, { merge: true });
-      }
-    }
-
-    canvas.addEventListener("pointerdown", (e) => {
+    canvas.addEventListener("pointerdown", e => {
       if (!inkEnabled) return;
       isDrawing = true;
       canvas.setPointerCapture(e.pointerId);
-      const st = getPenStyle(currentPen);
-      activeStroke = { ...st, pts: [getNormPos(e)] };
-      currentStrokes.push(activeStroke);
+      activeStroke = { color: penColor, width: isEraser ? 22 : penWidth, eraser: isEraser, pts: [getPos(e)] };
+      strokes.push(activeStroke);
     });
-
-    canvas.addEventListener("pointermove", (e) => {
+    canvas.addEventListener("pointermove", e => {
       if (!isDrawing || !activeStroke) return;
-      activeStroke.pts.push(getNormPos(e));
+      activeStroke.pts.push(getPos(e));
       redrawStrokes();
     });
-
-    const finishStroke = () => {
+    canvas.addEventListener("pointerup", () => {
       if (!isDrawing) return;
       isDrawing = false;
       activeStroke = null;
-      saveInkData();
-    };
-    canvas.addEventListener("pointerup", finishStroke);
-    canvas.addEventListener("pointercancel", finishStroke);
-
-    window.addEventListener("resize", () => {
-      if (!$("view-quiz").classList.contains("hidden")) resizeCanvas();
+      if (currentQ) saveProgress(currentQ.id, { ink: strokes });
     });
 
-    // 힌트 미리보기 토글
-    function buildHintText(q) {
-      const parts = [];
-      if (q.chapter) parts.push(`<strong>단원:</strong> ${q.chapter}`);
-      if (q.exam_info) parts.push(`<strong>출제:</strong> ${q.exam_info}`);
-      if (q.explanation) {
-        const rawLines = q.explanation.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("|"));
-        let preview = rawLines.slice(0, 2).join(" / ");
-        if (preview.length > 140) preview = preview.slice(0, 140) + "...";
-        if (preview) parts.push(`<strong>핵심 힌트:</strong> ${preview}`);
-      }
-      return parts.length > 0 ? parts.join("<br/>") : "등록된 힌트(해설/단원 정보)가 없습니다.";
-    }
-
-    $("hint-btn").onclick = () => {
-      if (!currentQ) return;
-      const box = $("hint-box");
-      const willShow = box.classList.contains("hidden");
-      if (willShow) {
-        box.innerHTML = buildHintText(currentQ);
-        box.classList.remove("hidden");
-        $("hint-btn").classList.add("active-tool");
-        renderMath([box]);
-      } else {
-        box.classList.add("hidden");
-        $("hint-btn").classList.remove("active-tool");
-      }
-      resizeCanvas();
-    };
-
-    // 필기 ON/OFF 토글
-    $("toggle-ink-btn").onclick = () => {
-      inkEnabled = !inkEnabled;
-      $("toggle-ink-btn").textContent = inkEnabled ? "✏️ 필기 ON" : "✏️ 필기 OFF";
-      $("toggle-ink-btn").classList.toggle("active-tool", inkEnabled);
-      canvas.classList.toggle("drawing-mode", inkEnabled);
-      $("ink-toolbar").classList.toggle("hidden", !inkEnabled);
-      resizeCanvas();
-    };
-
-    $("ink-toolbar").querySelectorAll("[data-pen]").forEach((btn) => {
-      btn.onclick = () => {
-        $("ink-toolbar").querySelectorAll("[data-pen]").forEach((b) => b.classList.remove("active-tool"));
-        btn.classList.add("active-tool");
-        currentPen = btn.dataset.pen;
-      };
-    });
-
-    // 여백늘리기 / 여백줄이기 (기본 12px, 180px 단위 조절)
-    const updateStagePadding = (nextPad) => {
-      extraPad = Math.max(12, nextPad);
-      const stage = $("draw-stage");
-      stage.style.paddingBottom = `${extraPad}px`;
-      stage.style.minHeight = extraPad > 12 ? `${360 + extraPad}px` : "";
-      resizeCanvas();
-    };
-
-    $("ink-expand-btn").onclick = () => {
-      updateStagePadding(extraPad + 180);
-    };
-
-    $("ink-shrink-btn").onclick = () => {
-      updateStagePadding(extraPad - 180);
-    };
-
-    $("ink-undo-btn").onclick = () => {
-      if (currentStrokes.length === 0) return;
-      currentStrokes.pop();
-      redrawStrokes();
-      saveInkData();
-    };
-
-    $("ink-clear-btn").onclick = () => {
-      if (currentStrokes.length === 0) return;
-      currentStrokes = [];
-      redrawStrokes();
-      saveInkData();
-    };
-
-    $("login-btn").onclick = () => signInWithPopup(auth, provider);
-    $("logout-btn").onclick = () => signOut(auth);
-    $("back-home-btn").onclick = () => {
-      $("view-quiz").classList.add("hidden");
-      $("view-home").classList.remove("hidden");
+    // 이벤트 연결
+    document.getElementById("login-btn").onclick = () => signInWithPopup(auth, provider).catch(e => showError("로그인 실패: " + e.message));
+    document.getElementById("logout-btn").onclick = () => signOut(auth);
+    document.getElementById("go-home").onclick = () => {
+      document.getElementById("quiz-view").style.display = "none";
+      document.getElementById("home-view").style.display = "block";
       renderDashboard();
     };
-    $("img-modal").onclick = () => $("img-modal").classList.add("hidden");
-    $("q-img").onclick = () => {
-      if (inkEnabled) return;
-      $("modal-img").src = $("q-img").src;
-      $("img-modal").classList.remove("hidden");
-    };
+    document.getElementById("back-home-btn").onclick = document.getElementById("go-home").onclick;
 
-    // 학습 모드 선택
-    $("mode-list").querySelectorAll(".mode-chip").forEach((btn) => {
+    document.querySelectorAll("#mode-buttons button").forEach(btn => {
       btn.onclick = () => {
-        $("mode-list").querySelectorAll(".mode-chip").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        currentMode = btn.dataset.mode;
-        seqIndex = 0;
-        renderDashboard();
+        selectedMode = btn.dataset.mode;
+        document.querySelectorAll("#mode-buttons button").forEach(b => b.classList.toggle("active", b === btn));
+      };
+    });
+    document.querySelectorAll("#order-buttons button").forEach(btn => {
+      btn.onclick = () => {
+        selectedOrder = btn.dataset.order;
+        document.querySelectorAll("#order-buttons button").forEach(b => b.classList.toggle("active", b === btn));
       };
     });
 
-    // 출제 방식(랜덤 / 순서대로) 선택
-    $("order-list").querySelectorAll(".order-chip").forEach((btn) => {
-      btn.onclick = () => {
-        $("order-list").querySelectorAll(".order-chip").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        currentOrder = btn.dataset.order;
-        seqIndex = 0;
-      };
-    });
-
-    function renderExplanation(text) {
-      if (!text) return "해설이 없습니다.";
-      const lines = text.split("\n");
-      let html = "";
-      let inTable = false;
-      let tableRows = [];
-
-      const flushTable = () => {
-        if (!inTable || tableRows.length === 0) return;
-        html += "<table>";
-        tableRows.forEach((row, idx) => {
-          const cells = row
-            .split("|")
-            .map((c) => c.trim())
-            .filter((_, i, arr) => !(i === 0 && arr[0] === "") && !(i === arr.length - 1 && arr[arr.length - 1] === ""));
-          if (cells.every((c) => /^[-:]+$/.test(c))) return;
-          const tag = idx === 0 ? "th" : "td";
-          html += "<tr>" + cells.map((c) => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
-        });
-        html += "</table>";
-        inTable = false;
-        tableRows = [];
-      };
-
-      for (const line of lines) {
-        if (line.trim().startsWith("|") && line.includes("|")) {
-          inTable = true;
-          tableRows.push(line.trim());
-        } else {
-          flushTable();
-          html += line.replace(/</g, "&lt;").replace(/>/g, "&gt;") + "<br/>";
-        }
-      }
-      flushTable();
-      return html;
-    }
-
-    async function loadAllSubjects() {
-      let loadedCount = 0;
-      for (const s of SUBJECTS) {
-        try {
-          const res = await fetch(`./${s.code}/${s.code}_questions.json`);
-          if (res.ok) {
-            const arr = await res.json();
-            questionsBySubj[s.code] = Array.isArray(arr) ? arr : [];
-            loadedCount += questionsBySubj[s.code].length;
-          } else {
-            questionsBySubj[s.code] = [];
-          }
-        } catch {
-          questionsBySubj[s.code] = [];
-        }
-      }
-      $("load-status").textContent = `로드된 총 문제: ${loadedCount}개`;
-      renderDashboard();
-    }
-
-    async function loadUserProgress(uid) {
-      progressMap = {};
-      const snap = await getDocs(collection(db, "users", uid, "progress"));
-      snap.forEach((d) => { progressMap[d.id] = d.data(); });
-      renderDashboard();
-    }
-
-    function renderDashboard() {
-      const grid = $("subject-grid");
-      grid.innerHTML = "";
-      SUBJECTS.forEach((s) => {
-        const list = getFilteredPool(s.code);
-        const total = list.length;
-        let solved = 0, correct = 0;
-        list.forEach((q) => {
-          const p = progressMap[q.id];
-          if (p && p.attempts > 0) {
-            solved++;
-            if (p.streak >= 1) correct++;
-          }
-        });
-        const rate = solved > 0 ? Math.round((correct / solved) * 100) : 0;
-
-        const btn = document.createElement("button");
-        btn.className = "subj-btn" + (total === 0 ? " disabled" : "");
-        btn.innerHTML = `
-          <span class="name">${s.name} (${s.code})</span>
-          <span class="meta">${total === 0 ? "해당 모드 문제 없음" : `총 ${total}문제 · 풀이 ${solved} · 정답률 ${rate}%`}</span>
-          <div class="bar-bg"><div class="bar-fill" style="width:${rate}%"></div></div>
-        `;
-        if (total > 0) {
-          btn.onclick = () => startSubject(s.code);
-        }
-        grid.appendChild(btn);
-      });
-    }
-
-    function getFilteredPool(code) {
-      const list = questionsBySubj[code] || [];
-      if (currentMode === "이론" || currentMode === "계산") {
-        return list.filter((q) => q.q_type === currentMode);
-      }
-      if (currentMode === "review") {
-        return list.filter((q) => {
-          const p = progressMap[q.id];
-          return p && (p.wrong > 0 || p.is_starred);
-        });
-      }
-      return list;
-    }
-
-    function pickWeighted(pool) {
-      const weights = pool.map((q) => (progressMap[q.id]?.weight ?? 10));
-      const sum = weights.reduce((a, b) => a + b, 0);
-      let r = Math.random() * sum;
-      for (let i = 0; i < pool.length; i++) {
-        r -= weights[i];
-        if (r <= 0) return pool[i];
-      }
-      return pool[0];
-    }
-
-    function pickNextQuestion(pool) {
-      if (currentOrder === "sequential") {
-        if (seqIndex >= pool.length) seqIndex = 0;
-        const q = pool[seqIndex];
-        $("q-seq-text").textContent = `(${seqIndex + 1} / ${pool.length})`;
-        seqIndex++;
-        return q;
-      }
-      $("q-seq-text").textContent = "";
-      return pickWeighted(pool);
-    }
-
-    function startSubject(code) {
-      currentSubj = code;
+    document.getElementById("start-quiz-btn").onclick = () => {
+      pool = getFilteredPool(selectedSubj, selectedMode);
+      if (!pool.length) { alert("선택한 조건에 해당하는 문제가 없습니다."); return; }
       seqIndex = 0;
-      const pool = getFilteredPool(code);
-      if (pool.length === 0) {
-        alert("선택한 모드에 해당하는 문제가 없습니다.");
-        return;
-      }
-      $("view-home").classList.add("hidden");
-      $("view-quiz").classList.remove("hidden");
-      showQuestion(pickNextQuestion(pool));
-    }
+      document.getElementById("home-view").style.display = "none";
+      document.getElementById("quiz-view").style.display = "block";
+      showQuestion(selectedOrder === "seq" ? pool[0] : pickWeightedRandom(pool));
+    };
 
-    function resolveImagePath(subjCode, rawPath) {
-      if (!rawPath) return "";
-      const p = rawPath.trim();
-      if (p.startsWith("http") || p.startsWith("./")) return p;
-      if (p.startsWith(`${subjCode}/`)) return `./${p}`;
-      return `./${subjCode}/${p}`;
-    }
+    document.getElementById("hint-btn").onclick = () => {
+      const box = document.getElementById("hint-box");
+      if (box.style.display === "block") { box.style.display = "none"; return; }
+      const raw = String(currentQ?.explanation || "").trim();
+      const hint = raw ? raw.split("\\n")[0].slice(0, 120) : (currentQ?.chapter || "등록된 힌트가 없습니다.");
+      box.innerHTML = `<strong>💡 힌트 미리보기</strong><br>${hint}`;
+      box.style.display = "block";
+      typesetMath();
+    };
 
-    function extractOptions(q) {
-      if (Array.isArray(q.options) && q.options.length > 0) return q.options;
-      if (Array.isArray(q.choices) && q.choices.length > 0) return q.choices;
-      return [q.opt_1, q.opt_2, q.opt_3, q.opt_4].map((v) => v ?? "");
-    }
+    document.getElementById("star-btn").onclick = () => {
+      if (!currentQ) return;
+      const p = getProgress(currentQ.id);
+      const next = !p.is_starred;
+      saveProgress(currentQ.id, { is_starred: next });
+      document.getElementById("star-btn").textContent = next ? "★ 별표됨" : "☆ 별표";
+    };
 
-    function showQuestion(q) {
-      currentQ = q;
-      answered = false;
-      updateStagePadding(12);
-
-      // 힌트 박스 초기화
-      $("hint-box").classList.add("hidden");
-      $("hint-box").innerHTML = "";
-      $("hint-btn").classList.remove("active-tool");
-
-      const p = progressMap[q.id] || {};
-
-      $("q-subj-badge").textContent = currentSubj;
-      $("q-type-badge").textContent = q.q_type || "이론";
-      $("q-id-text").textContent = q.id;
-      $("q-text").textContent = q.question || "";
-      $("star-btn").textContent = p.is_starred ? "★ 별표됨" : "☆ 별표";
-      $("exp-box").classList.add("hidden");
-      $("memo-input").value = p.memo || "";
-
-      if (q.image) {
-        $("q-img").src = resolveImagePath(currentSubj, q.image);
-        $("q-img").onload = () => resizeCanvas();
-        $("q-diagram").classList.remove("hidden");
-      } else {
-        $("q-diagram").classList.add("hidden");
-      }
-
-      const optList = $("opt-list");
-      optList.innerHTML = "";
-      const opts = extractOptions(q);
-      opts.forEach((text, i) => {
-        const num = i + 1;
-        const btn = document.createElement("button");
-        btn.className = "opt";
-        const cleanText = String(text).replace(/^\s*([①②③④⑤]|\d+[.)])\s*/, "");
-        btn.textContent = `${["①","②","③","④"][i] || `${num}.`} ${cleanText}`;
-        btn.onclick = () => selectAnswer(num, btn);
-        optList.appendChild(btn);
-      });
-
-      try {
-        currentStrokes = p.ink ? JSON.parse(p.ink) : [];
-      } catch {
-        currentStrokes = [];
-      }
-
-      renderMath([$("q-text"), $("opt-list")]);
-      setTimeout(resizeCanvas, 120);
-    }
-
-    async function selectAnswer(chosen, btnEl) {
-      if (answered) return;
+    document.getElementById("submit-btn").onclick = () => {
+      if (!selectedOpt) { alert("보기를 먼저 선택해 주세요."); return; }
       answered = true;
-      const isCorrect = Number(chosen) === Number(currentQ.answer);
+      const correctAns = Number(currentQ.answer);
+      const isCorrect = selectedOpt === correctAns;
 
-      const buttons = $("opt-list").querySelectorAll(".opt");
-      buttons.forEach((b, i) => {
-        if (i + 1 === Number(currentQ.answer)) b.classList.add("correct");
-        else if (b === btnEl && !isCorrect) b.classList.add("wrong");
+      document.querySelectorAll("#options-box .opt-btn").forEach((b, i) => {
+        if (i + 1 === correctAns) b.classList.add("correct");
+        else if (i + 1 === selectedOpt && !isCorrect) b.classList.add("wrong");
       });
 
-      $("result-title").textContent = isCorrect ? "⭕ 정답입니다!" : `❌ 오답입니다. (정답: ${currentQ.answer}번)`;
-      $("result-title").style.color = isCorrect ? "var(--ok)" : "var(--bad)";
-      $("exp-content").innerHTML = renderExplanation(currentQ.explanation);
-      $("exp-box").classList.remove("hidden");
+      const p = getProgress(currentQ.id);
+      const attempts = (p.attempts || 0) + 1;
+      const correct = (p.correct || 0) + (isCorrect ? 1 : 0);
+      const wrong = (p.wrong || 0) + (isCorrect ? 0 : 1);
+      const streak = isCorrect ? (p.streak || 0) + 1 : 0;
+      const weight = isCorrect ? (streak >= 3 ? 1 : Math.max((p.weight ?? 10) - 5, 3)) : Math.min((p.weight ?? 10) + 15, 100);
+      saveProgress(currentQ.id, { attempts, correct, wrong, streak, weight, last_reviewed: new Date().toISOString() });
 
-      renderMath([$("exp-content")]);
+      document.getElementById("q-weight").textContent = `가중치: ${weight} · 연속정답: ${streak}`;
+      document.getElementById("exp-result").innerHTML = isCorrect
+        ? `<span style="color:#10b981;">✅ 정답입니다!</span>`
+        : `<span style="color:#ef4444;">❌ 오답입니다. (정답: ${correctAns}번)</span>`;
+      document.getElementById("exp-body").innerHTML = renderMarkdownTables(currentQ.explanation || "해설 없음");
+      document.getElementById("exp-box").style.display = "block";
+      document.getElementById("submit-btn").style.display = "none";
+      document.getElementById("next-btn").style.display = "block";
+      setTimeout(() => { resizeCanvas(); redrawStrokes(); typesetMath(); }, 60);
+    };
 
-      const prev = progressMap[currentQ.id] || {
-        attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: ""
-      };
-      const updated = {
-        ...prev,
-        attempts: prev.attempts + 1,
-        correct: prev.correct + (isCorrect ? 1 : 0),
-        wrong: prev.wrong + (isCorrect ? 0 : 1),
-        streak: isCorrect ? prev.streak + 1 : 0,
-        weight: isCorrect
-          ? (prev.streak + 1 >= 3 ? 1 : Math.max(prev.weight - 5, 3))
-          : Math.min(prev.weight + 15, 100),
-        last_reviewed: new Date().toISOString()
-      };
-      progressMap[currentQ.id] = updated;
+    document.getElementById("next-btn").onclick = nextQuestion;
 
-      if (currentUser) {
-        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), updated, { merge: true });
-      }
-    }
-
-    $("star-btn").onclick = async () => {
+    document.getElementById("save-memo-btn").onclick = () => {
       if (!currentQ) return;
-      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: "" };
-      const nextStar = !prev.is_starred;
-      progressMap[currentQ.id] = { ...prev, is_starred: nextStar };
-      $("star-btn").textContent = nextStar ? "★ 별표됨" : "☆ 별표";
-      if (currentUser) {
-        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { is_starred: nextStar }, { merge: true });
-      }
+      saveProgress(currentQ.id, { memo: document.getElementById("memo-input").value });
+      statusBar.textContent = "📝 메모가 저장되었습니다.";
     };
 
-    $("save-memo-btn").onclick = async () => {
-      if (!currentQ) return;
-      const memo = $("memo-input").value.trim();
-      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: "" };
-      progressMap[currentQ.id] = { ...prev, memo };
-      if (currentUser) {
-        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { memo }, { merge: true });
-      }
-      alert("메모가 저장되었습니다.");
+    document.getElementById("ink-toggle-btn").onclick = () => {
+      inkEnabled = !inkEnabled;
+      canvas.classList.toggle("active", inkEnabled);
+      const b = document.getElementById("ink-toggle-btn");
+      b.classList.toggle("active", inkEnabled);
+      resizeCanvas(); redrawStrokes();
+    };
+    document.querySelectorAll(".ink-color").forEach(btn => {
+      btn.onclick = () => {
+        isEraser = false;
+        penColor = btn.dataset.color;
+        penWidth = Number(btn.dataset.width);
+        document.querySelectorAll(".ink-color").forEach(b => b.classList.toggle("active", b === btn));
+        document.getElementById("ink-eraser-btn").classList.remove("active");
+      };
+    });
+    document.getElementById("ink-eraser-btn").onclick = () => {
+      isEraser = !isEraser;
+      document.getElementById("ink-eraser-btn").classList.toggle("active", isEraser);
+    };
+    document.getElementById("ink-undo-btn").onclick = () => {
+      strokes.pop(); redrawStrokes();
+      if (currentQ) saveProgress(currentQ.id, { ink: strokes });
+    };
+    document.getElementById("ink-clear-btn").onclick = () => {
+      strokes = []; redrawStrokes();
+      if (currentQ) saveProgress(currentQ.id, { ink: [] });
+    };
+    document.getElementById("pad-more-btn").onclick = () => {
+      const sp = document.getElementById("pad-spacer");
+      const h = parseInt(sp.style.height || "0", 10) + 220;
+      sp.style.height = h + "px";
+      setTimeout(() => { resizeCanvas(); redrawStrokes(); }, 220);
     };
 
-    $("next-q-btn").onclick = () => {
-      const pool = getFilteredPool(currentSubj);
-      showQuestion(pickNextQuestion(pool));
+    document.getElementById("q-img").onclick = (e) => {
+      document.getElementById("modal-img").src = e.target.src;
+      document.getElementById("img-modal").style.display = "flex";
     };
+    document.getElementById("img-modal").onclick = () => {
+      document.getElementById("img-modal").style.display = "none";
+    };
+
+    window.addEventListener("resize", () => { resizeCanvas(); redrawStrokes(); });
+
+    // 초기화
+    try { progressMap = JSON.parse(localStorage.getItem("elec_progress_local") || "{}"); } catch (_) {}
+    loadAllSubjects();
 
     onAuthStateChanged(auth, async (user) => {
       currentUser = user;
       if (user) {
-        $("login-btn").classList.add("hidden");
-        $("logout-btn").classList.remove("hidden");
-        $("user-name").textContent = `${user.displayName}님`;
+        document.getElementById("login-btn").style.display = "none";
+        document.getElementById("logout-btn").style.display = "inline-block";
+        document.getElementById("user-info").textContent = `${user.displayName || "사용자"}`;
         await loadUserProgress(user.uid);
       } else {
-        $("login-btn").classList.remove("hidden");
-        $("logout-btn").classList.add("hidden");
-        $("user-name").textContent = "";
-        progressMap = {};
-        renderDashboard();
+        document.getElementById("login-btn").style.display = "inline-block";
+        document.getElementById("logout-btn").style.display = "none";
+        document.getElementById("user-info").textContent = "게스트 모드";
       }
     });
-
-    loadAllSubjects();
   </script>
 </body>
 </html>
+"""
+
+with open("index.html", "w", encoding="utf-8") as f:
+    f.write(html_content)
+
+print("index.html saved successfully.")
