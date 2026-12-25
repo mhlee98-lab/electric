@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>전기기사 스마트 학습</title>
 
+  <!-- 스마트폰 홈 화면 앱(PWA) 설정 -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="전기기사" />
+
   <!-- 수식(LaTeX) 렌더링 엔진: MathJax 3 -->
   <script>
     window.MathJax = {
@@ -53,6 +60,7 @@
     }
     button.secondary { background: #334155; color: var(--text); }
     button.small { padding: 6px 10px; font-size: 12px; }
+    button.active-tool { outline: 2px solid var(--accent); background: #0ea5e933; }
     .card {
       background: var(--card); border: 1px solid var(--border);
       border-radius: 16px; padding: 20px; margin-bottom: 16px;
@@ -75,12 +83,54 @@
     .mode-chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
     .q-meta {
       display: flex; justify-content: space-between; align-items: center;
-      font-size: 12px; color: var(--muted); margin-bottom: 10px;
+      font-size: 12px; color: var(--muted); margin-bottom: 10px; flex-wrap: wrap; gap: 6px;
     }
     .badge {
       display: inline-block; padding: 2px 8px; border-radius: 6px;
       background: #0ea5e922; color: var(--accent); font-weight: 600; margin-right: 4px;
     }
+
+    /* 필기 툴바 & 캔버스 영역 */
+    .ink-toolbar {
+      display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+      margin-bottom: 10px; padding: 10px; border-radius: 10px;
+      background: var(--card-sub); border: 1px solid var(--border);
+    }
+    .ink-toolbar button {
+      padding: 8px 12px; font-size: 13px;
+    }
+    .draw-stage {
+      position: relative;
+      border-radius: 12px;
+      padding: 6px;
+      padding-bottom: 220px; /* 계산 풀이 기본 여백 */
+      min-height: 460px;
+    }
+    #ink-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 10;
+      pointer-events: none;
+      touch-action: none;
+    }
+    #ink-canvas.drawing-mode {
+      pointer-events: auto;
+      cursor: crosshair;
+      background: rgba(56, 189, 248, 0.04);
+      border-radius: 12px;
+      outline: 1px dashed var(--accent);
+    }
+
+    /* 모바일 화면 최적화 */
+    @media (max-width: 640px) {
+      body { padding: 8px; }
+      .card { padding: 14px; border-radius: 14px; }
+      .draw-stage { padding-bottom: 260px; min-height: 500px; }
+      .ink-toolbar button { flex: 1 1 auto; text-align: center; }
+    }
+
     .q-text { font-size: 17px; font-weight: 600; margin-bottom: 14px; white-space: pre-wrap; }
     .diagram-box { text-align: center; margin: 12px 0; }
     .diagram-box img {
@@ -153,16 +203,32 @@
           <span id="q-id-text"></span>
         </div>
         <div>
+          <button id="toggle-ink-btn" class="small secondary">✏️ 필기 OFF</button>
           <button id="star-btn" class="small secondary">☆ 별표</button>
           <button id="back-home-btn" class="small secondary">목록</button>
         </div>
       </div>
 
-      <div id="q-text" class="q-text"></div>
-      <div id="q-diagram" class="diagram-box hidden">
-        <img id="q-img" alt="문제 도면/표" />
+      <!-- 필기 도구 모음 (필기 ON일 때 표시) -->
+      <div id="ink-toolbar" class="ink-toolbar hidden">
+        <button class="small secondary active-tool" data-pen="red">빨간펜</button>
+        <button class="small secondary" data-pen="blue">파란펜</button>
+        <button class="small secondary" data-pen="hl">형광펜</button>
+        <button class="small secondary" data-pen="eraser">🧽 지우개</button>
+        <button id="ink-expand-btn" class="small secondary">➕ 여백 늘리기</button>
+        <button id="ink-undo-btn" class="small secondary">↩ 취소</button>
+        <button id="ink-clear-btn" class="small secondary">🗑 전체 지움</button>
       </div>
-      <div id="opt-list"></div>
+
+      <!-- 문제 + 도면 + 보기 + 투명 필기 캔버스 -->
+      <div id="draw-stage" class="draw-stage">
+        <canvas id="ink-canvas"></canvas>
+        <div id="q-text" class="q-text"></div>
+        <div id="q-diagram" class="diagram-box hidden">
+          <img id="q-img" alt="문제 도면/표" />
+        </div>
+        <div id="opt-list"></div>
+      </div>
 
       <div id="exp-box" class="exp-box hidden">
         <div id="result-title" style="font-weight:700; margin-bottom:6px;"></div>
@@ -217,14 +283,147 @@
     let currentQ = null;
     let answered = false;
 
-    const $ = (id) => document.getElementById(id);
+    // 필기 상태 변수
+    let inkEnabled = false;
+    let isDrawing = false;
+    let currentPen = "red";
+    let currentStrokes = [];
+    let activeStroke = null;
+    let extraPad = 260;
 
-    // MathJax 렌더링 헬퍼
+    const $ = (id) => document.getElementById(id);
+    const canvas = $("ink-canvas");
+    const ctx = canvas.getContext("2d");
+
     function renderMath(elements) {
       if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
         window.MathJax.typesetPromise(elements).catch(() => {});
       }
     }
+
+    function resizeCanvas() {
+      const stage = $("draw-stage");
+      const rect = stage.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return;
+      canvas.width = rect.width;
+      canvas.height = rect.height;
+      redrawStrokes();
+    }
+
+    function redrawStrokes() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const w = canvas.width;
+      const h = canvas.height;
+      for (const s of currentStrokes) {
+        if (!s.pts || s.pts.length < 2) continue;
+        ctx.save();
+        ctx.globalCompositeOperation = s.mode || "source-over";
+        ctx.strokeStyle = s.color;
+        ctx.globalAlpha = s.alpha;
+        ctx.lineWidth = s.width;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.beginPath();
+        ctx.moveTo(s.pts[0].x * w, s.pts[0].y * h);
+        for (let i = 1; i < s.pts.length; i++) {
+          ctx.lineTo(s.pts[i].x * w, s.pts[i].y * h);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    function getPenStyle(type) {
+      if (type === "blue") return { color: "#38bdf8", width: 2.5, alpha: 0.95, mode: "source-over" };
+      if (type === "hl") return { color: "#facc15", width: 14, alpha: 0.35, mode: "source-over" };
+      if (type === "eraser") return { color: "#000000", width: 24, alpha: 1, mode: "destination-out" };
+      return { color: "#ef4444", width: 2.5, alpha: 0.95, mode: "source-over" };
+    }
+
+    function getNormPos(e) {
+      const rect = canvas.getBoundingClientRect();
+      return {
+        x: Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)),
+        y: Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height))
+      };
+    }
+
+    async function saveInkData() {
+      if (!currentQ) return;
+      const prev = progressMap[currentQ.id] || {
+        attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: ""
+      };
+      const inkJson = currentStrokes.length > 0 ? JSON.stringify(currentStrokes) : "";
+      progressMap[currentQ.id] = { ...prev, ink: inkJson };
+      if (currentUser) {
+        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { ink: inkJson }, { merge: true });
+      }
+    }
+
+    canvas.addEventListener("pointerdown", (e) => {
+      if (!inkEnabled) return;
+      isDrawing = true;
+      canvas.setPointerCapture(e.pointerId);
+      const st = getPenStyle(currentPen);
+      activeStroke = { ...st, pts: [getNormPos(e)] };
+      currentStrokes.push(activeStroke);
+    });
+
+    canvas.addEventListener("pointermove", (e) => {
+      if (!isDrawing || !activeStroke) return;
+      activeStroke.pts.push(getNormPos(e));
+      redrawStrokes();
+    });
+
+    const finishStroke = () => {
+      if (!isDrawing) return;
+      isDrawing = false;
+      activeStroke = null;
+      saveInkData();
+    };
+    canvas.addEventListener("pointerup", finishStroke);
+    canvas.addEventListener("pointercancel", finishStroke);
+
+    window.addEventListener("resize", () => {
+      if (!$("view-quiz").classList.contains("hidden")) resizeCanvas();
+    });
+
+    $("toggle-ink-btn").onclick = () => {
+      inkEnabled = !inkEnabled;
+      $("toggle-ink-btn").textContent = inkEnabled ? "✏️ 필기 ON" : "✏️ 필기 OFF";
+      $("toggle-ink-btn").classList.toggle("active-tool", inkEnabled);
+      canvas.classList.toggle("drawing-mode", inkEnabled);
+      $("ink-toolbar").classList.toggle("hidden", !inkEnabled);
+      resizeCanvas();
+    };
+
+    $("ink-toolbar").querySelectorAll("[data-pen]").forEach((btn) => {
+      btn.onclick = () => {
+        $("ink-toolbar").querySelectorAll("[data-pen]").forEach((b) => b.classList.remove("active-tool"));
+        btn.classList.add("active-tool");
+        currentPen = btn.dataset.pen;
+      };
+    });
+
+    $("ink-expand-btn").onclick = () => {
+      extraPad += 180;
+      $("draw-stage").style.paddingBottom = `${extraPad}px`;
+      resizeCanvas();
+    };
+
+    $("ink-undo-btn").onclick = () => {
+      if (currentStrokes.length === 0) return;
+      currentStrokes.pop();
+      redrawStrokes();
+      saveInkData();
+    };
+
+    $("ink-clear-btn").onclick = () => {
+      if (currentStrokes.length === 0) return;
+      currentStrokes = [];
+      redrawStrokes();
+      saveInkData();
+    };
 
     $("login-btn").onclick = () => signInWithPopup(auth, provider);
     $("logout-btn").onclick = () => signOut(auth);
@@ -235,20 +434,20 @@
     };
     $("img-modal").onclick = () => $("img-modal").classList.add("hidden");
     $("q-img").onclick = () => {
+      if (inkEnabled) return;
       $("modal-img").src = $("q-img").src;
       $("img-modal").classList.remove("hidden");
     };
 
-    // 모드 선택
     $("mode-list").querySelectorAll(".mode-chip").forEach((btn) => {
       btn.onclick = () => {
         $("mode-list").querySelectorAll(".mode-chip").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         currentMode = btn.dataset.mode;
+        renderDashboard();
       };
     });
 
-    // 마크다운 표 -> HTML 테이블 변환
     function renderExplanation(text) {
       if (!text) return "해설이 없습니다.";
       const lines = text.split("\n");
@@ -286,7 +485,6 @@
       return html;
     }
 
-    // 6과목 JSON 자동 로드
     async function loadAllSubjects() {
       let loadedCount = 0;
       for (const s of SUBJECTS) {
@@ -307,7 +505,6 @@
       renderDashboard();
     }
 
-    // Firestore에서 사용자 기록 전체 로드
     async function loadUserProgress(uid) {
       progressMap = {};
       const snap = await getDocs(collection(db, "users", uid, "progress"));
@@ -319,7 +516,7 @@
       const grid = $("subject-grid");
       grid.innerHTML = "";
       SUBJECTS.forEach((s) => {
-        const list = questionsBySubj[s.code] || [];
+        const list = getFilteredPool(s.code);
         const total = list.length;
         let solved = 0, correct = 0;
         list.forEach((q) => {
@@ -335,7 +532,7 @@
         btn.className = "subj-btn" + (total === 0 ? " disabled" : "");
         btn.innerHTML = `
           <span class="name">${s.name} (${s.code})</span>
-          <span class="meta">${total === 0 ? "데이터 미업로드" : `총 ${total}문제 · 풀이 ${solved} · 정답률 ${rate}%`}</span>
+          <span class="meta">${total === 0 ? "해당 모드 문제 없음" : `총 ${total}문제 · 풀이 ${solved} · 정답률 ${rate}%`}</span>
           <div class="bar-bg"><div class="bar-fill" style="width:${rate}%"></div></div>
         `;
         if (total > 0) {
@@ -359,7 +556,6 @@
       return list;
     }
 
-    // 가중치 랜덤 선택
     function pickWeighted(pool) {
       const weights = pool.map((q) => (progressMap[q.id]?.weight ?? 10));
       const sum = weights.reduce((a, b) => a + b, 0);
@@ -383,7 +579,6 @@
       showQuestion(pickWeighted(pool));
     }
 
-    // 이미지 경로 자동 보정 ("KEC/images/..." 및 "images/..." 모두 호환)
     function resolveImagePath(subjCode, rawPath) {
       if (!rawPath) return "";
       const p = rawPath.trim();
@@ -392,7 +587,6 @@
       return `./${subjCode}/${p}`;
     }
 
-    // 보기 추출 헬퍼 (opt_1~4 / options 배열 / choices 배열 모두 지원)
     function extractOptions(q) {
       if (Array.isArray(q.options) && q.options.length > 0) return q.options;
       if (Array.isArray(q.choices) && q.choices.length > 0) return q.choices;
@@ -402,6 +596,9 @@
     function showQuestion(q) {
       currentQ = q;
       answered = false;
+      extraPad = window.innerWidth <= 640 ? 260 : 220;
+      $("draw-stage").style.paddingBottom = `${extraPad}px`;
+
       const p = progressMap[q.id] || {};
 
       $("q-subj-badge").textContent = currentSubj;
@@ -414,6 +611,7 @@
 
       if (q.image) {
         $("q-img").src = resolveImagePath(currentSubj, q.image);
+        $("q-img").onload = () => resizeCanvas();
         $("q-diagram").classList.remove("hidden");
       } else {
         $("q-diagram").classList.add("hidden");
@@ -427,12 +625,19 @@
         const btn = document.createElement("button");
         btn.className = "opt";
         const cleanText = String(text).replace(/^\s*([①②③④⑤]|\d+[.)])\s*/, "");
-		btn.textContent = `${["①","②","③","④"][i] || `${num}.`} ${cleanText}`;
+        btn.textContent = `${["①","②","③","④"][i] || `${num}.`} ${cleanText}`;
         btn.onclick = () => selectAnswer(num, btn);
         optList.appendChild(btn);
       });
 
+      try {
+        currentStrokes = p.ink ? JSON.parse(p.ink) : [];
+      } catch {
+        currentStrokes = [];
+      }
+
       renderMath([$("q-text"), $("opt-list")]);
+      setTimeout(resizeCanvas, 120);
     }
 
     async function selectAnswer(chosen, btnEl) {
@@ -454,7 +659,7 @@
       renderMath([$("exp-content")]);
 
       const prev = progressMap[currentQ.id] || {
-        attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: ""
+        attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: ""
       };
       const updated = {
         ...prev,
@@ -476,7 +681,7 @@
 
     $("star-btn").onclick = async () => {
       if (!currentQ) return;
-      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "" };
+      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: "" };
       const nextStar = !prev.is_starred;
       progressMap[currentQ.id] = { ...prev, is_starred: nextStar };
       $("star-btn").textContent = nextStar ? "★ 별표됨" : "☆ 별표";
@@ -488,7 +693,7 @@
     $("save-memo-btn").onclick = async () => {
       if (!currentQ) return;
       const memo = $("memo-input").value.trim();
-      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "" };
+      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: "" };
       progressMap[currentQ.id] = { ...prev, memo };
       if (currentUser) {
         await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { memo }, { merge: true });
