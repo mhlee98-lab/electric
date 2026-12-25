@@ -151,4 +151,673 @@
       font-weight: 500; font-size: 15px; line-height: 1.5;
     }
     .opt.correct { border-color: var(--ok); background: #22c55e22; color: #bbf7d0; }
-    .opt.
+    .opt.wrong { border-color: var(--bad); background: #ef444422; color: #fecaca; }
+    .exp-box {
+      margin-top: 38px; /* 보기와 정답 확인창 사이 약 1cm 간격 */
+      padding: 14px; border-radius: 12px;
+      background: var(--card-sub); border: 1px solid var(--border); font-size: 14px;
+    }
+    .exp-box table {
+      width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px;
+    }
+    .exp-box th, .exp-box td {
+      border: 1px solid var(--border); padding: 6px 8px; text-align: center;
+    }
+    .exp-box th { background: #1e293b; color: var(--accent); }
+    textarea {
+      width: 100%; min-height: 64px; margin-top: 8px; padding: 10px;
+      border-radius: 10px; border: 1px solid var(--border);
+      background: #0f172a; color: var(--text); font-size: 13px;
+    }
+    .hidden { display: none !important; }
+    .modal {
+      position: fixed; inset: 0; background: rgba(0,0,0,0.85);
+      display: flex; align-items: center; justify-content: center; padding: 16px; z-index: 99;
+    }
+    .modal img { max-width: 100%; max-height: 92vh; border-radius: 10px; background: #fff; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>⚡ 전기기사 스마트 학습</h1>
+      <div class="user-bar">
+        <span id="user-name"></span>
+        <button id="login-btn" class="small">Google 로그인</button>
+        <button id="logout-btn" class="small secondary hidden">로그아웃</button>
+      </div>
+    </div>
+
+    <!-- 대시보드 화면 -->
+    <div id="view-home" class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <strong>학습 모드</strong>
+        <span id="load-status" style="font-size:12px; color:var(--accent);">문제 은행 확인 중...</span>
+      </div>
+      <div class="modes" id="mode-list">
+        <button class="mode-chip active" data-mode="all">전체</button>
+        <button class="mode-chip" data-mode="이론">이론(스피드)</button>
+        <button class="mode-chip" data-mode="계산">계산 집중</button>
+        <button class="mode-chip" data-mode="review">오답·별표</button>
+      </div>
+
+      <div style="margin-bottom:6px; font-size:13px; font-weight:700;">출제 방식</div>
+      <div class="modes" id="order-list" style="margin-bottom:14px;">
+        <button class="order-chip active" data-order="random">🎲 랜덤 (오답 가중치)</button>
+        <button class="order-chip" data-order="sequential">🔢 순서대로 풀기</button>
+      </div>
+
+      <div class="grid" id="subject-grid"></div>
+    </div>
+
+    <!-- 문제 풀이 화면 -->
+    <div id="view-quiz" class="card hidden">
+      <div class="q-meta">
+        <div>
+          <span id="q-subj-badge" class="badge"></span>
+          <span id="q-type-badge" class="badge"></span>
+          <span id="q-id-text"></span>
+          <span id="q-seq-text" style="margin-left:6px; color:var(--accent);"></span>
+        </div>
+        <div style="display:flex; gap:4px; flex-wrap:wrap;">
+          <button id="hint-btn" class="small secondary">💡 힌트</button>
+          <button id="toggle-ink-btn" class="small secondary">✏️ 필기 OFF</button>
+          <button id="star-btn" class="small secondary">☆ 별표</button>
+          <button id="back-home-btn" class="small secondary">목록</button>
+        </div>
+      </div>
+
+      <!-- 힌트 미리보기 박스 -->
+      <div id="hint-box" class="hint-box hidden"></div>
+
+      <!-- 필기 도구 모음 (필기 ON일 때 표시) -->
+      <div id="ink-toolbar" class="ink-toolbar hidden">
+        <button class="small secondary active-tool" data-pen="red">빨간펜</button>
+        <button class="small secondary" data-pen="blue">파란펜</button>
+        <button class="small secondary" data-pen="hl">형광펜</button>
+        <button class="small secondary" data-pen="eraser">🧽 지우개</button>
+        <button id="ink-expand-btn" class="small secondary">여백늘리기</button>
+        <button id="ink-shrink-btn" class="small secondary">여백줄이기</button>
+        <button id="ink-undo-btn" class="small secondary">↩ 취소</button>
+        <button id="ink-clear-btn" class="small secondary">🗑 전체 지움</button>
+      </div>
+
+      <!-- 문제 + 도면 + 보기 + 투명 필기 캔버스 -->
+      <div id="draw-stage" class="draw-stage">
+        <canvas id="ink-canvas"></canvas>
+        <div id="q-text" class="q-text"></div>
+        <div id="q-diagram" class="diagram-box hidden">
+          <img id="q-img" alt="문제 도면/표" />
+        </div>
+        <div id="opt-list"></div>
+      </div>
+
+      <div id="exp-box" class="exp-box hidden">
+        <div id="result-title" style="font-weight:700; margin-bottom:6px;"></div>
+        <div id="exp-content"></div>
+        <textarea id="memo-input" placeholder="나만의 암기 팁이나 메모를 적어두세요..."></textarea>
+        <div style="display:flex; justify-content:space-between; margin-top:10px;">
+          <button id="save-memo-btn" class="small secondary">메모 저장</button>
+          <button id="next-q-btn">다음 문제 →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 이미지 확대 모달 -->
+  <div id="img-modal" class="modal hidden">
+    <img id="modal-img" alt="확대 도면" />
+  </div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, getDocs, collection } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyDc82X5-6riQglSL8tkUvJlhq5Kbax0hYk",
+      authDomain: "electric-quiz-c5a16.firebaseapp.com",
+      projectId: "electric-quiz-c5a16",
+      storageBucket: "electric-quiz-c5a16.firebasestorage.app",
+      messagingSenderId: "971111631455",
+      appId: "1:971111631455:web:b2ee9de1f7ef72402ae9ea"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    const provider = new GoogleAuthProvider();
+
+    const SUBJECTS = [
+      { code: "EM", name: "전자기학" },
+      { code: "PE", name: "전력공학" },
+      { code: "MA", name: "전기기기" },
+      { code: "CT", name: "회로이론" },
+      { code: "CE", name: "제어공학" },
+      { code: "KEC", name: "전기설비(KEC)" }
+    ];
+
+    let currentUser = null;
+    let questionsBySubj = {};
+    let progressMap = {};
+    let currentSubj = null;
+    let currentMode = "all";
+    let currentOrder = "random";
+    let seqIndex = 0;
+    let currentQ = null;
+    let answered = false;
+
+    // 필기 상태 변수
+    let inkEnabled = false;
+    let isDrawing = false;
+    let currentPen = "red";
+    let currentStrokes = [];
+    let activeStroke = null;
+    let extraPad = 12;
+
+    const $ = (id) => document.getElementById(id);
+    const canvas = $("ink-canvas");
+    const ctx = canvas.getContext("2d");
+
+    function renderMath(elements) {
+      if (window.MathJax && typeof window.MathJax.typesetPromise === "function") {
+        window.MathJax.typesetPromise(elements).catch(() => {});
+      }
+    }
+
+    function resizeCanvas() {
+      const stage = $("draw-stage");
+      const rect = stage.getBoundingClientRect();
+      if (rect.width === 0 || rect.height === 0) return;
+      canvas.width = rect.width;
+      canvas.height = rect.height;
+      redrawStrokes();
+    }
+
+    function redrawStrokes() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const w = canvas.width;
+      const h = canvas.height;
+      for (const s of currentStrokes) {
+        if (!s.pts || s.pts.length < 2) continue;
+        ctx.save();
+        ctx.globalCompositeOperation = s.mode || "source-over";
+        ctx.strokeStyle = s.color;
+        ctx.globalAlpha = s.alpha;
+        ctx.lineWidth = s.width;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+        ctx.beginPath();
+        ctx.moveTo(s.pts[0].x * w, s.pts[0].y * h);
+        for (let i = 1; i < s.pts.length; i++) {
+          ctx.lineTo(s.pts[i].x * w, s.pts[i].y * h);
+        }
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    function getPenStyle(type) {
+      if (type === "blue") return { color: "#38bdf8", width: 2.5, alpha: 0.95, mode: "source-over" };
+      if (type === "hl") return { color: "#facc15", width: 14, alpha: 0.35, mode: "source-over" };
+      if (type === "eraser") return { color: "#000000", width: 24, alpha: 1, mode: "destination-out" };
+      return { color: "#ef4444", width: 2.5, alpha: 0.95, mode: "source-over" };
+    }
+
+    function getNormPos(e) {
+      const rect = canvas.getBoundingClientRect();
+      return {
+        x: Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)),
+        y: Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height))
+      };
+    }
+
+    async function saveInkData() {
+      if (!currentQ) return;
+      const prev = progressMap[currentQ.id] || {
+        attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: ""
+      };
+      const inkJson = currentStrokes.length > 0 ? JSON.stringify(currentStrokes) : "";
+      progressMap[currentQ.id] = { ...prev, ink: inkJson };
+      if (currentUser) {
+        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { ink: inkJson }, { merge: true });
+      }
+    }
+
+    canvas.addEventListener("pointerdown", (e) => {
+      if (!inkEnabled) return;
+      isDrawing = true;
+      canvas.setPointerCapture(e.pointerId);
+      const st = getPenStyle(currentPen);
+      activeStroke = { ...st, pts: [getNormPos(e)] };
+      currentStrokes.push(activeStroke);
+    });
+
+    canvas.addEventListener("pointermove", (e) => {
+      if (!isDrawing || !activeStroke) return;
+      activeStroke.pts.push(getNormPos(e));
+      redrawStrokes();
+    });
+
+    const finishStroke = () => {
+      if (!isDrawing) return;
+      isDrawing = false;
+      activeStroke = null;
+      saveInkData();
+    };
+    canvas.addEventListener("pointerup", finishStroke);
+    canvas.addEventListener("pointercancel", finishStroke);
+
+    window.addEventListener("resize", () => {
+      if (!$("view-quiz").classList.contains("hidden")) resizeCanvas();
+    });
+
+    // 힌트 미리보기 토글
+    function buildHintText(q) {
+      const parts = [];
+      if (q.chapter) parts.push(`<strong>단원:</strong> ${q.chapter}`);
+      if (q.exam_info) parts.push(`<strong>출제:</strong> ${q.exam_info}`);
+      if (q.explanation) {
+        const rawLines = q.explanation.split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("|"));
+        let preview = rawLines.slice(0, 2).join(" / ");
+        if (preview.length > 140) preview = preview.slice(0, 140) + "...";
+        if (preview) parts.push(`<strong>핵심 힌트:</strong> ${preview}`);
+      }
+      return parts.length > 0 ? parts.join("<br/>") : "등록된 힌트(해설/단원 정보)가 없습니다.";
+    }
+
+    $("hint-btn").onclick = () => {
+      if (!currentQ) return;
+      const box = $("hint-box");
+      const willShow = box.classList.contains("hidden");
+      if (willShow) {
+        box.innerHTML = buildHintText(currentQ);
+        box.classList.remove("hidden");
+        $("hint-btn").classList.add("active-tool");
+        renderMath([box]);
+      } else {
+        box.classList.add("hidden");
+        $("hint-btn").classList.remove("active-tool");
+      }
+      resizeCanvas();
+    };
+
+    // 필기 ON/OFF 토글
+    $("toggle-ink-btn").onclick = () => {
+      inkEnabled = !inkEnabled;
+      $("toggle-ink-btn").textContent = inkEnabled ? "✏️ 필기 ON" : "✏️ 필기 OFF";
+      $("toggle-ink-btn").classList.toggle("active-tool", inkEnabled);
+      canvas.classList.toggle("drawing-mode", inkEnabled);
+      $("ink-toolbar").classList.toggle("hidden", !inkEnabled);
+      resizeCanvas();
+    };
+
+    $("ink-toolbar").querySelectorAll("[data-pen]").forEach((btn) => {
+      btn.onclick = () => {
+        $("ink-toolbar").querySelectorAll("[data-pen]").forEach((b) => b.classList.remove("active-tool"));
+        btn.classList.add("active-tool");
+        currentPen = btn.dataset.pen;
+      };
+    });
+
+    // 여백늘리기 / 여백줄이기 (기본 12px, 180px 단위 조절)
+    const updateStagePadding = (nextPad) => {
+      extraPad = Math.max(12, nextPad);
+      const stage = $("draw-stage");
+      stage.style.paddingBottom = `${extraPad}px`;
+      stage.style.minHeight = extraPad > 12 ? `${360 + extraPad}px` : "";
+      resizeCanvas();
+    };
+
+    $("ink-expand-btn").onclick = () => {
+      updateStagePadding(extraPad + 180);
+    };
+
+    $("ink-shrink-btn").onclick = () => {
+      updateStagePadding(extraPad - 180);
+    };
+
+    $("ink-undo-btn").onclick = () => {
+      if (currentStrokes.length === 0) return;
+      currentStrokes.pop();
+      redrawStrokes();
+      saveInkData();
+    };
+
+    $("ink-clear-btn").onclick = () => {
+      if (currentStrokes.length === 0) return;
+      currentStrokes = [];
+      redrawStrokes();
+      saveInkData();
+    };
+
+    $("login-btn").onclick = () => signInWithPopup(auth, provider);
+    $("logout-btn").onclick = () => signOut(auth);
+    $("back-home-btn").onclick = () => {
+      $("view-quiz").classList.add("hidden");
+      $("view-home").classList.remove("hidden");
+      renderDashboard();
+    };
+    $("img-modal").onclick = () => $("img-modal").classList.add("hidden");
+    $("q-img").onclick = () => {
+      if (inkEnabled) return;
+      $("modal-img").src = $("q-img").src;
+      $("img-modal").classList.remove("hidden");
+    };
+
+    // 학습 모드 선택
+    $("mode-list").querySelectorAll(".mode-chip").forEach((btn) => {
+      btn.onclick = () => {
+        $("mode-list").querySelectorAll(".mode-chip").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentMode = btn.dataset.mode;
+        seqIndex = 0;
+        renderDashboard();
+      };
+    });
+
+    // 출제 방식(랜덤 / 순서대로) 선택
+    $("order-list").querySelectorAll(".order-chip").forEach((btn) => {
+      btn.onclick = () => {
+        $("order-list").querySelectorAll(".order-chip").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentOrder = btn.dataset.order;
+        seqIndex = 0;
+      };
+    });
+
+    function renderExplanation(text) {
+      if (!text) return "해설이 없습니다.";
+      const lines = text.split("\n");
+      let html = "";
+      let inTable = false;
+      let tableRows = [];
+
+      const flushTable = () => {
+        if (!inTable || tableRows.length === 0) return;
+        html += "<table>";
+        tableRows.forEach((row, idx) => {
+          const cells = row
+            .split("|")
+            .map((c) => c.trim())
+            .filter((_, i, arr) => !(i === 0 && arr[0] === "") && !(i === arr.length - 1 && arr[arr.length - 1] === ""));
+          if (cells.every((c) => /^[-:]+$/.test(c))) return;
+          const tag = idx === 0 ? "th" : "td";
+          html += "<tr>" + cells.map((c) => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
+        });
+        html += "</table>";
+        inTable = false;
+        tableRows = [];
+      };
+
+      for (const line of lines) {
+        if (line.trim().startsWith("|") && line.includes("|")) {
+          inTable = true;
+          tableRows.push(line.trim());
+        } else {
+          flushTable();
+          html += line.replace(/</g, "&lt;").replace(/>/g, "&gt;") + "<br/>";
+        }
+      }
+      flushTable();
+      return html;
+    }
+
+    async function loadAllSubjects() {
+      let loadedCount = 0;
+      for (const s of SUBJECTS) {
+        try {
+          const res = await fetch(`./${s.code}/${s.code}_questions.json`);
+          if (res.ok) {
+            const arr = await res.json();
+            questionsBySubj[s.code] = Array.isArray(arr) ? arr : [];
+            loadedCount += questionsBySubj[s.code].length;
+          } else {
+            questionsBySubj[s.code] = [];
+          }
+        } catch {
+          questionsBySubj[s.code] = [];
+        }
+      }
+      $("load-status").textContent = `로드된 총 문제: ${loadedCount}개`;
+      renderDashboard();
+    }
+
+    async function loadUserProgress(uid) {
+      progressMap = {};
+      const snap = await getDocs(collection(db, "users", uid, "progress"));
+      snap.forEach((d) => { progressMap[d.id] = d.data(); });
+      renderDashboard();
+    }
+
+    function renderDashboard() {
+      const grid = $("subject-grid");
+      grid.innerHTML = "";
+      SUBJECTS.forEach((s) => {
+        const list = getFilteredPool(s.code);
+        const total = list.length;
+        let solved = 0, correct = 0;
+        list.forEach((q) => {
+          const p = progressMap[q.id];
+          if (p && p.attempts > 0) {
+            solved++;
+            if (p.streak >= 1) correct++;
+          }
+        });
+        const rate = solved > 0 ? Math.round((correct / solved) * 100) : 0;
+
+        const btn = document.createElement("button");
+        btn.className = "subj-btn" + (total === 0 ? " disabled" : "");
+        btn.innerHTML = `
+          <span class="name">${s.name} (${s.code})</span>
+          <span class="meta">${total === 0 ? "해당 모드 문제 없음" : `총 ${total}문제 · 풀이 ${solved} · 정답률 ${rate}%`}</span>
+          <div class="bar-bg"><div class="bar-fill" style="width:${rate}%"></div></div>
+        `;
+        if (total > 0) {
+          btn.onclick = () => startSubject(s.code);
+        }
+        grid.appendChild(btn);
+      });
+    }
+
+    function getFilteredPool(code) {
+      const list = questionsBySubj[code] || [];
+      if (currentMode === "이론" || currentMode === "계산") {
+        return list.filter((q) => q.q_type === currentMode);
+      }
+      if (currentMode === "review") {
+        return list.filter((q) => {
+          const p = progressMap[q.id];
+          return p && (p.wrong > 0 || p.is_starred);
+        });
+      }
+      return list;
+    }
+
+    function pickWeighted(pool) {
+      const weights = pool.map((q) => (progressMap[q.id]?.weight ?? 10));
+      const sum = weights.reduce((a, b) => a + b, 0);
+      let r = Math.random() * sum;
+      for (let i = 0; i < pool.length; i++) {
+        r -= weights[i];
+        if (r <= 0) return pool[i];
+      }
+      return pool[0];
+    }
+
+    function pickNextQuestion(pool) {
+      if (currentOrder === "sequential") {
+        if (seqIndex >= pool.length) seqIndex = 0;
+        const q = pool[seqIndex];
+        $("q-seq-text").textContent = `(${seqIndex + 1} / ${pool.length})`;
+        seqIndex++;
+        return q;
+      }
+      $("q-seq-text").textContent = "";
+      return pickWeighted(pool);
+    }
+
+    function startSubject(code) {
+      currentSubj = code;
+      seqIndex = 0;
+      const pool = getFilteredPool(code);
+      if (pool.length === 0) {
+        alert("선택한 모드에 해당하는 문제가 없습니다.");
+        return;
+      }
+      $("view-home").classList.add("hidden");
+      $("view-quiz").classList.remove("hidden");
+      showQuestion(pickNextQuestion(pool));
+    }
+
+    function resolveImagePath(subjCode, rawPath) {
+      if (!rawPath) return "";
+      const p = rawPath.trim();
+      if (p.startsWith("http") || p.startsWith("./")) return p;
+      if (p.startsWith(`${subjCode}/`)) return `./${p}`;
+      return `./${subjCode}/${p}`;
+    }
+
+    function extractOptions(q) {
+      if (Array.isArray(q.options) && q.options.length > 0) return q.options;
+      if (Array.isArray(q.choices) && q.choices.length > 0) return q.choices;
+      return [q.opt_1, q.opt_2, q.opt_3, q.opt_4].map((v) => v ?? "");
+    }
+
+    function showQuestion(q) {
+      currentQ = q;
+      answered = false;
+      updateStagePadding(12);
+
+      // 힌트 박스 초기화
+      $("hint-box").classList.add("hidden");
+      $("hint-box").innerHTML = "";
+      $("hint-btn").classList.remove("active-tool");
+
+      const p = progressMap[q.id] || {};
+
+      $("q-subj-badge").textContent = currentSubj;
+      $("q-type-badge").textContent = q.q_type || "이론";
+      $("q-id-text").textContent = q.id;
+      $("q-text").textContent = q.question || "";
+      $("star-btn").textContent = p.is_starred ? "★ 별표됨" : "☆ 별표";
+      $("exp-box").classList.add("hidden");
+      $("memo-input").value = p.memo || "";
+
+      if (q.image) {
+        $("q-img").src = resolveImagePath(currentSubj, q.image);
+        $("q-img").onload = () => resizeCanvas();
+        $("q-diagram").classList.remove("hidden");
+      } else {
+        $("q-diagram").classList.add("hidden");
+      }
+
+      const optList = $("opt-list");
+      optList.innerHTML = "";
+      const opts = extractOptions(q);
+      opts.forEach((text, i) => {
+        const num = i + 1;
+        const btn = document.createElement("button");
+        btn.className = "opt";
+        const cleanText = String(text).replace(/^\s*([①②③④⑤]|\d+[.)])\s*/, "");
+        btn.textContent = `${["①","②","③","④"][i] || `${num}.`} ${cleanText}`;
+        btn.onclick = () => selectAnswer(num, btn);
+        optList.appendChild(btn);
+      });
+
+      try {
+        currentStrokes = p.ink ? JSON.parse(p.ink) : [];
+      } catch {
+        currentStrokes = [];
+      }
+
+      renderMath([$("q-text"), $("opt-list")]);
+      setTimeout(resizeCanvas, 120);
+    }
+
+    async function selectAnswer(chosen, btnEl) {
+      if (answered) return;
+      answered = true;
+      const isCorrect = Number(chosen) === Number(currentQ.answer);
+
+      const buttons = $("opt-list").querySelectorAll(".opt");
+      buttons.forEach((b, i) => {
+        if (i + 1 === Number(currentQ.answer)) b.classList.add("correct");
+        else if (b === btnEl && !isCorrect) b.classList.add("wrong");
+      });
+
+      $("result-title").textContent = isCorrect ? "⭕ 정답입니다!" : `❌ 오답입니다. (정답: ${currentQ.answer}번)`;
+      $("result-title").style.color = isCorrect ? "var(--ok)" : "var(--bad)";
+      $("exp-content").innerHTML = renderExplanation(currentQ.explanation);
+      $("exp-box").classList.remove("hidden");
+
+      renderMath([$("exp-content")]);
+
+      const prev = progressMap[currentQ.id] || {
+        attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: ""
+      };
+      const updated = {
+        ...prev,
+        attempts: prev.attempts + 1,
+        correct: prev.correct + (isCorrect ? 1 : 0),
+        wrong: prev.wrong + (isCorrect ? 0 : 1),
+        streak: isCorrect ? prev.streak + 1 : 0,
+        weight: isCorrect
+          ? (prev.streak + 1 >= 3 ? 1 : Math.max(prev.weight - 5, 3))
+          : Math.min(prev.weight + 15, 100),
+        last_reviewed: new Date().toISOString()
+      };
+      progressMap[currentQ.id] = updated;
+
+      if (currentUser) {
+        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), updated, { merge: true });
+      }
+    }
+
+    $("star-btn").onclick = async () => {
+      if (!currentQ) return;
+      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: "" };
+      const nextStar = !prev.is_starred;
+      progressMap[currentQ.id] = { ...prev, is_starred: nextStar };
+      $("star-btn").textContent = nextStar ? "★ 별표됨" : "☆ 별표";
+      if (currentUser) {
+        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { is_starred: nextStar }, { merge: true });
+      }
+    };
+
+    $("save-memo-btn").onclick = async () => {
+      if (!currentQ) return;
+      const memo = $("memo-input").value.trim();
+      const prev = progressMap[currentQ.id] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: "" };
+      progressMap[currentQ.id] = { ...prev, memo };
+      if (currentUser) {
+        await setDoc(doc(db, "users", currentUser.uid, "progress", currentQ.id), { memo }, { merge: true });
+      }
+      alert("메모가 저장되었습니다.");
+    };
+
+    $("next-q-btn").onclick = () => {
+      const pool = getFilteredPool(currentSubj);
+      showQuestion(pickNextQuestion(pool));
+    };
+
+    onAuthStateChanged(auth, async (user) => {
+      currentUser = user;
+      if (user) {
+        $("login-btn").classList.add("hidden");
+        $("logout-btn").classList.remove("hidden");
+        $("user-name").textContent = `${user.displayName}님`;
+        await loadUserProgress(user.uid);
+      } else {
+        $("login-btn").classList.remove("hidden");
+        $("logout-btn").classList.add("hidden");
+        $("user-name").textContent = "";
+        progressMap = {};
+        renderDashboard();
+      }
+    });
+
+    loadAllSubjects();
+  </script>
+</body>
+</html>
