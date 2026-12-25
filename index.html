@@ -198,7 +198,7 @@
 
     let currentUser = null;
     let questionsBySubj = {};
-    let progressMap = {}; // questionId -> {attempts, correct, wrong, streak, weight, is_starred, memo}
+    let progressMap = {};
     let currentSubj = null;
     let currentMode = "all";
     let currentQ = null;
@@ -263,7 +263,7 @@
       return html;
     }
 
-    // 6과목 JSON 자동 로드
+    // 6과목 JSON 자동 로드 (저장소 루트의 CE, CT, EM, KEC, MA, PE 폴더 기준)
     async function loadAllSubjects() {
       let loadedCount = 0;
       for (const s of SUBJECTS) {
@@ -360,6 +360,15 @@
       showQuestion(pickWeighted(pool));
     }
 
+    // 이미지 경로 자동 보정 ("KEC/images/..." 및 "images/..." 모두 호환)
+    function resolveImagePath(subjCode, rawPath) {
+      if (!rawPath) return "";
+      const p = rawPath.trim();
+      if (p.startsWith("http") || p.startsWith("./")) return p;
+      if (p.startsWith(`${subjCode}/`)) return `./${p}`;
+      return `./${subjCode}/${p}`;
+    }
+
     function showQuestion(q) {
       currentQ = q;
       answered = false;
@@ -374,10 +383,7 @@
       $("memo-input").value = p.memo || "";
 
       if (q.image) {
-        const imgPath = q.image.startsWith("./") || q.image.startsWith("http")
-          ? q.image
-          : `./${currentSubj}/${q.image}`;
-        $("q-img").src = imgPath;
+        $("q-img").src = resolveImagePath(currentSubj, q.image);
         $("q-diagram").classList.remove("hidden");
       } else {
         $("q-diagram").classList.add("hidden");
