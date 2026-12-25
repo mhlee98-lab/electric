@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+original_html = r"""<!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
@@ -8,6 +8,7 @@
   <!-- 스마트폰 홈 화면 앱(PWA) 설정 -->
   <link rel="manifest" href="./manifest.json" />
   <meta name="theme-color" content="#0f172a" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="전기기사" />
@@ -99,15 +100,24 @@
     }
     .hint-box strong { color: #fbbf24; }
 
-    /* 필기 툴바 & 캔버스 영역 */
+    /* 필기 툴바 & 캔버스 영역 (1줄 아이콘 전용) */
     .ink-toolbar {
-      display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
-      margin-bottom: 10px; padding: 10px; border-radius: 10px;
+      display: flex; gap: 6px; flex-wrap: nowrap; align-items: center;
+      margin-bottom: 10px; padding: 6px 8px; border-radius: 10px;
       background: var(--card-sub); border: 1px solid var(--border);
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
     }
+    .ink-toolbar::-webkit-scrollbar { display: none; }
     .ink-toolbar button {
-      padding: 8px 12px; font-size: 13px;
+      flex: 0 0 auto;
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 6px 8px; min-width: 34px; height: 34px;
     }
+    .ink-toolbar button svg {
+      width: 18px; height: 18px; display: block;
+    }
+
     .draw-stage {
       position: relative;
       border-radius: 12px;
@@ -136,7 +146,6 @@
       body { padding: 8px; }
       .card { padding: 14px; border-radius: 14px; }
       .draw-stage { padding-bottom: 12px; }
-      .ink-toolbar button { flex: 1 1 auto; text-align: center; }
     }
 
     .q-text { font-size: 17px; font-weight: 600; margin-bottom: 14px; white-space: pre-wrap; }
@@ -230,16 +239,32 @@
       <!-- 힌트 미리보기 박스 -->
       <div id="hint-box" class="hint-box hidden"></div>
 
-      <!-- 필기 도구 모음 (필기 ON일 때 표시) -->
+      <!-- 필기 도구 모음 (필기 ON일 때 표시, 1줄 아이콘 전용) -->
       <div id="ink-toolbar" class="ink-toolbar hidden">
-        <button class="small secondary active-tool" data-pen="red">빨간펜</button>
-        <button class="small secondary" data-pen="blue">파란펜</button>
-        <button class="small secondary" data-pen="hl">형광펜</button>
-        <button class="small secondary" data-pen="eraser">🧽 지우개</button>
-        <button id="ink-expand-btn" class="small secondary">여백늘리기</button>
-        <button id="ink-shrink-btn" class="small secondary">여백줄이기</button>
-        <button id="ink-undo-btn" class="small secondary">↩ 취소</button>
-        <button id="ink-clear-btn" class="small secondary">🗑 전체 지움</button>
+        <button class="small secondary active-tool" data-pen="red" title="빨간펜">
+          <svg viewBox="0 0 24 24" fill="#ef4444" stroke="#ef4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+        </button>
+        <button class="small secondary" data-pen="blue" title="파란펜">
+          <svg viewBox="0 0 24 24" fill="#38bdf8" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+        </button>
+        <button class="small secondary" data-pen="hl" title="형광펜">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#facc15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11-6 6v3h9l3-3"/><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4"/></svg>
+        </button>
+        <button class="small secondary" data-pen="eraser" title="지우개">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m7 21-4.3-4.3c-1-1-1-2.5 0-3.4l9.6-9.6c1-1 2.5-1 3.4 0l5.6 5.6c1 1 1 2.5 0 3.4L13 21"/><path d="M22 21H7"/><path d="m5 11 9 9"/></svg>
+        </button>
+        <button id="ink-expand-btn" class="small secondary" title="여백늘리기">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+        </button>
+        <button id="ink-shrink-btn" class="small secondary" title="여백줄이기">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg>
+        </button>
+        <button id="ink-undo-btn" class="small secondary" title="취소">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
+        </button>
+        <button id="ink-clear-btn" class="small secondary" title="전체 지움">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+        </button>
       </div>
 
       <!-- 문제 + 도면 + 보기 + 투명 필기 캔버스 -->
@@ -821,3 +846,9 @@
   </script>
 </body>
 </html>
+"""
+
+with open("index.html", "w", encoding="utf-8") as f:
+    f.write(original_html)
+
+print("index.html generated successfully:", len(original_html), "bytes")
