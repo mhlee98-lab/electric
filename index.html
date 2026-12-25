@@ -426,7 +426,8 @@
         const num = i + 1;
         const btn = document.createElement("button");
         btn.className = "opt";
-        btn.textContent = `${["①","②","③","④"][i] || `${num}.`} ${text}`;
+        const cleanText = String(text).replace(/^\s*([①②③④⑤]|\d+[.)])\s*/, "");
+		btn.textContent = `${["①","②","③","④"][i] || `${num}.`} ${cleanText}`;
         btn.onclick = () => selectAnswer(num, btn);
         optList.appendChild(btn);
       });
