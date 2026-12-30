@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>회원관리 및 대분류 변수 설정 (Admin)</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --blue:#3b82f6; --green:#10b981; --red:#ef4444; --amber:#f59e0b; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif; background:var(--bg); color:var(--text); padding:20px; }
+    .wrap { max-width:980px; margin:0 auto; }
+    .header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:18px; }
+    .header h1 { margin:0; font-size:21px; }
+    .btn { padding:9px 14px; border:none; border-radius:8px; font-weight:700; cursor:pointer; font-size:13px; color:#fff; background:var(--blue); }
+    .btn.gray { background:#475569; }
+    .btn.green { background:var(--green); }
+    .btn.red { background:var(--red); }
+    .btn.amber { background:var(--amber); color:#0f172a; }
+    .btn.sm { padding:6px 10px; font-size:12px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:16px; }
+    .auth-box { max-width:400px; margin:60px auto; text-align:center; }
+    .auth-box input, .form-grid input, .form-grid textarea { width:100%; padding:10px; margin:4px 0; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:#fff; font-family:inherit; }
+    .nav-tabs { display:flex; gap:8px; margin-bottom:16px; }
+    .nav-tab { padding:10px 16px; border-radius:10px; border:1px solid var(--border); background:var(--card); color:var(--muted); font-weight:700; cursor:pointer; }
+    .nav-tab.active { background:var(--blue); color:#fff; border-color:var(--blue); }
+    .toolbar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; align-items:center; }
+    .toolbar input { flex:1; min-width:200px; padding:9px 12px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:#fff; }
+    .tab { padding:7px 12px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:var(--muted); cursor:pointer; font-size:13px; }
+    .tab.active { background:var(--blue); color:#fff; border-color:var(--blue); }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { padding:12px 10px; border-bottom:1px solid var(--border); text-align:left; vertical-align:middle; }
+    th { color:var(--muted); font-weight:600; }
+    .badge { display:inline-block; padding:3px 8px; border-radius:999px; font-size:11px; font-weight:700; }
+    .badge.ok { background:rgba(16,185,129,.2); color:#34d399; }
+    .badge.wait { background:rgba(245,158,11,.2); color:#fbbf24; }
+    .badge.pub { background:rgba(59,130,246,.2); color:#60a5fa; }
+    .prog-checks { display:flex; gap:8px; flex-wrap:wrap; }
+    .prog-checks label { display:inline-flex; align-items:center; gap:4px; background:#0f172a; padding:4px 8px; border-radius:6px; border:1px solid var(--border); cursor:pointer; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin-bottom:16px; }
+    .stat-box { background:#0f172a; padding:14px; border-radius:10px; border:1px solid var(--border); }
+    .stat-box .num { font-size:22px; font-weight:800; margin-top:4px; }
+    .form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; }
+    .muted { color:var(--muted); font-size:12px; }
+    .table-wrap { overflow-x:auto; }
+    #msg { margin-top:10px; font-size:13px; color:#38bdf8; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <!-- 관리자 로그인 -->
+  <div id="login-view" class="card auth-box">
+    <h2>⚙️ 관리자 콘솔</h2>
+    <p class="muted">관리자 계정으로 로그인하세요.</p>
+    <button id="btn-google" class="btn" style="width:100%;margin-bottom:12px;">Google 관리자 로그인</button>
+    <hr style="border:0;border-top:1px solid var(--border);margin:14px 0;">
+    <input id="adm-email" type="email" placeholder="관리자 이메일" />
+    <input id="adm-pw" type="password" placeholder="비밀번호" />
+    <button id="btn-email-login" class="btn gray" style="width:100%;margin-top:6px;">이메일 로그인</button>
+    <div id="login-err" style="color:#f87171;font-size:13px;margin-top:10px;"></div>
+  </div>
+
+  <!-- 관리자 메인 화면 -->
+  <div id="admin-view" style="display:none;">
+    <div class="header">
+      <div>
+        <h1>⚙️ 회원 승인 및 대분류(A01, A02…) 변수 관리</h1>
+        <div id="admin-info" class="muted"></div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn gray" onclick="location.href='./index.html'">⚡ 학습앱으로 이동</button>
+        <button id="btn-refresh" class="btn">🔄 새로고침</button>
+        <button id="btn-logout" class="btn red">로그아웃</button>
+      </div>
+    </div>
+
+    <div class="nav-tabs">
+      <button class="nav-tab active" data-panel="panel-members">👥 회원 승인 및 권한 관리</button>
+      <button class="nav-tab" data-panel="panel-programs">📚 대분류(A01, A02…) & 과목 변수 관리</button>
+    </div>
+
+    <!-- 패널 1: 회원 관리 -->
+    <div id="panel-members">
+      <div class="stats">
+        <div class="stat-box"><div class="muted">전체 회원</div><div id="st-total" class="num">0</div></div>
+        <div class="stat-box"><div class="muted">승인 완료</div><div id="st-approved" class="num" style="color:#34d399;">0</div></div>
+        <div class="stat-box"><div class="muted">승인 대기</div><div id="st-pending" class="num" style="color:#fbbf24;">0</div></div>
+      </div>
+
+      <div class="card">
+        <div class="toolbar">
+          <input id="search-input" type="text" placeholder="이메일 또는 이름 검색..." />
+          <button class="tab active" data-filter="all">전체</button>
+          <button class="tab" data-filter="pending">승인 대기</button>
+          <button class="tab" data-filter="approved">승인 완료</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>회원 정보</th>
+                <th>가입방식 / 최근접속</th>
+                <th>승인 상태</th>
+                <th>대분류 접근 권한 (동적 연동)</th>
+                <th>관리</th>
+              </tr>
+            </thead>
+            <tbody id="member-tbody">
+              <tr><td colspan="5" class="muted">불러오는 중...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- 패널 2: 대분류 & 과목 변수 관리 -->
+    <div id="panel-programs" style="display:none;">
+      <div class="card">
+        <h3 style="margin-top:0;">➕ 대분류(폴더) 추가 / 수정</h3>
+        <p class="muted">GitHub에 새 폴더(예: <strong>A03</strong>)를 올린 뒤 아래 변수만 입력해 저장하면 코드 수정 없이 즉시 학습앱에 반영됩니다.</p>
+
+        <div class="form-grid">
+          <div>
+            <label class="muted">대분류 코드 (GitHub 폴더명, 예: A01, A02, A03)</label>
+            <input id="p-code" type="text" placeholder="예: A03" />
+          </div>
+          <div>
+            <label class="muted">화면 표시 이름</label>
+            <input id="p-name" type="text" placeholder="예: 소방설비기사 기출 (A03)" />
+          </div>
+          <div>
+            <label class="muted">정렬 순서 (숫자)</label>
+            <input id="p-order" type="number" value="3" />
+          </div>
+          <div style="display:flex;align-items:center;padding-top:18px;">
+            <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+              <input id="p-public" type="checkbox" style="width:auto;" />
+              <span>전체 공개 (체크 해제 시 승인+권한 부여 회원만 접근)</span>
+            </label>
+          </div>
+        </div>
+
+        <div style="margin-top:10px;">
+          <label class="muted">과목 목록 — 한 줄에 하나씩 <strong>폴더코드:과목명</strong> 형식으로 입력 (JSON 파일명: <code>코드_questions.json</code>)</label>
+          <textarea id="p-subjects" rows="5" placeholder="SUB1:1과목명&#10;SUB2:2과목명&#10;SUB3:3과목명"></textarea>
+        </div>
+
+        <div style="display:flex;gap:8px;margin-top:12px;">
+          <button id="btn-save-prog" class="btn green">💾 대분류 저장</button>
+          <button id="btn-clear-prog" class="btn gray">입력 초기화</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0;">📂 등록된 대분류 목록</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>순서 / 코드</th>
+                <th>표시 이름</th>
+                <th>공개 여부</th>
+                <th>과목 목록</th>
+                <th>관리</th>
+              </tr>
+            </thead>
+            <tbody id="prog-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div id="msg"></div>
+  </div>
+</div>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+  import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+  import { getFirestore, collection, getDocs, doc, setDoc, updateDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+  // ★ 관리자 이메일을 본인 이메일로 수정하세요 (Firestore 규칙과 동일하게)
+  const ADMIN_EMAILS = ["본인이메일@gmail.com"];
+
+  // 최초 1회 자동 시드용 기본 대분류
+  const DEFAULT_PROGRAMS = [
+    {
+      code: "A01",
+      name: "전기기사 핵심기출 (A01)",
+      order: 1,
+      isPublic: true,
+      subjects: [
+        { code: "EM", name: "전기자기학" },
+        { code: "PE", name: "전력공학" },
+        { code: "MA", name: "전기기기" },
+        { code: "CE", name: "회로이론" },
+        { code: "CT", name: "제어공학" },
+        { code: "KEC", name: "전기설비기술기준" }
+      ]
+    },
+    {
+      code: "A02",
+      name: "신규 기출문제 (A02)",
+      order: 2,
+      isPublic: false,
+      subjects: [
+        { code: "SUB1", name: "1과목" },
+        { code: "SUB2", name: "2과목" }
+      ]
+    }
+  ];
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDc82X5-6riQglSL8tkUvJlhq5Kbax0hYk",
+    authDomain: "electric-quiz-c5a16.firebaseapp.com",
+    projectId: "electric-quiz-c5a16",
+    storageBucket: "electric-quiz-c5a16.firebasestorage.app",
+    messagingSenderId: "971111631455",
+    appId: "1:971111631455:web:b2ee9de1f7ef72402ae9ea"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+  const provider = new GoogleAuthProvider();
+
+  let allPrograms = [];
+  let allMembers = [];
+  let currentFilter = "all";
+
+  const loginView = document.getElementById("login-view");
+  const adminView = document.getElementById("admin-view");
+  const loginErr = document.getElementById("login-err");
+  const msgEl = document.getElementById("msg");
+
+  // 탭 전환
+  document.querySelectorAll(".nav-tab").forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll(".nav-tab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("panel-members").style.display = btn.dataset.panel === "panel-members" ? "block" : "none";
+      document.getElementById("panel-programs").style.display = btn.dataset.panel === "panel-programs" ? "block" : "none";
+    };
+  });
+
+  document.getElementById("btn-google").onclick = async () => {
+    loginErr.textContent = "";
+    try { await signInWithPopup(auth, provider); } catch (e) { loginErr.textContent = e.message; }
+  };
+
+  document.getElementById("btn-email-login").onclick = async () => {
+    loginErr.textContent = "";
+    const email = document.getElementById("adm-email").value.trim();
+    const pw = document.getElementById("adm-pw").value;
+    try { await signInWithEmailAndPassword(auth, email, pw); } catch (e) { loginErr.textContent = "로그인 실패: " + e.message; }
+  };
+
+  document.getElementById("btn-logout").onclick = () => signOut(auth);
+  document.getElementById("btn-refresh").onclick = () => loadAll();
+  document.getElementById("search-input").oninput = () => renderMemberTable();
+
+  document.querySelectorAll(".tab").forEach(btn => {
+    btn.onclick = () => {
+      document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentFilter = btn.dataset.filter;
+      renderMemberTable();
+    };
+  });
+
+  onAuthStateChanged(auth, async (user) => {
+    if (user && ADMIN_EMAILS.includes(user.email)) {
+      loginView.style.display = "none";
+      adminView.style.display = "block";
+      document.getElementById("admin-info").textContent = `관리자: ${user.email}`;
+      await loadAll();
+    } else {
+      loginView.style.display = "block";
+      adminView.style.display = "none";
+      if (user) {
+        loginErr.textContent = `접근 권한 없음 (${user.email}). 관리자 계정으로 로그인하세요.`;
+        await signOut(auth);
+      }
+    }
+  });
+
+  async function loadAll() {
+    msgEl.textContent = "데이터를 불러오는 중...";
+    await loadPrograms();
+    await loadMembers();
+    msgEl.textContent = `동기화 완료 (${new Date().toLocaleTimeString()}) — 대분류 ${allPrograms.length}개 / 회원 ${allMembers.length}명`;
+  }
+
+  // ---------- 대분류(programs) 로드 및 관리 ----------
+  async function loadPrograms() {
+    const snap = await getDocs(collection(db, "programs"));
+    if (snap.empty) {
+      // 최초 실행 시 A01, A02 기본 데이터 자동 생성
+      for (const p of DEFAULT_PROGRAMS) {
+        await setDoc(doc(db, "programs", p.code), p);
+      }
+      allPrograms = JSON.parse(JSON.stringify(DEFAULT_PROGRAMS));
+    } else {
+      allPrograms = snap.docs.map(d => ({ code: d.id, ...d.data() }));
+    }
+    allPrograms.sort((a, b) => (a.order || 99) - (b.order || 99) || a.code.localeCompare(b.code));
+    renderProgramTable();
+  }
+
+  function renderProgramTable() {
+    const tbody = document.getElementById("prog-tbody");
+    tbody.innerHTML = "";
+    allPrograms.forEach(p => {
+      const subjStr = (p.subjects || []).map(s => `${s.code}(${s.name})`).join(", ");
+      const tr = document.createElement("tr");
+      tr.innerHTML = `
+        <td><strong>#${p.order || 0}</strong> · <span style="color:#38bdf8;font-weight:800;">${p.code}</span></td>
+        <td>${p.name}</td>
+        <td><span class="badge ${p.isPublic ? "pub" : "wait"}">${p.isPublic ? "전체 공개" : "승인 회원 전용"}</span></td>
+        <td class="muted">${subjStr || "없음"}</td>
+        <td>
+          <div style="display:flex;gap:6px;">
+            <button class="btn sm btn-edit-prog" data-code="${p.code}">수정</button>
+            <button class="btn sm red btn-del-prog" data-code="${p.code}">삭제</button>
+          </div>
+        </td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    tbody.querySelectorAll(".btn-edit-prog").forEach(btn => {
+      btn.onclick = () => {
+        const p = allPrograms.find(x => x.code === btn.dataset.code);
+        if (!p) return;
+        document.getElementById("p-code").value = p.code;
+        document.getElementById("p-name").value = p.name;
+        document.getElementById("p-order").value = p.order || 1;
+        document.getElementById("p-public").checked = !!p.isPublic;
+        document.getElementById("p-subjects").value = (p.subjects || []).map(s => `${s.code}:${s.name}`).join("\n");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+    });
+
+    tbody.querySelectorAll(".btn-del-prog").forEach(btn => {
+      btn.onclick = async () => {
+        const code = btn.dataset.code;
+        if (!confirm(`대분류 [${code}] 설정을 삭제하시겠습니까? (GitHub 파일은 지워지지 않습니다)`)) return;
+        await deleteDoc(doc(db, "programs", code));
+        await loadAll();
+        msgEl.textContent = `🗑️ 대분류 [${code}] 삭제 완료`;
+      };
+    });
+  }
+
+  document.getElementById("btn-clear-prog").onclick = () => {
+    document.getElementById("p-code").value = "";
+    document.getElementById("p-name").value = "";
+    document.getElementById("p-order").value = allPrograms.length + 1;
+    document.getElementById("p-public").checked = false;
+    document.getElementById("p-subjects").value = "";
+  };
+
+  document.getElementById("btn-save-prog").onclick = async () => {
+    const code = document.getElementById("p-code").value.trim().toUpperCase();
+    const name = document.getElementById("p-name").value.trim();
+    const order = Number(document.getElementById("p-order").value) || 99;
+    const isPublic = document.getElementById("p-public").checked;
+    const rawSubj = document.getElementById("p-subjects").value.trim();
+
+    if (!code || !name) {
+      alert("대분류 코드(예: A03)와 표시 이름을 입력해 주세요.");
+      return;
+    }
+
+    const subjects = rawSubj.split("\n").map(line => line.trim()).filter(Boolean).map(line => {
+      const [sCode, ...rest] = line.split(":");
+      return { code: sCode.trim(), name: (rest.join(":") || sCode).trim() };
+    });
+
+    await setDoc(doc(db, "programs", code), { code, name, order, isPublic, subjects });
+    await loadAll();
+    msgEl.textContent = `✅ 대분류 [${code}] 저장 완료! 학습앱과 회원 권한 목록에 즉시 반영됩니다.`;
+  };
+
+  // ---------- 회원(members) 로드 및 관리 ----------
+  async function loadMembers() {
+    const snap = await getDocs(collection(db, "members"));
+    allMembers = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+    allMembers.sort((a, b) => (b.createdAt || "").localeCompare(a.createdAt || ""));
+    updateStats();
+    renderMemberTable();
+  }
+
+  function updateStats() {
+    const approved = allMembers.filter(m => m.approved).length;
+    document.getElementById("st-total").textContent = allMembers.length;
+    document.getElementById("st-approved").textContent = approved;
+    document.getElementById("st-pending").textContent = allMembers.length - approved;
+  }
+
+  function renderMemberTable() {
+    const q = document.getElementById("search-input").value.trim().toLowerCase();
+    const tbody = document.getElementById("member-tbody");
+
+    const filtered = allMembers.filter(m => {
+      if (currentFilter === "approved" && !m.approved) return false;
+      if (currentFilter === "pending" && m.approved) return false;
+      if (q && !(m.email || "").toLowerCase().includes(q) && !(m.name || "").toLowerCase().includes(q)) return false;
+      return true;
+    });
+
+    if (filtered.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="5" class="muted">조건에 맞는 회원이 없습니다.</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = "";
+    filtered.forEach(m => {
+      const allowed = Array.isArray(m.allowedPrograms) ? m.allowedPrograms : [];
+      const tr = document.createElement("tr");
+
+      // 등록된 모든 대분류(A01, A02, A03...)를 동적으로 체크박스 생성
+      const progHtml = allPrograms.map(p => `
+        <label title="${p.name}">
+          <input type="checkbox" data-uid="${m.id}" data-prog="${p.code}" ${allowed.includes(p.code) ? "checked" : ""} />
+          <span>${p.code}</span>
+        </label>
+      `).join("");
+
+      const lastDate = m.lastLogin ? new Date(m.lastLogin).toLocaleString("ko-KR") : "-";
+
+      tr.innerHTML = `
+        <td>
+          <strong>${m.name || "이름없음"}</strong><br/>
+          <span class="muted">${m.email || m.id}</span>
+        </td>
+        <td>
+          <span>${m.provider === "password" ? "이메일" : "Google"}</span><br/>
+          <span class="muted">${lastDate}</span>
+        </td>
+        <td><span class="badge ${m.approved ? "ok" : "wait"}">${m.approved ? "승인됨" : "대기중"}</span></td>
+        <td><div class="prog-checks">${progHtml}</div></td>
+        <td>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="btn sm ${m.approved ? "amber" : "green"} btn-toggle" data-uid="${m.id}">
+              ${m.approved ? "승인해제" : "승인하기"}
+            </button>
+            <button class="btn sm red btn-del" data-uid="${m.id}">삭제</button>
+          </div>
+        </td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    tbody.querySelectorAll(".btn-toggle").forEach(btn => {
+      btn.onclick = async () => {
+        const uid = btn.dataset.uid;
+        const m = allMembers.find(x => x.id === uid);
+        const nextApproved = !m.approved;
+        await updateDoc(doc(db, "members", uid), { approved: nextApproved });
+        m.approved = nextApproved;
+        updateStats();
+        renderMemberTable();
+        msgEl.textContent = `✅ ${m.email} 상태를 [${nextApproved ? "승인됨" : "대기중"}]으로 변경했습니다.`;
+      };
+    });
+
+    tbody.querySelectorAll("input[type='checkbox']").forEach(chk => {
+      chk.onchange = async () => {
+        const uid = chk.dataset.uid;
+        const prog = chk.dataset.prog;
+        const m = allMembers.find(x => x.id === uid);
+        const set = new Set(Array.isArray(m.allowedPrograms) ? m.allowedPrograms : []);
+        if (chk.checked) set.add(prog); else set.delete(prog);
+        const updated = Array.from(set);
+        await updateDoc(doc(db, "members", uid), { allowedPrograms: updated });
+        m.allowedPrograms = updated;
+        msgEl.textContent = `✅ ${m.email} 접근 권한 저장: [${updated.join(", ") || "없음"}]`;
+      };
+    });
+
+    tbody.querySelectorAll(".btn-del").forEach(btn => {
+      btn.onclick = async () => {
+        const uid = btn.dataset.uid;
+        const m = allMembers.find(x => x.id === uid);
+        if (!confirm(`${m.email} 회원을 목록에서 삭제하시겠습니까?`)) return;
+        await deleteDoc(doc(db, "members", uid));
+        allMembers = allMembers.filter(x => x.id !== uid);
+        updateStats();
+        renderMemberTable();
+        msgEl.textContent = `🗑️ ${m.email} 삭제 완료`;
+      };
+    });
+  }
+</script>
+</body>
+</html>

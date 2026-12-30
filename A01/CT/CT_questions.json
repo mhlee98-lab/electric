@@ -1,0 +1,5680 @@
+[
+  {
+    "id": "CT-001",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$i = 3t^2 + 2t$[A]의 전류가 도선을 30초간 흘렀을 때 통과한 전체 전기량[Ah]은?",
+    "options": [
+      "① 4.25",
+      "② 6.75",
+      "③ 7.75",
+      "④ 8.25"
+    ],
+    "answer": "③",
+    "explanation": "$$Q = \\int_0^{30} (3t^2 + 2t) dt = [t^3 + t^2]_0^{30} = 27,900[\\text{A} \\cdot \\text{s}] = \\frac{27,900}{3,600} = 7.75[\\text{Ah}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-002",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$1[\\text{kg} \\cdot \\text{m/s}]$는 몇 [W]인가? (단, [kg]은 질량이다.)",
+    "options": [
+      "① 1",
+      "② 0.98",
+      "③ 9.8",
+      "④ 98"
+    ],
+    "answer": "③",
+    "explanation": "$$P = \\frac{W}{t}[\\text{J/s}] = [\\text{N} \\cdot \\text{m/s}] = [\\text{W}]$$\n$$1[\\text{kg} \\cdot \\text{m/s}] = 9.8[\\text{N} \\cdot \\text{m/s}] = 9.8[\\text{W}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-003",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "내부저항 $0.1[\\Omega]$인 건전지 10개를 직렬로 접속하고 이것을 한 조로 하여 5조 병렬접속하면 합성 내부저항$[\\Omega]$은?",
+    "options": [
+      "① 5",
+      "② 1",
+      "③ 0.5",
+      "④ 0.2"
+    ],
+    "answer": "④",
+    "explanation": "합성내부저항 $\\frac{1}{r} = \\frac{1}{1} + \\frac{1}{1} + \\frac{1}{1} + \\frac{1}{1} + \\frac{1}{1} = 5[\\mho]$\n$$\\therefore r = \\frac{1}{R} = 0.2[\\Omega]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-004",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R = 1[\\Omega]$의 저항을 그림과 같이 무한히 연결할 때, a, b간의 합성저항은?",
+    "options": [
+      "① 0",
+      "② 1",
+      "③ $\\infty$",
+      "④ $1 + \\sqrt{3}$"
+    ],
+    "answer": "④",
+    "explanation": "그림의 등가회로에서\n$$R_{ab} = 2R + \\frac{R \\cdot R_{ab}}{R + R_{ab}}$$\n$$R \\cdot R_{ab} + {R_{ab}}^2 = 2R^2 + 2R \\cdot R_{ab} + R \\cdot R_{ab}$$\n$${R_{ab}}^2 - 2R \\cdot R_{ab} - 2R^2 = 0$$\n$$\\therefore R_{ab} = R \\pm \\sqrt{R^2 + 2R^2} = R(1 \\pm \\sqrt{3})$$\n여기서, $R_{ab} > 0$이어야 하고 $R = 1[\\Omega]$인 경우이므로\n$$R_{ab} = R(1 + \\sqrt{3})[\\Omega]$$\n$$\\therefore R_{ab} = 1 \\times (1 + \\sqrt{3}) = 1 + \\sqrt{3}[\\Omega]$$",
+    "has_diagram": true,
+    "bbox": [
+      839,
+      426,
+      933,
+      608
+    ],
+    "image": "CT/images/CT-004.webp"
+  },
+  {
+    "id": "CT-005",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 전압계의 측정 범위를 20배로 하려면 배율기의 저항 $R_m$을 전압계의 저항 $R_s$의 몇 배로 하여야 하는가?",
+    "options": [
+      "① 30",
+      "② 10",
+      "③ 19",
+      "④ 29"
+    ],
+    "answer": "③",
+    "explanation": "배율 $m = 1 + \\frac{R_m}{R_s}$, $20 = 1 + \\frac{R_m}{R_s}$\n$$\\therefore \\frac{R_m}{R_s} = 19\\text{배}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-006",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어느 소자에 걸리는 전압은 $v = 3\\cos 3t$[V]이고, 흐르는 전류 $i = -2\\sin (3t + 10^{\\circ})$[A]이다. 전압과 전류 간의 위상차는?",
+    "options": [
+      "① $10^{\\circ}$",
+      "② $30^{\\circ}$",
+      "③ $70^{\\circ}$",
+      "④ $100^{\\circ}$"
+    ],
+    "answer": "④",
+    "explanation": "• 전압 : $v = 3\\cos 3t = 3\\sin (3t + 90^{\\circ})$\n• 전류 : $i = -2\\sin (3t + 10^{\\circ}) = 2\\sin (3t + 190^{\\circ})$\n$$\\therefore \\text{위상차 } \\theta = 190^{\\circ} - 90^{\\circ} = 100^{\\circ}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-007",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "2개의 교류전압 $v_1 = 141\\sin(120\\pi t - 30^{\\circ})$[V]와 $v_2 = 150\\cos(120\\pi t - 30^{\\circ})$[V]의 위상차를 시간으로 표시하면 몇 초인가?",
+    "options": [
+      "① $\\frac{1}{60}$",
+      "② $\\frac{1}{120}$",
+      "③ $\\frac{1}{240}$",
+      "④ $\\frac{1}{360}$"
+    ],
+    "answer": "③",
+    "explanation": "위상차 $\\theta = 60^{\\circ} - (-30^{\\circ}) = 90^{\\circ} = \\frac{\\pi}{2}$\n$$\\therefore \\text{시간 } t = \\frac{T}{4} = \\frac{1}{4f} = \\frac{1}{4 \\times 60} = \\frac{1}{240}[\\text{s}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-008",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 정현파 전압의 평균값이 191[V]이면 최댓값[V]은?",
+    "options": [
+      "약 150",
+      "약 250",
+      "약 300",
+      "약 400"
+    ],
+    "answer": 3,
+    "explanation": "$$V_{av} = \\frac{2}{\\pi} V_m = 0.637 V_m$$\n$$\\therefore V_m = \\frac{191}{0.637} \\fallingdotseq 300[\\text{V}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-009",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "삼각파의 최댓값이 1이라면 실효값, 평균값은 각각 얼마인가?",
+    "options": [
+      "\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{3}}",
+      "\\frac{1}{\\sqrt{3}}, \\frac{1}{2}",
+      "\\frac{1}{\\sqrt{2}}, \\frac{1}{2}",
+      "\\frac{1}{\\sqrt{2}}, \\frac{1}{3}"
+    ],
+    "answer": 2,
+    "explanation": "삼각파의 실효값과 평균값, 최댓값과의 관계\n실효값 $$V = \\frac{1}{\\sqrt{3}} V_m$$, 평균값 $$V_{av} = \\frac{1}{2} V_m$$, 최댓값 $$V_m = 1$$이므로\n실효값 $$V = \\frac{1}{\\sqrt{3}}$$, 평균값 $$V_{av} = \\frac{1}{2}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-010",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 파형의 파고율은?",
+    "options": [
+      "\\sqrt{2}",
+      "\\sqrt{3}",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "$$\\text{파고율} = \\frac{\\text{최댓값}}{\\text{실효값}} = \\frac{V_m}{\\frac{V_m}{\\sqrt{2}}} = \\sqrt{2}$$",
+    "has_diagram": true,
+    "bbox": [
+      584,
+      432,
+      676,
+      642
+    ],
+    "image": "CT/images/CT-010.webp"
+  },
+  {
+    "id": "CT-011",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "구형파의 파형률과 파고율은?",
+    "options": [
+      "1, 0",
+      "2, 0",
+      "1, 1",
+      "0, 1"
+    ],
+    "answer": 3,
+    "explanation": "구형파는 평균값, 실효값, 최댓값이 모두 같다.\n$$\\text{파형률} = \\frac{\\text{실효값}}{\\text{평균값}}$$, $$\\text{파고율} = \\frac{\\text{최댓값}}{\\text{실효값}}$$이므로 구형파는 파형률, 파고율이 모두 1이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-012",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$$V_1 = 100 /\\tan^{-1}\\frac{4}{3}$$, $$V_2 = 50 /\\tan^{-1}\\frac{3}{4}$$일 때 $$V_1 + V_2$$는 얼마인가?",
+    "options": [
+      "90 + j120",
+      "100 + j110",
+      "110 + j100",
+      "120 + j90"
+    ],
+    "answer": 2,
+    "explanation": "위상각 $$\\theta = \\tan^{-1}\\frac{4}{3}$$, $$\\theta = \\tan^{-1}\\frac{3}{4}$$을 직각삼각형을 이용하면\n$$V_1 = 100 /\\tan^{-1}\\frac{4}{3} = 100(\\cos\\theta + j\\sin\\theta) = 100\\left(\\frac{3}{5} + j\\frac{4}{5}\\right) = 60 + j80$$\n$$V_2 = 50 /\\tan^{-1}\\frac{3}{4} = 50(\\cos\\theta + j\\sin\\theta) = 50\\left(\\frac{4}{5} + j\\frac{3}{5}\\right) = 40 + j30$$\n$$\\therefore V_1 + V_2 = (60 + j80) + (40 + j30) = 100 + j110$$",
+    "has_diagram": true,
+    "bbox": [
+      252,
+      229,
+      311,
+      466
+    ],
+    "image": "CT/images/CT-012.webp"
+  },
+  {
+    "id": "CT-013",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "인덕턴스 $$L = 20[\\text{mH}]$$인 코일에 실효값 $$V = 50[\\text{V}]$$, 주파수 $$f = 60[\\text{Hz}]$$인 정현파 전압을 인가했을 때 코일에 축적되는 평균 자기에너지는 약 몇 [J]인가?",
+    "options": [
+      "6.3",
+      "4.4",
+      "0.63",
+      "0.44"
+    ],
+    "answer": 4,
+    "explanation": "$$W = \\frac{1}{2}LI^2 = \\frac{1}{2}L\\left(\\frac{V}{\\omega L}\\right)^2 = \\frac{1}{2} \\times 20 \\times 10^{-3} \\times \\left(\\frac{50}{377 \\times 20 \\times 10^{-3}}\\right)^2 = 0.44[\\text{J}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-014",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 콘덴서를 300[V]로 충전하는 데 9[J]의 에너지가 필요하였다. 이 콘덴서의 정전용량은 몇 [μF]인가?",
+    "options": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "answer": 2,
+    "explanation": "정전에너지\n$$W = \\frac{1}{2}CV^2$$\n$$\\therefore C = \\frac{2W}{V^2} = \\frac{2 \\times 9}{300^2} \\times 10^6 = 200[\\mu\\text{F}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-015",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "커패시터와 인덕터에서 물리적으로 급격히 변화할 수 없는 것은?",
+    "options": [
+      "커패시터와 인덕터에서 모두 전압",
+      "커패시터와 인덕터에서 모두 전류",
+      "커패시터에서 전류, 인덕터에서 전압",
+      "커패시터에서 전압, 인덕터에서 전류"
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-016",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "R-L 직렬회로에 v = 100\\sin(120\\pi t)[\\text{V}]의 전원을 연결하여 i = 2\\sin(120\\pi t - 45^\\circ)[\\text{A}]의 전류가 흐르도록 하려면 저항 R[\\Omega]의 값은?",
+    "options": [
+      "50",
+      "\\frac{50}{\\sqrt{2}}",
+      "50\\sqrt{2}",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "임피던스 Z = \\frac{V_m}{I_m} = \\frac{100}{2} = 50[\\Omega], 전압 전류의 위상차 45°이므로\n\n따라서 임피던스 3각형에서\n\\therefore R = 50\\cos 45^\\circ = \\frac{50}{\\sqrt{2}}[\\Omega]",
+    "has_diagram": true,
+    "bbox": [
+      357,
+      210,
+      412,
+      323
+    ],
+    "image": "CT/images/CT-016.webp"
+  },
+  {
+    "id": "CT-017",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "R=20[\\Omega], L=0.1[\\text{H}]의 직렬회로에 60[\\text{Hz}], 115[\\text{V}]의 교류전압이 인가되어 있다. 인덕턴스에 축적되는 자기 에너지의 평균값은 몇 [\\text{J}]인가?",
+    "options": [
+      "0.364",
+      "3.64",
+      "0.752",
+      "4.52"
+    ],
+    "answer": 1,
+    "explanation": "자기 에너지 W = \\frac{1}{2}LI^2 = \\frac{1}{2} \\times 0.1 \\times \\left( \\frac{115}{\\sqrt{20^2 + (2 \\times 3.14 \\times 60 \\times 0.1)^2}} \\right)^2 = 0.364[\\text{J}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-018",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 회로에서 전압 V를 가하니 20[\\text{A}]의 전류가 흘렀다고 한다. 이 회로의 역률은?",
+    "options": [
+      "0.8",
+      "0.6",
+      "1.0",
+      "0.9"
+    ],
+    "answer": 2,
+    "explanation": "합성 임피던스 Z = R + j(X_L - X_C) = 9 + j(15 - 3) = 9 + j12\n\\therefore \\text{역률 } \\cos\\theta = \\frac{R}{Z} = \\frac{9}{\\sqrt{9^2 + 12^2}} = 0.6",
+    "has_diagram": true,
+    "bbox": [
+      741,
+      427,
+      831,
+      650
+    ],
+    "image": "CT/images/CT-018.webp"
+  },
+  {
+    "id": "CT-019",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "정현파 교류전원 v = V_m\\sin(\\omega t + \\theta)[\\text{V}]가 인가된 R-L-C 직렬회로에 있어서 \\omega L > \\frac{1}{\\omega C}일 경우, 이 회로에 흐르는 전류 i는 인가 전압 v와 위상이 어떻게 되는가?",
+    "options": [
+      "\\tan^{-1}\\frac{\\omega L - \\frac{1}{\\omega C}}{R} 앞선다.",
+      "\\tan^{-1}\\frac{\\omega L - \\frac{1}{\\omega C}}{R} 뒤진다.",
+      "\\tan^{-1}R\\left(\\omega L - \\frac{1}{\\omega C}\\right) 앞선다.",
+      "\\tan^{-1}R\\left(\\omega L - \\frac{1}{\\omega C}\\right) 뒤진다."
+    ],
+    "answer": 2,
+    "explanation": "\\omega L > \\frac{1}{\\omega C}인 경우이므로 유도성 회로, 따라서 전류 i는 인가 전압 v보다 \\theta만큼 뒤진다.\n이때 \\theta = \\tan^{-1}\\frac{\\omega L - \\frac{1}{\\omega C}}{R}이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-020",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "저항 30[\\Omega]과 유도 리액턴스 40[\\Omega]을 병렬로 접속하고 120[\\text{V}]의 교류전압을 가했을 때 회로의 역률값은?",
+    "options": [
+      "0.6",
+      "0.7",
+      "0.8",
+      "0.9"
+    ],
+    "answer": 3,
+    "explanation": "\\cos\\theta = \\frac{X_L}{\\sqrt{R^2 + X_L^2}} = \\frac{40}{\\sqrt{30^2 + 40^2}} = 0.8",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-021",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "e_s(t) = 3e^{-5t}인 경우 그림과 같은 회로의 임피던스는?",
+    "options": [
+      "\\frac{j\\omega RC}{1 + j\\omega RC}",
+      "\\frac{1}{1 + RC}",
+      "\\frac{R}{1 - 5RC}",
+      "\\frac{1 + j\\omega RC}{R}"
+    ],
+    "answer": 3,
+    "explanation": "임피던스 Z = \\frac{1}{Y}, e_s(t) = 3e^{-5t}인 경우이므로 j\\omega = -5이다.\n임피던스 Z = \\frac{1}{Y} = \\frac{1}{\\frac{1}{R} + j\\omega C} = \\frac{R}{1 + j\\omega CR}\n여기서, j\\omega = -5이므로 Z = \\frac{R}{1 - 5CR}",
+    "has_diagram": true,
+    "bbox": [
+      680,
+      409,
+      767,
+      663
+    ],
+    "image": "CT/images/CT-021.webp"
+  },
+  {
+    "id": "CT-022",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "회로에서 $i_C$값[A]을 구하면?",
+    "options": [
+      "① $4\\pi \\times 10^{-3}\\cos 2\\pi t$",
+      "② $4\\pi \\times 10^{-4}\\sin 2\\pi t$",
+      "③ $4\\pi \\times 10^{-3}\\sin 2\\pi t$",
+      "④ $4\\pi \\times 10^{-4}\\cos 2\\pi t$"
+    ],
+    "answer": 1,
+    "explanation": "$i_C = C\\frac{de(t)}{dt} = 20\\times 10^{-6}\\times \\frac{d}{dt}100\\sin 2\\pi t = 4\\pi \\times 10^{-3}\\cos 2\\pi t[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      182,
+      329,
+      281,
+      718
+    ],
+    "image": "CT/images/CT-022.webp"
+  },
+  {
+    "id": "CT-023",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 전류 $I$[A]는?",
+    "options": [
+      "① 0.2",
+      "② 0.5",
+      "③ 0.7",
+      "④ 0.9"
+    ],
+    "answer": 2,
+    "explanation": "$I = \\dot{I}_R + \\dot{I}_L + \\dot{I}_C = \\frac{V}{R} - j\\frac{V}{X_L} + j\\frac{V}{X_C} = \\frac{1}{2} - j\\frac{1}{4} + j\\frac{1}{4} = \\frac{1}{2} = 0.5[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      465,
+      368,
+      563,
+      656
+    ],
+    "image": "CT/images/CT-023.webp"
+  },
+  {
+    "id": "CT-024",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "직렬 공진회로에서 최대가 되는 것은?",
+    "options": [
+      "① 전류",
+      "② 저항",
+      "③ 리액턴스",
+      "④ 임피던스"
+    ],
+    "answer": 1,
+    "explanation": "임피던스 최소 상태의 회로이므로 전류는 최대 상태가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-025",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R=100[\\Omega]$, $X_C=100[\\Omega]$이고 $L$만을 가변할 수 있는 $RLC$ 직렬회로가 있다. 이때 $f=500[\\text{Hz}]$, $E=100[\\text{V}]$를 인가하여 $L$을 변화시킬 때 $L$의 단자 전압 $E_L$의 최댓값은 몇 [V]인가? (단, 공진회로이다.)",
+    "options": [
+      "① 50",
+      "② 100",
+      "③ 150",
+      "④ 200"
+    ],
+    "answer": 2,
+    "explanation": "$E_L = E_C = X_L I = X_C I = X_C \\cdot \\frac{E}{R}[\\text{V}]$\n$\\therefore E_L = 100 \\cdot \\frac{100}{100} = 100[\\text{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-026",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R=2[\\Omega]$, $L=10[\\text{mH}]$, $C=4[\\mu\\text{F}]$의 직렬 공진회로의 $Q$는?",
+    "options": [
+      "① 25",
+      "② 45",
+      "③ 65",
+      "④ 85"
+    ],
+    "answer": 1,
+    "explanation": "$Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{1}{2}\\sqrt{\\frac{10\\times 10^{-3}}{4\\times 10^{-6}}} = 25$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-027",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "자체 인덕턴스 $L=0.02[\\text{mH}]$와 선택도 $Q=60$일 때 코일의 주파수 $f=2[\\text{MHz}]$였다. 이 코일의 저항[$\\Omega$]은?",
+    "options": [
+      "① 2.2",
+      "② 3.2",
+      "③ 4.2",
+      "④ 5.2"
+    ],
+    "answer": 3,
+    "explanation": "선택도 $Q = S = \\frac{\\omega_0 L}{R}$, 저항 $R = \\frac{\\omega_0 L}{Q} = \\frac{2\\pi \\times 2 \\times 10^6 \\times 0.02 \\times 10^{-3}}{60} = 4.18 \\fallingdotseq 4.2[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-028",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "어떤 $R-L-C$ 병렬회로가 병렬 공진되었을 때 합성 전류는?",
+    "options": [
+      "① 최소가 된다.",
+      "② 최대가 된다.",
+      "③ 전류는 흐르지 않는다.",
+      "④ 전류는 무한대가 된다."
+    ],
+    "answer": 1,
+    "explanation": "어드미턴스가 최소 상태가 되므로 임피던스는 최대가 되어 전류는 최소 상태가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-029",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "저항 $R$, 인덕턴스 $L$인 교류 부하에서 병렬로 $C$를 연결하여 합성 역률이 1이 되도록 하려고 한다. $C$의 값을 구하면?",
+    "options": [
+      "① $\\frac{1}{\\omega^2 L}$",
+      "② $\\frac{1}{2\\pi \\sqrt{LC}}$",
+      "③ $\\frac{L}{R^2 + \\omega^2 L^2}$",
+      "④ $\\frac{\\omega L}{R^2 + \\omega^2 L^2}$"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      788,
+      430,
+      882,
+      632
+    ],
+    "image": "CT/images/CT-029.webp"
+  },
+  {
+    "id": "CT-030",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음과 같은 회로의 공진 시 어드미턴스는?",
+    "options": [
+      "\\frac{RL}{C}",
+      "\\frac{RC}{L}",
+      "\\frac{L}{RC}",
+      "\\frac{R}{LC}"
+    ],
+    "answer": 2,
+    "explanation": "Y = j\\omega C + \\frac{1}{R + j\\omega L} = j\\omega C + \\frac{R - j\\omega L}{(R + j\\omega L)(R - j\\omega L)}\n= j\\omega C + \\frac{R - j\\omega L}{R^2 + \\omega^2 L^2} = \\frac{R}{R^2 + \\omega^2 L^2} + j\\left(\\omega C - \\frac{\\omega L}{R^2 + \\omega^2 L^2}\\right)\n• 공진 조건 \\omega C = \\frac{\\omega L}{R^2 + \\omega^2 L^2}\n• 공진 시 공진 어드미턴스 Y_0 = \\frac{R}{R^2 + \\omega^2 L^2} = \\frac{R}{\\frac{L}{C}} = \\frac{RC}{L} [\\mho]",
+    "has_diagram": true,
+    "bbox": [
+      390,
+      418,
+      462,
+      602
+    ],
+    "image": "CT/images/CT-030.webp"
+  },
+  {
+    "id": "CT-031",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 소자에 걸리는 전압과 전류가 아래와 같을 때 이 소자에서 소비되는 전력[W]은 얼마인가?\n• v(t) = 100\\sqrt{2} \\cos\\left(314t - \\frac{\\pi}{6}\\right) [\\text{V}]\n• i(t) = 3\\sqrt{2} \\cos\\left(314t + \\frac{\\pi}{6}\\right) [\\text{A}]",
+    "options": [
+      "100",
+      "150",
+      "250",
+      "300"
+    ],
+    "answer": 2,
+    "explanation": "P = VI \\cos\\theta = 100 \\times 3 \\times \\cos 60^\\circ = 150 [\\text{W}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-032",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에 주파수 60[Hz], 교류전압 200[V]의 전원이 인가되었다. R의 전력 손실을 L = 0인 때의 \\frac{1}{2}로 하면, L의 크기는 약 몇 [H]인가? (단, R = 600[\\Omega]이다.)",
+    "options": [
+      "0.59",
+      "1.59",
+      "3.62",
+      "4.62"
+    ],
+    "answer": 2,
+    "explanation": "\\frac{V^2}{R} \\times \\frac{1}{2} = \\left(\\frac{V}{\\sqrt{R^2 + \\omega^2 L^2}}\\right)^2 \\cdot R\n2R^2 = R^2 + \\omega^2 L^2\nR^2 = \\omega^2 L^2\n제곱해서 크기가 같으면 제곱하기 전의 크기도 같다.\n따라서, L = \\frac{R}{\\omega} = \\frac{R}{2\\pi f} = \\frac{600}{2\\pi \\times 60} \\fallingdotseq 1.59 [\\text{H}]",
+    "has_diagram": true,
+    "bbox": [
+      216,
+      408,
+      304,
+      656
+    ],
+    "image": "CT/images/CT-032.webp"
+  },
+  {
+    "id": "CT-033",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "22[kVA]의 부하가 역률 0.8이라면 무효전력[kVar]은?",
+    "options": [
+      "16.6",
+      "17.6",
+      "15.2",
+      "13.2"
+    ],
+    "answer": 4,
+    "explanation": "P_r = VI \\sin\\theta = 22 \\times 0.6 = 13.2 [\\text{kVar}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-034",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 회로에 전압을 115[V] 인가하였더니 유효전력이 230[W], 무효전력이 345[Var]를 지시한다면 회로에 흐르는 전류는 약 몇 [A]인가?",
+    "options": [
+      "2.5",
+      "5.6",
+      "3.6",
+      "4.5"
+    ],
+    "answer": 3,
+    "explanation": "피상전력 P_a = \\sqrt{P^2 + P_r^2} = \\sqrt{(230)^2 + (345)^2} = 414.6 [\\text{VA}]\nI = \\frac{P_a}{V} = \\frac{414.6}{115} = 3.6 [\\text{A}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "035",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "길이에 따라 비례하는 저항값을 가진 어떤 전열선에 $E_0$[V]의 전압을 인가하면 $P_0$[W]의 전력이 소비된다. 이 전열선을 잘라 원래 길이의 $\\frac{2}{3}$로 만들고 $E$[V]의 전압을 가한다면 소비전력 $P$[W]는?",
+    "options": [
+      "① $P = \\frac{P_0}{2}\\left(\\frac{E}{E_0}\\right)^2$",
+      "② $P = \\frac{3P_0}{2}\\left(\\frac{E}{E_0}\\right)^2$",
+      "③ $P = \\frac{2P_0}{3}\\left(\\frac{E}{E_0}\\right)^2$",
+      "④ $P = \\frac{\\sqrt{3}P_0}{2}\\left(\\frac{E}{E_0}\\right)^2$"
+    ],
+    "answer": 2,
+    "explanation": "전기저항 $R = \\rho\\frac{l}{S}$로 전선의 길이에 비례하므로 $\\frac{P}{P_0} = \\frac{\\frac{E^2}{\\frac{2}{3}R}}{\\frac{E_0^2}{R}}$\n$\\therefore P = \\frac{3P_0}{2}\\left(\\frac{E}{E_0}\\right)^2$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "036",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 회로의 유효전력이 80[W], 무효전력이 60[Var]이면 역률은 몇 [%]인가?",
+    "options": [
+      "① 50",
+      "② 70",
+      "③ 80",
+      "④ 90"
+    ],
+    "answer": 3,
+    "explanation": "$P_a = \\sqrt{P^2 + P_r^2} = \\sqrt{80^2 + 60^2} = 100$\n$\\therefore \\cos\\theta = \\frac{P}{P_a} = \\frac{80}{100} = 0.8$\n$\\therefore 80 [\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "037",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음의 회로에서 $I_1 = 2e^{-j\\pi/3}$, $I_2 = 5e^{j\\pi/3}$, $I_3 = 1$이다. 이 단상 회로에서의 평균 전력[W] 및 무효전력[Var]은?",
+    "options": [
+      "① 10, -9.75",
+      "② 20, 19.5",
+      "③ 20, -19.5",
+      "④ 45, 26"
+    ],
+    "answer": 4,
+    "explanation": "$I = I_1 + I_2 + I_3 = 2e^{-j\\frac{\\pi}{3}} + 5e^{j\\frac{\\pi}{3}} + 1 = 2\\left(\\cos\\frac{\\pi}{3} - j\\sin\\frac{\\pi}{3}\\right) + 5\\left(\\cos\\frac{\\pi}{3} + j\\sin\\frac{\\pi}{3}\\right) + 1$\n$= 4.5 + j2.6 [\\text{A}]$\n$E = I_3 R = 1 \\times 10 = 10 [\\text{V}]$\n$\\therefore P_a = E \\cdot I = 10(4.5 + j2.6) = 45 + j26 [\\text{VA}]$",
+    "has_diagram": true,
+    "bbox": [
+      706,
+      382,
+      804,
+      650
+    ],
+    "image": "CT/images/037.webp"
+  },
+  {
+    "id": "038",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같이 전압 $V$와 저항 $R$로 구성되는 회로 단자 $\\text{A}-\\text{B}$ 간에 적당한 저항 $R_L$을 접속하여 $R_L$에서 소비되는 전력을 최대로 하게 했다. 이때 $R_L$에서 소비되는 전력 $P$는?",
+    "options": [
+      "① $\\frac{V^2}{4R}$",
+      "② $\\frac{V^2}{2R}$",
+      "③ $R$",
+      "④ $2R$"
+    ],
+    "answer": 1,
+    "explanation": "최대전력 전달조건 $R_L = R$이므로\n최대전력 $P_{\\max} = I^2 \\cdot R_L|_{R_L=R} = \\left(\\frac{V}{R+R_L}\\right)^2 \\cdot R_L\\Big|_{R_L=R} = \\frac{V^2}{4R} [\\text{W}]$",
+    "has_diagram": true,
+    "bbox": [
+      202,
+      432,
+      281,
+      634
+    ],
+    "image": "CT/images/038.webp"
+  },
+  {
+    "id": "039",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "최댓값 $V_0$, 내부 임피던스 $Z_0 = R_0 + jX_0 (R_0 > 0)$인 전원에서 공급할 수 있는 최대전력[W]은?",
+    "options": [
+      "① $\\frac{V_0^2}{8R_0}$",
+      "② $\\frac{V_0^2}{4R_0}$",
+      "③ $\\frac{V_0^2}{2R_0}$",
+      "④ $\\frac{V_0^2}{2\\sqrt{2}R_0}$"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $V = \\frac{1}{\\sqrt{2}}V_0$\n$P_{\\max} = \\frac{V^2}{4R_0} = \\frac{\\left(\\frac{V_0}{\\sqrt{2}}\\right)^2}{4R_0} = \\frac{V_0^2}{8R_0} [\\text{W}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "040",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "내부 임피던스 $Z_g = 0.3 + j2[\\Omega]$인 발전기에 임피던스 $Z_l = 1.7 + j3[\\Omega]$인 선로를 연결하여 부하에 전력을 공급한다. 부하 임피던스 $Z_0[\\Omega]$가 어떤 값을 취할 때 부하에 최대전력이 전송되는가?",
+    "options": [
+      "① $2 - j5$",
+      "② $2 + j5$",
+      "③ 2",
+      "④ $\\sqrt{2^2 + 5^2}$"
+    ],
+    "answer": 1,
+    "explanation": "전원 내부 임피던스 $Z_s = Z_g + Z_l = 0.3 + j2 + 1.7 + j3 = 2 + j5 [\\Omega]$\n최대전력 전달조건 $Z_0 = \\overline{Z_s} = 2 - j5 [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-041",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 $i_1 = I_m \\sin\\omega t$ 일 때 개방된 2차 단자에 나타나는 유기 기전력 $e_2$는 몇 [V]인가?",
+    "options": [
+      "① $\\omega M \\sin\\omega t$",
+      "② $\\omega M \\cos\\omega t$",
+      "③ $\\omega M I_m \\sin(\\omega t - 90^\\circ)$",
+      "④ $\\omega M I_m \\sin(\\omega t + 90^\\circ)$"
+    ],
+    "answer": 3,
+    "explanation": "차동결합이므로 2차 유도기전력\n$$e_2 = -M \\frac{di_1}{dt} = -M \\frac{d}{dt} I_m \\sin\\omega t = -\\omega M I_m \\cos\\omega t = \\omega M I_m \\sin(\\omega t - 90^\\circ) \\,[\\text{V}]$$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      375,
+      298,
+      656
+    ],
+    "image": "CT/images/CT-041.webp"
+  },
+  {
+    "id": "CT-042",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "코일이 두 개 있다. 한 코일의 전류가 매초 15[A]일 때 다른 코일에는 7.5[V]의 기전력이 유기된다. 두 코일의 상호 인덕턴스[H]는?",
+    "options": [
+      "① 1",
+      "② \\frac{1}{2}",
+      "③ \\frac{1}{4}",
+      "④ 0.75"
+    ],
+    "answer": 2,
+    "explanation": "$$e_1 = M \\frac{di_2}{dt} \\text{ 에서 } 7.5 = M \\times \\frac{15}{1}$$\n$$\\therefore M = \\frac{7.5}{15} = \\frac{1}{2} \\,[\\text{H}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-043",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "직렬로 유도결합된 회로이다. 단자 a-b에서 본 등가 임피던스 $Z_{ab}$를 나타낸 식은?",
+    "options": [
+      "① $R_1 + R_2 + R_3 + j\\omega(L_1 + L_2 - 2M)$",
+      "② $R_1 + R_2 + j\\omega(L_1 + L_2 + 2M)$",
+      "③ $R_1 + R_2 + R_3 + j\\omega(L_1 + L_2 + L_3 + 2M)$",
+      "④ $R_1 + R_2 + R_3 + j\\omega(L_1 + L_2 + L_3 - 2M)$"
+    ],
+    "answer": 4,
+    "explanation": "직렬 차동결합이므로 합성 인덕턴스 $L_0 = L_1 + L_2 - 2M \\,[\\text{H}]$\n따라서 등가 직렬 임피던스\n$$Z = R_1 + j\\omega(L_1 + L_2 - 2M) + R_2 + j\\omega L_3 + R_3 = R_1 + R_2 + R_3 + j\\omega(L_1 + L_2 + L_3 - 2M)$$",
+    "has_diagram": true,
+    "bbox": [
+      722,
+      415,
+      830,
+      615
+    ],
+    "image": "CT/images/CT-043.webp"
+  },
+  {
+    "id": "CT-044",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "서로 결합하고 있는 두 코일 A와 B를 같은 방향으로 감아서 직렬로 접속하면 합성 인덕턴스가 10[mH]가 되고, 반대로 연결하면 합성 인덕턴스가 40[%] 감소한다. A코일의 자기 인덕턴스가 5[mH]라면 B코일의 자기 인덕턴스는 몇 [mH]인가?",
+    "options": [
+      "① 10",
+      "② 8",
+      "③ 5",
+      "④ 3"
+    ],
+    "answer": 4,
+    "explanation": "인덕턴스 직렬접속의 합성 인덕턴스\n① 가동결합(가극성) : $L_o = L_1 + L_2 + 2M \\,[\\text{H}]$\n② 차동결합(감극성) : $L_o = L_1 + L_2 - 2M \\,[\\text{H}]$\n합성 인덕턴스 10[mH]는 직렬 가동결합이므로\n$10 = L_A + L_B + 2M \\,[\\text{H}]$ ………… ㉠\n반대로 연결하면 차동결합이 되고 합성 인덕턴스가 40[%] 감소하면 6[mH]가 된다.\n$6 = L_A + L_B - 2M \\,[\\text{H}]$ ………… ㉡\n㉠ - ㉡ 식에서\n$M = 1 \\,[\\text{mH}]$\n$\\therefore L_B = 10 - L_A - 2M = 10 - 5 - 2 = 3 \\,[\\text{mH}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-045",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 합성 인덕턴스는?",
+    "options": [
+      "① $\\frac{L_1 L_2 + M^2}{L_1 + L_2 - 2M}$",
+      "② $\\frac{L_1 L_2 - M^2}{L_1 + L_2 - 2M}$",
+      "③ $\\frac{L_1 L_2 + M^2}{L_1 + L_2 + 2M}$",
+      "④ $\\frac{L_1 L_2 - M^2}{L_1 + L_2 + 2M}$"
+    ],
+    "answer": 2,
+    "explanation": "병렬 가동결합이므로 $L = M + \\frac{(L_1 - M)(L_2 - M)}{(L_1 - M) + (L_2 - M)} = \\frac{L_1 L_2 - M^2}{L_1 + L_2 - 2M}$",
+    "has_diagram": true,
+    "bbox": [
+      580,
+      447,
+      650,
+      615
+    ],
+    "image": "CT/images/CT-045.webp"
+  },
+  {
+    "id": "CT-046",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "자기 인덕턴스 $L_1$, $L_2$가 각각 4[mH], 9[mH]인 두 코일이 이상 결합되었다면 상호 인덕턴스 $M$[mH]은?",
+    "options": [
+      "① 6",
+      "② 6.5",
+      "③ 9",
+      "④ 36"
+    ],
+    "answer": 1,
+    "explanation": "이상 결합되었을 경우 결합계수 $k = 1$이다.\n$k = \\frac{M}{\\sqrt{L_1 L_2}}$ 에서\n$\\therefore M = k\\sqrt{L_1 L_2} = 1\\sqrt{4 \\times 9} = 6 \\,[\\text{mH}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-047",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "20[mH]의 두 자기 인덕턴스가 있다. 결합계수를 0.1부터 0.9까지 변화시킬 수 있다면 이것을 접속시켜 얻을 수 있는 합성 인덕턴스의 최댓값과 최솟값의 비는?",
+    "options": [
+      "9 : 1",
+      "13 : 1",
+      "16 : 1",
+      "19 : 1"
+    ],
+    "answer": 4,
+    "explanation": "합성 인덕턴스 $L_0 = L_1 + L_2 \\pm 2M$[H]이므로\n$L_0 = 40 \\pm 2M$[mH]\n결합계수 $k = \\frac{M}{\\sqrt{L_1 L_2}}$, 따라서 $M = k\\sqrt{L_1 L_2} = 20k$\n합성 인덕턴스의 최대, 최솟값의 비이므로 결합계수 $k = 0.9$가 된다.\n고로 $L_0 = 40 \\pm 2 \\times 20 \\times 0.9 = 40 \\pm 36$[mH]\n합성 인덕턴스의 최댓값 : 76[mH]\n합성 인덕턴스의 최솟값 : 4[mH]\n∴ 최댓값과 최솟값의 비 = 76 : 4 = 19 : 1",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-048",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "전원측 저항 1[kΩ], 부하 저항 10[Ω]일 때, 이것에 변압비 $n : 1$의 이상 변압기를 사용하여 정합을 취하려 한다. $n$의 값으로 옳은 것은?",
+    "options": [
+      "1",
+      "10",
+      "100",
+      "1,000"
+    ],
+    "answer": 2,
+    "explanation": "권수비 $a = \\frac{n_1}{n_2} = \\frac{V_1}{V_2} = \\frac{I_2}{I_1} = \\sqrt{\\frac{Z_g}{Z_L}}$\n여기서, $Z_g$ : 전원 내부 임피던스, $Z_L$ : 부하 임피던스\n$\\therefore \\frac{n_1}{n_2} = \\sqrt{\\frac{R_1}{R_2}}$\n$\\therefore \\frac{n}{1} = \\sqrt{\\frac{1,000}{10}}$\n$n = 10$",
+    "has_diagram": true,
+    "bbox": [
+      521,
+      359,
+      619,
+      661
+    ],
+    "image": "CT/images/CT-048.webp"
+  },
+  {
+    "id": "CT-049",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 그림의 교류 브리지 회로가 평형이 되는 조건은?",
+    "options": [
+      "$L = \\frac{R_1 R_2}{C}$",
+      "$L = \\frac{C}{R_1 R_2}$",
+      "$L = R_1 R_2 C$",
+      "$L = \\frac{R_2}{R_1}C$"
+    ],
+    "answer": 3,
+    "explanation": "브리지 평형 조건\n$R_1 R_2 = j\\omega L \\frac{1}{j\\omega C}$\n$R_1 R_2 = \\frac{L}{C}$\n$\\therefore L = R_1 R_2 C$",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      448,
+      303,
+      612
+    ],
+    "image": "CT/images/CT-049.webp"
+  },
+  {
+    "id": "CT-050",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$R-L$ 직렬회로에서 주파수가 변할 때 임피던스 궤적은?",
+    "options": [
+      "4사분면 내의 직선",
+      "2사분면 내의 직선",
+      "1사분면 내의 반원",
+      "1사분면 내의 직선"
+    ],
+    "answer": 4,
+    "explanation": "$Z = R + jX_L$[Ω]\n주파수가 변화하면 $X_L$을 가변하는 것이므로\n$X_L = 0$인 경우 $Z = R$ [Ω]\n$X_L = \\infty$인 경우 $Z = R + j\\infty$ [Ω]\n$\\therefore$ 1상한 내의 직선",
+    "has_diagram": true,
+    "bbox": [
+      638,
+      197,
+      749,
+      394
+    ],
+    "image": "CT/images/CT-050.webp"
+  },
+  {
+    "id": "CT-051",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림에서 전지 $E_1$, $E_2$를 흐르는 전류가 0일 때 기전력 $E_1$, $E_2$ 및 $R_1$, $R_2$의 관계는?",
+    "options": [
+      "$E_1 E_2 = R_1 R_2$",
+      "$E_1 R_1 = E_2 R_2$",
+      "$E_1 R_2 = E_2 R_1$",
+      "$E_1^2 E_2 = R_1^2 R_2$"
+    ],
+    "answer": 3,
+    "explanation": "그림과 같이 폐로 전류 방향을 가정하면 키르히호프의 전압 법칙에 의해,\n$E_1 = (I_1 + I) R_1$, $E_2 = (I_2 + I) R_2$\n여기서, $I_1 = I_2 = 0$이므로,\n$E_1 = I R_1$, $E_2 = I R_2$\n$I = \\frac{E_1}{R_1} = \\frac{E_2}{R_2}$\n$\\therefore E_1 R_2 = E_2 R_1$",
+    "has_diagram": true,
+    "bbox": [
+      182,
+      411,
+      287,
+      622
+    ],
+    "image": "CT/images/CT-051.webp"
+  },
+  {
+    "id": "CT-052",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "이상적인 전압원·전류원에 관하여 옳은 것은?",
+    "options": [
+      "전압원의 내부저항은 $\\infty$이고, 전류원의 내부저항은 0이다.",
+      "전압원의 내부저항은 0이고, 전류원의 내부저항은 $\\infty$이다.",
+      "전압원, 전류원의 내부저항은 흐르는 전류에 따라 변한다.",
+      "전압원의 내부저항은 일정하고, 전류원의 내부저항은 일정하지 않다."
+    ],
+    "answer": 2,
+    "explanation": "전압원은 내부저항이 작을수록 이상적이고, 전류원은 내부저항이 클수록 이상적이다.\n이상 전압원은 내부저항이 0이고, 이상 전류원은 내부저항이 $\\infty$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-053",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림 (a)를 그림 (b)와 같은 등가 전류원으로 변화할 때 $I$[A]와 $R$[$\\Omega$]은?",
+    "options": [
+      "$I = 6,\\; R = 2$",
+      "$I = 3,\\; R = 5$",
+      "$I = 4,\\; R = 0.5$",
+      "$I = 3,\\; R = 2$"
+    ],
+    "answer": 4,
+    "explanation": "$I = \\frac{V}{R} = \\frac{6}{2} = 3[\\text{A}]$\n$R = 2[\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      179,
+      377,
+      297,
+      686
+    ],
+    "image": "CT/images/CT-053.webp"
+  },
+  {
+    "id": "CT-054",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "선형 회로에 가장 관계가 있는 것은?",
+    "options": [
+      "키르히호프의 법칙",
+      "중첩의 원리",
+      "$V = RI^2$",
+      "패러데이의 전자 유도 법칙"
+    ],
+    "answer": 2,
+    "explanation": "중첩의 정리는 선형 회로에서만 성립된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-055",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 $2[\\Omega]$의 단자 전압[V]은?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "$3[\\text{V}]$에 의한 전류 $I_1 = \\frac{3}{1+2} = 1[\\text{A}]$\n$6[\\text{A}]$에 의한 전류 $I_2 = \\frac{1}{1+2} \\times 6 = 2[\\text{A}]$\n$2[\\Omega]$에 흐르는 전전류 $I = I_1 + I_2 = 1 + 2 = 3[\\text{A}]$\n$\\therefore V = IR = 3 \\times 2 = 6[\\text{V}]$",
+    "has_diagram": true,
+    "bbox": [
+      664,
+      417,
+      767,
+      646
+    ],
+    "image": "CT/images/CT-055.webp"
+  },
+  {
+    "id": "CT-056",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림에서 저항 1[Ω]에 흐르는 전류 I[A]를 구하면?",
+    "choices": [
+      "3",
+      "2",
+      "1",
+      "-1"
+    ],
+    "answer": 3,
+    "explanation": "6[V] 전압원에 의한 전류 $I_1 = \\frac{2}{2+2} \\times 6 = 3[\\text{A}]$\n4[A] 전류원에 의한 전류 $I_2 = 2[\\text{A}]$\n\n$\\therefore I = 3 - 2 = 1[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      181,
+      378,
+      480,
+      656
+    ],
+    "image": "CT/images/CT-056.webp"
+  },
+  {
+    "id": "CT-057",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림 (a)와 같은 회로를 (b)와 같은 등가 전압원과 직렬 저항으로 변환시켰을 때 $E_S$[V] 및 $R_S$[Ω]의 값은?",
+    "choices": [
+      "12, 7",
+      "8, 9",
+      "36, 7",
+      "12, 13"
+    ],
+    "answer": 2,
+    "explanation": "$R_S = Z_{ab} = 7 + \\frac{3 \\times 6}{3 + 6} = 9[\\Omega]$\n$E_S = V_{ab} = 2 \\times 4 = 8[\\text{V}]$",
+    "has_diagram": true,
+    "bbox": [
+      623,
+      232,
+      760,
+      735
+    ],
+    "image": "CT/images/CT-057.webp"
+  },
+  {
+    "id": "CT-058",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 테브난 정리를 이용하기 위해 단자 a, b에서 본 저항 $R_{ab}[\\Omega]$은?",
+    "choices": [
+      "\\frac{24}{7}",
+      "\\frac{10}{3}",
+      "14",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "$R_{ab} = \\frac{2 \\times 4}{2 + 4} + \\frac{4 \\times 4}{4 + 4} = \\frac{10}{3}[\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      186,
+      440,
+      323,
+      624
+    ],
+    "image": "CT/images/CT-058.webp"
+  },
+  {
+    "id": "CT-059",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림에서 저항 0.2[Ω]에 흐르는 전류[A]는?",
+    "choices": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4"
+    ],
+    "answer": 4,
+    "explanation": "$I = \\frac{V_{ab}}{Z_{ab} + Z_L}[\\text{A}]$\n$Z_{ab} = \\frac{6 \\times 4}{6 + 4} + \\frac{4 \\times 6}{4 + 6} = 4.8[\\Omega]$\n$V_{ab} = 6[\\text{V}] - 4[\\text{V}] = 2[\\text{V}]$\n$\\therefore I = \\frac{2}{4.8 + 0.2} = 0.4[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      527,
+      401,
+      627,
+      663
+    ],
+    "image": "CT/images/CT-059.webp"
+  },
+  {
+    "id": "CT-060",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 회로의 a, b 단자에서 $v-i$ 특성을 옳게 나타낸 것은?",
+    "options": [
+      "① $v = i + 1$",
+      "② $v = 1 - i$",
+      "③ $v = i + 2$",
+      "④ $v = i - \\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "전류원을 전압원으로 등가 변환한 그림과 같은 등가회로에서,\n\n$\\therefore v = 1 - i$",
+    "has_diagram": true,
+    "bbox": [
+      174,
+      177,
+      456,
+      789
+    ],
+    "image": "CT/images/CT-060.webp"
+  },
+  {
+    "id": "CT-061",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 회로의 단자 a, b에 나타나는 전압[V]은 얼마인가?",
+    "options": [
+      "① 9",
+      "② 10",
+      "③ 12",
+      "④ 3"
+    ],
+    "answer": 2,
+    "explanation": "밀만의 정리\n$V_{ab} = \\frac{\\sum_{k=1}^n I_k}{\\sum_{k=1}^n Y_k} \\text{[V]}$\n\n$V_{ab} = \\frac{\\frac{9}{3} + \\frac{12}{6}}{\\frac{1}{3} + \\frac{1}{6}} = 10\\text{[V]}$",
+    "has_diagram": true,
+    "bbox": [
+      569,
+      411,
+      660,
+      636
+    ],
+    "image": "CT/images/CT-061.webp"
+  },
+  {
+    "id": "CT-062",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "같은 회로에서 $E_1 = 110\\text{[V]}$, $E_2 = 120\\text{[V]}$, $R_1 = 1[\\Omega]$, $R_2 = 2[\\Omega]$일 때 a, b 단자에 $5[\\Omega]$의 $R_3$를 접속하였을 때 a, b 간의 전압 $V_{ab}\\text{[V]}$는?",
+    "options": [
+      "① 85",
+      "② 90",
+      "③ 100",
+      "④ 105"
+    ],
+    "answer": 3,
+    "explanation": "밀만의 정리\n$V_{ab} = \\frac{\\sum_{k=1}^n I_k}{\\sum_{k=1}^n Y_k} \\text{[V]}$\n\n$V_{ab} = \\frac{\\frac{E_1}{R_1} + \\frac{E_2}{R_2}}{\\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3}} = \\frac{\\frac{110}{1} + \\frac{120}{2}}{\\frac{1}{1} + \\frac{1}{2} + \\frac{1}{5}} = \\frac{1,700}{17} = 100\\text{[V]}$",
+    "has_diagram": true,
+    "bbox": [
+      206,
+      200,
+      522,
+      644
+    ],
+    "image": "CT/images/CT-062.webp"
+  },
+  {
+    "id": "CT-063",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 그래프의 가지의 수는 14개이고, 마디의 수가 7개일 때 보목의 수는?",
+    "options": [
+      "① 8",
+      "② 10",
+      "③ 7",
+      "④ 12"
+    ],
+    "answer": 1,
+    "explanation": "보목의 수 = $b - (n - 1) = 14 - (7 - 1) = 8$개",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-064",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "각 상의 임피던스가 $Z = 6 + j8[\\Omega]$인 평형 Y부하에 선간전압 $220\\text{[V]}$인 대칭 3상 전압이 가해졌을 때 선전류는 약 몇 [A]인가?",
+    "options": [
+      "① 11.7",
+      "② 12.7",
+      "③ 13.7",
+      "④ 14.7"
+    ],
+    "answer": 2,
+    "explanation": "선전류 $I_l = I_p = \\frac{V_p}{Z} = \\frac{220/\\sqrt{3}}{\\sqrt{8^2 + 6^2}} = 12.7\\text{[A]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-065",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "각 상의 임피던스가 Z = 16 + j12 [Ω]인 평형 3상 Y부하에 정현파 상전류 10[A]가 흐를 때 이 부하의 선간전압의 크기[V]는?",
+    "options": [
+      "200",
+      "600",
+      "220",
+      "346"
+    ],
+    "answer": 4,
+    "explanation": "선간전압 V_l = √3 V_p = √3 I_p Z = √3 × 10 × √(16² + 12²) = 346[V]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-066",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "평형 3상 3선식 회로가 있다. 부하는 Y결선이고 V_ab = 100√3 ∠0° [V]일 때 I_a = 20 ∠-120° [A]이었다. Y결선된 부하 한 상의 임피던스는 몇 [Ω]인가?",
+    "options": [
+      "5 ∠60°",
+      "5√3 ∠60°",
+      "5 ∠90°",
+      "5√3 ∠90°"
+    ],
+    "answer": 3,
+    "explanation": "Z = V_p / I_p = ( (100√3 / √3) ∠(0° - 30°) ) / (20 ∠-120°) = (100 ∠-30°) / (20 ∠-120°) = 5 ∠90° [Ω]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-067",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "성형(Y) 결선의 부하가 있다. 선간전압 300[V]의 3상 교류를 가했을 때 선전류가 40[A]이고, 역률이 0.8이라면 리액턴스는 약 몇 [Ω]인가?",
+    "options": [
+      "1.66",
+      "2.60",
+      "3.56",
+      "4.33"
+    ],
+    "answer": 2,
+    "explanation": "임피던스 Z = V_p / I_p = (300 / √3) / 40 = 4.33 [Ω]\n리액턴스 X = Z sinθ = 4.33 × 0.6 ≒ 2.60 [Ω]",
+    "has_diagram": true,
+    "bbox": [
+      585,
+      188,
+      658,
+      321
+    ],
+    "image": "CT/images/CT-067.webp"
+  },
+  {
+    "id": "CT-068",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "각 상의 임피던스 Z = 6 + j8 [Ω]인 평형 Δ부하에 선간전압이 220[V]인 대칭 3상 전압을 가할 때의 선전류[A]를 구하면?",
+    "options": [
+      "22",
+      "13",
+      "11",
+      "38"
+    ],
+    "answer": 4,
+    "explanation": "Δ결선이므로 I_l = √3 I_p = √3 · (220 / √(6² + 8²)) ≒ 38 [A]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-069",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "Δ결선의 상전류가 각각 I_ab = 4 ∠-36°, I_bc = 4 ∠-156°, I_ca = 4 ∠-276°이다. 선전류 I_c는 약 얼마인가?",
+    "options": [
+      "4 ∠-306°",
+      "6.93 ∠-306°",
+      "6.93 ∠-276°",
+      "4 ∠-276°"
+    ],
+    "answer": 2,
+    "explanation": "선전류 I_l = √3 I_p ∠-30°\nI_c = √3 I_ca ∠-30° = √3 × 4 ∠(-276° - 30°) = 6.93 ∠-306°",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-070",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "Δ결선된 3상 회로에서 상전류가 다음과 같다. 선전류 I₁, I₂, I₃ 중에서 그 크기가 가장 큰 것은 몇 [A]인가?\n\nI₁₂ = 4 ∠-36° [A]\nI₂₃ = 4 ∠-156° [A]\nI₃₁ = 4 ∠84° [A]",
+    "options": [
+      "2.31",
+      "4.0",
+      "6.93",
+      "8.0"
+    ],
+    "answer": 3,
+    "explanation": "평형 전류이므로 선전류 I_l = √3 I_p로 동일하다.\n∴ I₁ = I₂ = I₃ = 4√3 = 6.93 [A]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-071",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "평형 3상 회로에서 그림과 같이 변류기를 접속하고 전류계 A를 연결했을 때 전류계 A에 흐르는 전류는 몇 [A]인가?",
+    "options": [
+      "0",
+      "5.33",
+      "8.66",
+      "10.22"
+    ],
+    "answer": 3,
+    "explanation": "3상 전류의 벡터도\nI_A = I₁ - I₂\nI_A = 2 I₁ cos 30° = √3 I₁ = √3 × 5 = 8.66 [A]",
+    "has_diagram": true,
+    "bbox": [
+      653,
+      415,
+      926,
+      785
+    ],
+    "image": "CT/images/CT-071.webp"
+  },
+  {
+    "id": "CT-072",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 단자 a, b, c에 대칭 3상 전압을 가하여 각 선전류를 같게 하려면 R의 값[Ω]을 얼마로 하면 되는가?",
+    "options": [
+      "2",
+      "8",
+      "16",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Δ → Y로 등가 변환하면\n\n$R_a = \\frac{400}{100} = 4[\\Omega]$\n$R_b = \\frac{1,200}{100} = 12[\\Omega]$\n$R_c = \\frac{1,200}{100} = 12[\\Omega]$\n∴ 각 선에 흐르는 전류가 같으려면 각 상의 저항이 같아야 하므로 R = 8[Ω]",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      396,
+      497,
+      646
+    ],
+    "image": "CT/images/CT-072.webp"
+  },
+  {
+    "id": "CT-073",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같이 6개의 저항 r[Ω]을 접속한 것에 평형 3상 전압 V를 인가하였을 때 전류 I[A]는?",
+    "options": [
+      "\\frac{V}{5r}",
+      "\\frac{V}{4r}",
+      "\\frac{V}{3r}",
+      "\\frac{\\sqrt{3}V}{4r}"
+    ],
+    "answer": 4,
+    "explanation": "Δ결선을 Y결선으로 등가 변환하면\n\n$I = \\frac{\\frac{V}{\\sqrt{3}}}{r + \\frac{r}{3}} = \\frac{\\sqrt{3}V}{4r}[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      712,
+      390,
+      817,
+      663
+    ],
+    "image": "CT/images/CT-073.webp"
+  },
+  {
+    "id": "CT-074",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "10[Ω]의 저항 3개를 Y로 결선한 것을 등가 Δ결선으로 환산한 저항의 크기[Ω]는?",
+    "options": [
+      "20",
+      "30",
+      "40",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Y결선의 임피던스가 같은 경우 Δ결선으로 등가 변환하면 $Z_\\Delta = 3Z_Y$가 된다.\n∴ $Z_\\Delta = 3Z_Y = 3 \\times 10 = 30[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-075",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "10[kV], 3[A]의 3상 교류 발전기는 Y결선이다. 이것을 Δ결선으로 변경하면 그 정격전압[kV] 및 전류[A]는 얼마인가?",
+    "options": [
+      "\\frac{10}{\\sqrt{3}}, 3\\sqrt{3}",
+      "10\\sqrt{3}, 3\\sqrt{3}",
+      "10\\sqrt{3}, \\sqrt{3}",
+      "\\frac{10}{\\sqrt{3}}, \\sqrt{3}"
+    ],
+    "answer": 1,
+    "explanation": "상전압, 상전류는 그대로 변경하므로 Δ결선의 $I_l = \\sqrt{3}I_p$이고 $V_l = V_p$를 적용하면 다음과 같다.",
+    "has_diagram": true,
+    "bbox": [
+      642,
+      201,
+      742,
+      431
+    ],
+    "image": "CT/images/CT-075.webp"
+  },
+  {
+    "id": "CT-076",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "1상의 임피던스가 14 + j48[Ω]인 Δ부하에 대칭 선간전압 200[V]를 가한 경우의 3상 전력은 몇 [W]인가?",
+    "options": [
+      "672",
+      "692",
+      "712",
+      "732"
+    ],
+    "answer": 1,
+    "explanation": "$P = 3 I_p^2 \\cdot R = 3 \\left(\\frac{200}{50}\\right)^2 \\times 14 = 672[\\text{W}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-077",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "평형 3상 $\\Delta$ 결선 부하의 각 상의 임피던스가 $Z = 8 + j6[\\Omega]$인 회로에 대칭 3상 전원 전압 $100[\\text{V}]$를 가할 때 무효율과 무효전력$[\\text{Var}]$은?",
+    "options": [
+      "① 무효율 : 0.6, 무효전력 : 1,800",
+      "② 무효율 : 0.6, 무효전력 : 2,400",
+      "③ 무효율 : 0.8, 무효전력 : 1,800",
+      "④ 무효율 : 0.8, 무효전력 : 2,400"
+    ],
+    "answer": 1,
+    "explanation": "무효율 $\\sin\\theta = \\frac{X}{Z} = \\frac{6}{\\sqrt{8^2 + 6^2}} = 0.6$\n무효전력 $P_r = 3I_p^2 X = 3 \\times \\left(\\frac{100}{\\sqrt{8^2 + 6^2}}\\right)^2 \\times 6 = 1,800[\\text{Var}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-078",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "선간전압이 $220[\\text{V}]$인 대칭 3상 전원에 평형 3상 부하가 접속되어 있다. 부하 1상의 저항은 10 $[\\Omega]$, 유도 리액턴스 $15[\\Omega]$, 용량 리액턴스 $5[\\Omega]$가 직렬로 접속된 것이다. 부하가 $\\Delta$ 결선일 경우, 선로 전류$[\\text{A}]$와 3상 전력$[\\text{W}]$은 약 얼마인가?",
+    "options": [
+      "① $I_l = 10\\sqrt{6},\\; P_3 = 6,000$",
+      "② $I_l = 10\\sqrt{6},\\; P_3 = 8,000$",
+      "③ $I_l = 10\\sqrt{3},\\; P_3 = 6,000$",
+      "④ $I_l = 10\\sqrt{3},\\; P_3 = 8,000$"
+    ],
+    "answer": 1,
+    "explanation": "한 상의 임피던스 $Z = 10 + j15 - j5 = 10 + j10$\n• 선전류 $I_l = \\sqrt{3}I_p = \\sqrt{3}\\frac{200}{\\sqrt{10^2 + 10^2}} = \\sqrt{3}\\frac{20}{\\sqrt{2}} = 10\\sqrt{6}\\,[\\text{A}]$\n• 3상 전력 $P = 3I_p^2 R = 3\\left(\\frac{200}{\\sqrt{10^2 + 10^2}}\\right)^2 \\times 10 \\fallingdotseq 6,000[\\text{W}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-079",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "대칭 3상 Y 부하에서 각 상의 임피던스가 $Z = 3 + j4[\\Omega]$이고, 부하 전류가 $20[\\text{A}]$일 때 피상전력 $[\\text{VA}]$은?",
+    "options": [
+      "① 1,800",
+      "② 2,000",
+      "③ 2,400",
+      "④ 6,000"
+    ],
+    "answer": 4,
+    "explanation": "피상전력 $P_a = \\sqrt{3}\\, V_l \\cdot I_l = 3I_p^2 \\cdot Z = 3 \\times 20^2 \\times \\sqrt{3^2 + 4^2} = 6,000[\\text{VA}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-080",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "부하 단자 전압이 $220[\\text{V}]$인 $15[\\text{kW}]$의 3상 대칭 부하에 3상 전력을 공급하는 선로 임피던스가 $1.3 + j2[\\Omega]$일 때, 부하가 뒤진 역률 $60[\\%]$이면 선전류는 몇 $[\\text{A}]$인가?",
+    "options": [
+      "① 약 $26.2 + j19.7$",
+      "② 약 $39.36 - j52.48$",
+      "③ 약 $39.39 - j29.54$",
+      "④ 약 $19.7 - j26.4$"
+    ],
+    "answer": 2,
+    "explanation": "유효전력 $P = \\sqrt{3}\\, V_l I_l \\cos\\theta$에서\n$I_l = \\frac{P}{\\sqrt{3}\\, V_l \\cos\\theta} = \\frac{15,000}{\\sqrt{3} \\times 220 \\times 0.6} = 65.6[\\text{A}]$\n$\\therefore I_l = 65.6(\\cos\\theta - j\\sin\\theta) = 65.6(0.6 - j0.8) = 39.36 - j52.48[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-081",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$\\Delta$결선된 대칭 3상 부하가 있다. 역률이 0.8(지상)이고, 소비전력이 $1,800[\\text{W}]$이다. 선로의 저항 $0.5[\\Omega]$에서 발생하는 선로손실이 $50[\\text{W}]$이면 부하 단자 전압$[\\text{V}]$은?",
+    "options": [
+      "① 627",
+      "② 876",
+      "③ 302",
+      "④ 225"
+    ],
+    "answer": 4,
+    "explanation": "선로손실 $P_l = 3I^2 R,\\; I^2 = \\frac{P_l}{3R} = \\frac{50}{3 \\times 0.5} = \\frac{100}{3}$\n$\\therefore I = \\frac{10}{\\sqrt{3}}$\n$V = \\frac{P}{\\sqrt{3}\\, I \\cos\\theta} = \\frac{1,800}{\\sqrt{3} \\times \\cfrac{10}{\\sqrt{3}} \\times 0.8} = 225[\\text{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-082",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "3상 평형 부하에 선간전압 $200[\\text{V}]$의 평형 3상 정현파 전압을 인가했을 때 선전류는 $8.6[\\text{A}]$가 흐르고 무효전력이 $1,788[\\text{Var}]$이었다. 역률은 얼마인가?",
+    "options": [
+      "① 0.6",
+      "② 0.7",
+      "③ 0.8",
+      "④ 0.9"
+    ],
+    "answer": 3,
+    "explanation": "$P_a = \\sqrt{3}\\, V_l I_l = \\sqrt{3} \\times 200 \\times 8.6\\,[\\text{VA}]$\n$P_r = 1,788\\,[\\text{Var}]$\n무효율 $\\sin\\theta = \\frac{P_r}{P_a} = \\frac{1,788}{\\sqrt{3} \\times 200 \\times 8.6} = 0.6$\n$\\therefore$ 역률 $\\cos\\theta = \\sqrt{1 - \\sin^2 a} = \\sqrt{1 - 0.6^2} = 0.8$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-083",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$R[\\Omega]$인 3개의 저항을 같은 전원에 $\\Delta$결선으로 접속시킬 때와 Y결선으로 접속시킬 때 선전류의 크기비 $\\left|\\frac{I_\\Delta}{I_Y}\\right|$는?",
+    "options": [
+      "① $\\frac{1}{3}$",
+      "② $\\sqrt{6}$",
+      "③ $\\sqrt{3}$",
+      "④ 3"
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-084",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "2개의 전력계에 의한 3상 전력 측정 시 전 3상 전력[W]은?",
+    "choices": [
+      "① $\\sqrt{3}(|W_1|+|W_2|)$",
+      "② $3(|W_1|+|W_2|)$",
+      "③ $|W_1|+|W_2|$",
+      "④ $\\sqrt{{W_1}^2+{W_2}^2}$"
+    ],
+    "answer": 3,
+    "explanation": "3상 전력 $P = W_1 + W_2 [\\text{W}]$\n3상 무효전력 $P_r = \\sqrt{3}(W_1 - W_2) [\\text{Var}]$",
+    "has_diagram": true,
+    "bbox": [
+      345,
+      360,
+      476,
+      673
+    ],
+    "image": "CT/images/CT-084.webp"
+  },
+  {
+    "id": "CT-085",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "2전력계법으로 평형 3상 전력을 측정하였더니 한쪽의 지시가 800[W], 다른 쪽의 지시가 1,600[W]이었다. 피상전력[VA]은 얼마인가?",
+    "choices": [
+      "① 2,971",
+      "② 2,871",
+      "③ 2,771",
+      "④ 2,671"
+    ],
+    "answer": 3,
+    "explanation": "피상전력 $P_a = \\sqrt{P^2 + {P_r}^2} = 2\\sqrt{{P_1}^2 + {P_2}^2 - P_1 P_2}$\n$= 2\\sqrt{800^2 + 1,600^2 - 800 \\times 1,600} = 2,771 [\\text{VA}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-086",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "두 대의 전력계를 사용하여 평형 부하의 3상 부하의 3상 회로의 역률을 측정하려고 한다. 전력계의 지시가 각각 $P_1$, $P_2$라 할 때 이 회로의 역률은?",
+    "choices": [
+      "① $\\frac{\\sqrt{P_1 + P_2}}{P_1 + P_2}$",
+      "② $\\frac{P_1 + P_2}{{P_1}^2 + {P_2}^2 - 2P_1 P_2}$",
+      "③ $\\frac{P_1 + P_2}{2\\sqrt{{P_1}^2 + {P_2}^2 - P_1 P_2}}$",
+      "④ $\\frac{2P_1 P_2}{\\sqrt{{P_1}^2 + {P_2}^2 - P_1 P_2}}$"
+    ],
+    "answer": 3,
+    "explanation": "역률 $\\cos\\theta = \\frac{P}{P_a} = \\frac{P}{\\sqrt{P^2 + {P_r}^2}} = \\frac{P_1 + P_2}{2\\sqrt{{P_1}^2 + {P_2}^2 - P_1 P_2}}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-087",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "3상 전력을 측정하는 데 두 전력계 중에서 하나가 0이었다. 이때의 역률은 어떻게 되는가?",
+    "choices": [
+      "① 0.5",
+      "② 0.8",
+      "③ 0.6",
+      "④ 0.4"
+    ],
+    "answer": 1,
+    "explanation": "역률 $\\cos\\theta = \\frac{P}{P_a} = \\frac{P_1 + P_2}{2\\sqrt{{P_1}^2 + {P_2}^2 - P_1 P_2}}$\n$P_2 = 0$이므로 $\\cos\\theta = \\frac{P_1}{2}$\n$\\cos\\theta = \\frac{1}{2} = 0.5$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-088",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "단상 전력계 2개로써 평형 3상 부하의 전력을 측정하였더니 각각 300[W]와 600[W]를 나타내었다면 부하 역률은? (단, 전압과 전류는 정현파이다.)",
+    "choices": [
+      "① 0.5",
+      "② 0.577",
+      "③ 0.637",
+      "④ 0.867"
+    ],
+    "answer": 4,
+    "explanation": "역률 $\\cos\\theta = \\frac{P}{P_a} = \\frac{P}{\\sqrt{P^2 + {P_r}^2}} = \\frac{P_1 + P_2}{2\\sqrt{{P_1}^2 + {P_2}^2 - P_1 P_2}} = \\frac{300 + 600}{2\\sqrt{300^2 + 600^2 - 300 \\times 600}} = 0.867$\n※ 하나의 전력계가 다른 전력계 지시값의 배인 경우. 즉, $P_2 = 2P_1$인 경우\n역률 $\\cos\\theta = \\frac{\\sqrt{3}}{2} = 0.867$이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-089",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "2개의 전력계로 평형 3상 부하의 전력을 측정하였더니 한쪽의 지시가 다른 쪽 전력계 지시의 3배였다면 부하의 역률은?",
+    "choices": [
+      "① 0.75",
+      "② 1",
+      "③ 3",
+      "④ 0.4"
+    ],
+    "answer": 1,
+    "explanation": "역률 $\\cos\\theta = \\frac{P}{P_a} = \\frac{P}{\\sqrt{P^2 + {P_r}^2}} = \\frac{P_1 + P_2}{2\\sqrt{{P_1}^2 + {P_2}^2 - P_1 P_2}}$\n$P_2 = 3P_1$의 관계이므로 $\\cos\\theta = \\frac{P_1 + (3P_1)}{2\\sqrt{{P_1}^2 + (3P_1)^2 - P_1(3P_1)}} = 0.75$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-090",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "2전력계법을 이용한 평형 3상 회로의 전력이 각각 500[W] 및 300[W]로 측정되었을 때, 부하의 역률은 약 몇 [%]인가?",
+    "options": [
+      "70.7",
+      "87.7",
+      "89.2",
+      "91.8"
+    ],
+    "answer": 4,
+    "explanation": "역률 $\\cos\\theta = \\frac{P}{P_a} = \\frac{P_1 + P_2}{2\\sqrt{P_1^2 + P_2^2 - P_1 P_2}}$\n$= \\frac{500 + 300}{2\\sqrt{500^2 + 300^2 - 500 \\times 300}} \\times 100 [\\%] \\fallingdotseq 91.8 [\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-091",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "대칭 3상 전압을 공급한 유도 전동기가 있다. 전동기에 그림과 같이 2개의 전력계 $W_1$ 및 $W_2$, 전압계 $V$, 전류계 $A$를 접속하니 각 계기의 지시가 $W_1 = 5.96[\\text{kW}]$, $W_2 = 1.31[\\text{kW}]$, $V = 200[\\text{V}]$, $A = 30[\\text{A}]$이었다. 이 전동기의 역률은 몇 [%]인가?",
+    "options": [
+      "60",
+      "70",
+      "80",
+      "90"
+    ],
+    "answer": 2,
+    "explanation": "역률 $\\cos\\theta = \\frac{P}{P_a} = \\frac{P}{\\sqrt{P^2 + {P_r}^2}} = \\frac{P}{\\sqrt{3} VI}$\n전력계의 지시값이 $W_1$, $W_2$이므로 역률 $\\cos\\theta = \\frac{W_1 + W_2}{\\sqrt{3} VI} = \\frac{5,960 + 1,310}{\\sqrt{3} \\times 200 \\times 30} = 0.7$\n$\\therefore 70 [\\%]$",
+    "has_diagram": true,
+    "bbox": [
+      441,
+      426,
+      541,
+      619
+    ],
+    "image": "CT/images/CT-091.webp"
+  },
+  {
+    "id": "CT-092",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "선간전압 $V_l[\\text{V}]$의 3상 평형 전원에 대칭 3상 저항 부하 $R[\\Omega]$이 그림과 같이 접속되었을 때 a, b 두 상 간에 접속된 전력계의 지시값이 $W[\\text{W}]$라 하면 c상의 전류[A]는?",
+    "options": [
+      "$\\frac{\\sqrt{3} W}{V_l}$",
+      "$\\frac{3 W}{V_l}$",
+      "$\\frac{W}{\\sqrt{3} V_l}$",
+      "$\\frac{2 W}{\\sqrt{3} V_l}$"
+    ],
+    "answer": 4,
+    "explanation": "3상 전력: $P = 2W[\\text{W}]$\n대칭 3상이므로 $I_a = I_b = I_c$이다.\n따라서 $2W = \\sqrt{3} V_l I_l \\cos\\theta$에서 $R$만의 부하므로 역률 $\\cos\\theta = 1$\n$\\therefore I = \\frac{2W}{\\sqrt{3} V_l} [\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      783,
+      417,
+      894,
+      632
+    ],
+    "image": "CT/images/CT-092.webp"
+  },
+  {
+    "id": "CT-093",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "단상 변압기 3개를 $\\Delta$결선하여 부하에 전력을 공급하고 있다. 변압기 1개의 고장으로 V결선으로 한 경우 공급할 수 있는 전력과 고장 전 전력과의 비율[%]은?",
+    "options": [
+      "57.7",
+      "66.7",
+      "75.0",
+      "86.6"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta$결선 시 전력: $P_\\Delta = 3VI\\cos\\theta$\nV결선 시 전력: $P_V = \\sqrt{3}VI\\cos\\theta$\n$\\frac{P_V}{P_\\Delta} = \\frac{\\sqrt{3}VI\\cos\\theta}{3VI\\cos\\theta} = \\frac{\\sqrt{3}}{3} = \\frac{1}{\\sqrt{3}} = 0.577$\n$\\therefore 57.7[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-094",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "V결선 변압기 이용률[%]은?",
+    "options": [
+      "57.7",
+      "86.6",
+      "80",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "V결선 변압기 이용률: $U = \\frac{\\sqrt{3}VI}{2VI} = \\frac{\\sqrt{3}}{2} = 0.866$\n$\\therefore 86.6[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-095",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "12상 Y결선 상전압이 100[V]일 때 단자 전압[V]은?",
+    "options": [
+      "75.88",
+      "25.88",
+      "100",
+      "51.76"
+    ],
+    "answer": 4,
+    "explanation": "단자 전압 $V_l = 2\\sin\\frac{\\pi}{n} \\cdot V_p = 2\\sin\\frac{\\pi}{12} \\times 100 = 51.76[\\text{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-096",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "대칭 $n$상에서 선전류와 상전류 사이의 위상차[rad]는?",
+    "options": [
+      "$\\frac{\\pi}{2}(1 - \\frac{2}{n})$",
+      "$2(1 - \\frac{2}{n})$",
+      "$\\frac{n}{2}(1 - \\frac{2}{\\pi})$",
+      "$\\frac{\\pi}{2}(1 - \\frac{n}{2})$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 $n$상 선전류와 상전류와의 위상차 $\\theta = -\\frac{\\pi}{2}\\left(1 - \\frac{2}{n}\\right)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-097",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "대칭 6상 성형(star) 결선에서 선간전압 크기와 상전압 크기의 관계로 옳은 것은? (단, $V_l$ : 선간전압 크기, $V_p$ : 상전압 크기)",
+    "options": [
+      "$V_l = V_p$",
+      "$V_l = \\sqrt{3} V_p$",
+      "$V_l = \\frac{1}{\\sqrt{3}} V_p$",
+      "$V_l = \\frac{2}{\\sqrt{3}} V_p$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 6상이므로 $n = 6$\n$\\therefore V_l = 2\\sin \\frac{\\pi}{6} V_p = V_p$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-098",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "대칭 5상 기전력의 선간전압과 상기전력의 위상차는 얼마인가?",
+    "options": [
+      "$27^\\circ$",
+      "$36^\\circ$",
+      "$54^\\circ$",
+      "$72^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "위상차 $\\theta = \\frac{\\pi}{2}\\left(1 - \\frac{2}{n}\\right) = \\frac{\\pi}{2}\\left(1 - \\frac{2}{5}\\right) = 54^\\circ$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-099",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "공간적으로 서로 $\\frac{2\\pi}{n}[\\text{rad}]$의 각도를 두고 배치한 $n$개의 코일에 대칭 $n$상 교류를 흘리면 그 중심에 생기는 회전자계의 모양은?",
+    "options": [
+      "원형 회전자계",
+      "타원형 회전자계",
+      "원통형 회전자계",
+      "원추형 회전자계"
+    ],
+    "answer": 1,
+    "explanation": "• 대칭 3상($n$상)이 만드는 회전자계 : 원형 회전자계\n• 비대칭 3상($n$상)이 만드는 회전자계 : 타원형 회전자계",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-100",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 불평형 Y형 회로에 평형 3상 전압을 가할 경우 중성점의 전위는?",
+    "options": [
+      "$\\frac{E_1 + E_2 + E_3}{Z_1 + Z_2 + Z_3}$",
+      "$\\frac{E_1 Z_1 + E_2 Z_2 + E_3 Z_3}{Z_1 + Z_2 + Z_3}$",
+      "$\\frac{E_1 + E_2 + E_3}{Y_1 + Y_2 + Y_3}$",
+      "$\\frac{E_1 Y_1 + E_2 Y_2 + E_3 Y_3}{Y_1 + Y_2 + Y_3}$"
+    ],
+    "answer": 4,
+    "explanation": "중성점의 전위는 밀만의 정리가 성립된다.\n$$V_n = \\frac{\\sum_{k=1}^n I_k}{\\sum_{k=1}^n Y_k} [\\text{V}] = \\frac{Y_1 E_1 + Y_2 E_2 + Y_3 E_3}{Y_1 + Y_2 + Y_3}$$",
+    "has_diagram": true,
+    "bbox": [
+      755,
+      386,
+      868,
+      666
+    ],
+    "image": "CT/images/CT-100.webp"
+  },
+  {
+    "id": "CT-101",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "대칭 좌표법에서 사용되는 용어 중 3상에 공통인 성분을 표시하는 것은?",
+    "options": [
+      "정상분",
+      "영상분",
+      "역상분",
+      "공통분"
+    ],
+    "answer": 2,
+    "explanation": "• 영상분 : 3상 공통인 성분\n• 정상분 : 상순이 a-b-c인 성분\n• 역상분 : 상순이 a-c-b인 성분\n3상에 공통인 성분이므로 영상분이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-102",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "3상 3선식에서는 회로의 평형, 불평형 또는 부하의 $\\Delta$, Y에 불구하고, 세 전류의 합은 0이므로 선전류의 (    )은 0이다. 다음에서 (    ) 안에 들어갈 말은?",
+    "options": [
+      "영상분",
+      "정상분",
+      "역상분",
+      "상전압"
+    ],
+    "answer": 1,
+    "explanation": "영상분 : 3상 공통인 성분",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-103",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "3상 $\\Delta$부하에서 각 선전류를 $I_a$, $I_b$, $I_c$라 할 때, 전류의 영상분 $I_0$는?",
+    "options": [
+      "1",
+      "0",
+      "-1",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "비접지식에서는 영상분은 존재하지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-104",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "비접지 3상 Y회로에서 전류 $I_a = 15 + j2[\\text{A}]$, $I_b = -20 - j14[\\text{A}]$일 경우 $I_c[\\text{A}]$는?",
+    "options": [
+      "$5 + j12$",
+      "$-5 + j12$",
+      "$5 - j12$",
+      "$-5 - j12$"
+    ],
+    "answer": 1,
+    "explanation": "영상분 $I_0 = \\frac{1}{3}(I_a + I_b + I_c)$\n3상 공통인 성분 영상분은 접지식 3상에는 존재하나 비접지 3상 Y회로에는 존재하지 않으므로 $I_0 = 0$가 된다.\n따라서 비접지식 3상은 $I_a + I_b + I_c = 0$이다.\n$\\therefore I_c = -(I_a + I_b) = -\\{(15 + j2) + (-20 - j14)\\} = 5 + j12[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-105",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "3상 $\\Delta$ 부하에서 각 선전류를 $I_a$, $I_b$, $I_c$라 하면 전류의 영상분[A]은? (단, 회로는 평형상태이다.)",
+    "options": [
+      "① $\\infty$",
+      "② $1$",
+      "③ $\\frac{1}{3}$",
+      "④ $0$"
+    ],
+    "answer": 4,
+    "explanation": "비접지식에서는 영상분은 존재하지 않는다(단, 회로는 평형상태이다).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-106",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "3상 불평형 전압 $V_a$, $V_b$, $V_c$가 주어진다면, 정상분 전압은? (단, $a = e^{j\\frac{2\\pi}{3}} = 1\\angle 120^\\circ$이다.)",
+    "options": [
+      "① $V_a + a^2 V_b + a V_c$",
+      "② $V_a + a V_b + a^2 V_c$",
+      "③ $\\frac{1}{3}(V_a + a^2 V_b + a V_c)$",
+      "④ $\\frac{1}{3}(V_a + a V_b + a^2 V_c)$"
+    ],
+    "answer": 4,
+    "explanation": "대칭분 전압\n• 영상 전압 : $V_0 = \\frac{1}{3}(V_a + V_b + V_c)$\n• 정상 전압 : $V_1 = \\frac{1}{3}(V_a + a V_b + a^2 V_c)$\n• 역상 전압 : $V_2 = \\frac{1}{3}(V_a + a^2 V_b + a V_c)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-107",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "대칭 좌표법을 이용하여 3상 회로의 각 상전압을 다음과 같이 쓴다. 이와 같이 표시될 때 정상분 전압 $V_{a1}$ 표시를 올바르게 계산한 것은? (단, 상수는 a, b, c이다.)\n$$\\begin{aligned} V_a &= V_{a0} + V_{a1} + V_{a2} \\\\ V_b &= V_{a0} + V_{a1}\\angle -120^\\circ + V_{a2}\\angle +120^\\circ \\\\ V_c &= V_{a0} + V_{a1}\\angle +120^\\circ + V_{a2}\\angle -120^\\circ \\end{aligned}$$",
+    "options": [
+      "① $\\frac{1}{3}(V_a + V_b + V_c)$",
+      "② $\\frac{1}{3}(V_a + V_b\\angle 120^\\circ + V_c\\angle -120^\\circ)$",
+      "③ $\\frac{1}{3}(V_a + V_b\\angle -120^\\circ + I_c\\angle +120^\\circ)$",
+      "④ $\\frac{1}{3}(V_a\\angle +120^\\circ + V_b + V_c\\angle -120^\\circ)$"
+    ],
+    "answer": 2,
+    "explanation": "정상 전압 $V_1 = \\frac{1}{3}(V_a + a V_b + a^2 V_c) = \\frac{1}{3}(V_a + V_b\\angle 120^\\circ + V_c\\angle -120^\\circ)$",
+    "has_diagram": true,
+    "bbox": [
+      671,
+      165,
+      750,
+      898
+    ],
+    "image": "CT/images/CT-107.webp"
+  },
+  {
+    "id": "CT-108",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "불평형 전류 $I_a = 400 - j650[\\text{A}]$, $I_b = -230 - j700[\\text{A}]$, $I_c = -150 + j600[\\text{A}]$일 때 정상분 $I_1[\\text{A}]$은?",
+    "options": [
+      "① $6.66 - j250$",
+      "② $-179 - j177$",
+      "③ $572 - j223$",
+      "④ $223 - j572$"
+    ],
+    "answer": 3,
+    "explanation": "정상 전류 $I_1 = \\frac{1}{3}(I_a + a I_b + a^2 I_c)$\n$= \\frac{1}{3} \\left\\{ (400 - j650) + \\left(-\\frac{1}{2} + j\\frac{\\sqrt{3}}{2}\\right)(-230 - j700) + \\left(-\\frac{1}{2} - j\\frac{\\sqrt{3}}{2}\\right)(-150 + j600) \\right\\}$\n$= 572 - j223[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-109",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "대칭 3상 전압 $V_a$, $V_b$, $V_c$를 a상을 기준으로 한 대칭분은?",
+    "options": [
+      "① $V_0 = 0$, $V_1 = V_a$, $V_2 = a V_a$",
+      "② $V_0 = V_a$, $V_1 = V_a$, $V_2 = V_a$",
+      "③ $V_0 = 0$, $V_1 = 0$, $V_2 = a^2 V_a$",
+      "④ $V_0 = 0$, $V_1 = V_a$, $V_2 = 0$"
+    ],
+    "answer": 4,
+    "explanation": "대칭 3상 전압을 a상 기준으로 한 대칭분\n$V_0 = \\frac{1}{3}(V_a + V_b + V_c) = \\frac{1}{3}(V_a + a^2 V_a + a V_a) = \\frac{V_a}{3}(1 + a^2 + a) = 0$\n$V_1 = \\frac{1}{3}(V_a + a V_b + a^2 V_c) = \\frac{1}{3}(V_a + a^3 V_a + a^3 V_a) = \\frac{V_a}{3}(1 + a^3 + a^3) = V_a$\n$V_2 = \\frac{1}{3}(V_a + a^2 V_b + a V_c) = \\frac{1}{3}(V_a + a^4 V_a + a^2 V_a) = \\frac{V_a}{3}(1 + a^4 + a^2) = 0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-110",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "대칭 좌표법에 관한 설명 중 잘못된 것은?",
+    "options": [
+      "① 불평형 3상 회로 비접지식 회로에서는 영상분이 존재한다.",
+      "② 대칭 3상 전압에서 영상분은 0이 된다.",
+      "③ 대칭 3상 전압은 정상분만 존재한다.",
+      "④ 불평형 3상 회로의 접지식 회로에서는 영상분이 존재한다."
+    ],
+    "answer": 1,
+    "explanation": "비접지식 회로에서는 영상분이 존재하지 않는다.\n대칭 3상 전압의 대칭분은 영상분·역상분은 0이고, 정상분만 $V_a$로 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-111",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "대칭 3상 전압이 a상 $V_a$[V], b상 $V_b = a^2 V_a$[V], c상 $V_c = a V_a$[V]일 때 a상을 기준으로 한 대칭분 전압 중 정상분 $V_1$은 어떻게 표시되는가?",
+    "options": [
+      "① \\frac{1}{3} V_a",
+      "② V_a",
+      "③ a V_a",
+      "④ a^2 V_a"
+    ],
+    "answer": 2,
+    "explanation": "$V_1 = \\frac{1}{3}(V_a + a V_b + a^2 V_c) = \\frac{1}{3}(V_a + a^3 V_a + a^3 V_a) = V_a$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-112",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "3상 불평형 전압에서 불평형률이란?",
+    "options": [
+      "① \\frac{\\text{역상 전압}}{\\text{영상 전압}} \\times 100 [\\%]",
+      "② \\frac{\\text{정상 전압}}{\\text{역상 전압}} \\times 100 [\\%]",
+      "③ \\frac{\\text{역상 전압}}{\\text{정상 전압}} \\times 100 [\\%]",
+      "④ \\frac{\\text{영상 전압}}{\\text{정상 전압}} \\times 100 [\\%]"
+    ],
+    "answer": 3,
+    "explanation": "전압 불평형률 = \\frac{\\text{역상 전압}}{\\text{정상 전압}} \\times 100 [\\%]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-113",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "3상 불평형 전압에서 역상 전압이 50[V]이고, 정상 전압이 250[V], 영상 전압이 20[V]이면 전압의 불평형률은 몇 [%]인가?",
+    "options": [
+      "① 10",
+      "② 15",
+      "③ 20",
+      "④ 25"
+    ],
+    "answer": 3,
+    "explanation": "불평형률 = \\frac{\\text{역상 전압}}{\\text{정상 전압}} \\times 100 [\\%]\n\\therefore \\frac{50}{250} \\times 100 = 20 [\\%]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-114",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "3상 회로의 선간전압이 각각 80[V], 50[V], 50[V]일 때 전압의 불평형률[%]은?",
+    "options": [
+      "① 39.6",
+      "② 57.3",
+      "③ 73.6",
+      "④ 86.7"
+    ],
+    "answer": 1,
+    "explanation": "$V_a = 80[\\text{V}],\\; V_b = -40 - j30[\\text{V}],\\; V_c = -40 + j30[\\text{V}]$\n\n$V_1 = \\frac{1}{3}(V_a + a V_b + a^2 V_c)$\n$= \\frac{1}{3}\\left\\{80 + \\left(-\\frac{1}{2} + j\\frac{\\sqrt{3}}{2}\\right)(-40 - j30) + \\left(-\\frac{1}{2} - j\\frac{\\sqrt{3}}{2}\\right)(-40 + j30)\\right\\}$\n$= 57.3[\\text{V}]$\n\n$V_2 = \\frac{1}{3}(V_a + a^2 V_b + a V_c)$\n$= \\frac{1}{3}\\left\\{80 + \\left(-\\frac{1}{2} - j\\frac{\\sqrt{3}}{2}\\right)(-40 - j30) + \\left(-\\frac{1}{2} + j\\frac{\\sqrt{3}}{2}\\right)(-40 + j30)\\right\\}$\n$= 22.7[\\text{V}]$\n\n$\\therefore \\text{불평형률} = \\frac{V_2}{V_1} \\times 100 = \\frac{22.7}{57.3} \\times 100 = 39.6[\\%]$",
+    "has_diagram": true,
+    "bbox": [
+      131,
+      203,
+      273,
+      619
+    ],
+    "image": "CT/images/CT-114.webp"
+  },
+  {
+    "id": "CT-115",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "대칭 3상 교류 발전기의 기본식 중 알맞게 표현된 것은? (단, $V_0$는 영상분 전압, $V_1$은 정상분 전압, $V_2$는 역상분 전압이다.)",
+    "options": [
+      "① V_0 = E_0 - Z_0 I_0",
+      "② V_1 = -Z_1 I_1",
+      "③ V_2 = Z_2 I_2",
+      "④ V_1 = E_a - Z_1 I_1"
+    ],
+    "answer": 4,
+    "explanation": "발전기 기본식\n$V_0 = -Z_0 I_0$\n$V_1 = E_a - Z_1 I_1$\n$V_2 = -Z_2 I_2$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-116",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같이 중성점을 접지한 3상 교류 발전기의 a상이 지락되었을 때의 조건으로 맞는 것은?",
+    "options": [
+      "① I_0 = I_1 = I_2",
+      "② V_0 = V_1 = V_2",
+      "③ I_1 = -I_2,\\; I_0 = 0",
+      "④ V_1 = -V_2,\\; V_0 = 0"
+    ],
+    "answer": 1,
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      794,
+      436,
+      921,
+      644
+    ],
+    "image": "CT/images/CT-116.webp"
+  },
+  {
+    "id": "CT-117",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "단자 전압의 각 대칭분 $V_0$, $V_1$, $V_2$가 0이 아니고 같게 되는 고장의 종류는?",
+    "options": [
+      "① 1선 지락",
+      "② 선간 단락",
+      "③ 2선 지락",
+      "④ 3선 단락"
+    ],
+    "answer": 3,
+    "explanation": "2선 지락 고장은 대칭분의 전압이 0이 아니면서 같아지는 고장이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-118",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "비사인파의 일반적인 구성이 아닌 것은?",
+    "options": [
+      "① 삼각파",
+      "② 직류분",
+      "③ 기본파",
+      "④ 고조파"
+    ],
+    "answer": 1,
+    "explanation": "비정현파=직류분+기본파+고조파",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-119",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 반파 정류파를 푸리에 급수로 전개할 때 직류분은?",
+    "options": [
+      "① $V_m$",
+      "② $\\frac{V_m}{2}$",
+      "③ $\\frac{\\pi}{2}$",
+      "④ $\\frac{V_m}{\\pi}$"
+    ],
+    "answer": 4,
+    "explanation": "직류 성분 $a_0$는 평균값이므로 반파의 평균값 $\\frac{V_m}{\\pi}$이 된다.",
+    "has_diagram": true,
+    "bbox": [
+      521,
+      421,
+      638,
+      631
+    ],
+    "image": "CT/images/CT-119.webp"
+  },
+  {
+    "id": "CT-120",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "비정현파의 푸리에 급수에 의한 전개에서 옳게 전개한 $f(t)$는?",
+    "options": [
+      "① $\\sum_{n=1}^{\\infty} a_n \\sin n\\omega t + \\sum_{n=1}^{\\infty} b_n \\cos n\\omega t$",
+      "② $\\sum_{n=1}^{\\infty} a_n \\sin n\\omega t + \\sum_{n=1}^{\\infty} b_n \\sin n\\omega t$",
+      "③ $a_0 + \\sum_{n=1}^{\\infty} a_n \\cos n\\omega t + \\sum_{n=1}^{\\infty} b_n \\sin n\\omega t$",
+      "④ $\\sum_{n=1}^{\\infty} a_n \\cos n\\omega t + \\sum_{n=1}^{\\infty} b_n \\cos n\\omega t$"
+    ],
+    "answer": 3,
+    "explanation": "$f(t) = a_0 + \\sum_{n=1}^{\\infty} a_n \\cos n\\omega t + \\sum_{n=1}^{\\infty} b_n \\sin n\\omega t$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-121",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "반파 대칭의 왜형파 푸리에 급수에서 옳게 표현된 것은? (단, $f(t) = \\sum_{n=1}^{\\infty} a_n \\sin n\\omega t + a_0 + \\sum_{n=1}^{\\infty} b_n \\cos n\\omega t$ 라 한다.)",
+    "options": [
+      "① $a_0 = 0$, $b_n = 0$이고, 홀수항의 $a_n$만 남는다.",
+      "② $a_0 = 0$이고, $a_n$ 및 홀수항의 $b_n$만 남는다.",
+      "③ $a_0 = 0$이고, 홀수항의 $a_n$, $b_n$만 남는다.",
+      "④ $a_0 = 0$이고, 모든 고조파분의 $a_n$, $b_n$만 남는다."
+    ],
+    "answer": 3,
+    "explanation": "홀수항의 $\\sin$, $\\cos$항 존재. 즉, $a_n$, $b_n$ 계수가 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-122",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "반파 대칭의 왜형파에 포함되는 고조파는 어느 파에 속하는가?",
+    "options": [
+      "① 제2고조파",
+      "② 제4고조파",
+      "③ 제5고조파",
+      "④ 제6고조파"
+    ],
+    "answer": 3,
+    "explanation": "홀수항의 $\\sin$, $\\cos$항만 존재하므로 짝수항은 모두 0이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-123",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "비정현파에 있어서 정현 대칭의 조건은?",
+    "options": [
+      "① $f(t) = f(-t)$",
+      "② $f(t) = -f(-t)$",
+      "③ $f(t) = -f(t)$",
+      "④ $f(t) = -f(t + \\frac{T}{2})$"
+    ],
+    "answer": 2,
+    "explanation": "정현 대칭\n$f(t) = -f(2\\pi-t)$\n$f(t) = -f(-t)$",
+    "has_diagram": true,
+    "bbox": [
+      725,
+      206,
+      785,
+      386
+    ],
+    "image": "CT/images/CT-123.webp"
+  },
+  {
+    "id": "CT-124",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 파형을 실수 푸리에 급수로 전개할 때에는?",
+    "options": [
+      "① sin항은 없다.",
+      "② cos항은 없다.",
+      "③ sin항, cos항 모두 있다.",
+      "④ sin항, cos항을 쓰면 유한수의 항으로 전개된다."
+    ],
+    "answer": "①",
+    "explanation": "여현 대칭이므로 직류 성분과 cos항이 존재한다. 즉, sin항은 없다.",
+    "has_diagram": true,
+    "bbox": [
+      181,
+      359,
+      269,
+      582
+    ],
+    "image": "CT/images/CT-124.webp"
+  },
+  {
+    "id": "CT-125",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "반파 및 정현 대칭인 비정현파 전압의 표시식으로 옳은 것은?",
+    "options": [
+      "① a₁sin ωt + a₂sin 2ωt + a₃sin 3ωt + …",
+      "② b₀ + b₁cos ωt + b₂cos 2ωt + b₃cos 3ωt + …",
+      "③ a₁sin ωt + a₃sin 3ωt + a₅sin 5ωt + …",
+      "④ b₁cos ωt + b₃cos 3ωt + b₅cos 5ωt + …"
+    ],
+    "answer": "③",
+    "explanation": "반파 및 정현 대칭은 홀수항의 sin항만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-126",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 왜형파를 푸리에 급수로 전개할 때 옳은 것은?",
+    "options": [
+      "① 우수파만 포함한다.",
+      "② 기수파만 포함한다.",
+      "③ 우수파, 기수파 모두 포함한다.",
+      "④ 푸리에 급수로 전개할 수 없다."
+    ],
+    "answer": "②",
+    "explanation": "반파 및 정현 대칭이므로 홀수항의 정현 성분만 존재한다.",
+    "has_diagram": true,
+    "bbox": [
+      615,
+      417,
+      700,
+      634
+    ],
+    "image": "CT/images/CT-126.webp"
+  },
+  {
+    "id": "CT-127",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "비정현파의 전압 v = √2 · 100sinωt + √2 · 50sin2ωt + √2 · 30sin3ωt [V]일 때 실효 전압[V]은?",
+    "options": [
+      "① 100 + 50 + 30 = 180",
+      "② √100 + 50 + 30 = 13.4",
+      "③ √100² + 50² + 30² = 115.8",
+      "④ (√100² + 50² + 30²) / 3 = 38.6"
+    ],
+    "answer": "③",
+    "explanation": "V = √(V₁² + V₂² + V₃²) = √(100² + 50² + 30²) = 115.8[V]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-128",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "순시값 i = 30sinωt + 50sin(3ωt + 60°) [A]의 실효값은 몇 [A]인가?",
+    "options": [
+      "① 29.1",
+      "② 41.2",
+      "③ 50.4",
+      "④ 58.2"
+    ],
+    "answer": "②",
+    "explanation": "I = √((30/√2)² + (50/√2)²) = 41.2[A]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-129",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "v = 3 + 10√2 sinωt + 4√2 sin(3ωt + π/3) + 10√2 sin(5ωt - π/6)일 때 실효값[V]은?",
+    "options": [
+      "① 11.6",
+      "② 15",
+      "③ 31",
+      "④ 42.6"
+    ],
+    "answer": "②",
+    "explanation": "실효값 V = √(3² + 10² + 4² + 10²) = 15[V]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-130",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 회로에 흐르는 전류가 i = 5 + 10√2 sinωt + 5√2 sin(3ωt + π/3) [A]인 경우 실효값[A]은?",
+    "options": [
+      "① 10.25",
+      "② 11.25",
+      "③ 12.25",
+      "④ 13.25"
+    ],
+    "answer": "③",
+    "explanation": "실효값 I = √(I₀² + I₁² + I₂²) = √(5² + 10² + 5²) = 12.25[A]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-131",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "왜형률이란 무엇인가?",
+    "options": [
+      "① (전 고조파의 실효값) / (기본파의 실효값)",
+      "② (전 고조파의 평균값) / (기본파의 평균값)",
+      "③ (제3 고조파의 실효값) / (기본파의 실효값)",
+      "④ (우수 고조파의 실효값) / (기수 고조파의 실효값)"
+    ],
+    "answer": "①",
+    "explanation": "왜형률이란 비정현파의 일그러짐률을 말한다.\n왜형률 = (전 고조파의 실효값) / (기본파의 실효값)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-132",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 왜형파 전류의 왜형률을 구하면 얼마인가?\n$$i = 30\\sin\\omega t + 10\\cos 3\\omega t + 5\\sin 5\\omega t \\text{ [A]}$$",
+    "choices": [
+      "약 0.46",
+      "약 0.26",
+      "약 0.53",
+      "약 0.37"
+    ],
+    "answer": 4,
+    "explanation": "왜형률 $$D = \\frac{\\sqrt{\\left(\\frac{10}{\\sqrt{2}}\\right)^2 + \\left(\\frac{5}{\\sqrt{2}}\\right)^2}}{\\frac{30}{\\sqrt{2}}} \\fallingdotseq 0.37$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-133",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "비정현파 전류 $$i(t) = 56\\sin\\omega t + 25\\sin 2\\omega t + 30\\sin(3\\omega t + 30^\\circ) + 40\\sin(4\\omega t + 60^\\circ)$$로 주어질 때 왜형률은 어느 것으로 표시되는가?",
+    "choices": [
+      "약 0.8",
+      "약 1",
+      "약 0.5",
+      "약 1.414"
+    ],
+    "answer": 2,
+    "explanation": "왜형률 $$D = \\frac{\\sqrt{\\left(\\frac{25}{\\sqrt{2}}\\right)^2 + \\left(\\frac{30}{\\sqrt{2}}\\right)^2 + \\left(\\frac{40}{\\sqrt{2}}\\right)^2}}{\\frac{56}{\\sqrt{2}}} \\fallingdotseq 1$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-134",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "기본파의 40[%]인 제3고조파와 30[%]인 제5고조파를 포함하는 전압파의 왜형률은?",
+    "choices": [
+      "0.3",
+      "0.5",
+      "0.7",
+      "0.9"
+    ],
+    "answer": 2,
+    "explanation": "왜형률 $$D = \\frac{\\sqrt{40^2 + 30^2}}{100} = 0.5$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-135",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "비정현파의 전력식에서 옳지 않은 것은?",
+    "choices": [
+      "$$P = V_0 I_0 + \\sum_{n=1}^\\infty V_n I_n \\cos\\theta_n \\text{ [W]}$$",
+      "$$P_a = VI \\text{ [VA]}$$",
+      "$$\\cos\\theta = \\frac{P}{VI}$$",
+      "$$P_r = \\sum_{n=1}^\\infty V_n I_n \\cos\\theta_n \\text{ [Var]}$$"
+    ],
+    "answer": 4,
+    "explanation": "$$P_r = \\sum_{n=1}^\\infty V_n I_n \\sin\\theta_n \\text{ [Var]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-136",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 회로의 단자 전압 $$v = 100\\sin\\omega t + 40\\sin 2\\omega t + 30\\sin(3\\omega t + 60^\\circ) \\text{ [V]}$$이고 전압강하의 방향으로 흐르는 전류가 $$i = 10\\sin(\\omega t - 60^\\circ) + 2\\sin(3\\omega t + 105^\\circ) \\text{ [A]}$$일 때 회로에 공급되는 평균 전력[W]은?",
+    "choices": [
+      "530",
+      "630",
+      "371.2",
+      "271.2"
+    ],
+    "answer": 4,
+    "explanation": "$$P = V_1 I_1 \\cos\\theta_1 + V_3 I_3 \\cos\\theta_3 = \\frac{100}{\\sqrt{2}} \\times \\frac{10}{\\sqrt{2}} \\cos 60^\\circ + \\frac{30}{\\sqrt{2}} \\times \\frac{2}{\\sqrt{2}} \\cos 45^\\circ = 271.2 \\text{ [W]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-137",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "5[\\(\\Omega\\)]의 저항에 흐르는 전류가 $$i = 5 + 14.14\\sin 100t + 7.07\\sin 200t \\text{ [A]}$$일 때 저항에서 소비되는 평균 전력[W]은?",
+    "choices": [
+      "150",
+      "250",
+      "625",
+      "750"
+    ],
+    "answer": 4,
+    "explanation": "소비전력 $$P = I_0^2 R + I_1^2 R + I_2^2 R + \\cdots \\text{ [W]}$$\n$$P = I_0^2 R + I_1^2 R + I_2^2 R = 5^2 \\times 5 + 10^2 \\times 5 + 5^2 \\times 5 = 750 \\text{ [W]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-138",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$$R = 4[\\Omega]$$, $$\\omega L = 3[\\Omega]$$의 직렬회로에 $$v = \\sqrt{2}\\,100\\sin\\omega t + 50\\sqrt{2}\\sin 3\\omega t \\text{ [V]}$$를 가할 때 이 회로의 소비전력[W]은?",
+    "choices": [
+      "1,000",
+      "1,414",
+      "1,560",
+      "1,703"
+    ],
+    "answer": 4,
+    "explanation": "$$I_1 = \\frac{V_1}{Z_1} = \\frac{V_1}{\\sqrt{R^2 + (\\omega L)^2}} = \\frac{100}{\\sqrt{4^2 + 3^2}} = 20 \\text{ [A]}$$\n$$I_3 = \\frac{V_3}{Z_3} = \\frac{V_3}{\\sqrt{R^2 + (3\\omega L)^2}} = \\frac{50}{\\sqrt{4^2 + 9^2}} = 5.07 \\text{ [A]}$$\n$$\\therefore P = I_1^2 R + I_3^2 R = 20^2 \\times 4 + 5.07^2 \\times 4 \\fallingdotseq 1,703.06 \\text{ [W]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-139",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$$v = 100\\sin(\\omega t + 30^\\circ) - 50\\sin(3\\omega t + 60^\\circ) + 25\\sin 5\\omega t \\text{ [V]}$$, $$i = 20\\sin(\\omega t - 30^\\circ) + 15\\sin(3\\omega t + 30^\\circ) + 10\\cos(5\\omega t - 60^\\circ) \\text{ [A]}$$인 식의 비정현파 전압 전류로부터 전력[W]과 피상전력[VA]은 얼마인가?",
+    "choices": [
+      "$$P = 283.5$$, $$P_a = 1,542$$",
+      "$$P = 385.2$$, $$P_a = 2,021$$",
+      "$$P = 404.9$$, $$P_a = 3,284$$",
+      "$$P = 491.3$$, $$P_a = 4,141$$"
+    ],
+    "answer": 1,
+    "explanation": "$$P = V_1 I_1 \\cos\\theta_1 + V_3 I_3 \\cos\\theta_3 + V_5 I_5 \\cos\\theta_5$$\n$$= \\frac{100}{\\sqrt{2}} \\cdot \\frac{20}{\\sqrt{2}} \\cos 60^\\circ - \\frac{50}{\\sqrt{2}} \\cdot \\frac{15}{\\sqrt{2}} \\cos 30^\\circ + \\frac{25}{\\sqrt{2}} \\cdot \\frac{10}{\\sqrt{2}} \\cos 30^\\circ \\fallingdotseq 283.5 \\text{ [W]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-140",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "비정현파 기전력 및 전류의 값이 $v = 100\\sin\\omega t - 50\\sin(3\\omega t + 30^\\circ) + 20\\sin(5\\omega t + 45^\\circ) \\text{ [V]}$, $i = 20\\sin(\\omega t + 30^\\circ) + 10\\sin(3\\omega t - 30^\\circ) + 5\\cos 5\\omega t \\text{ [A]}$라면 전력[W] 및 역률은?",
+    "options": [
+      "825, 48.6",
+      "776.4, 59.7",
+      "1,120, 77.4",
+      "1,850, 89.6"
+    ],
+    "answer": 2,
+    "explanation": "$P = \\frac{100}{\\sqrt{2}} \\cdot \\frac{20}{\\sqrt{2}} \\cos 30^\\circ - \\frac{50}{\\sqrt{2}} \\cdot \\frac{10}{\\sqrt{2}} \\cos 60^\\circ + \\frac{20}{\\sqrt{2}} \\cdot \\frac{5}{\\sqrt{2}} \\cos 45^\\circ = 776.4 \\text{ [W]}$\n$P_a = V \\cdot I = \\sqrt{\\frac{100^2 + 50^2 + 20^2}{2}} \\times \\sqrt{\\frac{20^2 + 10^2 + 5^2}{2}} = 1,300.86$\n$\\cos\\theta = \\frac{P}{P_a} = \\frac{776.4}{1,300.86} = 0.597$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-141",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "왜형파 전압 $v = 100\\sqrt{2}\\sin\\omega t + 75\\sqrt{2}\\sin 3\\omega t + 20\\sqrt{2}\\sin 5\\omega t \\text{ [V]}$를 $R-L$ 직렬회로에 인가할 때에 제3고조파 전류의 실효값[A]은? (단, $R=4[\\Omega]$, $\\omega L=1[\\Omega]$이다.)",
+    "options": [
+      "75",
+      "20",
+      "4",
+      "15"
+    ],
+    "answer": 4,
+    "explanation": "제3고조파 전류 $I_3 = \\frac{V_3}{Z_3} = \\frac{V_3}{\\sqrt{R^2 + (3\\omega L)^2}} = \\frac{75}{\\sqrt{4^2 + 3^2}} = 15 \\text{ [A]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-142",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R=3[\\Omega]$, $\\omega L=4[\\Omega]$의 직렬회로에 $v = 60 + \\sqrt{2} \\cdot 100\\sin\\left(\\omega t - \\frac{\\pi}{6}\\right) \\text{ [V]}$를 가할 때 전류의 실효값은 대략 몇 [A]인가?",
+    "options": [
+      "24.2",
+      "26.3",
+      "28.3",
+      "30.2"
+    ],
+    "answer": 3,
+    "explanation": "$I_o = \\frac{V_o}{R} = \\frac{60}{3} = 20 \\text{ [A]}$\n$I_1 = \\frac{V_1}{Z_1} = \\frac{V_1}{\\sqrt{R^2 + (\\omega L)^2}} = \\frac{100}{\\sqrt{3^2 + 4^2}} = \\frac{100}{5} = 20 \\text{ [A]}$\n$\\therefore I = \\sqrt{I_o^2 + I_1^2} = \\sqrt{20^2 + 20^2} \\fallingdotseq 28.3 \\text{ [A]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-143",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R-L-C$ 직렬 공진회로에서 제3고조파의 공진주파수 $f\\text{[Hz]}$는?",
+    "options": [
+      "$\\frac{1}{2\\pi\\sqrt{LC}}$",
+      "$\\frac{1}{3\\pi\\sqrt{LC}}$",
+      "$\\frac{1}{6\\pi\\sqrt{LC}}$",
+      "$\\frac{1}{9\\pi\\sqrt{LC}}$"
+    ],
+    "answer": 3,
+    "explanation": "$n$고조파의 공진 조건 $n\\omega L = \\frac{1}{n\\omega C}$, $n^2\\omega^2 LC = 1$\n공진주파수 $f = \\frac{1}{2\\pi n\\sqrt{LC}} \\text{ [Hz]}$\n$\\therefore f = \\frac{1}{2\\pi 3\\sqrt{LC}} = \\frac{1}{6\\pi\\sqrt{LC}}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-144",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 구동점 임피던스 $Z_{ab}[\\Omega]$는?",
+    "options": [
+      "$\\frac{2(2s+1)}{2s^2+s+2}$",
+      "$\\frac{2s+1}{2s^2+s+2}$",
+      "$\\frac{2(2s-1)}{2s^2+s+2}$",
+      "$\\frac{2s^2+s+2}{2(2s+1)}$"
+    ],
+    "answer": 1,
+    "explanation": "$Z(s) = \\frac{\\frac{2}{s}(1+2s)}{\\frac{2}{s}+(1+2s)} = \\frac{2(2s+1)}{2s^2+s+2} \\text{ [\\Omega]}$",
+    "has_diagram": true,
+    "bbox": [
+      311,
+      426,
+      396,
+      641
+    ],
+    "image": "CT/images/CT-144.webp"
+  },
+  {
+    "id": "CT-145",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 2단자 임피던스 $Z(s)$는? (단, $s=j\\omega$)",
+    "options": [
+      "$\\frac{s}{s^2+1}$",
+      "$\\frac{0.5s}{s^2+1}$",
+      "$\\frac{3s}{s^2+1}$",
+      "$\\frac{2s}{s^2+1}$"
+    ],
+    "answer": 3,
+    "explanation": "$Z(s) = \\frac{s \\cdot \\frac{1}{s}}{s + \\frac{1}{s}} + \\frac{2s \\cdot \\frac{2}{s}}{2s + \\frac{2}{s}} = \\frac{s}{s^2+1} + \\frac{2s}{s^2+1} = \\frac{3s}{s^2+1}$",
+    "has_diagram": true,
+    "bbox": [
+      612,
+      415,
+      689,
+      649
+    ],
+    "image": "CT/images/CT-145.webp"
+  },
+  {
+    "id": "CT-146",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "구동점 임피던스에 있어서 영점(zero)은?",
+    "options": [
+      "전류가 흐르지 않는 경우이다.",
+      "회로를 개방한 것과 같다.",
+      "회로를 단락한 것과 같다.",
+      "전압이 가장 큰 상태이다."
+    ],
+    "answer": 3,
+    "explanation": "구동점 임피던스에 있어서 영점(zero)은 임피던스가 0이 되는 점으로, 회로를 단락한 것과 같다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-147",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "2단자 임피던스 함수 $Z(s)$가 $Z(s)=\\frac{s+3}{(s+4)(s+5)}$ 일 때의 영점은?",
+    "options": [
+      "4, 5",
+      "-4, -5",
+      "3",
+      "-3"
+    ],
+    "answer": 4,
+    "explanation": "영점은 $Z(s)$의 분자=0의 근 $s+3=0$, $s=-3$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-148",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "구동점 임피던스 함수에 있어서 극점(pole)은?",
+    "options": [
+      "단락 회로 상태를 의미한다.",
+      "개방 회로 상태를 의미한다.",
+      "아무 상태도 아니다.",
+      "전류가 많이 흐르는 상태를 의미한다."
+    ],
+    "answer": 2,
+    "explanation": "극점은 $Z(s)=\\infty$가 되는 $s$의 근으로 회로 개방 상태를 의미한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-149",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "2단자 임피던스 함수 $Z(s)$가 $Z(s)=\\frac{(s+2)(s+3)}{(s+4)(s+5)}$ 일 때 극점은?",
+    "options": [
+      "-2, -3",
+      "-3, -4",
+      "-1, -2, -3",
+      "-4, -5"
+    ],
+    "answer": 4,
+    "explanation": "영점은 $Z(s)=0$이 되는 $s$의 근\n$(s+4)(s+5)=0$\n$\\therefore s=-4, -5$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-150",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "2단자 임피던스 함수 $Z(s)$가 $Z(s)=\\frac{(s+1)(s+2)}{(s+3)(s+4)}$ 일 때 영점(zero)과 극점을 옳게 표시한 것은?",
+    "options": [
+      "영점: -1, -2 / 극점: -3, -4",
+      "영점: 1, 2 / 극점: 3, 4",
+      "영점: 없다. / 극점: -1, -2, -3, -4",
+      "영점: -1, -2, -3, -4 / 극점: 없다."
+    ],
+    "answer": 1,
+    "explanation": "극점은 $Z(s)$의 분모=0의 근\n$(s+3)(s+4)=0 \\quad \\therefore s=-3, -4$\n영점은 $Z(s)$의 분자=0의 근\n$(s+1)(s+2)=0 \\quad \\therefore s=-1, -2$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-151",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "임피던스 함수가 $Z(s)=\\frac{4s+2}{s}$로 표시되는 2단자 회로망은 다음 중 어느 것인가? (단, $s=j\\omega$이다.)",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "explanation": "$Z(s)=\\frac{4s+2}{s}=4+\\frac{2}{s}=4+\\frac{1}{\\frac{1}{2}s}$",
+    "has_diagram": true,
+    "bbox": [
+      216,
+      165,
+      294,
+      734
+    ],
+    "image": "CT/images/CT-151.webp"
+  },
+  {
+    "id": "CT-152",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "리액턴스 함수가 $Z(\\lambda)=\\frac{4\\lambda}{\\lambda^2+9}$로 표시되는 리액턴스 2단자망은 다음 중 어느 것인가?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": 1,
+    "explanation": "$Z(\\lambda)=\\frac{4\\lambda}{\\lambda^2+9}=\\frac{1}{(\\lambda^2+9)/4\\lambda}=\\frac{1}{\\frac{1}{4}\\lambda+\\frac{1}{\\frac{4}{9}\\lambda}}$",
+    "has_diagram": true,
+    "bbox": [
+      463,
+      165,
+      579,
+      733
+    ],
+    "image": "CT/images/CT-152.webp"
+  },
+  {
+    "id": "CT-153",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 $L=4[\\text{mH}]$, $C=0.1[\\mu\\text{F}]$일 때 이 회로가 정저항 회로가 되려면 $R[\\Omega]$의 값은 얼마이어야 하는가?",
+    "options": [
+      "100",
+      "400",
+      "300",
+      "200"
+    ],
+    "answer": 4,
+    "explanation": "정저항 조건 $Z_1 \\cdot Z_2 = R^2$에서 $R^2 = \\frac{L}{C}$\n$\\therefore R = \\sqrt{\\frac{L}{C}} = \\sqrt{\\frac{4\\times 10^{-3}}{0.1\\times 10^{-6}}} = 200[\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      764,
+      439,
+      851,
+      632
+    ],
+    "image": "CT/images/CT-153.webp"
+  },
+  {
+    "id": "CT-154",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로가 정저항 회로가 되기 위한 저항 $R\\ [\\Omega]$의 값은? (단, $L = 2\\,[\\text{mH}]$, $C = 10\\,[\\mu\\text{F}]$이다.)",
+    "options": [
+      "8",
+      "14",
+      "20",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": "$Z_1 \\cdot Z_2 = R^2$에서 $sL \\cdot \\frac{1}{sC} = R^2$, $R^2 = \\frac{L}{C}$\n$\\therefore R = \\sqrt{\\frac{L}{C}} = \\sqrt{\\frac{2 \\times 10^{-3}}{10 \\times 10^{-6}}} = 14.14\\,[\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      197,
+      393,
+      276,
+      650
+    ],
+    "image": "CT/images/CT-154.webp"
+  },
+  {
+    "id": "CT-155",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로가 정저항 회로가 되기 위한 $L[\\text{H}]$의 값은? (단, $R = 10\\,[\\Omega]$, $C = 100\\,[\\mu\\text{F}]$이다.)",
+    "options": [
+      "10",
+      "2",
+      "0.1",
+      "0.01"
+    ],
+    "answer": 4,
+    "explanation": "정저항 조건 $Z_1 \\cdot Z_2 = R^2$에서 $R^2 = \\frac{L}{C}$\n$\\therefore L = R^2 C = 10^2 \\times 100 \\times 10^{-6} = 0.01\\,[\\text{H}]$",
+    "has_diagram": true,
+    "bbox": [
+      474,
+      393,
+      555,
+      650
+    ],
+    "image": "CT/images/CT-155.webp"
+  },
+  {
+    "id": "CT-156",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림이 정저항 회로로 되려면 $C\\,[\\mu\\text{F}]$는?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "정저항 조건 $Z_1 \\cdot Z_2 = R^2$, $sL \\cdot \\frac{1}{sC} = R^2$\n$\\therefore R^2 = \\frac{L}{C}$\n$\\therefore C = \\frac{L}{R^2} = \\frac{40 \\times 10^{-3}}{100^2} = 4 \\times 10^{-6} = 4\\,[\\mu\\text{F}]$",
+    "has_diagram": true,
+    "bbox": [
+      733,
+      404,
+      815,
+      638
+    ],
+    "image": "CT/images/CT-156.webp"
+  },
+  {
+    "id": "CT-157",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 스위치 S를 닫았을 때, 과도분을 포함하지 않기 위한 $R[\\Omega]$은?",
+    "options": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "answer": 3,
+    "explanation": "$R = \\sqrt{\\frac{L}{C}} = \\sqrt{\\frac{0.9}{10 \\times 10^{-6}}} = 300\\,[\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      381,
+      269,
+      678
+    ],
+    "image": "CT/images/CT-157.webp"
+  },
+  {
+    "id": "CT-158",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 (a), (b) 회로가 역회로의 관계가 있으려면 $L$의 값$[\\text{mH}]$은?",
+    "options": [
+      "0.4",
+      "0.8",
+      "1.2",
+      "1.6"
+    ],
+    "answer": 4,
+    "explanation": "역회로 조건 $Z_1 \\cdot Z_2 = K^2$ ($Z_1, Z_2$는 쌍대 관계)\n$L_2 = K^2 C_2 = \\frac{L_1}{C_1} C_2 = \\frac{3 \\times 10^{-3}}{1.5 \\times 10^{-6}} \\times 0.8 \\times 10^{-6} = 1.6\\,[\\text{mH}]$",
+    "has_diagram": true,
+    "bbox": [
+      441,
+      381,
+      549,
+      696
+    ],
+    "image": "CT/images/CT-158.webp"
+  },
+  {
+    "id": "CT-159",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림 (a)와 그림 (b)가 역회로 관계에 있으려면 $L$의 값은 몇 $[\\text{mH}]$인가?",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "10"
+    ],
+    "answer": 4,
+    "explanation": "역회로 조건 $Z_1 Z_2 = K^2$\n$L = K^2 C = \\frac{L_1}{C_1} C = \\frac{4 \\times 10^{-3}}{2 \\times 10^{-6}} \\times 5 \\times 10^{-6} = 10\\,[\\text{mH}]$",
+    "has_diagram": true,
+    "bbox": [
+      734,
+      344,
+      819,
+      712
+    ],
+    "image": "CT/images/CT-159.webp"
+  },
+  {
+    "id": "CT-160",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 Z-파라미터로 표시되는 4단자망의 1-1′ 단자 간에 4[A], 2-2′ 단자 간에 1[A]의 정전류원을 연결하였을 때의 1-1′ 단자 간의 전압 $V_1$[V]과 2-2′ 단자 간의 전압 $V_2$[V]가 바르게 구하여진 것은? (단, Z-파라미터는 [Ω]단위이다.)",
+    "options": [
+      "18, 12",
+      "36, -24",
+      "36, 24",
+      "24, 36"
+    ],
+    "answer": 3,
+    "explanation": "$\\begin{bmatrix} V_1 \\\\ V_2 \\end{bmatrix} = \\begin{bmatrix} Z_{11} & Z_{12} \\\\ Z_{21} & Z_{22} \\end{bmatrix} \\begin{bmatrix} I_1 \\\\ I_2 \\end{bmatrix}$\n$\\begin{bmatrix} V_1 \\\\ V_2 \\end{bmatrix} = \\begin{bmatrix} 8 & 4 \\\\ 4 & 8 \\end{bmatrix} \\begin{bmatrix} 4 \\\\ 1 \\end{bmatrix} = \\begin{bmatrix} 36 \\\\ 24 \\end{bmatrix}$\n$\\therefore V_1 = 36[\\text{V}], V_2 = 24[\\text{V}]$",
+    "has_diagram": true,
+    "bbox": [
+      217,
+      391,
+      311,
+      658
+    ],
+    "image": "CT/images/CT-160.webp"
+  },
+  {
+    "id": "CT-161",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 임피던스 파라미터 $Z_{11}$의 값[Ω]은?",
+    "options": [
+      "8",
+      "5",
+      "3",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "개방 구동점 임피던스 $Z_{11} = 5 + 3 = 8[\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      531,
+      417,
+      629,
+      638
+    ],
+    "image": "CT/images/CT-161.webp"
+  },
+  {
+    "id": "CT-162",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 T형 회로의 임피던스 파라미터 $Z_{11}$을 구하면?",
+    "options": [
+      "$Z_3$",
+      "$Z_1 + Z_2$",
+      "$Z_2 + Z_3$",
+      "$Z_1 + Z_3$"
+    ],
+    "answer": 4,
+    "explanation": "개방 구동점 임피던스 $Z_{11} = Z_1 + Z_3$",
+    "has_diagram": true,
+    "bbox": [
+      780,
+      419,
+      878,
+      638
+    ],
+    "image": "CT/images/CT-162.webp"
+  },
+  {
+    "id": "CT-163",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 2단자 쌍회로망의 Y-파라미터가 그림과 같다. a-a′ 단자 간에 $V_1 = 36[\\text{V}]$, b-b′ 단자 간에 $V_2 = 24[\\text{V}]$의 정전압원을 연결하였을 때 $I_1$, $I_2$의 값은 각각 몇 [A]인가? (단, Y-파라미터는 [℧]단위임)",
+    "options": [
+      "$I_1 = 4$, $I_2 = 5$",
+      "$I_1 = 5$, $I_2 = 4$",
+      "$I_1 = 1$, $I_2 = 4$",
+      "$I_1 = 4$, $I_2 = 1$"
+    ],
+    "answer": 4,
+    "explanation": "$\\begin{bmatrix} I_1 \\\\ I_2 \\end{bmatrix} = \\begin{bmatrix} Y_{11} & Y_{12} \\\\ Y_{21} & Y_{22} \\end{bmatrix} \\begin{bmatrix} V_1 \\\\ V_2 \\end{bmatrix} = \\begin{bmatrix} \\frac{1}{6} & -\\frac{1}{12} \\\\ -\\frac{1}{12} & \\frac{1}{6} \\end{bmatrix} \\begin{bmatrix} 36 \\\\ 24 \\end{bmatrix} = \\begin{bmatrix} 4 \\\\ 1 \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      217,
+      397,
+      308,
+      674
+    ],
+    "image": "CT/images/CT-163.webp"
+  },
+  {
+    "id": "CT-164",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "4단자 정수 A, B, C, D로 출력측을 개방시켰을 때 입력측에서 본 구동점 임피던스 $Z_{11} = \\left. \\frac{V_1}{I_1} \\right|_{I_2 = 0}$ 을 표시한 것 중 옳은 것은?",
+    "options": [
+      "$Z_{11} = \\frac{A}{C}$",
+      "$Z_{11} = \\frac{B}{D}$",
+      "$Z_{11} = \\frac{A}{B}$",
+      "$Z_{11} = \\frac{B}{C}$"
+    ],
+    "answer": 1,
+    "explanation": "임피던스 파라미터와 4단자 정수와의 관계\n$Z_{11} = \\frac{A}{C}$\n$Z_{12} = Z_{21} = \\frac{1}{C}$\n$Z_{22} = \\frac{D}{C}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-165",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 4단자 회로망에서 어드미턴스 파라미터 중 $Y_{11}$, $Y_{12}$의 값[℧]은 얼마인가?",
+    "options": [
+      "10, 18",
+      "22, -12",
+      "$\\frac{1}{8}$, $-\\frac{1}{24}$",
+      "$\\frac{5}{12}$, $\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      805,
+      424,
+      911,
+      642
+    ],
+    "image": "CT/images/CT-165.webp"
+  },
+  {
+    "id": "CT-166",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림에서 4단자망의 개방 순방향 전달 임피던스 $Z_{21}\\,[\\Omega]$과 단락 순방향 전달 어드미턴스 $Y_{21}\\,[\\mho]$은?",
+    "options": [
+      "$Z_{21} = 5,\\; Y_{21} = -\\frac{1}{2}$",
+      "$Z_{21} = 3,\\; Y_{21} = -\\frac{1}{3}$",
+      "$Z_{21} = 3,\\; Y_{21} = -\\frac{1}{2}$",
+      "$Z_{21} = 3,\\; Y_{21} = -\\frac{5}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "$Z_{11} = 2+3\\,[\\Omega],\\; Z_{22} = 3\\,[\\Omega],\\; Z_{12} = Z_{21} = 3\\,[\\Omega]$\n$Y_{11} = \\frac{1}{2}\\,[\\mho],\\; Y_{22} = \\frac{1}{2} + \\frac{1}{3}\\,[\\mho],\\; Y_{12} = Y_{21} = \\frac{1}{2}\\,[\\mho]$",
+    "has_diagram": true,
+    "bbox": [
+      352,
+      441,
+      460,
+      617
+    ],
+    "image": "CT/images/CT-166.webp"
+  },
+  {
+    "id": "CT-167",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 4단자망에서 존재하지 않는 파라미터는?",
+    "options": [
+      "Z행렬",
+      "Y행렬",
+      "F행렬",
+      "H행렬"
+    ],
+    "answer": 1,
+    "explanation": "폐로가 없으므로 임피던스 파라미터는 존재하지 않는다.",
+    "has_diagram": true,
+    "bbox": [
+      689,
+      415,
+      756,
+      638
+    ],
+    "image": "CT/images/CT-167.webp"
+  },
+  {
+    "id": "CT-168",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "4단자 정수 $A$, $B$, $C$, $D$ 중에서 어드미턴스의 차원을 가진 정수는 어느 것인가?",
+    "options": [
+      "$A$",
+      "$B$",
+      "$C$",
+      "$D$"
+    ],
+    "answer": 3,
+    "explanation": "$A = \\left. \\frac{V_1}{V_2} \\right|_{I_2 = 0}$ : 출력을 개방했을 때 전압 이득\n$B = \\left. \\frac{V_1}{I_2} \\right|_{V_2 = 0}$ : 출력을 단락했을 때 전달 임피던스\n$C = \\left. \\frac{I_1}{V_2} \\right|_{I_2 = 0}$ : 출력을 개방했을 때 전달 어드미턴스\n$D = \\left. \\frac{I_1}{I_2} \\right|_{V_2 = 0}$ : 출력 단자를 단락했을 때의 전류 이득",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-169",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "4단자망의 파라미터 정수에 관한 설명 중 옳지 않은 것은?",
+    "options": [
+      "$A$, $B$, $C$, $D$ 파라미터 중 $A$ 및 $D$는 차원(dimension)이 없다.",
+      "$h$ 파라미터 중 $h_{12}$ 및 $h_{21}$은 차원이 없다.",
+      "$A$, $B$, $C$, $D$ 파라미터 중 $B$는 어드미턴스, $C$는 임피던스의 차원을 갖는다.",
+      "$h$ 파라미터 중 $h_{11}$은 임피던스, $h_{22}$는 어드미턴스의 차원을 갖는다."
+    ],
+    "answer": 3,
+    "explanation": "$B$는 전달 임피던스, $C$는 전달 어드미턴스의 차원을 갖는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-170",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 회로망의 4단자 정수가 $A = 8$, $B = j2$, $D = 3 + j2$이면 이 회로망의 $C$는 얼마인가?",
+    "options": [
+      "$24 + j14$",
+      "$3 - j4$",
+      "$8 - j11.5$",
+      "$4 + j6$"
+    ],
+    "answer": 3,
+    "explanation": "4단자 정수의 성질 $AD - BC = 1$\n$\\therefore C = \\frac{AD - 1}{B} = \\frac{8(3 + j2) - 1}{j2} = 8 - j11.5$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-171",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 L형 회로의 4단자 정수는 어떻게 되는가?",
+    "options": [
+      "$A = Z_1,\\; B = 1 + \\frac{Z_1}{Z_2},\\; C = \\frac{1}{Z_2},\\; D = 1$",
+      "$A = 1,\\; B = \\frac{1}{Z_2},\\; C = 1 + \\frac{1}{Z_2},\\; D = Z_1$",
+      "$A = 1 + \\frac{Z_1}{Z_2},\\; B = Z_1,\\; C = \\frac{1}{Z_2},\\; D = 1$",
+      "$A = \\frac{1}{Z_2},\\; B = 1,\\; C = Z_1,\\; D = 1 + \\frac{Z_1}{Z_2}$"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      746,
+      408,
+      837,
+      658
+    ],
+    "image": "CT/images/CT-171.webp"
+  },
+  {
+    "id": "CT-172",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 T형 회로에서 4단자 정수 중 $D$의 값은?\n\n① $1 + \\frac{Z_1}{Z_3}$\n② $\\frac{Z_1 Z_2}{Z_3} + Z_2 + Z_1$\n③ $\\frac{1}{Z_3}$\n④ $1 + \\frac{Z_2}{Z_3}$",
+    "answer": 4,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & Z_1 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{Z_3} & 1 \\end{bmatrix} \\begin{bmatrix} 1 & Z_2 \\\\ 0 & 1 \\end{bmatrix}$\n$= \\begin{bmatrix} 1 + \\frac{Z_1}{Z_3} & Z_1 \\\\ \\frac{1}{Z_3} & 1 \\end{bmatrix} \\begin{bmatrix} 1 & Z_2 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 1 + \\frac{Z_1}{Z_3} & Z_2\\left(1 + \\frac{Z_1}{Z_3}\\right) + Z_1 \\\\ \\frac{1}{Z_3} & \\frac{Z_2}{Z_3} + 1 \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      278,
+      388,
+      368,
+      646
+    ],
+    "image": "CT/images/CT-172.webp"
+  },
+  {
+    "id": "CT-173",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림 같은 4단자 회로의 4단자 정수 중 $D$의 값은?\n\n① $1 - \\omega^2 LC$\n② $j\\omega L(2 - \\omega^2 LC)$\n③ $j\\omega C$\n④ $j\\omega L$",
+    "answer": 1,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & j\\omega L \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ j\\omega C & 1 \\end{bmatrix} \\begin{bmatrix} 1 & j\\omega L \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} 1 - \\omega^2 LC & j\\omega L(2 - \\omega^2 LC) \\\\ j\\omega C & 1 - \\omega^2 LC \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      677,
+      430,
+      768,
+      608
+    ],
+    "image": "CT/images/CT-173.webp"
+  },
+  {
+    "id": "CT-174",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 H형 회로의 4단자 정수 중 $A$의 값은?\n\n① $Z_5$\n② $\\frac{Z_5}{Z_2 + Z_4 + Z_5}$\n③ $\\frac{1}{Z_5}$\n④ $\\frac{Z_1 + Z_3 + Z_5}{Z_5}$",
+    "answer": 4,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & Z_1 + Z_3 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{Z_5} & 1 \\end{bmatrix} \\begin{bmatrix} 1 & Z_2 + Z_4 \\\\ 0 & 1 \\end{bmatrix}$\n$= \\begin{bmatrix} \\frac{Z_1 + Z_3 + Z_5}{Z_5} & Z_1 + Z_3 + \\frac{(Z_2 + Z_4)(Z_1 + Z_3 + Z_5)}{Z_5} \\\\ \\frac{1}{Z_5} & \\frac{Z_2 + Z_4 + Z_5}{Z_5} \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      438,
+      281,
+      634
+    ],
+    "image": "CT/images/CT-174.webp"
+  },
+  {
+    "id": "CT-175",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 $\\pi$형 회로의 4단자 정수 $D$의 값은?\n\n① $Z_2$\n② $1 + \\frac{Z_2}{Z_1}$\n③ $\\frac{1}{Z_1} + \\frac{1}{Z_3}$\n④ $1 + \\frac{Z_2}{Z_3}$",
+    "answer": 2,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{Z_1} & 1 \\end{bmatrix} \\begin{bmatrix} 1 & Z_2 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{Z_3} & 1 \\end{bmatrix} = \\begin{bmatrix} 1 + \\frac{Z_2}{Z_3} & Z_2 \\\\ \\frac{Z_1 + Z_2 + Z_3}{Z_1 \\cdot Z_3} & 1 + \\frac{Z_2}{Z_1} \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      592,
+      409,
+      705,
+      663
+    ],
+    "image": "CT/images/CT-175.webp"
+  },
+  {
+    "id": "CT-176",
+    "question_number": 176,
+    "subject": "회로이론",
+    "exam_info": "기사 91년 출제",
+    "q_type": "계산",
+    "question": "그림과 같이 종속 접속된 4단자망의 합성 4단자 정수 중 옳지 않은 것은?",
+    "options": [
+      "A = 1 + 4Z",
+      "B = Z",
+      "C = 4",
+      "D = 1 + Z"
+    ],
+    "answer": 4,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & Z \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ 4 & 1 \\end{bmatrix} = \\begin{bmatrix} 1 + 4Z & Z \\\\ 4 & 1 \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      179,
+      417,
+      264,
+      638
+    ],
+    "image": "CT/images/CT-176.webp"
+  },
+  {
+    "id": "CT-177",
+    "question_number": 177,
+    "subject": "회로이론",
+    "exam_info": "기사 02·01·99·92년 / 산업 99·96·93년 출제",
+    "q_type": "이론",
+    "question": "그림의 회로에서 각주파수를 $\\omega[\\text{rad/s}]$라 하면 4단자 정수 $A$와 $C$는 어떻게 되는가?",
+    "options": [
+      "$A = \\frac{1}{a}$, $C = 0$",
+      "$A = a$, $C = 0$",
+      "$A = 0$, $C = \\frac{1}{a}$",
+      "$A = 0$, $C = a$"
+    ],
+    "answer": 1,
+    "explanation": "권수비 : $\\frac{n_1}{n_2} = \\frac{1}{a}$이므로 $\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} \\frac{1}{a} & 0 \\\\ 0 & a \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      419,
+      404,
+      526,
+      642
+    ],
+    "image": "CT/images/CT-177.webp"
+  },
+  {
+    "id": "CT-178",
+    "question_number": 178,
+    "subject": "회로이론",
+    "exam_info": "기사 13·07·01·99·92년 / 산업 07·03·87년 출제",
+    "q_type": "이론",
+    "question": "다음 결합 회로의 4단자 정수 $A$, $B$, $C$, $D$ 파라미터 행렬은?",
+    "options": [
+      "$\\begin{bmatrix} n & 0 \\\\ 0 & \\frac{1}{n} \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & n \\\\ \\frac{1}{n} & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & n \\\\ \\frac{1}{n} & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} \\frac{1}{n} & 0 \\\\ 0 & n \\end{bmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} a & 0 \\\\ 0 & \\frac{1}{a} \\end{bmatrix} = \\begin{bmatrix} n & 0 \\\\ 0 & \\frac{1}{n} \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      713,
+      403,
+      818,
+      640
+    ],
+    "image": "CT/images/CT-178.webp"
+  },
+  {
+    "id": "CT-179",
+    "question_number": 179,
+    "subject": "회로이론",
+    "exam_info": "기사 95년 / 산업 11·96년 출제",
+    "q_type": "계산",
+    "question": "그림과 같이 $10[\\Omega]$의 저항에 감은 비가 $10 : 1$의 결합 회로를 연결했을 때 4단자 정수 $A$, $B$, $C$, $D$는?",
+    "options": [
+      "$A = 10$, $B = 1$, $C = 0$, $D = \\frac{1}{10}$",
+      "$A = 1$, $B = 10$, $C = 0$, $D = 10$",
+      "$A = 10$, $B = 1$, $C = 0$, $D = 10$",
+      "$A = 10$, $B = 0$, $C = 0$, $D = \\frac{1}{10}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & 10 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 10 & 0 \\\\ 0 & \\frac{1}{10} \\end{bmatrix} = \\begin{bmatrix} 10 & 1 \\\\ 0 & \\frac{1}{10} \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      194,
+      415,
+      316,
+      650
+    ],
+    "image": "CT/images/CT-179.webp"
+  },
+  {
+    "id": "CT-180",
+    "question_number": 180,
+    "subject": "회로이론",
+    "exam_info": "기사 90년 출제",
+    "q_type": "이론",
+    "question": "다음 그림은 이상적인 gyrator로서 4단자 정수 $A$, $B$, $C$, $D$ 파라미터 행렬은? (단, 저항은 $r$이다.)",
+    "options": [
+      "$\\begin{bmatrix} 0 & r \\\\ -r & 1 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & r \\\\ -\\frac{1}{r} & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 0 & r \\\\ \\frac{1}{r} & 0 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 1 & r \\\\ -r & 0 \\end{bmatrix}$"
+    ],
+    "answer": 3,
+    "explanation": "$V_1 = rI_2$, $V_2 = rI_1$에서 자이레이터의 4단자 정수 $\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 0 & r \\\\ \\frac{1}{r} & 0 \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      554,
+      415,
+      663,
+      656
+    ],
+    "image": "CT/images/CT-180.webp"
+  },
+  {
+    "id": "CT-181",
+    "question_number": 181,
+    "subject": "회로이론",
+    "exam_info": "기사 19년 출제",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 4단자 정수가 $A$, $B$, $C$, $D$일 때, 영상 임피던스 $\\frac{Z_{01}}{Z_{02}}$은?",
+    "options": [
+      "$\\frac{D}{A}$",
+      "$\\frac{B}{C}$",
+      "$\\frac{C}{B}$",
+      "$\\frac{A}{D}$"
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-182",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "L형 4단자 회로망에서 4단자 정수가 $A = \\frac{15}{4}$, $D = 1$이고, 영상 임피던스 $Z_{02} = \\frac{12}{5}[\\Omega]$일 때 영상 임피던스 $Z_{01}[\\Omega]$의 값은?",
+    "options": [
+      "12",
+      "9",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "$Z_{01} \\cdot Z_{02} = \\frac{B}{C}$, $\\frac{Z_{01}}{Z_{02}} = \\frac{A}{D}$에서\n$Z_{01} = \\frac{A}{D} Z_{02} = \\frac{\\frac{15}{4}}{1} \\times \\frac{12}{5} = \\frac{180}{20} = 9[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-183",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "어떤 4단자망의 입력 단자 1, 1' 사이의 영상 임피던스 $Z_{01}$과 출력 단자 2, 2' 사이의 영상 임피던스 $Z_{02}$가 같게 되려면 4단자 정수 사이에 어떠한 관계가 있어야 하는가?",
+    "options": [
+      "$AD = BC$",
+      "$AB = CD$",
+      "$A = D$",
+      "$B = C$"
+    ],
+    "answer": 3,
+    "explanation": "영상 임피던스 $Z_{01} = \\sqrt{\\frac{AB}{CD}}$, $Z_{02} = \\sqrt{\\frac{BD}{AC}}$에서 $Z_{01}$과 $Z_{02}$가 같게 되려면\n$A = D$인 관계가 되면 $Z_{01} = Z_{02} = \\sqrt{\\frac{B}{C}}$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-184",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 T형 회로의 영상 파라미터 $\\theta$는?",
+    "options": [
+      "0",
+      "+1",
+      "-3",
+      "-1"
+    ],
+    "answer": 1,
+    "explanation": "$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & j600 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{-j300} & 1 \\end{bmatrix} \\begin{bmatrix} 1 & j600 \\\\ 0 & 1 \\end{bmatrix} = \\begin{bmatrix} -1 & 0 \\\\ \\frac{1}{j300} & -1 \\end{bmatrix}$\n$\\therefore \\theta = \\cosh^{-1}\\sqrt{AD} = \\cosh^{-1}1 = 0$",
+    "has_diagram": true,
+    "bbox": [
+      722,
+      432,
+      826,
+      619
+    ],
+    "image": "CT/images/CT-184.webp"
+  },
+  {
+    "id": "CT-185",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "4단자 정수 $A = \\frac{5}{3}$, $B = 800[\\Omega]$, $C = \\frac{1}{450}[\\mho]$, $D = \\frac{5}{3}$일 때, 전달정수 $\\theta$는 얼마인가?",
+    "options": [
+      "$\\log_e 5$",
+      "$\\log_e 4$",
+      "$\\log_e 3$",
+      "$\\log_e 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\theta = \\log_e(\\sqrt{AD} + \\sqrt{BC}) = \\log_e \\left(\\sqrt{\\frac{5}{3} \\times \\frac{5}{3}} + \\sqrt{\\frac{800}{450}}\\right) = \\log_e 3$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-186",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "영상 임피던스 및 전달정수 $Z_{01}$, $Z_{02}$, $\\theta$와 4단 회로망의 정수 $A$, $B$, $C$, $D$와의 관계식 중 옳지 않은 것은?",
+    "options": [
+      "$A = \\sqrt{\\frac{Z_{01}}{Z_{02}}} \\cosh \\theta$",
+      "$B = \\sqrt{Z_{01} Z_{02}} \\sinh \\theta$",
+      "$C = \\frac{1}{\\sqrt{Z_{01} Z_{02}}} \\cosh \\theta$",
+      "$D = \\sqrt{\\frac{Z_{02}}{Z_{01}}} \\cosh \\theta$"
+    ],
+    "answer": 3,
+    "explanation": "$C = \\frac{1}{\\sqrt{Z_{01} Z_{02}}} \\sinh \\theta$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-187",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "T형 4단자 회로망에서 영상 임피던스 $Z_{01} = 75[\\Omega]$, $Z_{02} = 3[\\Omega]$이고 전달정수가 0일 때 이 회로의 4단자 정수 $A$의 값은?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "$A = \\sqrt{\\frac{Z_{01}}{Z_{02}}} \\cosh \\theta = \\sqrt{\\frac{75}{3}} \\cosh 0 = \\sqrt{25} = 5$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-188",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 정 $K$형 고역 필터에서 공칭 임피던스가 $600[\\Omega]$이고 차단 주파수가 $40[\\text{kHz}]$일 때 $L[\\text{mH}]$, $C[\\mu\\text{F}]$는?",
+    "options": [
+      "$L = 1.119$, $C = 0.0033$",
+      "$L = 1.19$, $C = 0.0033$",
+      "$L = 11.9$, $C = 0.0033$",
+      "$L = 11.9$, $C = 0.033$"
+    ],
+    "answer": 2,
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      798,
+      441,
+      897,
+      644
+    ],
+    "image": "CT/images/CT-188.webp"
+  },
+  {
+    "id": "CT-189",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "단위길이당 임피던스 및 어드미턴스가 각각 $Z$ 및 $Y$인 전송선로의 특성 임피던스는?",
+    "options": [
+      "① $\\sqrt{ZY}$",
+      "② $\\sqrt{\\frac{Z}{Y}}$",
+      "③ $\\sqrt{\\frac{Y}{Z}}$",
+      "④ $\\frac{Y}{Z}$"
+    ],
+    "answer": 2,
+    "explanation": "$Z = R + j\\omega L [\\Omega/\\text{m}]$\n$Y = G + j\\omega C [\\mho/\\text{m}]$\n$\\therefore Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}} [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-190",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "선로의 단위길이의 분포 인덕턴스, 저항, 정전용량, 누설 컨덕턴스를 각각 $L$, $r$, $C$ 및 $g$로 할 때 특성 임피던스는?",
+    "options": [
+      "① $(r + j\\omega L)(g + j\\omega C)$",
+      "② $\\sqrt{(r + j\\omega L)(g + j\\omega C)}$",
+      "③ $\\sqrt{\\frac{r + j\\omega L}{g + j\\omega C}}$",
+      "④ $\\sqrt{\\frac{g + j\\omega C}{r + j\\omega L}}$"
+    ],
+    "answer": 3,
+    "explanation": "$Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{r + j\\omega L}{g + j\\omega C}} [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-191",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "단위길이당 인덕턴스 및 커패시턴스가 각각 $L$ 및 $C$일 때, 전송선로의 특성 임피던스는? (단, 무손실 선로이다.)",
+    "options": [
+      "① $\\sqrt{\\frac{L}{C}}$",
+      "② $\\sqrt{\\frac{C}{L}}$",
+      "③ $\\frac{L}{C}$",
+      "④ $\\frac{C}{L}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로에서는 $R = 0$, $G = 0$이므로\n$Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}} = \\sqrt{\\frac{L}{C}} [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-192",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "분포정수회로에 직류를 흘릴 때 특성 임피던스는? (단, 단위길이당의 직렬 임피던스 $Z = R + j\\omega L [\\Omega]$, 병렬 어드미턴스 $Y = G + j\\omega C [\\mho]$이다.)",
+    "options": [
+      "① $\\sqrt{\\frac{L}{C}}$",
+      "② $\\sqrt{\\frac{L}{R}}$",
+      "③ $\\sqrt{\\frac{G}{C}}$",
+      "④ $\\sqrt{\\frac{R}{G}}$"
+    ],
+    "answer": 4,
+    "explanation": "직류는 주파수가 $0 [\\text{Hz}]$이므로 $\\omega = 2\\pi f = 0 [\\text{rad/s}]$가 된다.\n따라서 특성 임피던스 $Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}} [\\Omega]$에서 직류 인가 시 특성 임피던스는 $\\omega = 0$이므로 $Z_0 = \\sqrt{\\frac{R}{G}} [\\Omega]$이 된다",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-193",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "단위길이당 임피던스 및 어드미턴스가 각각 $Z$ 및 $Y$인 전송선로의 전파정수 $\\gamma$는?",
+    "options": [
+      "① $\\sqrt{\\frac{Z}{Y}}$",
+      "② $\\sqrt{\\frac{Y}{Z}}$",
+      "③ $\\sqrt{YZ}$",
+      "④ $YZ$"
+    ],
+    "answer": 3,
+    "explanation": "전파정수 $\\gamma = \\sqrt{Z \\cdot Y} = \\sqrt{(R + j\\omega L)(G + j\\omega C)}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-194",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "분포정수회로에서 선로의 특성 임피던스를 $Z_0$, 전파정수를 $\\gamma$라 할 때 선로의 직렬 임피던스는?",
+    "options": [
+      "① $\\frac{Z_0}{\\gamma}$",
+      "② $\\frac{\\gamma}{Z_0}$",
+      "③ $\\sqrt{\\gamma Z_0}$",
+      "④ $Z_0 \\cdot \\gamma$"
+    ],
+    "answer": 4,
+    "explanation": "$Z_0 \\cdot \\gamma = \\sqrt{\\frac{Z}{Y}} \\cdot \\sqrt{Z \\cdot Y} = Z$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-195",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "선로의 저항 $R$과 컨덕턴스 $G$가 동시에 0이 되었을 때 전파정수 $\\gamma$와 관계 있는 것은?",
+    "options": [
+      "① $\\gamma = j\\omega \\sqrt{LC}$",
+      "② $\\gamma = j\\omega \\sqrt{\\frac{C}{L}}$",
+      "③ $C = \\frac{Y^2}{(j\\omega)^2 L}$",
+      "④ $\\beta = j\\omega Y \\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\gamma = \\sqrt{Z \\cdot Y} = \\sqrt{(R + j\\omega L)(G + j\\omega C)} = j\\omega \\sqrt{LC}$\n감쇠정수 $\\alpha = 0$, 위상정수 $\\beta = \\omega \\sqrt{LC}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-196",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "분포정사회로에서 위상정수가 $\\beta$ 라 할 때 파장 $\\lambda$는?",
+    "options": [
+      "① $2\\pi\\beta$",
+      "② $\\frac{2\\pi}{\\beta}$",
+      "③ $4\\pi\\beta$",
+      "④ $\\frac{4\\pi}{\\beta}$"
+    ],
+    "answer": "②",
+    "explanation": "파장 $\\lambda = \\frac{2\\pi}{\\beta}\\,[\\mathrm{m}]$\n파장은 위상차가 $2\\pi$가 되는 거리를 말한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-197",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "위상정수 $\\beta = 6.28\\,[\\mathrm{rad/km}]$일 때 파장$[\\mathrm{km}]$은?",
+    "options": [
+      "① 1",
+      "② 2",
+      "③ 3",
+      "④ 4"
+    ],
+    "answer": "①",
+    "explanation": "파장 $\\lambda = \\frac{2\\pi}{\\beta} = \\frac{2\\pi}{6.28} = 1\\,[\\mathrm{km}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-198",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "위상정수가 $\\frac{\\pi}{8}\\,[\\mathrm{rad/m}]$인 선로의 $1\\,[\\mathrm{MHz}]$에 대한 전파속도$[\\mathrm{m/s}]$는?",
+    "options": [
+      "① $1.6 \\times 10^7$",
+      "② $9 \\times 10^7$",
+      "③ $10 \\times 10^7$",
+      "④ $11 \\times 10^7$"
+    ],
+    "answer": "①",
+    "explanation": "전파속도 $v = \\frac{\\omega}{\\beta} = \\frac{2\\times\\pi\\times 1\\times 10^6}{\\frac{\\pi}{8}} = 1.6 \\times 10^7\\,[\\mathrm{m/s}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-199",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "무한장이라고 생각할 수 있는 평행 2회선 선로에 주파수 $4\\,[\\mathrm{MHz}]$의 전압을 가하면 전압 위상은 $1\\,[\\mathrm{m}]$에 대하여 얼마$[\\mathrm{rad/m}]$나 늦는가? (단, 여기서 위상속도는 $3\\times 10^8\\,[\\mathrm{m/s}]$로 한다.)",
+    "options": [
+      "① 약 0.0734",
+      "② 약 0.0834",
+      "③ 약 0.0034",
+      "④ 약 0.0634"
+    ],
+    "answer": "②",
+    "explanation": "$\\beta = \\frac{\\omega}{v} = \\frac{2\\pi \\times 4 \\times 10^6}{3 \\times 10^8} \\fallingdotseq 0.0834\\,[\\mathrm{rad/m}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-200",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "전송선로에서 무손실일 때, $L = 96\\,[\\mathrm{mH}]$, $C = 0.6\\,[\\mu\\mathrm{F}]$이면 특성 임피던스$[\\Omega]$는?",
+    "options": [
+      "① 500",
+      "② 400",
+      "③ 300",
+      "④ 200"
+    ],
+    "answer": "②",
+    "explanation": "무손실 선로 $R=0$, $G=0$\n$\\therefore Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{R+j\\omega L}{G+j\\omega C}} = \\sqrt{\\frac{L}{C}} = \\sqrt{\\frac{96 \\times 10^{-3}}{0.6 \\times 10^{-6}}} = 400\\,[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-201",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "무손실 선로의 분포정수회로에서 감쇠정수 $\\alpha$와 위상정수 $\\beta$의 값은?",
+    "options": [
+      "① $\\alpha = \\sqrt{RG},\\; \\beta = \\omega\\sqrt{LC}$",
+      "② $\\alpha = 0,\\; \\beta = \\omega\\sqrt{LC}$",
+      "③ $\\alpha = \\sqrt{RG},\\; \\beta = 0$",
+      "④ $\\alpha = 0,\\; \\beta = \\frac{1}{\\sqrt{LC}}$"
+    ],
+    "answer": "②",
+    "explanation": "$\\gamma = \\sqrt{(R+j\\omega L)(G+j\\omega C)} = j\\omega\\sqrt{LC}$\n$\\therefore$ 감쇠정수 $\\alpha = 0$, 위상정수 $\\beta = \\omega\\sqrt{LC}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-202",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "무손실 선로가 되기 위한 조건 중 옳지 않은 것은?",
+    "options": [
+      "① $Z_0 = \\sqrt{\\frac{L}{C}}$",
+      "② $\\gamma = \\sqrt{ZY}$",
+      "③ $\\alpha = \\omega\\sqrt{LC}$",
+      "④ $v = \\frac{1}{\\sqrt{LC}}$"
+    ],
+    "answer": "③",
+    "explanation": "무손실 선로\n• $Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{L}{C}}\\,[\\Omega]$\n• $\\gamma = \\sqrt{Z\\cdot Y} = \\sqrt{(R+j\\omega L)(G+j\\omega C)} = j\\omega\\sqrt{LC}$\n  $\\alpha = 0,\\; \\beta = \\omega\\sqrt{LC}$\n• $v = \\frac{1}{\\sqrt{LC}}\\,[\\mathrm{m/sec}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-203",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "무손실 분포정수선로에 대한 설명 중 옳지 않은 것은?",
+    "options": [
+      "① 전파정수 $\\gamma$는 $j\\omega\\sqrt{LC}$이다.",
+      "② 진행파의 전파속도는 $\\sqrt{LC}$이다.",
+      "③ 특성 임피던스는 $\\sqrt{\\frac{L}{C}}$이다.",
+      "④ 파장은 $\\frac{1}{f\\sqrt{LC}}$이다."
+    ],
+    "answer": "②",
+    "explanation": "전파속도 $v = f\\cdot\\lambda = \\frac{1}{\\sqrt{LC}}\\,[\\mathrm{m/sec}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-204",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "분포정사회로가 무왜 선로로 되는 조건은? (단, 선로의 단위길이당 저항을 $R$, 인덕턴스를 $L$, 정전용량을 $C$, 누설 컨덕턴스를 $G$라 한다.)",
+    "options": [
+      "① $RC=LG$",
+      "② $RL=CG$",
+      "③ $R=\\sqrt{\\frac{L}{C}}$",
+      "④ $R=\\sqrt{LC}$"
+    ],
+    "answer": "①",
+    "explanation": "일그러짐이 없는 선로 즉, 무왜형 선로 조건 $RC=LG$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-205",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "분포정사회로에서 선로정수가 $R$, $L$, $C$, $G$이고 무왜 조건이 $RC=GL$과 같은 관계가 성립될 때 선로의 특성 임피던스 $Z_0[\\Omega]$는?",
+    "options": [
+      "① $\\sqrt{CL}$",
+      "② $\\frac{1}{\\sqrt{CL}}$",
+      "③ $\\sqrt{RG}$",
+      "④ $\\sqrt{\\frac{L}{C}}$"
+    ],
+    "answer": "④",
+    "explanation": "$Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{R+j\\omega L}{G+j\\omega C}} = \\sqrt{\\frac{L}{C}} [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-206",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "분포정사회로에서 무왜형 조건이 성립하면 어떻게 되는가?",
+    "options": [
+      "① 감쇠량이 최소로 된다.",
+      "② 감쇠량은 주파수에 비례한다.",
+      "③ 전파속도가 최대로 된다.",
+      "④ 위상정수는 주파수에 무관하여 일정하다."
+    ],
+    "answer": "①",
+    "explanation": "• 전파정수 : $\\gamma = \\sqrt{Z \\cdot Y} = \\sqrt{(R+j\\omega L)(G+j\\omega C)} = \\sqrt{RG} + j\\omega\\sqrt{LC}$\n• 감쇠량 : $\\alpha = \\sqrt{RG}$ 로 최소가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-207",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "무왜형 선로를 설명한 것 중 맞는 것은?",
+    "options": [
+      "① 특성 임피던스가 주파수의 함수이다.",
+      "② 감쇠정수는 0이다.",
+      "③ $LR=CG$의 관계가 있다.",
+      "④ 위상속도 $v$는 주파수에 관계 없이 일정하다."
+    ],
+    "answer": "④",
+    "explanation": "무왜형 선로 조건 $\\frac{R}{L} = \\frac{G}{C}$, $RC=LG$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-208",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "다음 분포전송회로에 대한 서술에서 옳지 않은 것은?",
+    "options": [
+      "① $\\frac{R}{L} = \\frac{G}{C}$인 회로를 무왜형 회로라 한다.",
+      "② $R=G=0$인 회로를 무손실 회로라 한다.",
+      "③ 무손실 회로, 무왜형 회로의 감쇠정수는 $\\sqrt{RG}$이다.",
+      "④ 무손실 회로, 무왜형 회로에서의 위상속도는 $\\frac{1}{\\sqrt{CL}}$이다."
+    ],
+    "answer": "③",
+    "explanation": "무손실 선로 $\\gamma = \\sqrt{Z \\cdot Y} = \\sqrt{(R+j\\omega L)(G+j\\omega C)} = j\\omega\\sqrt{LC}$\n감쇠정수 $\\alpha = 0$, 위상정수 $\\beta = \\omega\\sqrt{LC}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-209",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "특성 임피던스 $50[\\Omega]$, 감쇠정수 0, 위상정수 $\\frac{\\pi}{3}[\\text{rad}/\\text{m}]$, 선로의 길이 $2[\\text{m}]$인 분포정사회로의 4단자 정수 $A$를 구하면?",
+    "options": [
+      "① $1-j\\frac{1}{2}$",
+      "② $\\frac{\\sqrt{3}}{2}$",
+      "③ $-\\frac{1}{2}$",
+      "④ $-\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": "③",
+    "explanation": "$A = \\cosh \\gamma l = \\cosh\\left(j\\frac{2}{3}\\pi\\right) = \\cos\\frac{2}{3}\\pi = -\\frac{1}{2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-210",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "특성 임피던스가 $Z_0$인 어떤 유한장 선로의 종단을 개방했을 때의 입력 임피던스를 $Z_F$, 단락했을 때의 입력 임피던스를 $Z_S$라고 하면 선로의 입력 임피던스 $Z_F$는?",
+    "options": [
+      "① $\\frac{{Z_0}^2}{Z_S}$",
+      "② $\\frac{Z_S}{Z_0}$",
+      "③ $\\frac{Z_0}{Z_S}$",
+      "④ $Z_0 - Z_S$"
+    ],
+    "answer": "①",
+    "explanation": "$Z_0 = \\sqrt{Z_{SS} \\cdot Z_{SO}} [\\Omega]$\n여기서, $Z_{SS}$ : 수전단을 단락하고 송전단에서 본 임피던스\n$Z_{SO}$ : 수전단을 개방하고 송전단에서 본 임피던스\n$\\therefore Z_0 = \\sqrt{Z_F \\cdot Z_S}$ 양변을 제곱하면 ${Z_0}^2 = Z_F \\cdot Z_S$\n$\\therefore Z_F = \\frac{{Z_0}^2}{Z_S}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-211",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "분포전송선로의 특성 임피던스가 $100[\\Omega]$이고 부하 저항이 $300[\\Omega]$이면 전압반사계수는?",
+    "options": [
+      "① 2",
+      "② 1.5",
+      "③ 1.0",
+      "④ 0.5"
+    ],
+    "answer": "④",
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-212",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "전송 회로에서 특성 임피던스 $Z_0$와 부하 저항 $Z_L$가 같으면 부하에서의 반사계수는?",
+    "options": [
+      "① 0.5",
+      "② 1",
+      "③ 0",
+      "④ 0.3"
+    ],
+    "answer": "③",
+    "explanation": "반사계수 $\\beta = \\frac{Z_0 - Z_L}{Z_0 + Z_L}$\n$Z_0 = Z_L$이면 $\\beta = 0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-213",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "전송선로의 특성 임피던스가 100[$\\Omega$]이고, 부하 저항이 400[$\\Omega$]일 때 전압 정재파비 $S$는 얼마인가?",
+    "options": [
+      "① 0.25",
+      "② 0.6",
+      "③ 1.67",
+      "④ 4"
+    ],
+    "answer": "④",
+    "explanation": "전압 정재파비 $\\delta = \\frac{1 + \\rho}{1 - \\rho}$\n반사계수 $\\rho = \\frac{Z_L - Z_0}{Z_L + Z_0}$이므로 $\\rho = \\frac{400 - 100}{400 + 100} = 0.6$\n$\\therefore \\delta = \\frac{1 + 0.6}{1 - 0.6} = 4$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-214",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "함수 $f(t)$의 라플라스 변환은 어떤 식으로 정의되는가?",
+    "options": [
+      "① $\\int_{-\\infty}^{\\infty} f(t)e^{st}dt$",
+      "② $\\int_{-\\infty}^{\\infty} f(t)e^{-st}dt$",
+      "③ $\\int_{0}^{\\infty} f(t)e^{-st}dt$",
+      "④ $\\int_{0}^{\\infty} f(t)e^{st}dt$"
+    ],
+    "answer": "③",
+    "explanation": "라플라스 변환은 시간의 함수를 주파수 함수로 바꾸는 식\n$\\mathcal{L}[f(t)] = F(s) = \\int_{0}^{\\infty} f(t)e^{-st}dt$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-215",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 단위 임펄스 $\\delta(t)$의 라플라스 변환은?",
+    "options": [
+      "① 1",
+      "② $\\frac{1}{s}$",
+      "③ $\\frac{1}{s^2}$",
+      "④ $e^{-\\delta}$"
+    ],
+    "answer": "①",
+    "explanation": "단위 임펄스 함수 $f(t)$의 Laplace 변환 $\\mathcal{L}[f(t)] = 1$",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      442,
+      292,
+      626
+    ],
+    "image": "CT/images/CT-215.webp"
+  },
+  {
+    "id": "CT-216",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$e^{j\\omega t}$의 라플라스 변환은?",
+    "options": [
+      "① $\\frac{1}{s - j\\omega}$",
+      "② $\\frac{1}{s + j\\omega}$",
+      "③ $\\frac{1}{s^2 + \\omega^2}$",
+      "④ $\\frac{\\omega}{s^2 + \\omega^2}$"
+    ],
+    "answer": "①",
+    "explanation": "$F(s) = \\mathcal{L}[e^{j\\omega t}] = \\frac{1}{s - j\\omega}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-217",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$f(t) = 1 - e^{-at}$의 라플라스 변환은?",
+    "options": [
+      "① $\\frac{1}{s + a}$",
+      "② $\\frac{1}{s(s + a)}$",
+      "③ $\\frac{a}{s}$",
+      "④ $\\frac{a}{s(s + a)}$"
+    ],
+    "answer": "④",
+    "explanation": "$F(s) = \\mathcal{L}[f(t)] = \\mathcal{L}[1 - e^{-at}] = \\frac{1}{s} - \\frac{1}{s + a} = \\frac{s + a - s}{s(s + a)} = \\frac{a}{s(s + a)}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-218",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$f(t) = \\sin t \\cos t$를 라플라스로 변환하면?",
+    "options": [
+      "① $\\frac{1}{s^2 + 4}$",
+      "② $\\frac{1}{s^2 + 2}$",
+      "③ $\\frac{1}{(s + 2)^2}$",
+      "④ $\\frac{1}{(s + 4)^2}$"
+    ],
+    "answer": "①",
+    "explanation": "삼각 함수 가법 정리에 의해서\n$\\sin(t + t) = 2\\sin t \\cos t$\n$\\therefore \\sin t \\cos t = \\frac{1}{2}\\sin 2t$\n$\\because F(s) = \\mathcal{L}[\\sin t \\cos t] = \\mathcal{L}\\left[\\frac{1}{2}\\sin 2t\\right] = \\frac{1}{2} \\times \\frac{2}{s^2 + 2^2} = \\frac{1}{s^2 + 4}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-219",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$\\sin (\\omega t + \\theta)$를 라플라스로 변환하면?",
+    "options": [
+      "① $\\frac{\\omega \\sin\\theta}{s^2 + \\omega^2}$",
+      "② $\\frac{\\omega \\cos\\theta}{s^2 + \\omega^2}$",
+      "③ $\\frac{\\cos\\theta + \\sin\\theta}{s^2 + \\omega^2}$",
+      "④ $\\frac{\\omega \\cos\\theta + s \\sin\\theta}{s^2 + \\omega^2}$"
+    ],
+    "answer": "④",
+    "explanation": "$f(t) = \\sin (\\omega t + \\theta) = \\sin\\omega t \\cos\\theta + \\cos\\omega t \\sin\\theta$\n$\\therefore \\mathcal{L}[f(t)] = \\mathcal{L}[\\sin\\omega t \\cos\\theta] + \\mathcal{L}[\\cos\\omega t \\sin\\theta] = \\frac{\\omega}{s^2 + \\omega^2} \\cos\\theta + \\frac{s}{s^2 + \\omega^2} \\sin\\theta = \\frac{\\omega \\cos\\theta + s \\sin\\theta}{s^2 + \\omega^2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-220",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$\\cosh \\omega t$를 라플라스 변환하면?",
+    "options": [
+      "① $\\frac{\\omega^2}{s^2 - \\omega^2}$",
+      "② $\\frac{s}{s^2 - \\omega^2}$",
+      "③ $\\frac{s}{s^2 + \\omega^2}$",
+      "④ $\\frac{\\omega}{s^2 + \\omega^2}$"
+    ],
+    "answer": "②",
+    "explanation": "$\\cosh \\omega t = \\frac{e^{\\omega t} + e^{-\\omega t}}{2} = \\frac{1}{2} \\left( \\frac{1}{s - \\omega} + \\frac{1}{s + \\omega} \\right) = \\frac{1}{2} \\left( \\frac{2s}{s^2 - \\omega^2} \\right) = \\frac{s}{s^2 - \\omega^2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-221",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 단위 계단 함수는?",
+    "options": [
+      "① $u(t)$",
+      "② $u(t - a)$",
+      "③ $u(a - t)$",
+      "④ $-u(t - a)$"
+    ],
+    "answer": "②",
+    "explanation": "$f(t) = u(t - a)$",
+    "has_diagram": true,
+    "bbox": [
+      651,
+      404,
+      746,
+      629
+    ],
+    "image": "CT/images/CT-221.webp"
+  },
+  {
+    "id": "CT-222",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 파형의 시간 함수는 어떻게 표시되는가? (단, $u(t)$는 단위 계단 함수를 나타낸다.)",
+    "options": [
+      "① $f(t) = t \\cdot u(t)$",
+      "② $f(t) = (t - 1) \\cdot u(t)$",
+      "③ $f(t) = t \\cdot u(t - 1)$",
+      "④ $f(t) = (t - 1) \\cdot u(t - 1)$"
+    ],
+    "answer": "②",
+    "explanation": "$f(t) = (t - 1)u(t)$",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      432,
+      281,
+      629
+    ],
+    "image": "CT/images/CT-222.webp"
+  },
+  {
+    "id": "CT-223",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 파형의 라플라스 변환은?",
+    "options": [
+      "① $-\\frac{E}{T s^2} e^{-T s}$",
+      "② $\\frac{E}{T s^2} e^{-T s}$",
+      "③ $-\\frac{E}{T s^2} e^{T s}$",
+      "④ $\\frac{E}{T s^2} e^{T s}$"
+    ],
+    "answer": "①",
+    "explanation": "$f(t) = -\\frac{E}{T}(t - T)u(t - T)$\n시간추이 정리를 적용하면 $F(s) = -\\frac{E}{T s^2} e^{-T s}$",
+    "has_diagram": true,
+    "bbox": [
+      452,
+      448,
+      563,
+      619
+    ],
+    "image": "CT/images/CT-223.webp"
+  },
+  {
+    "id": "CT-224",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 구형파의 라플라스 변환은?",
+    "options": [
+      "① $\\frac{2}{s}(1 - e^{4s})$",
+      "② $\\frac{2}{s}(1 - e^{-4s})$",
+      "③ $\\frac{4}{s}(1 - e^{4s})$",
+      "④ $\\frac{4}{s}(1 - e^{-4s})$"
+    ],
+    "answer": "②",
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      773,
+      438,
+      868,
+      638
+    ],
+    "image": "CT/images/CT-224.webp"
+  },
+  {
+    "id": "CT-225",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같이 높이가 1인 펄스의 라플라스 변환은?",
+    "options": [
+      "① $\\frac{1}{s}(e^{-as} + e^{-bs})$",
+      "② $\\frac{1}{s}(e^{-as} - e^{-bs})$",
+      "③ $\\frac{1}{a-b}\\left(\\frac{e^{-as} + e^{-bs}}{s}\\right)$",
+      "④ $\\frac{1}{a-b}\\left(\\frac{e^{-as} - e^{-bs}}{s}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "$f(t) = u(t-a) - u(t-b)$\n시간추이 정리를 적용하면 $F(s) = \\frac{e^{-as}}{s} - \\frac{e^{-bs}}{s} = \\frac{1}{s}(e^{-as} - e^{-bs})$",
+    "has_diagram": true,
+    "bbox": [
+      257,
+      432,
+      351,
+      614
+    ],
+    "image": "CT/images/CT-225.webp"
+  },
+  {
+    "id": "CT-226",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 구형파의 라플라스 변환을 구하면?",
+    "options": [
+      "① $\\frac{1}{s}$",
+      "② $\\frac{e^{-as}}{s}$",
+      "③ $\\frac{1 + e^{-as}}{s}$",
+      "④ $\\frac{1 - 2e^{-as}}{s}$"
+    ],
+    "answer": 4,
+    "explanation": "$f(t) = u(t) - 2u(t-a)$이므로 시간추이 정리를 적용하면\n$F(s) = \\mathcal{L}[f(t)] = \\mathcal{L}[u(t) - 2u(t-a)] = \\frac{1}{s} - \\frac{2}{s}e^{-as} = \\frac{1 - 2e^{-as}}{s}$",
+    "has_diagram": true,
+    "bbox": [
+      594,
+      417,
+      715,
+      631
+    ],
+    "image": "CT/images/CT-226.webp"
+  },
+  {
+    "id": "CT-227",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 게이트 함수의 라플라스 변환을 구하면?",
+    "options": [
+      "① $\\frac{E}{Ts^2}[1 - (Ts + 1)e^{-Ts}]$",
+      "② $\\frac{E}{Ts^2}[1 + (Ts + 1)e^{-Ts}]$",
+      "③ $\\frac{E}{Ts^2}(Ts + 1)e^{-Ts}$",
+      "④ $\\frac{E}{Ts^2}(Ts - 1)e^{-Ts}$"
+    ],
+    "answer": 1,
+    "explanation": "$f(t) = \\frac{E}{T}t u(t) - E u(t-T) - \\frac{E}{T}(t-T)u(t-T)$이므로 시간추이 정리를 이용하면\n$\\therefore F(s) = \\frac{E}{Ts^2} - \\frac{Ee^{-Ts}}{s} - \\frac{Ee^{-Ts}}{Ts^2} = \\frac{E}{Ts^2}[1 - (Ts + 1)e^{-Ts}]$",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      203,
+      461,
+      621
+    ],
+    "image": "CT/images/CT-227.webp"
+  },
+  {
+    "id": "CT-228",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 파형의 라플라스 변환은?",
+    "options": [
+      "① $1 - 2e^{-s} + e^{-2s}$",
+      "② $s(1 - 2e^{-s} + e^{-2s})$",
+      "③ $\\frac{1}{s}(1 - 2e^{-s} + e^{-2s})$",
+      "④ $\\frac{1}{s^2}(1 - 2e^{-s} + e^{-2s})$"
+    ],
+    "answer": 4,
+    "explanation": "구간: $0 \\le t \\le 1$에서 $f_1(t) = t$ 이고, 구간 $1 \\le t \\le 2$에서 $f_2(t) = 2 - t$ 이므로\n$\\mathcal{L}[f(t)] = \\int_0^1 t e^{-st} dt + \\int_1^2 (2-t)e^{-st} dt$\n$= \\left[ t \\cdot \\frac{e^{-st}}{-s} \\right]_0^1 + \\frac{1}{s} \\int_0^1 e^{-st} dt + \\left[ (2-t) \\frac{e^{-st}}{-s} \\right]_1^2 - \\frac{1}{s} \\int_1^2 e^{-st} dt$",
+    "has_diagram": true,
+    "bbox": [
+      621,
+      429,
+      744,
+      638
+    ],
+    "image": "CT/images/CT-228.webp"
+  },
+  {
+    "id": "CT-229",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "콘덴서 $C[\\text{F}]$에 단위 임펄스의 전류원을 접속하여 동작시키면 콘덴서의 전압 $V_C(t)$는? (단, $u(t)$는 단위 계단 함수이다.)",
+    "choices": [
+      "$V_C(t) = C$",
+      "$V_C(t) = Cu(t)$",
+      "$V_C(t) = \\frac{1}{C}$",
+      "$V_C(t) = \\frac{1}{C}u(t)$"
+    ],
+    "answer": 4,
+    "explanation": "콘덴서의 전압 $V_C(t) = \\frac{1}{C} \\int i(t) dt$\n라플라스 변환하면 $V_C(s) = \\frac{1}{Cs} I(s)$\n단위 임펄스 전류원 $i(t) = \\delta(t)$\n$\\therefore I(s) = 1$\n$\\therefore V_C(s) = \\frac{1}{Cs}$\n역라플라스 변환하면 $V_C(t) = \\frac{1}{C}u(t)$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-230",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$\\int_{0}^{t} f(t) dt$를 라플라스 변환하면?",
+    "choices": [
+      "$s^2 F(s)$",
+      "$sF(s)$",
+      "$\\frac{1}{s} F(s)$",
+      "$\\frac{1}{s^2} F(s)$"
+    ],
+    "answer": 3,
+    "explanation": "실적분 정리 : $\\mathcal{L}\\left[\\int f(t) dt\\right] = \\frac{1}{s} F(s)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-231",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음과 같은 2개의 전류 초기값 $i_1(0^+)$, $i_2(0^+)$가 옳게 구해진 것은?\n$$I_1(s) = \\frac{12(s+8)}{4s(s+6)}, \\quad I_2(s) = \\frac{12}{s(s+6)}$$",
+    "choices": [
+      "3, 0",
+      "4, 0",
+      "4, 2",
+      "3, 4"
+    ],
+    "answer": 1,
+    "explanation": "초기값 정리에 의해 $\\lim_{s \\to \\infty} s \\cdot I_1(s) = \\lim_{s \\to \\infty} s \\cdot \\frac{12(s+8)}{4s(s+6)} = 3$\n$\\lim_{s \\to \\infty} s \\cdot I_2(s) = \\lim_{s \\to \\infty} s \\cdot \\frac{12}{s(s+6)} = 0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-232",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$I(s) = \\frac{2s+5}{s^2+3s+2}$일 때 $i(t)|_{t=0} = i(0)$은 얼마인가?",
+    "choices": [
+      "2",
+      "3",
+      "5",
+      "$\\frac{5}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "초기값 정리에 의해 $i(0) = \\lim_{s \\to \\infty} sI(s) = \\lim_{s \\to \\infty} s \\cdot \\frac{2s+5}{s^2+3s+2} = 2$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-233",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$F(s) = \\frac{2s+15}{s^3+s^2+3s}$일 때 $f(t)$의 최종값은?",
+    "choices": [
+      "2",
+      "3",
+      "5",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "최종값 정리에 의해 $\\lim_{s \\to 0} s \\cdot F(s) = \\lim_{s \\to 0} s \\cdot \\frac{2s+15}{s(s^2+s+3)} = 5$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-234",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 제어계의 출력이 $C(s) = \\frac{5}{s(s^2+s+2)}$로 주어질 때 출력의 시간 함수 $C(t)$의 정상값은?",
+    "choices": [
+      "5",
+      "2",
+      "$\\frac{2}{5}$",
+      "$\\frac{5}{2}$"
+    ],
+    "answer": 4,
+    "explanation": "최종값 정리 $\\lim_{t \\to \\infty} f(t) = \\lim_{s \\to 0} s F(s)$\n최종값 정리에 의해 $\\lim_{s \\to 0} s C(s) = \\lim_{s \\to 0} s \\cdot \\frac{5}{s(s^2+s+2)} = \\frac{5}{2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-235",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$F(s) = \\frac{5s+3}{s(s+1)}$의 정상값 $f(\\infty)$는?",
+    "choices": [
+      "3",
+      "-3",
+      "2",
+      "-2"
+    ],
+    "answer": 1,
+    "explanation": "정상값은 최종값과 같으므로 최종값 정리에 의해\n$\\lim_{s \\to 0} s \\cdot F(s) = \\lim_{s \\to 0} s \\cdot \\frac{5s+3}{s(s+1)} = 3$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-236",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$f(t) = te^{-at}$일 때 라플라스 변환하면 $F(s)$의 값은?",
+    "options": [
+      "① $\\frac{2}{(s+a)^2}$",
+      "② $\\frac{1}{s(s+a)}$",
+      "③ $\\frac{1}{(s+a)^2}$",
+      "④ $\\frac{1}{s+a}$"
+    ],
+    "answer": "③",
+    "explanation": "지수 감쇠 램프 함수의 Laplace 변환\n$\\mathcal{L}\\left[te^{-at}\\right] = \\frac{1}{(s+a)^2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-237",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$e^{-at}\\cos\\omega t$ 의 라플라스 변환은?",
+    "options": [
+      "① $\\frac{s+a}{(s+a)^2+\\omega^2}$",
+      "② $\\frac{\\omega}{(s+a)^2+\\omega^2}$",
+      "③ $\\frac{\\omega}{(s^2+a^2)^2}$",
+      "④ $\\frac{s+a}{(s^2+a^2)^2}$"
+    ],
+    "answer": "①",
+    "explanation": "복소 추이 정리를 이용하면\n$\\mathcal{L}\\left[e^{-at}\\cos\\omega t\\right] = \\mathcal{L}[\\cos\\omega t]\\Big|_{s=s+a} = \\left.\\frac{s}{s^2+\\omega^2}\\right|_{s=s+a} = \\frac{s+a}{(s+a)^2+\\omega^2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-238",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 함수의 역라플라스 변환을 구하면?\n$$F(s) = \\frac{3s+8}{s^2+9}$$",
+    "options": [
+      "① $3\\cos 3t - \\frac{8}{3}\\sin 3t$",
+      "② $3\\sin 3t + \\frac{8}{3}\\cos 3t$",
+      "③ $3\\cos 3t + \\frac{8}{3}\\sin t$",
+      "④ $3\\cos 3t + \\frac{8}{3}\\sin 3t$"
+    ],
+    "answer": "④",
+    "explanation": "$F(s) = \\frac{3s+8}{s^2+9} = \\frac{3s}{s^2+3^2} + \\frac{8}{s^2+3^2} = 3\\left(\\frac{s}{s^2+3^2}\\right) + \\frac{8}{3}\\left(\\frac{3}{s^2+3^2}\\right)$\n$\\therefore f(t) = \\mathcal{L}^{-1}[F(s)] = 3\\cos 3t + \\frac{8}{3}\\sin 3t$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-239",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$\\mathcal{L}^{-1}\\left[\\frac{1}{s^2+2s+5}\\right]$의 값은?",
+    "options": [
+      "① $e^{-t}\\sin 2t$",
+      "② $\\frac{1}{2}e^{-t}\\sin t$",
+      "③ $\\frac{1}{2}e^{-t}\\sin 2t$",
+      "④ $e^{-t}\\sin t$"
+    ],
+    "answer": "③",
+    "explanation": "$\\mathcal{L}^{-1}\\left[\\frac{1}{s^2+2s+5}\\right] = \\mathcal{L}^{-1}\\left[\\frac{1}{(s+1)^2+2^2}\\right] = \\frac{1}{2}e^{-t}\\sin 2t$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-240",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$F(s) = \\frac{1}{s(s+a)}$의 라플라스 역변환은?",
+    "options": [
+      "① $e^{-at}$",
+      "② $1 - e^{-at}$",
+      "③ $a(1-e^{-at})$",
+      "④ $\\frac{1}{a}(1-e^{-at})$"
+    ],
+    "answer": "④",
+    "explanation": "$F(s) = \\frac{1}{s(s+a)} = \\frac{1}{as} - \\frac{1}{a(s+a)}$\n$\\therefore f(t) = \\frac{1}{a}(1-e^{-at})$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-241",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$F(s) = \\frac{s+1}{s^2+2s}$의 역라플라스 변환은?",
+    "options": [
+      "① $\\frac{1}{2}(1-e^{-t})$",
+      "② $\\frac{1}{2}(1-e^{-2t})$",
+      "③ $\\frac{1}{2}(1+e^{t})$",
+      "④ $\\frac{1}{2}(1+e^{-2t})$"
+    ],
+    "answer": "④",
+    "explanation": "$F(s) = \\frac{s+1}{s^2+2s} = \\frac{s+1}{s(s+2)} = \\frac{K_1}{s} + \\frac{K_2}{s+2}$\n$K_1 = \\left.\\frac{s+1}{s+2}\\right|_{s=0} = \\frac{1}{2}$, $K_2 = \\left.\\frac{s+1}{s}\\right|_{s=-2} = \\frac{1}{2}$\n$\\therefore F(s) = \\frac{1}{2}\\cdot\\frac{1}{s} + \\frac{1}{2}\\cdot\\frac{1}{s+2}$\n$\\therefore f(t) = \\mathcal{L}^{-1}F(s) = \\frac{1}{2} + \\frac{1}{2}e^{-2t} = \\frac{1}{2}(1+e^{-2t})$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-242",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$f(t) = \\mathcal{L}^{-1}\\left[\\frac{s^2+3s+10}{s^2+2s+5}\\right]$은?",
+    "options": [
+      "① $\\delta(t) + e^{-t}(\\cos 2t - \\sin 2t)$",
+      "② $\\delta(t) + e^{-t}(\\cos 2t + 2\\sin 2t)$",
+      "③ $\\delta(t) + e^{-t}(\\cos 2t - 2\\sin 2t)$",
+      "④ $\\delta(t) + e^{-t}(\\cos 2t + \\sin 2t)$"
+    ],
+    "answer": "②",
+    "explanation": "$F(s) = \\frac{s^2+3s+10}{s^2+2s+5} = 1 + \\frac{s+5}{s^2+2s+5} = 1 + \\frac{s+5}{(s+1)^2+2^2}$\n$= 1 + \\frac{s+1}{(s+1)^2+2^2} + 2\\frac{2}{(s+1)^2+2^2}$\n$\\therefore \\mathcal{L}^{-1}[F(s)] = \\delta(t) + e^{-t}\\cos 2t + 2e^{-t}\\sin 2t = \\delta(t) + e^{-t}(\\cos 2t + 2\\sin 2t)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-243",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$\\frac{d^2 x(t)}{dt^2} + 2\\frac{dx(t)}{dt} + x(t) = 1$에서 $x(t)$는 얼마인가? (단, $x(0) = x'(0) = 0$이다.)",
+    "options": [
+      "① $te^{-t} - e^{-t}$",
+      "② $te^{-t} + e^{-t}$",
+      "③ $1 - te^{-t} - e^{-t}$",
+      "④ $1 + te^{-t} + e^{-t}$"
+    ],
+    "answer": 3,
+    "explanation": "$s^2 X(s) + 2sX(s) + X(s) = \\frac{1}{s}$\n$X(s) = \\frac{1}{s(s^2 + 2s + 1)} = \\frac{1}{s(s + 1)^2} = \\frac{1}{s} - \\frac{1}{(s + 1)^2} - \\frac{1}{s + 1}$\n$\\therefore x(t) = 1 - te^{-t} - e^{-t}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-244",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$\\mathcal{L}^{-1}\\left[\\frac{s}{(s+1)^2}\\right]$는?",
+    "options": [
+      "① $e^{-t} - te^{-t}$",
+      "② $e^{-t} + 2te^{-t}$",
+      "③ $e^t - te^{-t}$",
+      "④ $e^{-t} + te^{-t}$"
+    ],
+    "answer": 1,
+    "explanation": "$F(s) = \\frac{K_{11}}{(s+1)^2} + \\frac{K_{12}}{(s+1)}$\n$K_{11} = S|_{s=-1} = -1$\n$K_{12} = \\frac{d}{ds} s|_{s=-1} = 1$\n$\\therefore F(s) = \\frac{-1}{(s+1)^2} + \\frac{1}{(s+1)}$\n$\\therefore f(t) = -te^{-t} + e^{-t}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-245",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "모든 초기값을 0으로 할 때 입력에 대한 출력의 비는?",
+    "options": [
+      "① 전달함수",
+      "② 충격함수",
+      "③ 경사함수",
+      "④ 포물선 함수"
+    ],
+    "answer": 1,
+    "explanation": "전달함수는 모든 초기값을 0으로 했을 때 입력신호의 라플라스 변환과 출력신호의 라플라스 변환의 비로 정의한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-246",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$RC$ 저역 여파기 회로의 전달함수 $G(j\\omega)$에서 $\\omega = \\frac{1}{RC}$인 경우 $|G(j\\omega)|$의 값은?",
+    "options": [
+      "① $1$",
+      "② $\\frac{1}{\\sqrt{2}}$",
+      "③ $\\frac{1}{\\sqrt{3}}$",
+      "④ $\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$G(s) = \\frac{\\frac{1}{sC}}{R + \\frac{1}{sC}} = \\frac{1}{sRC+1}$, $G(j\\omega) = \\frac{1}{j\\omega RC+1}$\n$\\therefore |G(j\\omega)| = \\left. \\frac{1}{\\sqrt{(\\omega RC)^2+1}} \\right|_{\\omega = \\frac{1}{RC}} = \\frac{1}{\\sqrt{2}} = 0.707$",
+    "has_diagram": true,
+    "bbox": [
+      197,
+      404,
+      289,
+      638
+    ],
+    "image": "CT/images/CT-246.webp"
+  },
+  {
+    "id": "CT-247",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 전기 회로의 전달함수는? (단, $e_i(t)$는 입력 전압, $e_o(t)$는 출력 전압이다.)",
+    "options": [
+      "① $\\frac{1+CRs}{CR}$",
+      "② $\\frac{1+CRs}{CRs}$",
+      "③ $\\frac{CR}{1+CRs}$",
+      "④ $\\frac{CRs}{1+CRs}$"
+    ],
+    "answer": 4,
+    "explanation": "전달함수 $G(s) = \\frac{E_o(s)}{E_i(s)}$\n$= \\frac{R}{\\frac{1}{Cs} + R} = \\frac{CRs}{1 + CRs}$",
+    "has_diagram": true,
+    "bbox": [
+      586,
+      408,
+      684,
+      650
+    ],
+    "image": "CT/images/CT-247.webp"
+  },
+  {
+    "id": "CT-248",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 전달함수는 어느 것인가?",
+    "choices": [
+      "C_1 + C_2",
+      "\\frac{C_2}{C_1}",
+      "\\frac{C_1}{C_1 + C_2}",
+      "\\frac{C_2}{C_1 + C_2}"
+    ],
+    "answer": 3,
+    "explanation": "G(s) = \\frac{V_2(s)}{V_1(s)} = \\frac{\\frac{1}{C_2 s}}{\\frac{1}{C_1 s} + \\frac{1}{C_2 s}} = \\frac{C_1}{C_2 + C_1}",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      411,
+      284,
+      630
+    ],
+    "image": "CT/images/CT-248.webp"
+  },
+  {
+    "id": "CT-249",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 전달함수 \\frac{e_2(s)}{e_1(s)}는?",
+    "choices": [
+      "\\frac{1}{LCs^2 + RCs + 1}",
+      "\\frac{Cs}{LCs^2 + RCs + 1}",
+      "\\frac{Ls}{LCs^2 + RCs + 1}",
+      "\\frac{LCs^2}{LCs^2 + RCs + 1}"
+    ],
+    "answer": 1,
+    "explanation": "G(s) = \\frac{V_o(s)}{V_i(s)} = \\frac{\\frac{1}{Cs}}{Ls + R + \\frac{1}{Cs}} = \\frac{1}{LCs^2 + RCs + 1}",
+    "has_diagram": true,
+    "bbox": [
+      602,
+      398,
+      705,
+      640
+    ],
+    "image": "CT/images/CT-249.webp"
+  },
+  {
+    "id": "CT-250",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 전달함수는? (단, T_1 = R_2 C, T_2 = (R_1 + R_2)C)",
+    "choices": [
+      "\\frac{T_1}{T_2 s + 1}",
+      "\\frac{T_2 s}{T_1 s + 1}",
+      "\\frac{T_1 s + 1}{T_2 s + 1}",
+      "\\frac{T_1(T_1 s + 1)}{T_2(T_2 s + 1)}"
+    ],
+    "answer": 3,
+    "explanation": "G(s) = \\frac{V_o(s)}{V_i(s)} = \\frac{R_2 + \\frac{1}{Cs}}{R_1 + R_2 + \\frac{1}{Cs}} = \\frac{R_2 Cs + 1}{(R_1 + R_2)Cs + 1}\nT_1 = R_2 C, T_2 = (R_1 + R_2)C이므로\nG(s) = \\frac{R_2 Cs + 1}{(R_1 + R_2)Cs + 1} = \\frac{T_1 s + 1}{T_2 s + 1}",
+    "has_diagram": true,
+    "bbox": [
+      180,
+      430,
+      283,
+      649
+    ],
+    "image": "CT/images/CT-250.webp"
+  },
+  {
+    "id": "CT-251",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 전압비의 전달함수는?",
+    "choices": [
+      "\\frac{1}{\\frac{1}{Ls} + Cs}",
+      "\\frac{1}{LC + Cs}",
+      "\\frac{\\frac{1}{LC}}{s^2 + \\frac{1}{LC}}",
+      "\\frac{sC}{s^2(s + LC)}"
+    ],
+    "answer": 3,
+    "explanation": "G(s) = \\frac{V_2(s)}{V_1(s)} = \\frac{\\frac{1}{Cs}}{Ls + \\frac{1}{Cs}} = \\frac{1}{1 + s^2 LC} = \\frac{\\frac{1}{LC}}{s^2 + \\frac{1}{LC}}",
+    "has_diagram": true,
+    "bbox": [
+      589,
+      421,
+      695,
+      661
+    ],
+    "image": "CT/images/CT-251.webp"
+  },
+  {
+    "id": "CT-252",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 회로에서 입력 전압 $v_1(t)$에 대한 출력 전압 $v_2(t)$의 전달함수 $G(s)$는?",
+    "options": [
+      "① $\\frac{RCs}{LCs^2+RCs+1}$",
+      "② $\\frac{RCs}{LCs^2-RCs-1}$",
+      "③ $\\frac{Cs}{LCs^2+RCs+1}$",
+      "④ $\\frac{Cs}{LCs^2-RCs-1}$"
+    ],
+    "answer": 1,
+    "explanation": "전달함수\n$$G(s)=\\frac{V_2(s)}{V_1(s)}=\\frac{R}{Ls+\\frac{1}{Cs}+R}=\\frac{RCs}{LCs^2+RCs+1}$$",
+    "has_diagram": true,
+    "bbox": [
+      181,
+      396,
+      260,
+      652
+    ],
+    "image": "CT/images/CT-252.webp"
+  },
+  {
+    "id": "CT-253",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 전압비 전달함수 $H(j\\omega)=\\frac{V_c(j\\omega)}{V(j\\omega)}$는?",
+    "options": [
+      "① $\\frac{2}{(j\\omega)^2+j\\omega+2}$",
+      "② $\\frac{2}{(j\\omega)^2+j\\omega+4}$",
+      "③ $\\frac{4}{(j\\omega)^2+j\\omega+4}$",
+      "④ $\\frac{1}{(j\\omega)^2+j\\omega+1}$"
+    ],
+    "answer": 3,
+    "explanation": "$$\\frac{V_c(j\\omega)}{V(j\\omega)}=\\frac{\\frac{4}{j\\omega}}{1+j\\omega+\\frac{4}{j\\omega}}=\\frac{4}{(j\\omega)^2+j\\omega+4}$$",
+    "has_diagram": true,
+    "bbox": [
+      530,
+      390,
+      633,
+      663
+    ],
+    "image": "CT/images/CT-253.webp"
+  },
+  {
+    "id": "CT-254",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로의 전달함수는 얼마인가? (단, $T_1 = R_1C$, $T_2 = \\frac{R_2}{R_1 + R_2}$)",
+    "options": [
+      "① $\\frac{1}{1+T_1s}$",
+      "② $\\frac{T_2(1+T_1s)}{1+T_1T_2s}$",
+      "③ $\\frac{1+T_1s}{1+T_2s}$",
+      "④ $\\frac{T_2(1+T_1s)}{T_1(1+T_2s)}$"
+    ],
+    "answer": 2,
+    "explanation": "$$\\begin{aligned} G(s) &= \\frac{V_o(s)}{V_i(s)} = \\frac{R_2}{\\frac{R_1}{1+R_1Cs}+R_2} = \\frac{R_2}{\\frac{R_1}{1+T_1s}+R_2} = \\frac{R_2(1+T_1s)}{R_1+R_2+R_2T_1s} \\\\ &= \\frac{\\frac{R_2}{R_1+R_2}(1+T_1s)}{1+\\frac{R_2}{R_1+R_2}} = \\frac{T_2(1+T_1s)}{1+T_1T_2s} \\end{aligned}$$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      421,
+      303,
+      642
+    ],
+    "image": "CT/images/CT-254.webp"
+  },
+  {
+    "id": "CT-255",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 입력을 $v(t)$, 출력을 $i(t)$로 했을 때의 입·출력 전달함수는?",
+    "options": [
+      "① $\\frac{s}{R\\left(s+\\frac{1}{RC}\\right)}$",
+      "② $\\frac{1}{RC\\left(s+\\frac{1}{RC}\\right)}$",
+      "③ $\\frac{s}{RCs+1}$",
+      "④ $\\frac{RCs}{RCs+1}$"
+    ],
+    "answer": 1,
+    "explanation": "$$\\frac{I(s)}{V(s)}=Y(s)=\\frac{1}{Z(s)}=\\frac{1}{R+\\frac{1}{Cs}}=\\frac{s}{Rs+\\frac{1}{C}}=\\frac{s}{R\\left(s+\\frac{1}{RC}\\right)}$$",
+    "has_diagram": true,
+    "bbox": [
+      619,
+      412,
+      720,
+      657
+    ],
+    "image": "CT/images/CT-255.webp"
+  },
+  {
+    "id": "CT-256",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "입력신호 $x(t)$와 출력신호 $y(t)$의 관계가 다음과 같을 때 전달함수는?\n\n$$\\frac{d^2}{dt^2}y(t)+5\\frac{d}{dt}y(t)+6y(t)=x(t)$$",
+    "options": [
+      "① $\\frac{1}{(s+2)(s+3)}$",
+      "② $\\frac{s+1}{(s+2)(s+3)}$",
+      "③ $\\frac{s+4}{(s+2)(s+3)}$",
+      "④ $\\frac{s}{(s+2)(s+3)}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d^2}{dt^2}y(t)+5\\frac{dy(t)}{dt}+6y(t)=x(t)$\n라플라스 변환하면 $s^2 Y(s)+5sY(s)+6Y(s)=X(s)$\n$\\therefore G(s)=\\frac{Y(s)}{X(s)}=\\frac{1}{s^2+5s+6}=\\frac{1}{(s+2)(s+3)}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-257",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 계를 표시하는 미분 방정식이 $\\frac{d^2 y(t)}{dt^2}+3\\frac{dy(t)}{dt}+2y(t)=\\frac{dx(t)}{dt}+x(t)$라고 한다. $x(t)$는 입력, $y(t)$는 출력이라고 한다면 이 계의 전달함수는 어떻게 표시되는가?",
+    "options": [
+      "① $\\frac{s^2+3s+2}{s+1}$",
+      "② $\\frac{2s+1}{s^2+s+1}$",
+      "③ $\\frac{s+1}{s^2+3s+2}$",
+      "④ $\\frac{s^2+s+1}{2s+1}$"
+    ],
+    "answer": 3,
+    "explanation": "양변을 라플라스 변환하면\n$s^2 Y(s)+3sY(s)+2Y(s)=sX(s)+X(s)$\n$(s^2+3s+2)Y(s)=(s+1)X(s)$\n$\\therefore G(s)=\\frac{Y(s)}{X(s)}=\\frac{s+1}{s^2+3s+2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-258",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 제어계의 전달함수가 $G(s)=\\frac{2s+1}{s^2+s+1}$로 표시될 때, 이 계에 입력 $x(t)$를 가했을 경우 출력 $y(t)$를 구하는 미분 방정식은?",
+    "options": [
+      "① $\\frac{d^2 y}{dt^2}+\\frac{dy}{dt}+y=2\\frac{dx}{dt}+x$",
+      "② $\\frac{d^2 y}{dt^2}-2\\frac{dy}{dt}+y=\\frac{dx}{dt}+x$",
+      "③ $\\frac{d^2 y}{dt^2}+2\\frac{dy}{dt}+y=-\\frac{dx}{dt}+x$",
+      "④ $\\frac{d^2 y}{dt^2}+\\frac{dy}{dt}+y^2=\\frac{dx}{dt}+x$"
+    ],
+    "answer": 1,
+    "explanation": "$G(s)=\\frac{Y(s)}{X(s)}=\\frac{2s+1}{s^2+s+1}$\n$(s^2+s+1)Y(s)=(2s+1)X(s)$\n$\\therefore \\frac{d^2}{dt^2}y(t)+\\frac{d}{dt}y(t)+y(t)=2\\frac{d}{dt}x(t)+x(t)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-259",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "어떤 2단자 회로에 단위 임펄스 전압을 가할 때 $2e^{-t}+3e^{-2t}[\\text{A}]$의 전류가 흘렀다. 이를 회로로 구성하면? (단, 각 소자의 단위는 기본 단위로 한다.)",
+    "options": [
+      "① 커패시터 $\\frac{1}{3}$, 저항 $\\frac{2}{3}$ 병렬 및 인덕터 $\\frac{1}{2}$, 저항 $\\frac{1}{2}$ 병렬 연결 회로",
+      "② 커패시터 $\\frac{1}{2}$, 저항 $\\frac{1}{2}$ 병렬 및 인덕터 $\\frac{1}{3}$, 저항 $\\frac{2}{3}$ 병렬 연결 회로",
+      "③ 인덕터 $\\frac{1}{2}$, 저항 $\\frac{1}{2}$ 병렬 및 인덕터 $\\frac{1}{3}$, 저항 $\\frac{2}{3}$ 병렬 연결 회로",
+      "④ 인덕터 $1$, 저항 $1$ 병렬 및 인덕터 $\\frac{1}{2}$, 저항 $\\frac{1}{2}$ 병렬 연결 회로"
+    ],
+    "answer": 3,
+    "explanation": "$Y(s)=\\frac{I(s)}{V(s)}=\\frac{2}{s+1}+\\frac{3}{s+2}=\\frac{1}{\\frac{1}{2}s+\\frac{1}{2}}+\\frac{1}{\\frac{1}{3}s+\\frac{2}{3}}$",
+    "has_diagram": true,
+    "bbox": [
+      197,
+      157,
+      356,
+      755
+    ],
+    "image": "CT/images/CT-259.webp"
+  },
+  {
+    "id": "CT-260",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "부동작 시간요소의 전달함수는?",
+    "options": [
+      "① $K$",
+      "② $\\frac{K}{s}$",
+      "③ $Ke^{-Ls}$",
+      "④ $Ks$"
+    ],
+    "answer": 3,
+    "explanation": "부동작 시간요소의 전달함수 $G(s)=Ke^{-Ls}$ (여기서, $L$: 부동작 시간)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-261",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림에서 스위치 S를 닫을 때의 전류 $i(t)[\\text{A}]$는?",
+    "options": [
+      "① $\\frac{E}{R}e^{-\\frac{R}{L}t}$",
+      "② $\\frac{E}{R}(1-e^{-\\frac{R}{L}t})$",
+      "③ $\\frac{E}{R}e^{-\\frac{L}{R}t}$",
+      "④ $\\frac{E}{R}(1-e^{-\\frac{L}{R}t})$"
+    ],
+    "answer": 2,
+    "explanation": "• 직류 인가 시 전류: $i(t)=\\frac{E}{R}\\left(1-e^{-\\frac{R}{L}t}\\right)[\\text{A}]$\n• 직류 제거 시 전류: $i(t)=\\frac{E}{R}e^{-\\frac{R}{L}t}[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      663,
+      393,
+      756,
+      606
+    ],
+    "image": "CT/images/CT-261.webp"
+  },
+  {
+    "id": "CT-262",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R=5[\\Omega]$, $L=1[\\text{H}]$의 직렬회로에 직류 $10[\\text{V}]$를 가할 때 순간의 전류식은?",
+    "choices": [
+      "① $5(1-e^{-5t})$",
+      "② $2e^{-5t}$",
+      "③ $5e^{-5t}$",
+      "④ $2(1-e^{-5t})$"
+    ],
+    "answer": 4,
+    "explanation": "$i(t) = \\frac{E}{R}\\left(1-e^{-\\frac{R}{L}t}\\right) = \\frac{10}{5}\\left(1-e^{-\\frac{5}{1}t}\\right) = 2(1-e^{-5t})$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-263",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림 같은 파형에서 전류 $I=4[\\text{mA}]$, 위상각 $\\theta=45^\\circ$일 때 시정수 $\\tau[\\text{s}]$는?",
+    "choices": [
+      "① 0.001",
+      "② 0.002",
+      "③ 0.003",
+      "④ 0.004"
+    ],
+    "answer": 4,
+    "explanation": "$\\tan\\theta = \\frac{I}{\\tau}$에서 $\\tau = \\frac{I}{\\tan\\theta} = \\frac{4\\times 10^{-3}}{\\tan 45^\\circ} = 0.004[\\text{sec}]$",
+    "has_diagram": true,
+    "bbox": [
+      338,
+      432,
+      444,
+      620
+    ],
+    "image": "CT/images/CT-263.webp"
+  },
+  {
+    "id": "CT-264",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$RL$ 직렬회로에서 $R=20[\\Omega]$, $L=40[\\text{mH}]$일 때, 이 회로의 시정수$[\\text{s}]$는?",
+    "choices": [
+      "① $2\\times 10^3$",
+      "② $2\\times 10^{-3}$",
+      "③ $\\frac{1}{2}\\times 10^3$",
+      "④ $\\frac{1}{2}\\times 10^{-3}$"
+    ],
+    "answer": 2,
+    "explanation": "시정수 $\\tau = \\frac{L}{R}[\\text{s}]\n\\therefore \\tau = \\frac{40\\times 10^{-3}}{20} = 2\\times 10^{-3}[\\text{s}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-265",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$RL$ 직렬회로에서 시정수가 $0.03[\\text{s}]$, 저항이 $14.7[\\Omega]$일 때, 코일의 인덕턴스$[\\text{mH}]$는?",
+    "choices": [
+      "① 441",
+      "② 362",
+      "③ 17.6",
+      "④ 2.53"
+    ],
+    "answer": 1,
+    "explanation": "시정수 $\\tau = \\frac{L}{R}[\\text{s}]\n\\therefore L = \\tau\\cdot R = 0.03\\times 14.7 = 0.441[\\text{H}] = 441[\\text{mH}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-266",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "시정수의 의미를 설명한 것 중 틀린 것은?",
+    "choices": [
+      "① 시정수가 작으면 과도 현상이 짧다.",
+      "② 시정수가 크면 정상상태에 늦게 도달한다.",
+      "③ 시정수는 $\\tau$로 표기하며, 단위는 초$[\\text{s}]$이다.",
+      "④ 시정수는 과도기간 중 변화해야 할 양의 0.632[%]가 변화하는 데 소요된 시간이다."
+    ],
+    "answer": 4,
+    "explanation": "시정수 $\\tau$값이 커질수록 $e^{-\\frac{1}{\\tau}t}$의 값이 증가하므로 과도상태는 길어진다. 즉, 시정수와 과도분은 비례관계에 있게 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-267",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R-L$ 직렬회로가 있어서 직류전압 $5[\\text{V}]$를 $t=0$에서 인가하였더니 $i(t) = 50(1-e^{-20\\times 10^{-3}t})[\\text{mA}]$ ($t\\ge 0$)이었다. 이 회로의 저항을 처음 값의 2배로 하면 시정수는 얼마가 되겠는가?",
+    "choices": [
+      "① 10[msec]",
+      "② 40[msec]",
+      "③ 5[sec]",
+      "④ 25[sec]"
+    ],
+    "answer": 4,
+    "explanation": "시정수 $\\tau = \\frac{L}{R} = \\frac{1}{20\\times 10^{-2}} = 50[\\text{sec}]\n저항을 2배하면 시정수는 $\\frac{1}{2}$배로 감소된다.\n\\therefore 시정수 $\\tau = 50\\times \\frac{1}{2} = 25[\\text{sec}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-268",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R_1 = R_2 = 100[\\Omega]$이며 $L_1 = 5[\\text{H}]$인 회로에서 시정수는 몇 $[\\text{s}]$인가?",
+    "choices": [
+      "① 0.001",
+      "② 0.01",
+      "③ 0.1",
+      "④ 1"
+    ],
+    "answer": 3,
+    "explanation": "$R-L$ 직렬회로의 시정수($\\tau$)\n$\\tau = \\frac{L}{R} = \\frac{L_1}{\\frac{R_1 R_2}{R_1 + R_2}} = \\frac{5}{\\frac{100\\times 100}{100+100}} = \\frac{5}{50} = 0.1[\\text{s}]$",
+    "has_diagram": true,
+    "bbox": [
+      678,
+      442,
+      781,
+      622
+    ],
+    "image": "CT/images/CT-268.webp"
+  },
+  {
+    "id": "CT-269",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "회로에서 10[mH]의 인덕턴스에 흐르는 전류는 일반적으로 $i(t) = A + Be^{-at}$ 로 표시된다. $a$의 값은?",
+    "options": [
+      "100",
+      "200",
+      "400",
+      "500"
+    ],
+    "answer": 3,
+    "explanation": "테브난의 등가회로\n전류 $i(t) = \\frac{E}{R}(1 - e^{-\\frac{R}{L}t})$\n$\\therefore \\alpha = \\frac{R}{L} = \\frac{4}{10 \\times 10^{-3}} = 400$",
+    "has_diagram": true,
+    "bbox": [
+      188,
+      368,
+      417,
+      679
+    ],
+    "image": "CT/images/CT-269.webp"
+  },
+  {
+    "id": "CT-270",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "인덕턴스 0.5[H], 저항 2[Ω]의 직렬회로에 30[V]의 직류전압을 급히 가했을 때 스위치를 닫은 후 0.1초 후의 전류의 순시값 $i$[A]와 회로의 시정수 $\\tau$[s]는?",
+    "options": [
+      "$i=4.95$, $\\tau=0.25$",
+      "$i=12.75$, $\\tau=0.35$",
+      "$i=5.95$, $\\tau=0.45$",
+      "$i=13.95$, $\\tau=0.25$"
+    ],
+    "answer": 1,
+    "explanation": "• 시정수 $\\tau = \\frac{L}{R} = \\frac{0.5}{2} = 0.25[\\text{s}]$\n• 전류 $i(t) = \\frac{E}{R}(1 - e^{-\\frac{R}{L}t})$에서 $t=0.1$초이므로\n$\\therefore i(t) = \\frac{30}{2}(1 - e^{-\\frac{2}{0.5}\\times 0.1}) = 4.95[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-271",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R-L$ 직렬회로에서 스위치 S를 닫아 직류전압 $E$[V]를 회로 양단에 급히 가한 다음 $\\frac{L}{R}$[s] 후의 전류 $I$[A]값은?",
+    "options": [
+      "$0.632\\frac{E}{R}$",
+      "$0.5\\frac{E}{R}$",
+      "$0.368\\frac{E}{R}$",
+      "$\\frac{E}{R}$"
+    ],
+    "answer": 1,
+    "explanation": "$i = \\frac{E}{R}(1 - e^{-\\frac{R}{L}t}) = \\frac{E}{R}(1 - e^{-\\frac{R}{L}\\frac{L}{R}}) = \\frac{E}{R}(1 - e^{-1}) = 0.632\\frac{E}{R}[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-272",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 회로에서 $t=0$에서 스위치를 갑자기 닫은 후 전류 $i(t)$가 0에서 정상 전류의 63.2[%]에 달하는 시간[s]을 구하면?",
+    "options": [
+      "$LR$",
+      "$\\frac{1}{LR}$",
+      "$\\frac{L}{R}$",
+      "$\\frac{R}{L}$"
+    ],
+    "answer": 3,
+    "explanation": "시정수 $= \\frac{L}{R}$",
+    "has_diagram": true,
+    "bbox": [
+      263,
+      412,
+      363,
+      650
+    ],
+    "image": "CT/images/CT-272.webp"
+  },
+  {
+    "id": "CT-273",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 $t=0$인 순간에 전압 $E$를 인가한 경우 인덕턴스 $L$에 걸리는 전압[V]은?",
+    "options": [
+      "0",
+      "$E$",
+      "$\\frac{LE}{R}$",
+      "$\\frac{E}{R}$"
+    ],
+    "answer": 2,
+    "explanation": "$e_L = L\\frac{di}{dt} = L\\frac{d}{dt}\\frac{E}{R}(1 - e^{-\\frac{R}{L}t}) = Ee^{-\\frac{R}{L}t}\\Big|_{t=0} = E[\\text{V}]$",
+    "has_diagram": true,
+    "bbox": [
+      538,
+      427,
+      626,
+      634
+    ],
+    "image": "CT/images/CT-273.webp"
+  },
+  {
+    "id": "CT-274",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림의 회로는 스위치 1의 위치에서 정상 상태에 있었다. $t=0$에서 순간적으로 스위치를 2로 할 때 자연 응답 $i(t)$는?",
+    "options": [
+      "$7 + e^{-5t}$",
+      "$7e^{-5t}$",
+      "$-7e^{-5t}$",
+      "$7(1 - e^{-5t})$"
+    ],
+    "answer": null,
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      824,
+      423,
+      929,
+      638
+    ],
+    "image": "CT/images/CT-274.webp"
+  },
+  {
+    "id": "CT-275",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R-L$ 직렬회로에서 그의 양단에 직류전압 $E$를 연결 후 스위치 $\\mathrm{S}$를 개방하면 $\\frac{L}{R}\\,[\\mathrm{s}]$ 후의 전류값 $[\\mathrm{A}]$은?",
+    "options": [
+      "① $\\frac{E}{R}$",
+      "② $0.5\\frac{E}{R}$",
+      "③ $0.368\\frac{E}{R}$",
+      "④ $0.632\\frac{E}{R}$"
+    ],
+    "answer": 3,
+    "explanation": "$i(t) = \\frac{E}{R}e^{-\\frac{R}{L}t} = \\frac{E}{R}e^{-\\frac{1}{\\tau}t}$ 에서 $t = \\tau$ 에서의 전류를 구하면\n$i(t) = \\frac{E}{R}e^{-1} = 0.368\\frac{E}{R}\\,[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-276",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에 있어서 스위치 $\\mathrm{S}$를 닫을 때 $1-1'$ 단자에 발생하는 전압은?",
+    "options": [
+      "① $\\frac{EM}{L_2}e^{-Rt/L_1}$",
+      "② $\\frac{EM}{L_1}e^{-Rt/L_1}$",
+      "③ $\\frac{EM}{L_2}(1-e^{-Rt/L_1})$",
+      "④ $\\frac{EM}{L_1}(1-e^{-Rt/L_1})$"
+    ],
+    "answer": 2,
+    "explanation": "유기 전압 $e = M\\frac{di}{dt} = M\\frac{d}{dt}\\frac{E}{R}\\left(1-e^{-\\frac{R}{L_1}t}\\right) = \\frac{ME}{L_1}e^{-\\frac{R}{L_1}t}$",
+    "has_diagram": true,
+    "bbox": [
+      489,
+      396,
+      597,
+      652
+    ],
+    "image": "CT/images/CT-276.webp"
+  },
+  {
+    "id": "CT-277",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 스위치 $\\mathrm{S}$가 닫힌 상태에서 회로에 정상 전류가 흐르고 있다. 지금 $t=0$에서 스위치 $\\mathrm{S}$를 열 때 회로의 전류$[\\mathrm{A}]$는?",
+    "options": [
+      "① $2 + 3e^{-5t}$",
+      "② $2 + 3e^{-2t}$",
+      "③ $4 + 2e^{-2t}$",
+      "④ $4 + 2e^{-5t}$"
+    ],
+    "answer": 1,
+    "explanation": "스위치를 여는 경우 전류 $i(t) = \\text{정상값} + Ke^{-\\frac{1}{\\tau}t}$\n정상 전류 $i_s = \\frac{20}{4+6} = 2\\,[\\mathrm{A}]$\n시정수 $\\tau = \\frac{L}{R} = \\frac{2}{4+6} = \\frac{1}{5}\\,[\\mathrm{sec}]$\n초기 전류 $i(0) = \\frac{20}{4} = 2 + K \\quad \\therefore K = 3$\n$\\therefore i(t) = 2 + 3e^{-5t}\\,[\\mathrm{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      801,
+      417,
+      897,
+      622
+    ],
+    "image": "CT/images/CT-277.webp"
+  },
+  {
+    "id": "CT-278",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 스위치 $\\mathrm{S}$는 $\\mathrm{a}$에서 정상 상태로 있다가 $\\mathrm{b}$로 이동된다. 전류 $i\\,[\\mathrm{A}]$를 구하면? (단, $E = 100\\,[\\mathrm{V}]$, $R_1 = 1\\,[\\Omega]$, $R_2 = 2\\,[\\Omega]$, $L = 3\\,[\\mathrm{H}]$)",
+    "options": [
+      "① $100e^{-t}$",
+      "② $100e^t$",
+      "③ $100e^{-3t}$",
+      "④ $100e^{\\frac{1}{3}t}$"
+    ],
+    "answer": 1,
+    "explanation": "$i(t) = Ke^{-\\frac{1}{\\tau}t}\\,[\\mathrm{A}]$에서\n시정수 $\\tau = \\frac{L}{R_1 + R_2} = 1\\,[\\mathrm{sec}]$\n초기 전류 $i(0) = \\frac{E}{R_1} = \\frac{100}{1} = K$\n$\\therefore i(t) = 100e^{-t}\\,[\\mathrm{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      370,
+      415,
+      456,
+      650
+    ],
+    "image": "CT/images/CT-278.webp"
+  },
+  {
+    "id": "CT-279",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R-C$ 직렬회로에 $t=0$일 때 직류전압 $10\\,[\\mathrm{V}]$를 인가하면 흐르는 전류$[\\mathrm{A}]$는? (단, $R=1,000\\,[\\Omega]$, $C=50\\,[\\mu\\mathrm{F}]$이고 처음부터 정전용량은 전하가 없었다고 한다.)",
+    "options": [
+      "① $0.01e^{-20t}$",
+      "② $0.1(1-e^{-20t})$",
+      "③ $0.01e^{20t}$",
+      "④ $0.1(1-e^{20t})$"
+    ],
+    "answer": 1,
+    "explanation": "$i(t) = \\frac{E}{R}e^{-\\frac{1}{RC}t} = \\frac{10}{1,000}e^{-\\frac{1}{1,000 \\times 50 \\times 10^{-6}}t} = 0.01e^{-20t}\\,[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-280",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림의 회로에서 정전용량 $C$는 초기 전하가 없었다. 지금 $t=0$에서 스위치 $\\mathrm{S}$를 닫았을 때, $t=0_+$에서 $i(t)$ 값[A]을 구하면?",
+    "options": [
+      "0.1",
+      "0.2",
+      "0.4",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "$i(t) = \\frac{E}{R} e^{-\\frac{1}{RC}t} = \\frac{100}{10^3} e^{-\\frac{1}{10^3 \\times 10^{-6}} \\cdot 0} = 0.1\\text{ [A]}$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      395,
+      304,
+      644
+    ],
+    "image": "CT/images/CT-280.webp"
+  },
+  {
+    "id": "CT-281",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$R-C$ 직렬회로에 직류전압을 가했을 때 전류값이 초기값의 $e^{-1}$으로 저하되는 시간은 몇 [s]인가?",
+    "options": [
+      "\\frac{1}{RC}",
+      "\\frac{L}{R}",
+      "RC",
+      "\\frac{C}{R}"
+    ],
+    "answer": 3,
+    "explanation": "$R-C$ 직렬회로의 시정수 $\\tau = RC\\text{[sec]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-282",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R=1[\\text{M}\\Omega]$, $C=1[\\mu\\text{F}]$의 직렬회로에 직류 $100[\\text{V}]$를 인가했을 때 시정수 $\\tau$ [s] 및 전류의 초기값 $I[\\text{A}]$는 각각 얼마인가?",
+    "options": [
+      "5, $10^{-4}$",
+      "4, $10^{-3}$",
+      "1, $10^{-4}$",
+      "2, $10^{-3}$"
+    ],
+    "answer": 3,
+    "explanation": "• 시정수 $\\tau = RC = 1 \\times 10^6 \\times 1 \\times 10^{-6} = 1\\text{[sec]}\n• 초기값 전류 $i = \\frac{V}{R} = \\frac{100}{1 \\times 10^6} = 10^{-4}\\text{ [A]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-283",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 콘덴서 $C$는 초기값이 영(zero)이다. $t=0$에서 스위치 $\\mathrm{S}$를 닫은 후 $0.02[\\text{s}]$ 후에 콘덴서에 충전된 전압[V]은?",
+    "options": [
+      "173",
+      "135",
+      "86",
+      "75"
+    ],
+    "answer": 1,
+    "explanation": "$v_c(0.02) = E\\left(1 - e^{-\\frac{1}{RC}t}\\right) = 200\\left(1 - e^{-\\frac{0.02}{20 \\times 500 \\times 10^{-6}}}\\right) = 200(1 - e^{-2}) = 173\\text{[V]}$",
+    "has_diagram": true,
+    "bbox": [
+      200,
+      408,
+      299,
+      665
+    ],
+    "image": "CT/images/CT-283.webp"
+  },
+  {
+    "id": "CT-284",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 $RC$ 회로에서 스위치를 넣는 순간 전류는? (단, 초기 조건은 0이다.)",
+    "options": [
+      "불변 전류이다.",
+      "진동 전류이다.",
+      "증가 함수로 나타난다.",
+      "감쇠 함수로 나타난다."
+    ],
+    "answer": 4,
+    "explanation": "전압 방정식 $Ri(t) + \\frac{1}{C} \\int i(t)dt = E$\n\n라플라스 변환을 이용하여 풀면 전류 $i(t) = \\frac{E}{R} e^{-\\frac{1}{RC}t} [\\text{A}]$\n\n$\\therefore$ 지수 감쇠 함수가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      483,
+      415,
+      573,
+      638
+    ],
+    "image": "CT/images/CT-284.webp"
+  },
+  {
+    "id": "CT-285",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 스위치 S를 닫을 때 방전 전류 $i(t)$는?",
+    "options": [
+      "① $-\\frac{Q}{RC}e^{-\\frac{1}{RC}t}$",
+      "② $\\frac{Q}{RC}e^{-\\frac{1}{RC}t}$",
+      "③ $-\\frac{Q}{RC}\\left(1-e^{-\\frac{1}{RC}t}\\right)$",
+      "④ $\\frac{Q}{RC}\\left(1+e^{-\\frac{1}{RC}t}\\right)$"
+    ],
+    "answer": "②",
+    "explanation": "$i(t) = -\\frac{E}{R}e^{-\\frac{1}{RC}t} = -\\frac{Q}{RC}e^{-\\frac{1}{RC}t}$\n문제에서는 충전 전류의 방향과 방전 전류의 방향이 일치하므로\n$\\therefore i(t) = \\frac{Q}{RC}e^{-\\frac{1}{RC}t}$",
+    "has_diagram": true,
+    "bbox": [
+      179,
+      401,
+      289,
+      638
+    ],
+    "image": "CT/images/CT-285.webp"
+  },
+  {
+    "id": "CT-286",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림의 회로에서 $t = 0$에서 스위치 S를 닫았다. 이 회로의 완전 응답 $i(t)$는? (단, 커패시턴스 $C$는 그림의 극성으로 $\\frac{V}{2}$의 초기 전압을 갖고 있었다.)",
+    "options": [
+      "① $\\frac{V}{2R}e^{-\\frac{1}{RC}t}$",
+      "② $\\frac{V}{2R}\\left(1-e^{-\\frac{1}{RC}t}\\right)$",
+      "③ $\\frac{V}{R}e^{-\\frac{1}{RC}t}$",
+      "④ $\\frac{V}{R}\\left(1-e^{-\\frac{1}{RC}t}\\right)$"
+    ],
+    "answer": "①",
+    "explanation": "$i(t) = \\frac{V-\\frac{V}{2}}{R}e^{-\\frac{1}{RC}t} = \\frac{V}{2R}e^{-\\frac{1}{RC}t}$",
+    "has_diagram": true,
+    "bbox": [
+      564,
+      403,
+      660,
+      637
+    ],
+    "image": "CT/images/CT-286.webp"
+  },
+  {
+    "id": "CT-287",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$R-L$ 및 $R-C$ 회로의 과도 상태에 관한 설명 중 옳지 않은 것은?",
+    "options": [
+      "① $t=0$일 때 $C$는 단락 상태가 된다.",
+      "② 시정수가 크면 정상값에 빨리 도달한다.",
+      "③ $t=0$일 때 $L$은 개방 상태가 된다.",
+      "④ 변화하지 않는 저항만의 회로에서는 과도 현상은 없다."
+    ],
+    "answer": "②",
+    "explanation": "시정수와 과도분은 비례 관계에 있다. 시정수가 크면 과도분이 커지므로 정상값에 느리게 도달된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-288",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림에서 $t=0$에서 스위치 S를 닫았다. 콘덴서에 충전된 초기 전압 $V_C(0)$가 $1[\\text{V}]$였다면 전류 $i(t)$를 변환한 값 $I(s)$는?",
+    "options": [
+      "① $\\frac{3}{2s+4}$",
+      "② $\\frac{3}{s(2s+4)}$",
+      "③ $\\frac{2}{s(s+2)}$",
+      "④ $\\frac{1}{s+2}$"
+    ],
+    "answer": "④",
+    "explanation": "콘덴서에 초기 전압 $V_C(0)$가 있는 경우이므로\n전류 $i(t) = \\frac{E - V_C(0)}{R} e^{-\\frac{1}{RC}t} = \\frac{3-1}{2} e^{-\\frac{1}{2 \\times \\frac{1}{4}}t} = e^{-2t}$\n$\\therefore I(s) = \\mathcal{L}^{-1}[i(t)] = \\frac{1}{s+2}$",
+    "has_diagram": true,
+    "bbox": [
+      262,
+      427,
+      349,
+      638
+    ],
+    "image": "CT/images/CT-288.webp"
+  },
+  {
+    "id": "CT-289",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림의 정전용량 $C[\\text{F}]$를 충전한 후 스위치 S를 닫아 이것을 방전하는 경우의 과도 전류는? (단, 회로에는 저항이 없다.)",
+    "options": [
+      "① 불변의 진동 전류",
+      "② 감쇠하는 전류",
+      "③ 감쇠하는 진동 전류",
+      "④ 일정값까지 증가하여 그 후 감쇠하는 전류"
+    ],
+    "answer": "①",
+    "explanation": "$i(t) = V_0 \\sqrt{\\frac{C}{L}} \\sin \\frac{1}{\\sqrt{LC}} t [\\text{A}]$\n각주파수 $\\omega = \\frac{1}{\\sqrt{LC}} [\\text{rad/sec}]$로 불변 진동 전류가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      650,
+      431,
+      735,
+      638
+    ],
+    "image": "CT/images/CT-289.webp"
+  },
+  {
+    "id": "CT-290",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "그림과 같은 직류 $L-C$ 직렬회로에 대한 설명 중 맞는 것은?",
+    "options": [
+      "① $e_L$은 진동 함수이나 $e_C$는 진동하지 않는다.",
+      "② $e_L$은 최대치가 $2E$까지 될 수 있다.",
+      "③ $e_C$는 최대치가 $2E$까지 될 수 있다.",
+      "④ $C$의 충전 전하 $q$는 시간 $t$에 무관계이다."
+    ],
+    "answer": 3,
+    "explanation": "$e_C = \\frac{Q}{C} = E \\left(1 - \\cos \\frac{1}{\\sqrt{LC}} t\\right)$\n$C$ 양단의 전압 $V_C$의 최대치는 인가 전압의 2배까지 되어 고전압 발생 회로로 이용된다.",
+    "has_diagram": true,
+    "bbox": [
+      182,
+      396,
+      275,
+      645
+    ],
+    "image": "CT/images/CT-290.webp"
+  },
+  {
+    "id": "CT-291",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$R-L-C$ 직렬회로에서 진동 조건은 어느 것인가?",
+    "options": [
+      "① $R < 2\\sqrt{\\frac{C}{L}}$",
+      "② $R < 2\\sqrt{\\frac{L}{C}}$",
+      "③ $R < 2\\sqrt{LC}$",
+      "④ $R < \\frac{1}{2\\sqrt{LC}}$"
+    ],
+    "answer": 2,
+    "explanation": "진동 조건 $\\left(\\frac{R}{2L}\\right)^2 - \\frac{1}{LC} = R^2 - 4\\frac{L}{C} < 0$\n$\\therefore R < 2\\sqrt{\\frac{L}{C}}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-292",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R-L-C$ 직렬회로에서 저항 $R=1[\\text{k}\\Omega]$, 인덕턴스 $L=3[\\text{mH}]$일 때 이 회로가 진동적이기 위한 커패시턴스 $C$의 값은?",
+    "options": [
+      "① $12[\\text{F}]$ 이상",
+      "② $12[\\text{mF}]$ 이상",
+      "③ $12[\\mu\\text{F}]$ 이상",
+      "④ $12[\\text{nF}]$ 이상"
+    ],
+    "answer": 4,
+    "explanation": "진동적이므로 진동 여부 판별식 $R^2 - 4\\frac{L}{C} < 0$\n$\\therefore C < 4\\frac{L}{R^2} < \\frac{4 \\times 3 \\times 10^{-3}}{1,000^2} < 12[\\text{nF}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-293",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음 회로에서 $E=10[\\text{V}]$, $R=10[\\Omega]$, $L=1[\\text{H}]$, $C=10[\\mu\\text{F}]$, 그리고 $V_C(0)=0$일 때 스위치 $\\text{S}$를 닫은 직후 전류의 변화율 $\\frac{di(0^+)}{dt}$의 값$[\\text{A/s}]$은?",
+    "options": [
+      "① 0",
+      "② 5",
+      "③ 10",
+      "④ 1"
+    ],
+    "answer": 3,
+    "explanation": "진동 여부 판별식 $R^2 - 4\\frac{L}{C} = 10^2 - 4 \\frac{1}{10 \\times 10^{-6}} < 0$\n따라서 진동인 경우이므로\n$i = \\frac{E}{\\beta L} e^{-\\alpha t} \\sin \\beta t$\n$\\left. \\therefore \\frac{di}{dt} \\right|_{t=0} = \\left. \\frac{E}{\\beta L} [-\\alpha e^{-\\alpha t} \\sin \\beta t + \\beta e^{-\\alpha t} \\cos \\beta t] \\right|_{t=0} = \\frac{E}{\\beta L} \\cdot \\beta = \\frac{E}{L} = \\frac{10}{1} = 10[\\text{A/s}]$",
+    "has_diagram": true,
+    "bbox": [
+      227,
+      411,
+      327,
+      650
+    ],
+    "image": "CT/images/CT-293.webp"
+  },
+  {
+    "id": "CT-294",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림의 회로에서 스위치를 닫을 때, 즉 $t = 0^+$일 때 $\\frac{di_2}{dt}$의 값은 얼마인가?",
+    "options": [
+      "① 1",
+      "② 10",
+      "③ 100",
+      "④ 126"
+    ],
+    "answer": 3,
+    "explanation": "$V_L = L\\frac{di_2}{dt}$\n$\\left. \\frac{di_2}{dt} \\right|_{t=0} = \\frac{V_L}{L} = \\frac{E}{L} = \\frac{10}{100 \\times 10^{-3}} = 100[\\text{A/s}]$",
+    "has_diagram": true,
+    "bbox": [
+      599,
+      379,
+      700,
+      683
+    ],
+    "image": "CT/images/CT-294.webp"
+  },
+  {
+    "id": "CT-295",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "$R-L-C$ 직렬회로에서 부족 제동인 경우 감쇠진동의 고유주파수는?",
+    "options": [
+      "① 공진주파수보다 작다.",
+      "② 공진주파수보다 크다.",
+      "③ 공진주파수와 관계없이 일정하다.",
+      "④ 공진주파수와 같이 증가한다."
+    ],
+    "answer": 1,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-296",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "다음과 같은 회로에서 $t=0^+$에서 스위치 K를 닫았다. $i_1(0^+)$, $i_2(0^+)$는 얼마인가? (단, $C$의 초기 전압과 $L$의 초기 전류는 0이다.)",
+    "options": [
+      "① $i_1(0^+) = 0$, $i_2(0^+) = \\frac{V}{R_2}$",
+      "② $i_1(0^+) = \\frac{V}{R_1}$, $i_2(0^+) = 0$",
+      "③ $i_1(0^+) = 0$, $i_2(0^+) = 0$",
+      "④ $i_1(0^+) = \\frac{V}{R_1}$, $i_2(0^+) = \\frac{V}{R_2}$"
+    ],
+    "answer": 2,
+    "explanation": "스위치를 닫는 순간 $t=0$에서는 $L$은 개방 상태, $C$는 단락 상태가 된다.\n$i_1(0^+) = \\frac{V}{R_1}$, $i_2(0^+) = 0$",
+    "has_diagram": true,
+    "bbox": [
+      305,
+      365,
+      426,
+      657
+    ],
+    "image": "CT/images/CT-296.webp"
+  },
+  {
+    "id": "CT-297",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림의 회로에서 $t=0$일 때 스위치를 닫았다. $t=\\infty$에서 $i_1(t)$, $i_2(t)$의 값은?",
+    "options": [
+      "① $0$, $0$",
+      "② $\\frac{E}{R_1}$, $0$",
+      "③ $\\frac{E}{R_1 + R_2}$, $\\frac{E}{R_1 + R_2}$",
+      "④ $\\frac{E}{R_1 + R_2}$, $0$"
+    ],
+    "answer": 3,
+    "explanation": "$t=\\infty$에서 $L$은 단락 상태, $C$는 개방 상태\n$i_1(\\infty) = i_2(\\infty) = \\frac{E}{R_1 + R_2}$",
+    "has_diagram": true,
+    "bbox": [
+      664,
+      422,
+      756,
+      628
+    ],
+    "image": "CT/images/CT-297.webp"
+  },
+  {
+    "id": "CT-298",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "그림과 같은 회로에서 스위치 S를 닫았을 때 과도분을 포함하지 않기 위한 $R$의 값[$\\Omega$]은?",
+    "options": [
+      "① 100",
+      "② 200",
+      "③ 300",
+      "④ 400"
+    ],
+    "answer": 3,
+    "explanation": "과도분을 포함하지 않기 위해서는 정저항 회로가 되면 된다.\n정저항 조건 $R = \\sqrt{\\frac{L}{C}}$\n$\\therefore R = \\sqrt{\\frac{L}{C}} = \\sqrt{\\frac{0.9}{10 \\times 10^{-6}}} = 300 [\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      177,
+      433,
+      277,
+      647
+    ],
+    "image": "CT/images/CT-298.webp"
+  },
+  {
+    "id": "CT-299",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$6.28[\\Omega]$의 저항과 $1[\\text{mH}]$의 인덕턴스를 직렬로 접속한 회로에 $1[\\text{kHz}]$의 전류가 흐를 때 과도 전류가 생기지 않으려면 그 전압을 어느 위상에 가하면 되는가?",
+    "options": [
+      "① $\\frac{\\pi}{3}$",
+      "② $\\frac{\\pi}{6}$",
+      "③ $\\frac{\\pi}{12}$",
+      "④ $\\frac{\\pi}{4}$"
+    ],
+    "answer": 4,
+    "explanation": "$R-L$ 직렬회로에 $e = E_m \\sin(\\omega t + \\theta)$의 교류전압을 인가하는 경우\n$i = \\frac{E_m}{Z} \\left\\{ \\sin(\\omega t + \\theta - \\phi) - e^{-\\frac{R}{L}t} \\sin(\\theta - \\phi) \\right\\}$\n따라서 과도 전류가 생기지 않으려면 $\\sin(\\theta - \\phi)$가 0이어야 한다.\n$\\therefore \\theta = \\phi = \\tan^{-1}\\frac{\\omega L}{R} = \\tan^{-1}\\frac{2\\pi \\times 1,000 \\times 1 \\times 10^{-3}}{6.28} = \\tan^{-1} 1 = \\frac{\\pi}{4}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-300",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$R=30[\\Omega]$, $L=79.6[\\text{mH}]$의 $R-L$ 직렬회로에 $60[\\text{Hz}]$, 교류를 인가할 때 과도 현상이 일어나지 않으려면 전압은 어느 위상에서 가해야 하는가?",
+    "options": [
+      "① $23^\\circ$",
+      "② $30^\\circ$",
+      "③ $45^\\circ$",
+      "④ $60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$\\theta = \\phi = \\tan^{-1}\\frac{\\omega L}{R} = \\tan^{-1}\\frac{377 \\times 79.6 \\times 10^{-3}}{30} = 45^\\circ$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+]

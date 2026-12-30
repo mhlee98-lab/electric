@@ -1,0 +1,5253 @@
+[
+  {
+    "id": "PE-001",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공전선로에 사용하는 전선의 구비조건으로 옳지 않은 것은?",
+    "choices": [
+      "비중(밀도)이 클 것",
+      "도전율이 높을 것",
+      "기계적인 강도가 클 것",
+      "내구성이 있을 것"
+    ],
+    "answer": 1,
+    "explanation": "비중이 적을 것, 즉 전선은 가벼울수록 좋다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-002",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "ACSR은 동일한 길이에서 동일한 전기저항을 갖는 경동연선에 비하여 어떠한가?",
+    "choices": [
+      "바깥지름은 크고, 중량은 크다.",
+      "바깥지름은 크고, 중량은 작다.",
+      "바깥지름은 작고, 중량은 크다.",
+      "바깥지름은 작고, 중량은 작다."
+    ],
+    "answer": 2,
+    "explanation": "강심알루미늄연선(ACSR)은 경동연선에 비해 직경은 1.4~1.6배, 비중은 0.8배, 기계적 강도는 1.5~2배 정도이다. 그러므로 ACSR은 동일한 길이, 동일한 저항을 갖는 경동연선에 비해 바깥지름은 크고 중량은 작다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-003",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음은 누구의 법칙인가?\n\n전선의 단위길이 내에서 연간에 손실되는 전력량에 대한 전기요금과 단위길이의 전선값에 대한 금리, 감가상각비 등의 연간 경비의 합계가 같게 되는 전선 단면적이 가장 경제적인 전선의 단면적이다.",
+    "choices": [
+      "뉴크의 법칙",
+      "켈빈의 법칙",
+      "플레밍의 법칙",
+      "스틸의 법칙"
+    ],
+    "answer": 2,
+    "explanation": "경제적인 전선 단면적을 구하는 데에는 켈빈의 법칙(Kelvin's law)이 있다. 즉, 전선의 단위 길이 내에서 연간 손실 전력량에 대한 요금과 단위길이의 전선비에 대한 금리(interest) 및 감가상각비가 같게 되는 전선의 굵기가 가장 경제적이라는 법칙이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-004",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 중 켈빈(Kelvin) 법칙이 적용되는 것은?",
+    "choices": [
+      "경제적인 송전전압을 결정하고자 할 때",
+      "일정한 부하에 대한 계통 손실을 최소화하고자 할 때",
+      "경제적 송전선의 전선의 굵기를 결정하고자 할 때",
+      "화력발전소군의 총 연료비가 최소가 되도록 각 발전기의 경제 부하 배분을 하고자 할 때"
+    ],
+    "answer": 3,
+    "explanation": "전선 단위길이의 시설비에 대한 1년간 이자와 감가상각비 등을 계산한 값과 단위길이의 1년간 손실 전력량을 요금으로 환산한 금액이 같아질 때 전선의 굵기가 가장 경제적이다.\n\n$$\\sigma = \\sqrt{\\frac{WMP}{\\rho N}} = \\sqrt{\\frac{8.89 \\times 55MP}{N}} \\; [\\text{A}/\\text{mm}^2]$$\n여기서, $\\sigma$ : 경제적인 전류밀도 $[\\text{A}/\\text{mm}^2]$\n$W$ : 전선 중량 $8.89 \\times 10^{-3} [\\text{kg}/\\text{mm}^2 \\cdot \\text{m}]$\n$M$ : 전선 가격 $[\\text{원}/\\text{kg}]$\n$P$ : 전선비에 대한 연경비 비율\n$\\rho$ : 저항률 $\\frac{1}{55} [\\Omega \\cdot \\text{mm}^2/\\text{m}]$\n$N$ : 전력량의 가격 $[\\text{원}/\\text{kW}/\\text{년}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-005",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "옥내 배선의 전선 굵기를 결정할 때 고려해야 할 사항으로 틀린 것은?",
+    "choices": [
+      "허용전류",
+      "전압강하",
+      "배선방식",
+      "기계적 강도"
+    ],
+    "answer": 3,
+    "explanation": "전선 굵기 결정 시 고려사항은 허용전류, 전압강하, 기계적 강도이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-006",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "경간 200[m]의 지지점이 수평인 가공전선로가 있다. 전선 1[m]의 하중은 2[kg], 풍압하중은 없는 것으로 하고 전선의 인장하중은 4,000[kg], 안전율을 2.2로 하면 이도[m]는?",
+    "choices": [
+      "4.7",
+      "5",
+      "5.5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "$$D = \\frac{WS^2}{8T} = \\frac{2 \\times 200^2}{8 \\times \\dfrac{4,000}{2.2}} = 5.5[\\text{m}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-007",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "경간 200[m]의 가공전선로가 있다. 전선 1[m]당의 하중은 2.0[kg], 풍압하중은 없는 것으로 하면 인장하중 4,000[kg]의 전선을 사용할 때 이도 및 전선의 실제 길이는 각각 몇 [m]인가? (단, 안전율은 2.0으로 한다.)",
+    "choices": [
+      "이도 : 5, 길이 : 200.33",
+      "이도 : 5.5, 길이 : 200.3",
+      "이도 : 7.5, 길이 : 222.3",
+      "이도 : 10, 길이 : 201.33"
+    ],
+    "answer": 1,
+    "explanation": "• 이도 $D = \\frac{WS^2}{8T} = \\frac{2 \\times 200^2}{8 \\times \\frac{4,000}{2}} = 5[\\text{m}]$\n\n• 전선의 실제 길이 $L = S + \\frac{8D^2}{3S} = 200 + \\frac{8 \\times 5^2}{3 \\times 200} = 200.33[\\text{m}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-008",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "그림과 같이 지지점 A, B, C에는 고저차가 없으며, 경간 AB와 BC 사이에 전선이 가설되어 그 이도가 12[cm]이었다고 한다. 지금 지지점 B에서 전선이 떨어져 전선의 이도가 D로 되었다면 D는 몇 [cm]가 되겠는가?",
+    "choices": [
+      "18",
+      "24",
+      "30",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "전선의 실제 길이는 같으므로 떨어지기 전의 실제 길이와 떨어진 후의 실제 길이를 계산한다.\n즉, 경간 AB와 BC를 $S$라 하면,\n$L = \\left(S + \\frac{8{D_1}^2}{3S}\\right) \\times 2 = 2S + \\frac{8{D_2}^2}{3 \\times 2S}$에서 $4{D_1}^2 = {D_2}^2 \\quad \\therefore D_2 = 2D_1$\n$D_2 = 2D_1 = 2 \\times 12 = 24[\\text{cm}]$",
+    "has_diagram": true,
+    "bbox": [
+      478,
+      405,
+      536,
+      645
+    ],
+    "image": "PE/images/PE-008.webp"
+  },
+  {
+    "id": "PE-009",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "경간이 200[m]인 가공전선로가 있다. 사용 전선의 길이는 경간보다 약 몇 [m] 더 길어야 하는가? (단, 전선의 1[m]당 하중은 2[kg], 인장하중은 4,000[kg]이고, 풍압하중은 무시하며, 전선의 안전율은 2이다.)",
+    "choices": [
+      "0.33",
+      "0.61",
+      "1.41",
+      "1.73"
+    ],
+    "answer": 1,
+    "explanation": "이도 $D = \\frac{WS^2}{8T} = \\frac{2 \\times 200^2}{8 \\times \\left[\\frac{4,000}{2}\\right]} = 5[\\text{m}]$\n\n실제 전선 길이 $L = S + \\frac{8D^2}{3S}$이므로 경간($S$)보다 $\\frac{8D^2}{3S}$만큼 전선의 길이는 길어진다.\n$\\therefore \\frac{8D^2}{3S} = \\frac{8 \\times 5^2}{3 \\times 200} = 0.33[\\text{m}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-010",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "온도가 $t[^{\\circ}\\text{C}]$ 상승했을 때의 이도[m]는? (단, 온도 변화 전의 이도를 $D_1[\\text{m}]$, 경간을 $S[\\text{m}]$, 전선의 온도계수를 $a$라 한다.)",
+    "choices": [
+      "$\\sqrt{{D_1}^2 + \\frac{3}{8}atS}$",
+      "$\\sqrt{{D_1}^2 - \\frac{3}{8}a^2tS}$",
+      "$\\sqrt{{D_1}^2 + \\frac{3}{8}atS^2}$",
+      "$\\sqrt{{D_1}^2 + \\frac{3}{8}at^2S}$"
+    ],
+    "answer": 3,
+    "explanation": "온도 변화에 대한 이도와 전선 길이\n• 이도 $D_2 = \\sqrt{{D_1}^2 \\pm \\frac{3}{8}atS^2}[\\text{m}]$\n• 전선 길이 $L_2 = L_1 \\pm atS[\\text{m}]$\n여기서, $t$ : 온도 변화[$^{\\circ}\\text{C}$]\n$a$ : 선팽창계수 $\\Rightarrow 1[^{\\circ}\\text{C}]$에 대해 경동선 0.000017, Al선 0.000023",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-011",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "빙설이 많은 지방에서 특고압 가공전선의 이도(dip)를 계산할 때 전선 주위에 부착하는 빙설의 두께와 비중은 일반적인 경우 각각 얼마로 상정하는가?",
+    "choices": [
+      "두께 : 10[mm], 비중 : 0.9",
+      "두께 : 6[mm], 비중 : 0.9",
+      "두께 : 10[mm], 비중 : 1",
+      "두께 : 6[mm], 비중 : 1"
+    ],
+    "answer": 2,
+    "explanation": "빙설(눈과 얼음)은 전선이나 가섭선에 온도가 낮은 저온계인 경우 부착하게 되는데 두께를 6[mm], 비중을 0.9로 하여 빙설하중이나 풍압하중 등을 계산하도록 되어 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-012",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선에 댐퍼(damper)를 다는 이유는?",
+    "choices": [
+      "전선의 진동 방지",
+      "전선의 이탈 방지",
+      "코로나의 방지",
+      "현수애자의 경사 방지"
+    ],
+    "answer": 1,
+    "explanation": "진동방지대책으로 댐퍼(damper), 아머로드를 설치한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-013",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 수직 배치인 선로에서 오프셋(off-set)을 주는 이유는?",
+    "choices": [
+      "전선의 진동 억제",
+      "단락 방지",
+      "철탑 중량 감소",
+      "전선의 풍압 감소"
+    ],
+    "answer": 2,
+    "explanation": "전선 도약으로 생기는 상하 전선 간의 단락을 방지하기 위해 오프셋(off-set)을 준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-014",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "애자가 갖추어야 할 구비조건으로 옳은 것은?",
+    "options": [
+      "온도의 급변에 잘 견디고 습기도 잘 흡수하여야 한다.",
+      "지지물에 전선을 지지할 수 있는 충분한 기계적 강도를 갖추어야 한다.",
+      "비, 눈, 안개 등에 대해서도 충분한 절연저항을 가지며 누설전류가 많아야 한다.",
+      "선로전압에는 충분한 절연내력을 가지며, 이상전압에는 절연내력이 매우 작아야 한다."
+    ],
+    "answer": 2,
+    "explanation": "애자는 온도의 급변에 잘 견디고, 습기나 물기 등은 잘 흡수하지 않아야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-015",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에 사용되는 애자의 특성이 나빠지는 원인으로 볼 수 없는 것은?",
+    "options": [
+      "애자 각 부분의 열팽창 상이",
+      "전선 상호 간의 유도장해",
+      "누설전류에 의한 편열",
+      "시멘트의 화학 팽창 및 동결 팽창"
+    ],
+    "answer": 2,
+    "explanation": "애자의 열화 원인\n• 제조상의 결함\n• 애자 각 부분의 열팽창 및 온도 상이\n• 시멘트의 화학 팽창 및 동결 팽창\n• 전기적인 스트레스\n• 누설전류에 의한 편열\n• 코로나",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-016",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "현수애자에 대한 설명으로 틀린 것은?",
+    "options": [
+      "애자를 연결하는 방법에 따라 클레비스형과 볼소켓형이 있다.",
+      "큰 하중에 대하여는 2연 또는 3연으로 하여 사용할 수 있다.",
+      "애자의 연결 개수를 가감함으로써 임의의 송전전압에 사용할 수 있다.",
+      "2~4층의 갓 모양의 자기편을 시멘트로 접착하고 그 자기를 주철제 베이스로 지지한다."
+    ],
+    "answer": 4,
+    "explanation": "④번은 핀애자를 설명한 것이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-017",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공전선로에 사용되는 애자련 중 전압 부담이 최소인 것은?",
+    "options": [
+      "철탑에 가까운 곳",
+      "전선에 가까운 곳",
+      "철탑으로부터 1/3 길이에 있는 것",
+      "중앙에 있는 것"
+    ],
+    "answer": 3,
+    "explanation": "철탑에 사용하는 현수애자의 전압 부담은 전선 쪽에 가까운 것이 제일 크고 철탑 쪽에서 1/3 정도 길이에 있는 현수애자의 전압 부담이 제일 작다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-018",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "아킹 혼(arcing horn)의 설치 목적은?",
+    "options": [
+      "이상전압 소멸",
+      "전선의 진동 방지",
+      "코로나 손실 방지",
+      "섬락사고에 대한 애자 보호"
+    ],
+    "answer": 4,
+    "explanation": "아킹 혼, 소호각(환)의 역할\n• 이상전압으로부터 애자련의 보호\n• 애자전압 부담의 균등화\n• 애자의 열적 파괴(섬락 포함) 방지",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-019",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "초호각(arcing horn)의 역할은?",
+    "options": [
+      "풍압을 조절한다.",
+      "송전효율을 높인다.",
+      "애자의 파손을 방지한다.",
+      "고주파수의 섬락전압을 높인다."
+    ],
+    "answer": 3,
+    "explanation": "초호환, 차폐환 등은 송전선로 애자의 전압 분포를 균등화하고, 섬락이 발생할 때 애자의 파손을 방지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-020",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "애자의 전기적 특성에서 가장 높은 전압은?",
+    "options": [
+      "건조섬락전압",
+      "주수섬락전압",
+      "충격섬락전압",
+      "유중파괴전압"
+    ],
+    "answer": 4,
+    "explanation": "현수애자 250[mm]형 섬락전압[kV]\n• 건조섬락전압 : 80[kV]\n• 주수섬락전압 : 50[kV]\n• 충격섬락전압 : 125[kV]\n• 유중파괴전압 : 140[kV]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-021",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "250[mm] 현수애자 한 개의 건조섬락전압은 80[kV]이다. 이것을 10개 직렬로 접속한 애자련의 건조섬락전압이 590[kV]일 때 연능률(string efficiency)은?",
+    "options": [
+      "1.35",
+      "13.5",
+      "0.74",
+      "7.4"
+    ],
+    "answer": 3,
+    "explanation": "η = \\frac{V_n}{n V_1} = \\frac{590}{10 \\times 80} = 0.74",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-022",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "지상 높이 $h\\,[\\text{m}]$인 곳에 수평 하중 $P\\,[\\text{kg}]$을 받는 목주에 지선을 설치할 때 지선 $l\\,[\\text{m}]$가 받는 장력은 몇 $[\\text{kg}]$인가?",
+    "options": [
+      "① $\\frac{l}{h} P$",
+      "② $\\frac{\\sqrt{l^2-h^2}}{h} P$",
+      "③ $\\frac{l}{\\sqrt{l^2-h^2}} P$",
+      "④ $\\frac{l}{l^2-h^2} P$"
+    ],
+    "answer": "③",
+    "explanation": "$\\cos\\theta = \\frac{d}{l} = \\frac{\\sqrt{l^2-h^2}}{l}$\n$T_o = \\frac{P}{\\cos\\theta} = \\frac{P}{\\frac{\\sqrt{l^2-h^2}}{l}} = \\frac{l}{\\sqrt{l^2-h^2}} \\times P$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-023",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 사고점 탐색법이 아닌 것은?",
+    "options": [
+      "① 머레이 루프법(muray loop method)",
+      "② 펄스로 하는 방법",
+      "③ 탐색 코일로 하는 방법",
+      "④ 등면적법"
+    ],
+    "answer": "④",
+    "explanation": "등면적법은 안정도를 계산하는 데 사용하는 방법이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-024",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "케이블의 전력손실과 관계가 없는 것은?",
+    "options": [
+      "① 철손",
+      "② 유전체손",
+      "③ 시스손",
+      "④ 도체의 저항손"
+    ],
+    "answer": "①",
+    "explanation": "전력 케이블의 손실은 저항손, 유전체손, 연피손(시스손)이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-025",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중선 계통은 가공선 계통에 비하여 인덕턴스와 정전용량은 어떠한가?",
+    "options": [
+      "① 인덕턴스, 정전용량이 모두 크다.",
+      "② 인덕턴스, 정전용량이 모두 작다.",
+      "③ 인덕턴스는 크고, 정전용량은 작다.",
+      "④ 인덕턴스는 작고, 정전용량은 크다."
+    ],
+    "answer": "④",
+    "explanation": "지중전선로는 가공전선로보다 인덕턴스는 약 $\\frac{1}{6}$ 정도이고, 정전용량은 100배 정도이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-026",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 선로정수가 아닌 것은 다음 중 어느 것인가?",
+    "options": [
+      "① 저항",
+      "② 리액턴스",
+      "③ 정전용량",
+      "④ 누설 컨덕턴스"
+    ],
+    "answer": "②",
+    "explanation": "선로정수는 $R$, $L$, $C$, $G$를 말한다.\n리액턴스는 유도 리액턴스와 용량 리액턴스로 선로정수가 아니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-027",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송·배전선로는 저항 $R$, 인덕턴스 $L$, 정전용량(커패시턴스) $C$, 누설 컨덕턴스 $G$라는 4개의 정수로 이루어진 연속된 전기회로이다. 이들 정수를 선로정수(line constant)라고 부르는데 이것은 ( ㉠ ), ( ㉡ ) 등에 따라 정해진다. 다음 중 ( ㉠ ), ( ㉡ )에 알맞은 내용은?",
+    "options": [
+      "① ㉠ 전압·전선의 종류, ㉡ 역률",
+      "② ㉠ 전선의 굵기·전압, ㉡ 전류",
+      "③ ㉠ 전선의 배치·전선의 종류, ㉡ 전류",
+      "④ ㉠ 전선의 종류·전선의 굵기, ㉡ 전선의 배치"
+    ],
+    "answer": "④",
+    "explanation": "선로정수는 전선의 배치, 종류, 굵기 등에 따라 정해지고 전선의 배치에 가장 많은 영향을 받는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-028",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전선에서 전류의 밀도가 도선의 중심으로 들어갈수록 작아지는 현상은?",
+    "options": [
+      "① 페란티 효과",
+      "② 접지효과",
+      "③ 표피효과",
+      "④ 근접효과"
+    ],
+    "answer": "③",
+    "explanation": "표피효과란 전류의 밀도가 도선 중심으로 들어갈수록 줄어드는 현상으로, 전선이 굵을수록, 주파수가 높을수록 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-029",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "현수애자 4개를 1련으로 한 66[kV] 송전선로가 있다. 현수애자 1개의 절연저항이 1,500[MΩ]이라면 표준 경간을 200[m]로 할 때 1[km]당의 누설 컨덕턴스[℧]는?",
+    "options": [
+      "① $0.83 \\times 10^{-9}$",
+      "② $0.83 \\times 10^{-6}$",
+      "③ $0.83 \\times 10^{-3}$",
+      "④ $0.83 \\times 10$"
+    ],
+    "answer": "①",
+    "explanation": "현수애자 1련의 저항 $r = 1.500 \\times 10^6 \\times 4 = 6 \\times 10^9 [\\Omega]$\n표준 경간이 200[m]이므로 병렬로 5련이 설치되므로\n$\\therefore G = \\frac{1}{R} = \\frac{1}{\\frac{r}{5}} = \\frac{1}{\\frac{6}{5} \\times 10^9} = \\frac{5}{6} \\times 10^{-9} = 0.83 \\times 10^{-9} [\\mho]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-030",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "그림과 같은 선로의 등가선간거리는 몇 [m]인가?",
+    "options": [
+      "① 5",
+      "② $5\\sqrt{2}$",
+      "③ $5\\sqrt[3]{2}$",
+      "④ $10\\sqrt[3]{2}$"
+    ],
+    "answer": "③",
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      827,
+      441,
+      909,
+      636
+    ],
+    "image": "PE/images/PE-030.webp"
+  },
+  {
+    "id": "PE-031",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "반지름 $r[\\text{m}]$인 전선 A, B, C가 그림과 같이 수평으로 $D[\\text{m}]$ 간격으로 배치되고 3선이 완전 연가된 경우 각 선의 인덕턴스는?",
+    "choices": [
+      "L = 0.05 + 0.4605\\log_{10}\\frac{D}{r}",
+      "L = 0.05 + 0.4605\\log_{10}\\frac{\\sqrt{2} D}{r}",
+      "L = 0.05 + 0.4605\\log_{10}\\frac{\\sqrt{3} D}{r}",
+      "L = 0.05 + 0.4605\\log_{10}\\frac{\\sqrt[3]{2} D}{r}"
+    ],
+    "answer": 4,
+    "explanation": "등가선간거리 $D_e = \\sqrt[3]{D \\cdot D \\cdot 2D} = \\sqrt[3]{2} \\cdot D$\n$\\therefore$ 인덕턴스 $L = 0.05 + 0.4605\\log_{10}\\frac{\\sqrt[3]{2} \\cdot D}{r}\\,[\\text{mH/km}]$",
+    "has_diagram": true,
+    "bbox": [
+      261,
+      432,
+      341,
+      647
+    ],
+    "image": "PE/images/PE-031.webp"
+  },
+  {
+    "id": "PE-032",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송·배전선로에서 도체의 굵기는 같게 하고 도체 간의 간격을 크게 하면 도체의 인덕턴스는?",
+    "choices": [
+      "커진다.",
+      "작아진다.",
+      "변함이 없다.",
+      "도체의 굵기 및 도체 간의 간격과는 무관하다."
+    ],
+    "answer": 1,
+    "explanation": "인덕턴스 $L = 0.05 + 0.4605\\log_{10}\\frac{D}{r}\\,[\\text{mH/km}]$이므로 도체 간격(여기서, $D$: 등가선간거리)을 크게 하면 인덕턴스는 증가한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-033",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "반지름 $r[\\text{m}]$이고 소도체 간격 $s$ 인 4복도체 송전선로에서 전선 A, B, C가 수평으로 배열되어 있다. 등가선간거리가 $D[\\text{m}]$로 배치되고 완전 연가된 경우 송전선로의 인덕턴스는 몇 $[\\text{mH/km}]$인가?",
+    "choices": [
+      "0.4605\\log_{10}\\frac{D}{\\sqrt{rs^2}} + 0.0125",
+      "0.4605\\log_{10}\\frac{D}{\\sqrt[2]{rs}} + 0.025",
+      "0.4605\\log_{10}\\frac{D}{\\sqrt[3]{rs^2}} + 0.0167",
+      "0.4605\\log_{10}\\frac{D}{\\sqrt[4]{rs^3}} + 0.0125"
+    ],
+    "answer": 4,
+    "explanation": "4도체의 등가 반지름 $r' = \\sqrt[n]{rs^{n-1}} = \\sqrt[4]{rs^{4-1}} = \\sqrt[4]{rs^3}$\n인덕턴스 $L = \\frac{0.05}{n} + 0.4605\\log_{10}\\frac{D}{r'} = \\frac{0.05}{4} + 0.4605\\log_{10}\\frac{D}{\\sqrt[4]{rs^3}}$\n$= 0.0125 + 0.4605\\log_{10}\\frac{D}{\\sqrt[4]{rs^3}}\\,[\\text{mH/km}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-034",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "복도체 선로가 있다. 소도체의 지름이 $8[\\text{mm}]$, 소도체 사이의 간격이 $40[\\text{cm}]$일 때, 등가 반지름 $[\\text{cm}]$은?",
+    "choices": [
+      "2.8",
+      "3.6",
+      "4.0",
+      "5.7"
+    ],
+    "answer": 3,
+    "explanation": "복도체의 등가 반지름 $r_e = \\sqrt[n]{r \\cdot s^{n-1}}$이므로 복도체인 경우 $r_e = \\sqrt{r \\cdot s}$\n$\\therefore$ 등가 반지름 $r_e = \\sqrt{\\frac{8}{2} \\times 10^{-1} \\times 40} = 4[\\text{cm}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-035",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "그림과 같이 송전선이 4도체인 경우 소선 상호 간의 등가 평균거리는?",
+    "choices": [
+      "\\sqrt[3]{2} D",
+      "\\sqrt[4]{2} D",
+      "\\sqrt[6]{2} D",
+      "\\sqrt[8]{2} D"
+    ],
+    "answer": 3,
+    "explanation": "등가 평균거리 $D_o = \\sqrt[n]{D_1 \\cdot D_2 \\cdot D_3 \\cdots D_n}$\n대각선의 길이는 $\\sqrt{2} D$이므로\n$D_o = \\sqrt[6]{D_{12} \\cdot D_{24} \\cdot D_{34} \\cdot D_{13} \\cdot D_{23} \\cdot D_{14}} = \\sqrt[6]{D \\cdot D \\cdot D \\cdot D \\cdot \\sqrt{2} D \\cdot \\sqrt{2} D} = D \\cdot \\sqrt[6]{2}$",
+    "has_diagram": true,
+    "bbox": [
+      498,
+      483,
+      598,
+      617
+    ],
+    "image": "PE/images/PE-035.webp"
+  },
+  {
+    "id": "PE-036",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3선식 3각형 배치의 송전선로가 있다. 선로가 연가되어 각 선간의 정전용량은 $0.009[\\mu\\text{F/km}]$, 각 선의 대지정전용량은 $0.003[\\mu\\text{F/km}]$라고 하면 1선의 작용정전용량$[\\mu\\text{F/km}]$은?",
+    "choices": [
+      "0.03",
+      "0.018",
+      "0.012",
+      "0.006"
+    ],
+    "answer": 1,
+    "explanation": "$C = C_s + 3C_m = 0.003 + 3 \\times 0.009 = 0.03[\\mu\\text{F/km}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-037",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "선간거리 $2D$[m]이고, 선로 도선의 지름이 $d$ [m]인 선로의 단위길이당 정전용량[$μ\\text{F/km}$]은?",
+    "options": [
+      "① $C = \\frac{0.02413}{\\log_{10} \\frac{4D}{d}}$",
+      "② $C = \\frac{0.02413}{\\log_{10} \\frac{2D}{d}}$",
+      "③ $C = \\frac{0.02413}{\\log_{10} \\frac{D}{d}}$",
+      "④ $C = \\frac{0.2413}{\\log_{10} \\frac{4D}{d}}$"
+    ],
+    "answer": 1,
+    "explanation": "$C = \\frac{0.02413}{\\log_{10} \\frac{D}{r}} = \\frac{0.02413}{\\log_{10} \\frac{2D}{\\frac{d}{2}}} = \\frac{0.02413}{\\log_{10} \\frac{4D}{d}} [\\mu\\text{F/km}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-038",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 선간거리를 도체 반지름으로 나눈 값($D \\div r$)이 클수록 어떠한가?",
+    "options": [
+      "① 인덕턴스 $L$과 정전용량 $C$는 둘 다 커진다.",
+      "② 인덕턴스는 커지나 정전용량은 작아진다.",
+      "③ 인덕턴스와 정전용량은 둘 다 작아진다.",
+      "④ 인덕턴스는 작아지나 정전용량은 커진다."
+    ],
+    "answer": 2,
+    "explanation": "$L = 0.05 + 0.4605\\log_{10}\\frac{D}{r} \\quad \\therefore L \\propto \\log_{10}\\frac{D}{r}$\n$C = \\frac{0.02413}{\\log_{10}\\frac{D}{r}} \\quad \\therefore C \\propto \\frac{1}{\\log_{10}\\frac{D}{r}}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-039",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "정전용량 $0.01[\\mu\\text{F/km}]$, 길이 $173.2[\\text{km}]$, 선간전압 $60,000[\\text{V}]$, 주파수 $60[\\text{Hz}]$인 송전선로의 충전전류[$\\text{A}$]는 얼마인가?",
+    "options": [
+      "① 6.3",
+      "② 12.5",
+      "③ 22.6",
+      "④ 37.2"
+    ],
+    "answer": 3,
+    "explanation": "충전전류 $I_c = \\frac{E}{Z} = \\omega CE = 2\\pi f CE = 2\\pi \\times 60 \\times 0.01 \\times 10^{-6} \\times 173.2 \\times \\frac{60,000}{\\sqrt{3}} = 22.6[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-040",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3상 전원에 접속된 $\\Delta$ 결선의 콘덴서를 $\\text{Y}$결선으로 바꾸면 진상용량은 몇 배로 되는가?",
+    "options": [
+      "① $\\sqrt{3}$",
+      "② $\\frac{1}{3}$",
+      "③ 3",
+      "④ $\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$Q_\\Delta = 3\\omega C E^2 = 3\\omega C V^2$\n$Q_\\text{Y} = 3\\omega C E^2 = 3\\omega C \\left(\\frac{V}{\\sqrt{3}}\\right)^2 = \\omega C V^2$\n$\\therefore \\frac{Q_\\text{Y}}{Q_\\Delta} = \\frac{\\omega C V^2}{3\\omega C V^2} = \\frac{1}{3}\\text{배}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-041",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 3선식 송전선로를 연가하는 목적은?",
+    "options": [
+      "① 전압강하를 방지하기 위하여",
+      "② 송전선을 절약하기 위하여",
+      "③ 미관상",
+      "④ 선로정수를 평형시키기 위하여"
+    ],
+    "answer": 4,
+    "explanation": "연가란 선로정수 평형을 위해 송전단에서 수전단까지 전체 선로구간을 3의 배수 등분하여 전선의 위치를 바꾸어 주는 것을 말한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-042",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "연가의 효과로 볼 수 없는 것은?",
+    "options": [
+      "① 선로정수의 평형",
+      "② 대지정전용량의 감소",
+      "③ 통신선의 유도장해의 감소",
+      "④ 직렬 공진의 방지"
+    ],
+    "answer": 2,
+    "explanation": "연가는 전선로 각 상의 선로정수를 평형되도록 선로 전체의 길이를 3의 배수 등분하여 각 상의 전선 위치를 바꾸어 주는 것으로 통신선에 대한 유도장해 방지 및 직렬 공진에 의한 이상전압 발생을 방지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-043",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 3선식 송전선로에서 코로나의 임계전압 $E_0[\\text{kV}]$의 계산식은? (단, $d = 2r = \\text{전선의 지름}[\\text{cm}]$, $D = \\text{전선(3선)의 평균 선간거리}[\\text{cm}]$이다.)",
+    "options": [
+      "① $E_0 = 24.3 \\, d \\log_{10} \\frac{D}{r}$",
+      "② $E_0 = 24.3 \\, d \\log_{10} \\frac{r}{D}$",
+      "③ $E_0 = \\frac{24.3}{d \\log_{10} \\frac{D}{r}}$",
+      "④ $E_0 = \\frac{24.3}{d \\log_{10} \\frac{r}{D}}$"
+    ],
+    "answer": 1,
+    "explanation": "코로나 임계전압 $E_0 = 24.3 \\, m_0 m_1 \\delta d \\log_{10} \\frac{D}{r} [\\text{kV}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-044",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 중 송전선로의 코로나 임계전압이 높아지는 경우가 아닌 것은?",
+    "options": [
+      "① 상대공기밀도가 작다.",
+      "② 전선의 반경과 선간거리가 크다.",
+      "③ 날씨가 맑다.",
+      "④ 낡은 전선을 새 전선으로 교체했다."
+    ],
+    "answer": 1,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-045",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 중 송전선로의 코로나 임계전압이 높아지는 경우가 아닌 것은?",
+    "options": [
+      "날씨가 맑다.",
+      "기압이 높다.",
+      "상대공기밀도가 낮다.",
+      "전선의 반지름과 선간거리가 크다."
+    ],
+    "answer": "③",
+    "explanation": "코로나 임계전압 $E_0 = 24.3\\, m_0 m_1 \\delta d \\log_{10}\\frac{D}{r}\\,[\\text{kV}]$이므로 상대공기밀도($\\delta$)가 높아야 한다.\n코로나를 방지하려면 임계전압을 높여야 하므로 전선 굵기를 크게 하고, 전선 간 거리를 증가시켜야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-046",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "코로나 현상에 대한 설명이 아닌 것은?",
+    "options": [
+      "전선을 부식시킨다.",
+      "코로나 현상은 전력의 손실을 일으킨다.",
+      "코로나 방전에 의하여 전파 장해가 일어난다.",
+      "코로나 손실은 전원 주파수의 $\\left(\\frac{2}{3}\\right)^2$에 비례한다."
+    ],
+    "answer": "④",
+    "explanation": "코로나 손실\n$$P_l = \\frac{241}{\\delta}(f+25)\\sqrt{\\frac{d}{2D}}(E-E_0)^2 \\times 10^{-5}\\,[\\text{kW/km/선}]$$\n코로나 손실은 전원 주파수에 비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-047",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 중 송전선로에 복도체를 사용하는 주된 목적은?",
+    "options": [
+      "인덕턴스를 증가시키기 위하여",
+      "정전용량을 감소시키기 위하여",
+      "코로나 발생을 감소시키기 위하여",
+      "전선 표면의 전위경도를 증가시키기 위하여"
+    ],
+    "answer": "③",
+    "explanation": "다도체(복도체)의 특징\n• 같은 도체 단면적의 단도체보다 인덕턴스와 리액턴스가 감소하고 정전용량이 증가하여 송전용량을 크게 할 수 있다.\n• 전선 표면의 전위경도를 저감시켜 코로나 임계전압을 높게 하므로 코로나손을 줄일 수 있다.\n• 전력 계통의 안정도를 증대시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-048",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "복도체를 사용할 때의 장점에 해당되지 않는 것은?",
+    "options": [
+      "코로나손(corona loss) 경감",
+      "인덕턴스가 감소하고, 커패시턴스가 증가",
+      "안정도가 상승하고 충전용량이 증가",
+      "정전 반발력에 의한 전선 진동이 감소"
+    ],
+    "answer": "④",
+    "explanation": "복도체는 같은 방향의 전류가 소도체에 흐르므로 소도체 간에는 흡인력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-049",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "초고압 송전선로에 단도체 대신 복도체를 사용할 경우 틀린 것은?",
+    "options": [
+      "전선의 작용 인덕턴스를 감소시킨다.",
+      "선로의 작용정전용량을 증가시킨다.",
+      "전선 표면의 전위경도를 저감시킨다.",
+      "전선의 코로나 임계전압을 저감시킨다."
+    ],
+    "answer": "④",
+    "explanation": "복도체 및 다도체의 특징\n• 동일한 단면적의 단도체보다 인덕턴스와 리액턴스가 감소하고 정전용량이 증가하여 송전용량을 크게 할 수 있다.\n• 전선 표면의 전위경도를 저감시켜 코로나 임계전압을 증가시키고, 코로나손을 줄일 수 있다.\n• 전력 계통의 안정도를 증대시키고, 초고압 송전선로에 채용한다.\n• 페란티 효과에 의한 수전단 전압 상승 우려가 있다.\n• 강풍, 빙설 등에 의한 전선의 진동 또는 동요가 발생할 수 있고, 단락사고 시 소도체가 충돌할 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-050",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "복도체에서 2본의 전선이 서로 충돌하는 것을 방지하기 위하여 2본의 전선 사이에 적당한 간격을 두어 설치하는 것은?",
+    "options": [
+      "아머로드",
+      "댐퍼",
+      "아킹 혼",
+      "스페이서"
+    ],
+    "answer": "④",
+    "explanation": "복도체에서 도체 간 흡인력에 의한 충돌 발생을 방지하기 위해 스페이서를 설치한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-051",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "수전단 전압 3.3[kV], 역률 0.85[lag]인 부하 300[kW]에 공급하는 선로가 있다. 이때 송전단 전압은 약 몇 [V]인가?",
+    "options": [
+      "약 3,420",
+      "약 3,560",
+      "약 3,680",
+      "약 3,830"
+    ],
+    "answer": "",
+    "explanation": "",
+    "has_diagram": true,
+    "bbox": [
+      798,
+      436,
+      894,
+      671
+    ],
+    "image": "PE/images/PE-051.webp"
+  },
+  {
+    "id": "PE-052",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "송전단 전압이 66[kV]이고, 수전단 전압이 62[kV]로 송전 중이던 선로에서 부하가 급격히 감소하여 수전단 전압이 63.5[kV]가 되었다. 전압강하율은 약 몇 [%]인가?",
+    "options": [
+      "① 2.28",
+      "② 3.94",
+      "③ 6.06",
+      "④ 6.45"
+    ],
+    "answer": 2,
+    "explanation": "전압강하율\n$$\\varepsilon = \\frac{V_s - V_r}{V_r} \\times 100 [\\%] = \\frac{66 - 63.5}{63.5} \\times 100 = 3.937 [\\%]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-053",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3상 3선식 송전선이 있다. 1선당의 저항은 8[Ω], 리액턴스는 12[Ω]이며, 수전단의 전력이 1,000[kW], 전압이 10[kV], 역률이 0.8일 때, 이 송전선의 전압강하율[%]은?",
+    "options": [
+      "① 14",
+      "② 15",
+      "③ 17",
+      "④ 19"
+    ],
+    "answer": 3,
+    "explanation": "부하전력 $P = \\sqrt{3} VI\\cos\\theta$에서 $I = \\frac{P}{\\sqrt{3} V\\cos\\theta} = \\frac{10^6}{\\sqrt{3} \\times 10^4 \\times 0.8} = 72.17[\\text{A}]$\n전압강하율 $\\varepsilon = \\frac{\\sqrt{3} I(R\\cos\\theta + X\\sin\\theta)}{V_R} \\times 100 = \\frac{\\sqrt{3} \\times 72.17 \\times (8 \\times 0.8 + 12 \\times 0.6)}{10 \\times 10^3} \\times 100 = 17[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-054",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3상 3선식 송전선로에서 송전전력 P [kW], 송전전압 V [kV], 전선의 단면적 A [mm²], 송전거리 l [km], 전선의 고유저항 ρ [Ω-mm²/m], 역률 cosθ일 때 선로 손실 P_l [kW]은?",
+    "options": [
+      "① \\frac{\\rho l P^2}{A V^2 \\cos^2\\theta}",
+      "② \\frac{\\rho l P^2}{A^2 V\\cos^2\\theta}",
+      "③ \\frac{\\rho l P^2 \\times 10^3}{A V^2 \\cos^2\\theta}",
+      "④ \\frac{\\rho l P^2}{A V^2 \\cos\\theta}"
+    ],
+    "answer": 1,
+    "explanation": "선로 손실\n$$P_l = 3I^2 R = 3 \\cdot \\left(\\frac{P}{\\sqrt{3} \\cdot V \\cdot \\cos\\theta}\\right)^2 \\cdot \\rho \\times 10^{-6} \\times \\frac{l \\times 10^3}{A \\times 10^{-6}} \\times 10^{-3} [\\text{kW}] = \\frac{\\rho l P^2}{A V^2 \\cos^2\\theta} [\\text{kW}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-055",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전전력, 송전거리, 전선의 비중 및 전선 손실률이 일정하다고 하면 전선의 단면적 A는 다음 중 어느 것에 비례하는가? (단, V는 송전전압이다.)",
+    "options": [
+      "① V",
+      "② V²",
+      "③ \\frac{1}{V^2}",
+      "④ \\frac{1}{V}"
+    ],
+    "answer": 3,
+    "explanation": "송전전력 $P$, 송전거리 $l$, 전선의 저항 $R$과 비중, 전력손실 $P_l$, 부하 역률 $\\cos\\theta$가 일정하면, 전선 단면적은 $A \\propto \\frac{1}{V^2}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-056",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "154[kV] 송전선로의 전압을 345[kV]로 승압하고 같은 손실률로 송전한다고 가정하면 송전전력은 승압 전의 약 몇 배 정도인가?",
+    "options": [
+      "① 2",
+      "② 3",
+      "③ 4",
+      "④ 5"
+    ],
+    "answer": 4,
+    "explanation": "전력 $P \\propto V^2$하므로 $\\left(\\frac{345}{154}\\right)^2 = 5$배로 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-057",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선 중간에 전원이 없을 경우에 송전단의 전압 E_s = AE_r + BI_r이 된다. 수전단의 전압 E_r의 식으로 옳은 것은? (단, I_s, I_r은 송전단 및 수전단의 전류이다.)",
+    "options": [
+      "① E_r = AE_s + CI_s",
+      "② E_r = BE_s + AI_s",
+      "③ E_r = DE_s - BI_s",
+      "④ E_r = CE_s - DI_s"
+    ],
+    "answer": 3,
+    "explanation": "$\\begin{bmatrix} E_s \\\\ I_s \\end{bmatrix} = \\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} \\begin{bmatrix} E_r \\\\ I_r \\end{bmatrix}$에서 $\\begin{bmatrix} E_r \\\\ I_r \\end{bmatrix} = \\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix}^{-1} \\begin{bmatrix} E_s \\\\ I_s \\end{bmatrix} = \\frac{1}{AD-BC} \\begin{bmatrix} D & -B \\\\ -C & A \\end{bmatrix} \\begin{bmatrix} E_s \\\\ I_s \\end{bmatrix}$\n$AD-BC=1$이므로 $\\begin{bmatrix} E_r \\\\ I_r \\end{bmatrix} = \\begin{bmatrix} D & -B \\\\ -C & A \\end{bmatrix} \\begin{bmatrix} E_s \\\\ I_s \\end{bmatrix}$\n수전단 전압 $E_r = DE_s - BI_s$\n수전단 전류 $I_r = -CE_s + AI_s$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-058",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "송전선로의 일반 회로정수가 A = 0.7, B = j190, D = 0.9라 하면 C의 값은?",
+    "options": [
+      "① -j 1.95 × 10⁻³",
+      "② j 1.95 × 10⁻³",
+      "③ -j 1.95 × 10⁻⁴",
+      "④ j 1.95 × 10⁻⁴"
+    ],
+    "answer": 2,
+    "explanation": "$AD - BC = 1$에서 $C = \\frac{AD-1}{B} = \\frac{0.7 \\times 0.9 - 1}{j 190} = j 0.00195 = j 1.95 \\times 10^{-3}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-059",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "그림과 같은 회로의 일반 회로정수로서 옳지 않은 것은?",
+    "options": [
+      "① $\\dot{A} = 1$",
+      "② $\\dot{B} = Z + 1$",
+      "③ $\\dot{C} = 0$",
+      "④ $\\dot{D} = 1$"
+    ],
+    "answer": 2,
+    "explanation": "직렬 임피던스 회로의 4단자 정수\n$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & Z \\\\ 0 & 1 \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      179,
+      463,
+      209,
+      604
+    ],
+    "image": "PE/images/PE-059.webp"
+  },
+  {
+    "id": "PE-060",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "그림 중 4단자 정수 $A$, $B$, $C$, $D$는? (여기서, $E_S$, $I_S$는 송전단 전압 및 전류, $E_R$, $I_R$는 수전단 전압 및 전류이고, $Y$는 병렬 어드미턴스이다.)",
+    "options": [
+      "① $1$, $0$, $Y$, $1$",
+      "② $1$, $Y$, $0$, $1$",
+      "③ $1$, $Y$, $1$, $0$",
+      "④ $1$, $0$, $0$, $1$"
+    ],
+    "answer": 1,
+    "explanation": "병렬 어드미턴스 회로의 4단자 정수\n$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ Y & 1 \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      404,
+      437,
+      474,
+      633
+    ],
+    "image": "PE/images/PE-060.webp"
+  },
+  {
+    "id": "PE-061",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "중거리 송전선로의 특성은 무슨 회로로 다루어야 하는가?",
+    "options": [
+      "① $RL$ 집중정수회로",
+      "② $RLC$ 집중정수회로",
+      "③ 분포정수회로",
+      "④ 특성 임피던스 회로"
+    ],
+    "answer": 2,
+    "explanation": "• 단거리 송전선로 : $RL$ 집중정수회로\n• 중거리 송전선로 : $RLC$ 집중정수회로\n• 장거리 송전선로 : $RLCG$ 분포정수회로",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-062",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "중거리 송전선로의 T형 회로에서 송전단 전류 $I_S$는? (단, $Z$, $Y$는 선로의 직렬 임피던스와 병렬 어드미턴스이고, $E_R$는 수전단 전압, $I_R$는 수전단 전류이다.)",
+    "options": [
+      "① $I_R\\left(1 + \\frac{ZY}{2}\\right) + E_R Y$",
+      "② $E_R\\left(1 + \\frac{ZY}{2}\\right) + Z I_R\\left(1 + \\frac{ZY}{4}\\right)$",
+      "③ $E_R\\left(1 + \\frac{ZY}{2}\\right) + Z I_R$",
+      "④ $I_R\\left(1 + \\frac{ZY}{2}\\right) + E_R Y\\left(1 + \\frac{ZY}{4}\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "T형 회로 $\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 + \\frac{ZY}{2} & Z\\left(1 + \\frac{ZY}{4}\\right) \\\\ Y & 1 + \\frac{ZY}{2} \\end{bmatrix}$\n송전단 전류 $I_S = CE_R + DI_R = Y \\cdot E_R + \\left(1 + \\frac{ZY}{2}\\right) I_R$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-063",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "중거리 송전선로의 $\\pi$형 회로에서 송전단 전류 $I_S$는? (단, $Z$, $Y$는 선로의 직렬 임피던스와 병렬 어드미턴스이고, $E_r$, $I_r$은 수전단 전압과 전류이다.)",
+    "options": [
+      "① $\\left(1 + \\frac{ZY}{2}\\right)E_r + Z I_r$",
+      "② $\\left(1 + \\frac{ZY}{2}\\right)E_r + Z\\left(1 + \\frac{ZY}{4}\\right)I_r$",
+      "③ $\\left(1 + \\frac{ZY}{2}\\right)I_r + Y E_r$",
+      "④ $\\left(1 + \\frac{ZY}{2}\\right)I_r + Y\\left(1 + \\frac{ZY}{4}\\right)E_r$"
+    ],
+    "answer": 4,
+    "explanation": "$\\pi$형 회로의 4단자 정수 $\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 + \\frac{ZY}{2} & Z \\\\ Y\\left(1 + \\frac{ZY}{4}\\right) & 1 + \\frac{ZY}{2} \\end{bmatrix}$\n송전단 전류 $I_S = C E_r + D I_r = Y\\left(1 + \\frac{ZY}{4}\\right)E_r + \\left(1 + \\frac{ZY}{2}\\right)I_r$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-064",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "그림과 같이 정수가 서로 같은 평행 2회선 송전선로의 4단자 정수 중 $B$에 해당되는 것은?",
+    "options": [
+      "① $4B_1$",
+      "② $2B_1$",
+      "③ $\\frac{1}{2}B_1$",
+      "④ $\\frac{1}{4}B_1$"
+    ],
+    "answer": 3,
+    "explanation": "평행 2회선 4단자 정수 $\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} A_1 & \\frac{1}{2}B_1 \\\\ 2C_1 & D_1 \\end{bmatrix}$",
+    "has_diagram": true,
+    "bbox": [
+      594,
+      451,
+      646,
+      630
+    ],
+    "image": "PE/images/PE-064.webp"
+  },
+  {
+    "id": "PE-065",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "일반 회로정수가 $A$, $B$, $C$, $D$이고 송전단 전압이 $E_s$인 경우 무부하 시 수전단 전압은?",
+    "options": [
+      "① $\\frac{E_s}{A}$",
+      "② $\\frac{E_s}{B}$",
+      "③ $\\frac{A}{C}E_s$",
+      "④ $\\frac{C}{A}E_s$"
+    ],
+    "answer": 1,
+    "explanation": "무부하 시 수전단 전류 $I_r = 0$이므로 송전단 전압 $E_s = A E_r$로 되어 수전단 전압 $E_r = \\frac{E_s}{A}$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-066",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "4단자 정수 $A=D=0.8$, $B=j1.0$인 3상 송전선로에 송전단 전압 160[kV]를 인가할 때 무부하시 수전단 전압은 몇 [kV]인가?",
+    "options": [
+      "154",
+      "164",
+      "180",
+      "200"
+    ],
+    "answer": 4,
+    "explanation": "무부하 시이므로 수전단 전류 $I_r = 0$이므로\n송전단 전압 $E_s = AE_r$에서\n수전단 전압 $E_r = \\frac{E_s}{A} = \\frac{160}{0.8} = 200\\,[\\text{kV}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-067",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에 충전전류가 흐르면 수전단 전압이 송전단 전압보다 높아지는 현상과 이 현상의 발생 원인으로 가장 옳은 것은?",
+    "options": [
+      "페란티 효과, 선로의 인덕턴스 때문",
+      "페란티 효과, 선로의 정전용량 때문",
+      "근접효과, 선로의 인덕턴스 때문",
+      "근접효과, 선로의 정전용량 때문"
+    ],
+    "answer": 2,
+    "explanation": "경부하 또는 무부하인 경우에는 선로의 정전용량에 의한 충전전류의 영향이 크게 작용해서 진상전류가 흘러 수전단 전압이 송전단 전압보다 높게 되는 것을 페란티 효과(Ferranti effect)라 하고, 이것의 방지대책으로는 분로(병렬) 리액터를 설치한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-068",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "장거리 송전선로의 특성을 표현한 회로로 옳은 것은?",
+    "options": [
+      "분산부하회로",
+      "분포정수회로",
+      "집중정수회로",
+      "특성 임피던스 회로"
+    ],
+    "answer": 2,
+    "explanation": "장거리 송전선로의 송전 특성은 분포정수회로로 해석한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-069",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선의 특성 임피던스는 저항과 누설 컨덕턴스를 무시하면 어떻게 표시되는가? (단, $L$은 선로의 인덕턴스, $C$는 선로의 정전용량이다.)",
+    "options": [
+      "$\\sqrt{\\frac{L}{C}}$",
+      "$\\sqrt{\\frac{C}{L}}$",
+      "$\\frac{L}{C}$",
+      "$\\frac{C}{L}$"
+    ],
+    "answer": 1,
+    "explanation": "특성 임피던스 $Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{R+j\\omega L}{G+j\\omega C}} = \\sqrt{\\frac{L}{C}}\\,[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-070",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "파동 임피던스가 500[Ω]인 가공 송전선 1[km]당의 인덕턴스 $L$과 정전용량 $C$는 얼마인가?",
+    "options": [
+      "$L = 1.67\\,[\\text{mH/km}]$, $C = 0.0067\\,[\\mu\\text{F/km}]$",
+      "$L = 2.12\\,[\\text{mH/km}]$, $C = 0.167\\,[\\mu\\text{F/km}]$",
+      "$L = 1.67\\,[\\text{mH/km}]$, $C = 0.0167\\,[\\mu\\text{F/km}]$",
+      "$L = 0.0067\\,[\\text{mH/km}]$, $C = 1.67\\,[\\mu\\text{F/km}]$"
+    ],
+    "answer": 1,
+    "explanation": "특성 임피던스 $Z_0 = \\sqrt{\\frac{L}{C}} \\fallingdotseq 138\\log_{10}\\frac{D}{r}\\,[\\Omega]$이므로\n$Z_0 = 138\\log_{10}\\frac{D}{r} = 500\\,[\\Omega]$에서 $\\log_{10}\\frac{D}{r} = \\frac{500}{138}$이다.\n$\\therefore L = 0.05 + 0.4605\\log_{10}\\frac{D}{r} = 0.05 + 0.4605 \\times \\frac{500}{138} = 1.67\\,[\\text{mH/km}]$\n$C = \\frac{0.02413}{\\log_{10}\\frac{D}{r}} = \\frac{0.02413}{\\frac{500}{138}} = 6.67 \\times 10^{-3}\\,[\\mu\\text{F/km}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-071",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 수전단을 개방할 경우, 송전단 전류 $I_S$는 어떤 식으로 표시되는가? (단, 송전단 전압을 $V_S$, 선로의 임피던스를 $Z$, 선로의 어드미턴스를 $Y$라 한다.)",
+    "options": [
+      "$I_S = \\sqrt{\\frac{Y}{Z}}\\tanh\\sqrt{ZY}\\,V_S$",
+      "$I_S = \\sqrt{\\frac{Z}{Y}}\\tanh\\sqrt{ZY}\\,V_S$",
+      "$I_S = \\sqrt{\\frac{Y}{Z}}\\cosh\\sqrt{ZY}\\,V_S$",
+      "$I_S = \\sqrt{\\frac{Z}{Y}}\\cosh\\sqrt{ZY}\\,V_S$"
+    ],
+    "answer": 1,
+    "explanation": "수전단 개방 시 송전단 전류\n$I_S = \\frac{C}{A}E_S = \\sqrt{\\frac{Y}{Z}}\\tanh\\gamma V_S = \\sqrt{\\frac{Y}{Z}}\\tanh\\sqrt{ZY}\\,V_S$\n여기서, $\\gamma = \\sqrt{ZY}$ : 전파정수",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-072",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선의 특성 임피던스와 전파정수는 어떤 시험으로 구할 수 있는가?",
+    "options": [
+      "뇌파시험",
+      "정격 부하시험",
+      "절연강도 측정시험",
+      "무부하 시험과 단락시험"
+    ],
+    "answer": 4,
+    "explanation": "특성 임피던스 $Z_0 = \\sqrt{\\frac{Z}{Y}}\\,[\\Omega]$\n전파정수 $\\dot{\\gamma} = \\sqrt{ZY}\\,[\\text{rad}]$\n그러므로 단락 임피던스와 개방 어드미턴스가 필요하므로 단락시험과 무부하 시험을 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-073",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "62,000[kW]의 전력을 60[km] 떨어진 지점에 송전하려면 전압은 몇 [kV]로 하면 좋은가?",
+    "options": [
+      "66",
+      "110",
+      "140",
+      "154"
+    ],
+    "answer": 3,
+    "explanation": "송전전압[kV] = 5.5√(0.6l + P/100) = 5.5√(0.6 × 60 + 62,000/100) = 140[kV]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-074",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "다음 154[kV] 송전선로에서 송전거리가 154[km]라 할 때 송전용량계수법에 의한 송전용량은 몇 [kW]인가? (단, 송전용량계수는 1,200으로 한다.)",
+    "options": [
+      "61,600",
+      "92,400",
+      "123,200",
+      "184,800"
+    ],
+    "answer": 4,
+    "explanation": "송전용량 계산(송전용량계수법)\nP = K · (V_r^2 / l) = 1,200 × (154^2 / 154) = 184,800 [kW]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-075",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "송전단 전압 161[kV], 수전단 전압 154[kV], 상차각 60°, 리액턴스 65[Ω]일 때 선로 손실을 무시하면 전력은 약 몇 [MW]인가?",
+    "options": [
+      "330",
+      "322",
+      "279",
+      "161"
+    ],
+    "answer": 1,
+    "explanation": "P = (161 × 154 / 65) × sin60° = 330[MW]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-076",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "그림과 같은 2기 계통에 있어서 발전기에서 전동기로 전달되는 전력 P는? (단, X = X_G + X_L + X_M이고 E_G, E_M은 각각 발전기 및 전동기의 유기기전력, δ는 E_G와 E_M 간의 상차각이다.)",
+    "options": [
+      "P = (E_G / (X E_M)) sinδ",
+      "P = (E_G E_M / X) sinδ",
+      "P = (E_G E_M / X) cosδ",
+      "P = X E_G E_M cosδ"
+    ],
+    "answer": 2,
+    "explanation": "선로의 전송전력 P = (E_S E_R / X) sinδ = (E_G E_M / X) sinδ [MW]",
+    "has_diagram": true,
+    "bbox": [
+      722,
+      399,
+      821,
+      638
+    ],
+    "image": "PE/images/PE-076.webp"
+  },
+  {
+    "id": "PE-077",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송수 양단의 전압을 E_S, E_R라 하고 4단자 정수를 A, B, C, D라 할 때 전력원선도의 반지름은?",
+    "options": [
+      "E_S E_R / A",
+      "E_S E_R / B",
+      "E_S E_R / C",
+      "E_S E_R / D"
+    ],
+    "answer": 2,
+    "explanation": "전력원선도의 가로축에는 유효전력, 세로축에는 무효전력을 나타내고, 그 반지름은 r = E_S E_R / B이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-078",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력원선도에서 알 수 없는 것은?",
+    "options": [
+      "전력",
+      "손실",
+      "역률",
+      "코로나 손실"
+    ],
+    "answer": 4,
+    "explanation": "사고 시의 과도안정 극한전력, 코로나 손실은 전력원선도에서는 알 수 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-079",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "조상설비가 아닌 것은?",
+    "options": [
+      "정지형 무효전력 보상장치",
+      "자동고장구간개폐기",
+      "전력용 콘덴서",
+      "분로 리액터"
+    ],
+    "answer": 2,
+    "explanation": "자동고장구간개폐기는 선로의 고장구간을 자동으로 분리하는 장치로 조상설비가 아니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-080",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "㉠ 동기조상기와 ㉡ 전력용 콘덴서를 비교한 것으로 옳은 것은?",
+    "options": [
+      "시송전 : ㉠ 불가능, ㉡ 가능",
+      "전력손실 : ㉠ 작다, ㉡ 크다",
+      "무효전력 조정 : ㉠ 계단적, ㉡ 연속적",
+      "무효전력 : ㉠ 진상·지상용, ㉡ 진상용"
+    ],
+    "answer": 4,
+    "explanation": "전력용 콘덴서와 동기조상기의 비교\n| 동기조상기 | 전력용 콘덴서 |\n|---|---|\n| 진상 및 지상용 | 진상용 |\n| 연속적 조정 | 계단적 조정 |\n| 회전기로 손실이 큼 | 정지기로 손실이 작음 |\n| 시송전 가능 | 시송전 불가 |\n| 송전 계통 주로 사용 | 배전 계통 주로 사용 |",
+    "has_diagram": true,
+    "bbox": [
+      805,
+      205,
+      902,
+      755
+    ],
+    "image": "PE/images/PE-080.webp"
+  },
+  {
+    "id": "PE-081",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력 계통에서 무효전력을 조정하는 조상설비 중 전력용 콘덴서를 동기조상기와 비교할 때 옳은 것은?",
+    "options": [
+      "전력손실이 크다.",
+      "지상 무효전력분을 공급할 수 있다.",
+      "전압조정을 계단적으로 밖에 못한다.",
+      "송전선로를 시송전할 때 선로를 충전할 수 있다."
+    ],
+    "answer": 3,
+    "explanation": "전력용 콘덴서와 동기조상기의 비교\n| 전력용 콘덴서 | 동기조상기 |\n| :--- | :--- |\n| 지상부하에 사용 | 진상·지상 부하 모두 사용 |\n| 계단적 조정 | 연속적 조정 |\n| 정지기로 손실이 적음 | 회전기로 손실이 큼 |\n| 시송전 가능 | 시송전 불가 |\n| 배전 계통 주로 사용 | 송전 계통 주로 사용 |",
+    "has_diagram": true,
+    "bbox": [
+      287,
+      189,
+      399,
+      735
+    ],
+    "image": "PE/images/PE-081.webp"
+  },
+  {
+    "id": "PE-082",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "동기조상기에 대한 설명으로 틀린 것은?",
+    "options": [
+      "시송전이 불가능하다.",
+      "전압조정이 연속적이다.",
+      "중부하 시에는 과여자로 운전하여 앞선 전류를 취한다.",
+      "경부하 시에는 부족 여자로 운전하여 뒤진 전류를 취한다."
+    ],
+    "answer": 1,
+    "explanation": "동기조상기는 경부하 시 부족 여자로 지상을, 중부하 시 과여자로 진상을 취하는 것으로, 연속적 조정 및 시송전이 가능하지만 손실이 크고, 시설비가 고가이므로 송전 계통에서 전압조정용으로 이용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-083",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "어떤 공장의 소모 전력이 100[kW]이며, 이 부하의 역률이 0.6일 때, 역률을 0.9로 개선하기 위한 전력용 콘덴서의 용량은 약 몇 [kVA]인가?",
+    "options": [
+      "75",
+      "80",
+      "85",
+      "90"
+    ],
+    "answer": 3,
+    "explanation": "역률 개선용 콘덴서 용량 $Q_c$[kVA]\n$$Q_c = P(\\tan\\theta_1 - \\tan\\theta_2) = P\\left(\\frac{\\sqrt{1-\\cos^2\\theta_1}}{\\cos\\theta_1} - \\frac{\\sqrt{1-\\cos^2\\theta_2}}{\\cos\\theta_2}\\right) = 100\\left(\\frac{0.8}{0.6} - \\frac{\\sqrt{1-0.9^2}}{0.9}\\right)$$\n$$\\fallingdotseq 85[\\text{kVA}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-084",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "피상전력 $K$[kVA], 역률 $\\cos\\theta$인 부하를 역률 100[%]로 하기 위한 병렬 콘덴서의 용량[kVA]은?",
+    "options": [
+      "$K\\sqrt{1-\\cos^2\\theta}$",
+      "$K \\tan\\theta$",
+      "$K \\cos\\theta$",
+      "$\\frac{K\\sqrt{1-\\cos^2\\theta}}{\\cos\\theta}$"
+    ],
+    "answer": 1,
+    "explanation": "역률이 100[%]($\\cos\\theta_2 = 1$)이므로 $Q_c = K \\cdot \\cos\\theta \\left(\\frac{\\sin\\theta}{\\cos\\theta} - \\frac{0}{1}\\right) = K\\sqrt{1-\\cos^2\\theta}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-085",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "한 대의 주상 변압기에 역률(뒤짐) $\\cos\\theta_1$, 유효전력 $P_1$[kW]의 부하와 역률(뒤짐) $\\cos\\theta_2$, 유효전력 $P_2$[kW]의 부하가 병렬로 접속되어 있을 때 주상 변압기 2차측에서 본 부하의 종합 역률은 어떻게 되는가?",
+    "options": [
+      "$\\frac{P_1 + P_2}{\\frac{P_1}{\\cos\\theta_1} + \\frac{P_2}{\\cos\\theta_2}}$",
+      "$\\frac{P_1 + P_2}{\\frac{P_1}{\\sin\\theta_1} + \\frac{P_2}{\\sin\\theta_2}}$",
+      "$\\frac{P_1 + P_2}{\\sqrt{(P_1+P_2)^2 + (P_1\\tan\\theta_1 + P_2\\tan\\theta_2)^2}}$",
+      "$\\frac{P_1 + P_2}{\\sqrt{(P_1+P_2)^2 + (P_1\\sin\\theta_1 + P_2\\sin\\theta_2)^2}}$"
+    ],
+    "answer": 3,
+    "explanation": "• 합성 유효전력 : $P_1 + P_2$\n• 합성 무효전력 : $P_1\\tan\\theta_1 + P_2\\tan\\theta_2$\n• 합성 피상전력 : $\\sqrt{(P_1+P_2)^2 + (P_1\\tan\\theta_1 + P_2\\tan\\theta_2)^2}$\n• 합성(종합) 역률 : $\\frac{P_1 + P_2}{\\sqrt{(P_1+P_2)^2 + (P_1\\tan\\theta_1 + P_2\\tan\\theta_2)^2}}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-086",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력용 콘덴서 회로에 직렬 리액터를 접속시키는 목적은 무엇인가?",
+    "options": [
+      "콘덴서 개방 시의 방전 촉진",
+      "콘덴서에 걸리는 전압의 저하",
+      "제3고조파의 침입 방지",
+      "제5고조파 이상의 고조파의 침입 방지"
+    ],
+    "answer": 4,
+    "explanation": "송전선에 콘덴서를 연결하면 제3고조파는 $\\Delta$결선으로 제거되지만 제5고조파가 발생되므로 제5고조파 제거를 위해 직렬 리액터를 삽입한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-087",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력용 콘덴서를 변전소에 설치할 때 직렬 리액터를 설치하고자 한다. 직렬 리액터의 용량을 결정하는 식은? (단, $f_0$는 전원의 기본 주파수, $C$는 역률 개선용 콘덴서의 용량, $L$은 직렬 리액터의 용량)",
+    "options": [
+      "2\\pi f_0 L = \\frac{1}{2\\pi f_0 C}",
+      "2\\pi (3f_0) L = \\frac{1}{2\\pi (3f_0) C}",
+      "2\\pi (5f_0) L = \\frac{1}{2\\pi (5f_0) C}",
+      "2\\pi (7f_0) L = \\frac{1}{2\\pi (7f_0) C}"
+    ],
+    "answer": 3,
+    "explanation": "직렬 리액터의 용량은 제5고조파를 직렬 공진시킬 수 있는 용량이어야 하므로 $5\\omega L = \\frac{1}{5\\omega C}$이다.\n$\\therefore 2\\pi(5f_0)L = \\frac{1}{2\\pi(5f_0)C}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-088",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "제5고조파 전류의 억제를 위해 전력용 콘덴서에 직렬로 삽입하는 유도 리액턴스의 값으로 적당한 것은?",
+    "options": [
+      "전력용 콘덴서 용량의 약 6[%] 정도",
+      "전력용 콘덴서 용량의 약 12[%] 정도",
+      "전력용 콘덴서 용량의 약 18[%] 정도",
+      "전력용 콘덴서 용량의 약 24[%] 정도"
+    ],
+    "answer": 1,
+    "explanation": "직렬 리액터의 용량은 전력용 콘덴서 용량의 이론상 4[%]이지만, 주파수 변동 등을 고려하여 실제는 5~6[%] 정도 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-089",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "정태안정 극한전력이란?",
+    "options": [
+      "부하가 서서히 증가할 때의 극한전력",
+      "부하가 갑자기 변할 때의 극한전력",
+      "부하가 갑자기 사고가 났을 때의 극한전력",
+      "부하가 변하지 않을 때의 극한전력"
+    ],
+    "answer": 1,
+    "explanation": "부하를 서서히 증가시켜 송전 가능한 최대 전력을 정태안정 극한전력이라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-090",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선의 안정도를 증진시키는 방법으로 맞는 것은?",
+    "options": [
+      "발전기의 단락비를 작게 한다.",
+      "선로의 회선수를 감소시킨다.",
+      "전압 변동을 작게 한다.",
+      "리액턴스가 큰 변압기를 사용한다."
+    ],
+    "answer": 3,
+    "explanation": "안정도 증진방법 중에서 발전기의 단락비를 크게 하여야 하고, 선로 회선수는 다회선 방식을 채용하거나 복도체 방식을 사용하고, 선로의 리액턴스는 작아야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-091",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선에서 재폐로 방식을 사용하는 목적은 무엇인가?",
+    "options": [
+      "역률 개선",
+      "안정도 증진",
+      "유도장해의 경감",
+      "코로나 발생 방지"
+    ],
+    "answer": 2,
+    "explanation": "고속도 재폐로 방식은 재폐로 차단기를 이용하여 사고 시 고장구간을 신속하게 분리하고, 건전한 구간은 자동으로 재투입을 시도하는 장치로 전력 계통의 안정도 향상을 목적으로 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-092",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전 계통의 안정도를 향상시키는 방법이 아닌 것은?",
+    "options": [
+      "직렬 리액턴스를 증가시킨다.",
+      "전압변동률을 적게 한다.",
+      "고장시간, 고장전류를 적게 한다.",
+      "동기기간의 임피던스를 감소시킨다."
+    ],
+    "answer": 1,
+    "explanation": "계통 안정도 향상 대책 중에서 직렬 리액턴스는 송·수전 전력과 반비례하므로 크게 하면 안 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-093",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 중성점을 접지하는 목적이 아닌 것은?",
+    "options": [
+      "송전용량의 증가",
+      "과도 안정도의 증진",
+      "이상전압 발생의 억제",
+      "보호계전기의 신속, 확실한 동작"
+    ],
+    "answer": 1,
+    "explanation": "중성점 접지 목적\n• 이상전압의 발생을 억제하여 전위 상승을 방지하고, 전선로 및 기기의 절연 수준을 경감시킨다.\n• 지락 고장 발생 시 보호계전기의 신속하고 정확한 동작을 확보한다.\n• 통신선의 유도장해를 방지하고, 과도 안정도를 향상시킨다(PC 접지).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-094",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "비접지방식을 직접접지방식과 비교한 것 중 옳지 않은 것은?",
+    "options": [
+      "전자유도장해가 경감된다.",
+      "지락전류가 작다.",
+      "보호계전기의 동작이 확실하다.",
+      "Δ결선을 하여 영상전류를 흘릴 수 있다."
+    ],
+    "answer": 3,
+    "explanation": "비접지방식은 직접접지방식에 비해 보호계전기 동작이 확실하지 않다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-095",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "$\\Delta - \\Delta$ 결선된 3상 변압기를 사용한 비접지방식의 선로가 있다. 이때 1선 지락 고장이 발생하면 다른 건전한 2선의 대지전압은 지락 전의 몇 배까지 상승하는가?",
+    "choices": [
+      "① $\\frac{\\sqrt{3}}{2}$",
+      "② $\\sqrt{3}$",
+      "③ $\\sqrt{2}$",
+      "④ 1"
+    ],
+    "answer": 2,
+    "explanation": "중성점 비접지방식에서 1선 지락전류는 고장상의 전압보다 진상이므로 건전상의 전압이 $\\sqrt{3}$배로 상승한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-096",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "단상 변압기 3대를 $\\Delta$결선으로 운전하던 중 1대의 고장으로 V결선한 경우 V결선과 $\\Delta$결선의 출력비는 약 몇 [%]인가?",
+    "choices": [
+      "① 52.2",
+      "② 57.7",
+      "③ 66.7",
+      "④ 86.6"
+    ],
+    "answer": 2,
+    "explanation": "V결선과 $\\Delta$결선의 출력비\n$$\\frac{P_V}{P_\\Delta} = \\frac{\\sqrt{3} P_1}{3 P_1} \\times 100 [\\%] = 57.7 [\\%]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-097",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "150[kVA] 단상 변압기 3대를 $\\Delta - \\Delta$ 결선으로 사용하다가 1대의 고장으로 V-V 결선하여 사용하면 약 몇 [kVA] 부하까지 걸 수 있겠는가?",
+    "choices": [
+      "① 200",
+      "② 220",
+      "③ 240",
+      "④ 260"
+    ],
+    "answer": 4,
+    "explanation": "$P_V = \\sqrt{3} P_1 = \\sqrt{3} \\times 150 = 260 [\\text{kVA}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-098",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "비접지식 3상 송·배전 계통에서 1선 지락 고장 시 고장 전류를 계산하는 데 사용되는 정전용량은?",
+    "choices": [
+      "① 작용정전용량",
+      "② 대지정전용량",
+      "③ 합성정전용량",
+      "④ 선간정전용량"
+    ],
+    "answer": 2,
+    "explanation": "① 작용정전용량 : 정상운전 중 충전전류 계산\n② 대지정전용량 : 1선 지락전류 계산\n④ 선간정전용량 : 정전유도전압 계산",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-099",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "비접지식 송전선로에 있어서 1선 지락 고장이 생겼을 경우 지락점에 흐르는 전류는?",
+    "choices": [
+      "① 직류 전류",
+      "② 고장상의 영상전압과 동상의 전류",
+      "③ 고장상의 영상전압보다 90° 빠른 전류",
+      "④ 고장상의 영상전압보다 90° 늦은 전류"
+    ],
+    "answer": 3,
+    "explanation": "비접지식 송전선로에서 1선 지락사고 시 고장전류는 대지정전용량에 흐르는 충전전류 $I = j\\omega CE [\\text{A}]$이므로 고장점의 영상전압보다 $90^\\circ$ 앞선 전류이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-100",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 1선 지락 시에 건전상의 전압 상승이 가장 적은 접지방식은?",
+    "choices": [
+      "① 비접지방식",
+      "② 직접접지방식",
+      "③ 저항접지방식",
+      "④ 소호 리액터 접지방식"
+    ],
+    "answer": 2,
+    "explanation": "중성점 직접접지방식은 중성점의 전위를 대지전압으로 하므로 1선 지락 발생 시 건전상 전위 상승이 거의 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-101",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "1선 지락 시 전압 상승을 상규 대지전압의 1.4배 이하로 억제하기 위한 유효접지에서는 다음과 같은 조건을 만족하여야 한다. 다음 중 옳은 것은? (단, $R_0$ : 영상저항, $X_0$ : 영상 리액턴스, $X_1$ : 정상 리액턴스)",
+    "choices": [
+      "① $\\frac{R_0}{X_1} \\le 1,\\; 0 \\ge \\frac{X_1}{X_0} \\ge 3$",
+      "② $\\frac{R_0}{X_1} \\le 1,\\; 0 \\ge \\frac{X_0}{X_1} \\ge 3$",
+      "③ $\\frac{R_0}{X_1} \\le 1,\\; 0 \\le \\frac{X_0}{X_1} \\le 3$",
+      "④ $\\frac{R_0}{X_1} \\ge 1,\\; 0 \\le \\frac{X_0}{X_1} \\le 3$"
+    ],
+    "answer": 3,
+    "explanation": "중성점 접지에 연결하는 $R$, $X$는 영상분 전류가 흐르는 곳이므로 $R_0$, $X_0$이다.\n유효접지(전압 상승이 1.3배 이하)가 되기 위해서는 $R_0$, $X_0$는 작아야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-102",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "중성점 직접접지방식에 대한 설명으로 틀린 것은?",
+    "choices": [
+      "① 계통의 과도 안정도가 나쁘다.",
+      "② 변압기의 단절연(段絶緣)이 가능하다.",
+      "③ 1선 지락 시 건전상의 전압은 거의 상승하지 않는다.",
+      "④ 1선 지락전류가 적어 차단기의 차단 능력이 감소된다."
+    ],
+    "answer": 4,
+    "explanation": "중성점 직접접지방식은 1상 지락사고일 경우 지락전류가 대단히 크기 때문에 보호계전기의 동작이 확실하고, 계통에 주는 충격이 커서 과도 안정도가 나쁘다. 또한 중성점의 전위는 대지전위이므로 저감 절연 및 변압기 단절연이 가능하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-103",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전 계통의 접지에 대하여 기술하였다. 다음 중 옳은 것은?",
+    "options": [
+      "① 소호 리액터 접지방식은 선로의 정전용량과 직렬 공진을 이용한 것으로 지락전류가 타방식에 비해 좀 큰 편이다.",
+      "② 고저항접지방식은 이중고장을 발생시킬 확률이 거의 없으며 비접지방식보다는 많은 편이다.",
+      "③ 직접접지방식을 채용하는 경우 이상전압이 낮기 때문에 변압기 선정 시 단절연이 가능하다.",
+      "④ 비접지방식을 택하는 경우 지락전류 차단이 용이하고 장거리 송전을 할 경우 이중고장의 발생을 예방하기 좋다."
+    ],
+    "answer": "③",
+    "explanation": "직접접지방식은 중성점 전위가 낮아 변압기 단절연에 유리하다. 그러나 사고 시 큰 전류에 의한 통신선에 대한 유도장해가 발생한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-104",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "22.9[kV-Y] 3상 4선식 중성선 다중접지 계통의 특성에 대한 내용으로 틀린 것은?",
+    "options": [
+      "① 1선 지락사고 시 1상 단락전류에 해당하는 큰 전류가 흐른다.",
+      "② 전원의 중성점과 주상 변압기의 1차 및 2차를 공통의 중성선으로 연결하여 접지한다.",
+      "③ 각 상에 접속된 부하가 불평형일 때도 불완전 1선 지락 고장의 검출 감도가 상당히 예민하다.",
+      "④ 고·저압 혼촉 사고 시에는 중성선에 막대한 전위 상승을 일으켜 수용가에 위험을 줄 우려가 있다."
+    ],
+    "answer": "③",
+    "explanation": "다중접지 계통의 중성점 접지저항은 대단히 작은 값으로 부하 불평형일 경우 중성선에 흐르는 불평형 전류가 존재하므로 불완전 지락 고장의 검출 감도가 떨어진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-105",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "소호 리액터를 송전 계통에 사용하면 리액터의 인덕턴스와 선로의 정전용량이 어떤 상태로 되어 지락전류를 소멸시키는가?",
+    "options": [
+      "① 병렬 공진",
+      "② 직렬 공진",
+      "③ 고임피던스",
+      "④ 저임피던스"
+    ],
+    "answer": "①",
+    "explanation": "소호 리액터 접지방식은 $L$, $C$ 병렬 공진을 이용하여 지락전류를 소멸시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-106",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "1선 지락 시에 지락전류가 가장 작은 송전 계통은?",
+    "options": [
+      "① 비접지식",
+      "② 직접접지식",
+      "③ 저항접지식",
+      "④ 소호 리액터 접지식"
+    ],
+    "answer": "④",
+    "explanation": "소호 리액터 접지식은 $L-C$ 병렬 공진을 이용하므로 지락전류가 최소로 되어 유도장해가 적고, 고장 중에도 계속적인 송전이 가능하고, 고장이 스스로 복구될 수 있어 과도 안정도가 좋지만 보호장치의 동작이 불확실하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-107",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전 계통에서 1선 지락 시 유도장해가 가장 작은 중성점 접지방식은?",
+    "options": [
+      "① 비접지방식",
+      "② 저항접지방식",
+      "③ 직접접지방식",
+      "④ 소호 리액터 접지방식"
+    ],
+    "answer": "④",
+    "explanation": "1선 지락 시 유도장해가 가장 큰 접지방식은 직접접지방식이고, 가장 작은 접지방식은 소호 리액터 접지방식이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-108",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "1상의 대지정전용량 0.5[$\\mu$F], 주파수 60[Hz]인 3상 송전선이 있다. 이 선로에 소호 리액터를 설치하려 한다. 소호 리액터의 공진 리액턴스[$\\Omega$]값은?",
+    "options": [
+      "① 약 565",
+      "② 약 1,370",
+      "③ 약 1,770",
+      "④ 약 3,570"
+    ],
+    "answer": "③",
+    "explanation": "$\\omega L = \\frac{1}{3\\omega C} = \\frac{1}{3 \\times 2\\pi \\times 60 \\times 0.5 \\times 10^{-6}} = 1,768.3[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-109",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "1상의 대지정전용량 0.53[$\\mu$F], 주파수 60[Hz]인 3상 송전선의 소호 리액터의 공진 탭[$\\Omega$]은 얼마인가? (단, 소호 리액터를 접속시키는 변압기의 1상당의 리액턴스는 9[$\\Omega$]이다.)",
+    "options": [
+      "① 1,665",
+      "② 1,668",
+      "③ 1,671",
+      "④ 1,674"
+    ],
+    "answer": "①",
+    "explanation": "소호 리액터\n$\\omega L = \\frac{1}{3\\omega C} - \\frac{X_t}{3} = \\frac{1}{3 \\times 2\\pi \\times 60 \\times 0.53 \\times 10^{-6}} - \\frac{9}{3} = 1,665.2[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-110",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "어떤 선로의 양단에 같은 크기(즉, 용량)의 소호 리액터를 설치한 3상 1회선 송전선로에서 전원측으로부터 선로 긍장의 1/4지점에 1선 지락 고장이 일어났을 경우 영상전류의 분포는?",
+    "options": [
+      "① ",
+      "② ",
+      "③ ",
+      "④ "
+    ],
+    "answer": "②",
+    "explanation": "선로에 따라 흐르는 영상 전류 분포 상태는 지락 사고점의 위치에 관계없다.",
+    "has_diagram": true,
+    "bbox": [
+      740,
+      176,
+      915,
+      728
+    ],
+    "image": "PE/images/PE-110.webp"
+  },
+  {
+    "id": "PE-111",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "소호 리액터 접지방식에서 10[%] 정도의 과보상을 한다고 할 때 사용되는 탭의 일반적인 것은?",
+    "options": [
+      "\\omega L > \\frac{1}{3\\omega C}",
+      "\\omega L < \\frac{1}{3\\omega C}",
+      "\\omega L > \\frac{1}{3\\omega^2 C}",
+      "\\omega L < \\frac{1}{3\\omega^2 C}"
+    ],
+    "answer": 2,
+    "explanation": "소호 리액터는 완전 보상, 부족 보상 상태에서는 사용하지 않고, 과보상 상태에서만 사용한다.\n과보상 상태 $\\Rightarrow I_L > I_C$인 상태 $\\Rightarrow \\omega L < \\frac{1}{3\\omega C}$인 상태",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-112",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "소호 리액터 접지 계통에서 리액터의 탭을 완전 공진 상태에서 약간 벗어나도록 조설하는 이유는?",
+    "options": [
+      "접지 계전기의 동작을 확실하게 하기 위하여",
+      "전력손실을 줄이기 위하여",
+      "통신선에 대한 유도장해를 줄이기 위하여",
+      "직렬 공진에 의한 이상전압의 발생을 방지하기 위하여"
+    ],
+    "answer": 4,
+    "explanation": "유도장해가 적고, 1선 지락 시 계속적인 송전이 가능하고, 고장이 스스로 복구될 수 있으나, 보호장치의 동작이 불확실하고, 단선 고장 시에는 직렬 공진 상태가 되어 이상전압을 발생시킬 수 있으므로 완전 공진을 시키지 않고 소호 리액터에 탭을 설치하여 공진에서 약간 벗어난 상태(과보상)로 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-113",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 접지방식 중 1선 지락전류가 큰 순서대로 바르게 나열된 것은 무엇인가?\n\n㉠ 직접 접지 3상 3선식 방식\n㉡ 저항 접지 3상 3선식 방식\n㉢ 리액터 접지 3상 3선식 방식\n㉣ 다중 접지 3상 4선식 방식",
+    "options": [
+      "㉣, ㉠, ㉡, ㉢",
+      "㉣, ㉡, ㉠, ㉢",
+      "㉠, ㉣, ㉡, ㉢",
+      "㉡, ㉠, ㉢, ㉣"
+    ],
+    "answer": 1,
+    "explanation": "지락전류는 접지저항이 최소인 직접 접지 방식이 최대이고, 병렬 공진을 이용한 리액터 접지가 최소이다. 특히 다중 접지는 접지저항이 대단히 작아 지락전류가 가장 크다고 할 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-114",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 송전선로의 각 상의 대지정전용량을 $C_a$, $C_b$ 및 $C_c$라 할 때, 중성점 비접지 시의 중성점과 대지 간의 전압은? (단, $E$는 상전압이다.)",
+    "options": [
+      "(C_a + C_b + C_c)E",
+      "\\frac{\\sqrt{C_a C_b + C_b C_c + C_c C_a}}{C_a + C_b + C_c}E",
+      "\\frac{\\sqrt{C_a(C_a - C_b) + C_b(C_b - C_c) + C_c(C_c - C_a)}}{C_a + C_b + C_c}E",
+      "\\frac{\\sqrt{C_a(C_b - C_c) + C_b(C_c - C_a) + C_c(C_a - C_b)}}{C_a + C_b + C_c}E"
+    ],
+    "answer": 3,
+    "explanation": "3상 대칭 송전선에서는 정상운전 상태에서 중성점의 전위가 항상 0이어야 하지만 실제에 있어서는 선로 각 선의 대지정전용량이 차이가 있으므로 중성점에는 전위가 나타나게 되며 이것을 중성점 잔류전압이라고 한다.\n$$E_n = \\frac{\\sqrt{C_a(C_a - C_b) + C_b(C_b - C_c) + C_c(C_c - C_a)}}{C_a + C_b + C_c} \\cdot E [\\text{V}]$$",
+    "has_diagram": true,
+    "bbox": [
+      201,
+      405,
+      315,
+      656
+    ],
+    "image": "PE/images/PE-114.webp"
+  },
+  {
+    "id": "PE-115",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 송전선로와 통신선이 병행되어 있는 경우에 통신유도장해로서 통신선에 유도되는 정전 유도 전압은?",
+    "options": [
+      "통신선의 길이에 비례한다.",
+      "통신선의 길이의 자승에 비례한다.",
+      "통신선의 길이에 반비례한다.",
+      "통신선의 길이에 관계없다."
+    ],
+    "answer": 4,
+    "explanation": "3상 정전유도전압 $E_s = \\frac{\\sqrt{C_a(C_a - C_b) + C_b(C_b - C_c) + C_c(C_c - C_b)}}{C_a + C_b + C_c + C_0} \\times \\frac{V}{\\sqrt{3}}$\n정전유도전압은 통신선의 병행 길이와는 관계가 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-116",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "통신유도장해 방지대책의 일환으로 전자유도전압을 계산함에 이용되는 인덕턴스 계산식은?",
+    "options": [
+      "Peek 식",
+      "Peterson 식",
+      "Carson-Pollaczek 식",
+      "Still 식"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-117",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "통신선과 평행인 주파수 60[Hz]의 3상 1회선 송전선에서 1선 지락으로(영상전류가 100[A] 흐르고) 있을 때 통신선에 유기되는 전자유도전압[V]은? (단, 영상전류는 송전선 전체에 걸쳐 같으며, 통신선과 송전선의 상호 인덕턴스는 0.05[mH/km]이고, 그 평행길이는 50[km]이다.)",
+    "choices": [
+      "162",
+      "192",
+      "242",
+      "283"
+    ],
+    "answer": 4,
+    "explanation": "E_m = jωM · 3I_0, 50[km]의 상호 인덕턴스=0.05 × 50\n∴ E_m = 2π × 60 × 0.05 × 10^(-3) × 50 × 3 × 100 = 282.7[V]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-118",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력선에 의한 통신선로의 전자유도장해의 발생 요인은 주로 무엇 때문인가?",
+    "choices": [
+      "영상전류가 흘러서",
+      "부하전류가 크므로",
+      "상호정전용량이 크므로",
+      "전력선의 교차가 불충분하여"
+    ],
+    "answer": 1,
+    "explanation": "전자유도전압\nE_m = jωMl(I_a + I_b + I_c) = jωMl × 3I_0\n여기서, 3I_0 : 3 × 영상전류=지락전류=기유도전류",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-119",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "유도장해를 방지하기 위한 전력선측의 대책으로 틀린 것은?",
+    "choices": [
+      "차폐선을 설치한다.",
+      "고속도 차단기를 사용한다.",
+      "중성점 전압을 가능한 높게 한다.",
+      "중성점 접지에 고저항을 넣어서 지락전류를 줄인다."
+    ],
+    "answer": 3,
+    "explanation": "중성점 전압이 높게 되면 건전상의 전위가 상승하여 고장전류가 증가하므로 유도장해가 커지게 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-120",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력선측의 유도장해 방지대책이 아닌 것은?",
+    "choices": [
+      "전력선과 통신선의 이격거리를 증대한다.",
+      "전력선의 연가를 충분히 한다.",
+      "배류코일을 사용한다.",
+      "차폐선을 설치한다."
+    ],
+    "answer": 3,
+    "explanation": "배류코일로 통신선을 접지해서 유도전류를 대지로 흘려준다. 따라서 배류코일은 통신선측 유도장해 방지대책이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-121",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "그림과 같은 3상 송전 계통에서 송전단 전압은 3,300[V]이다. 점 P에서 3상 단락사고가 발생했다면 발전기에 흐르는 단락전류는 약 몇 [A]인가?",
+    "choices": [
+      "320",
+      "330",
+      "380",
+      "410"
+    ],
+    "answer": 3,
+    "explanation": "I_s = E/Z = (3,300 / √3) / √(0.32^2 + (2 + 1.25 + 1.75)^2) = 380.2[A]",
+    "has_diagram": true,
+    "bbox": [
+      370,
+      411,
+      432,
+      701
+    ],
+    "image": "PE/images/PE-121.webp"
+  },
+  {
+    "id": "PE-122",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "%임피던스와 관련된 설명으로 틀린 것은?",
+    "choices": [
+      "정격전류가 증가하면 %임피던스는 감소한다.",
+      "직렬 리액터가 감소하면 %임피던스도 감소한다.",
+      "전기 기계의 %임피던스가 크면 차단기의 용량은 작아진다.",
+      "송전 계통에서는 임피던스의 크기를 [Ω]값 대신에 [%]값으로 나타내는 경우가 많다."
+    ],
+    "answer": 1,
+    "explanation": "%임피던스는 정격전류 및 정격용량에는 비례하고, 차단전류 및 차단용량에는 반비례하므로 정격전류가 증가하면 %임피던스는 증가한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-123",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "66[kV] 3상 1회선 송전선로 1선의 리액턴스가 30[Ω], 전류가 200[A]일 때, %리액턴스는?",
+    "choices": [
+      "100√3 / 11",
+      "100 / 11",
+      "11 / (100√3)",
+      "11 / 100"
+    ],
+    "answer": 1,
+    "explanation": "%X = (X·I_n / E) × 100 = (30 × 200 / (66,000 / √3)) × 100 = 100√3 / 11 [%]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-124",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3상 송전선로의 선간전압을 100[kV], 3상 기준 용량을 10,000[kVA]로 할 때, 선로 리액턴스(1선당) 100[Ω]을 %임피던스로 환산하면 얼마인가?",
+    "options": [
+      "1",
+      "10",
+      "0.33",
+      "3.33"
+    ],
+    "answer": 2,
+    "explanation": "%Z = (P · Z) / (10 V^2) = (10,000 × 100) / (10 × 100^2) = 10[%]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-125",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "기준 선간전압 23[kV], 기준 3상 용량 5,000[kVA], 1선의 유도 리액턴스가 15[Ω]일 때 %리액턴스는?",
+    "options": [
+      "28.36[%]",
+      "14.18[%]",
+      "7.09[%]",
+      "3.55[%]"
+    ],
+    "answer": 2,
+    "explanation": "%X = (P · X) / (10 V^2) = (5,000 × 15) / (10 × 23^2) = 14.18[%]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-126",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "66[kV] 송전선로에서 3상 단락 고장이 발생하였을 경우 고장점에서 본 등가 정상 임피던스가 자기용량(40[MVA]) 기준으로 20[%]일 경우 고장전류는 정격전류의 몇 배가 되는가?",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "I_s = (100 / %Z) × I_n = (100 / 20) × I_n = 5 I_n\n∴ 5배이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-127",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "10,000[kVA] 기준으로 등가 임피던스가 0.4[%]인 발전소에 설치될 차단기의 차단용량은 몇 [MVA]인가?",
+    "options": [
+      "1,000",
+      "1,500",
+      "2,000",
+      "2,500"
+    ],
+    "answer": 4,
+    "explanation": "차단용량\nP_s = (100 / %Z) P_n = (100 / 0.4) × 10,000 × 10^-3 = 2,500[MVA]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-128",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "전압 V_1[kV]에 대한 %리액턴스값이 X_{p1}이고, 전압 V_2[kV]에 대한 %리액턴스값이 X_{p2}일 때, 이들 사이의 관계로 옳은 것은?",
+    "options": [
+      "X_{p1} = (V_1^2 / V_2) X_{p2}",
+      "X_{p1} = (V_2 / V_1^2) X_{p2}",
+      "X_{p1} = (V_2 / V_1)^2 X_{p2}",
+      "X_{p1} = (V_1 / V_2)^2 X_{p2}"
+    ],
+    "answer": 3,
+    "explanation": "%Z = (PZ) / (10 V^2) 에서 %Z ∝ 1/V^2 이므로 Z_{p2} / Z_{p1} = V_1^2 / V_2^2\n∴ X_{p1} = (V_2 / V_1)^2 X_{p2}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-129",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "그림에서 A점의 차단기 용량으로 가장 적당한 것은?",
+    "options": [
+      "50[MVA]",
+      "100[MVA]",
+      "150[MVA]",
+      "200[MVA]"
+    ],
+    "answer": 4,
+    "explanation": "기준 용량을 10,000[kVA]로 설정하면\n5,000[kVA] 발전기 %X_G × (10,000 / 5,000) × 12 = 24[%]\nA 차단기 전원측에는 발전기가 병렬 접속이므로 합성 %Z_g = 1 / (1/24 + 1/15 + 1/15) = 5.71[%]\n∴ P_s = (100 / 5.71) × 10,000 × 10^-3 = 175[MVA]\n차단기 용량은 단락용량을 기준 이상으로 한 값으로 200[MVA]이다.",
+    "has_diagram": true,
+    "bbox": [
+      426,
+      446,
+      534,
+      658
+    ],
+    "image": "PE/images/PE-129.webp"
+  },
+  {
+    "id": "PE-130",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "A, B 및 C상 전류를 각각 I_a, I_b 및 I_c라 할 때, I_x = (1/3)(I_a + a^2 I_b + a I_c), a = -1/2 + j(√3 / 2)으로 표시되는 I_x는 어떤 전류인가?",
+    "options": [
+      "정상전류",
+      "역상전류",
+      "영상전류",
+      "역상전류와 영상전류의 합계"
+    ],
+    "answer": 2,
+    "explanation": "역상전류 I_2 = (1/3)(I_a + a^2 I_b + a I_c) = (1/3)(I_a + I_b∠-120° + I_c∠-240°)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-131",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "불평형 3상 전압을 $V_a$, $V_b$, $V_c$라 하고 $a = \\epsilon^{j\\frac{2\\pi}{3}}$라 할 때, $V_x = \\frac{1}{3}(V_a + aV_b + a^2V_c)$이다. 여기에서 $V_x$는?",
+    "choices": [
+      "① 정상전압",
+      "② 단락전압",
+      "③ 영상전압",
+      "④ 지락전압"
+    ],
+    "answer": 1,
+    "explanation": "대칭분 전압\n• 영상전압 $V_0 = \\frac{1}{3}(V_a + V_b + V_c)$\n• 정상전압 $V_1 = \\frac{1}{3}(V_a + aV_b + a^2V_c)$\n• 역상전압 $V_2 = \\frac{1}{3}(V_a + a^2V_b + aV_c)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-132",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 고장전류 계산에 영상 임피던스가 필요한 경우는?",
+    "choices": [
+      "① 1선 지락",
+      "② 3상 단락",
+      "③ 3선 단선",
+      "④ 선간단락"
+    ],
+    "answer": 1,
+    "explanation": "각 사고별 대칭좌표법 해석\n\n| 구분 | 정상분 | 역상분 | 영상분 |\n| :---: | :---: | :---: | :---: |\n| 1선 지락 | 정상분 | 역상분 | 영상분 |\n| 선간단락 | 정상분 | 역상분 | $\\times$ |\n| 3상 단락 | 정상분 | $\\times$ | $\\times$ |\n\n그러므로 영상 임피던스가 필요한 경우는 1선 지락이다.",
+    "has_diagram": true,
+    "bbox": [
+      495,
+      209,
+      547,
+      753
+    ],
+    "image": "PE/images/PE-132.webp"
+  },
+  {
+    "id": "PE-133",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 무부하 발전기의 1선 지락 고장 시에 흐르는 지락전류는? (단, $E$는 접지된 상의 무부하 기전력이고 $Z_0$, $Z_1$, $Z_2$는 발전기의 영상, 정상, 역상 임피던스이다.)",
+    "choices": [
+      "① $\\frac{E}{Z_0 + Z_1 + Z_2}$",
+      "② $\\frac{\\sqrt{3} E}{Z_0 + Z_1 + Z_2}$",
+      "③ $\\frac{3E}{Z_0 + Z_1 + Z_2}$",
+      "④ $\\frac{E^2}{Z_0 + Z_1 + Z_2}$"
+    ],
+    "answer": 3,
+    "explanation": "1선 지락 시에는 $I_0 = I_1 = I_2$이므로 지락 고장전류 $I_g = I_0 + I_1 + I_2 = \\frac{3E}{Z_0 + Z_1 + Z_2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-134",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "1선 접지 고장을 대칭좌표법으로 해석할 경우 필요한 것은?",
+    "choices": [
+      "① 정상 임피던스도(Diagram) 및 역상 임피던스도",
+      "② 정상 임피던스도",
+      "③ 정상 임피던스도 및 역상 임피던스도",
+      "④ 정상 임피던스도, 역상 임피던스도 및 영상 임피던스도"
+    ],
+    "answer": 4,
+    "explanation": "지락전류 $I_g = \\frac{3E_a}{Z_0 + Z_1 + Z_2}\\,[\\text{A}]$이므로 영상·정상·역상 임피던스가 모두 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-135",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 송전선로에서 선간단락이 발생하였을 때 다음 중 옳은 것은?",
+    "choices": [
+      "① 역상전류만 흐른다.",
+      "② 정상전류와 역상전류가 흐른다.",
+      "③ 역상전류와 영상전류가 흐른다.",
+      "④ 정상전류와 영상전류가 흐른다."
+    ],
+    "answer": 2,
+    "explanation": "선간단락 고장해석은 정상전류와 역상전류가 흐른다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-136",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "그림과 같은 회로의 영상, 정상, 역상 임피던스 $Z_0$, $Z_1$, $Z_2$는?",
+    "choices": [
+      "① $Z_0 = Z + 3Z_n,\\; Z_1 = Z_2 = Z$",
+      "② $Z_0 = 3Z_n,\\; Z_1 = Z,\\; Z_2 = 3Z$",
+      "③ $Z_0 = 3Z + Z_n,\\; Z_1 = 3Z,\\; Z_2 = Z$",
+      "④ $Z_0 = Z + Z_n,\\; Z_1 = Z_2 = Z + 3Z_n$"
+    ],
+    "answer": 1,
+    "explanation": "영상 임피던스 $Z_0 = Z + 3Z_n$(중성점 임피던스 3배)\n정상 임피던스($Z_1$) = 역상 임피던스($Z_2$) = $Z$(중성점 임피던스 무시)",
+    "has_diagram": true,
+    "bbox": [
+      407,
+      439,
+      507,
+      674
+    ],
+    "image": "PE/images/PE-136.webp"
+  },
+  {
+    "id": "PE-137",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 정상, 역상 및 영상 임피던스를 각각 $Z_1$, $Z_2$ 및 $Z_0$라 하면, 다음 어떤 관계가 성립되는가?",
+    "choices": [
+      "① $Z_1 = Z_2 = Z_0$",
+      "② $Z_1 = Z_2 > Z_0$",
+      "③ $Z_1 > Z_2 = Z_0$",
+      "④ $Z_1 = Z_2 < Z_0$"
+    ],
+    "answer": 4,
+    "explanation": "송전선로는 $Z_1 = Z_2$이고, $Z_0$는 $Z_1$보다 크다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-138",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "그림과 같은 전력 계통의 154[kV] 송전선로에서 고장 지락 임피던스 $Z_{gf}$를 통해서 1선 지락 고장이 발생되었을 때 고장점에서 본 영상 %임피던스는? (단, 그림에 표시한 임피던스는 모두 동일 용량, 100[MVA] 기준으로 환산한 %임피던스이다.)",
+    "options": [
+      "$Z_0 = Z_l + Z_t + Z_G$",
+      "$Z_0 = Z_l + Z_t + Z_{gf}$",
+      "$Z_0 = Z_l + Z_t + 3Z_{gf}$",
+      "$Z_0 = Z_l + Z_t + Z_{gf} + Z_G + Z_{GN}$"
+    ],
+    "answer": 3,
+    "explanation": "영상 임피던스는 변압기 내부 임피던스($Z_t$)와 선로 임피던스($Z_l$) 그리고 지락 발생한 1상의 임피던스($3Z_{gf}$)의 합계로 된다.\n즉, $Z_0 = Z_l + Z_t + 3Z_{gf}$이다.",
+    "has_diagram": true,
+    "bbox": [
+      216,
+      365,
+      339,
+      677
+    ],
+    "image": "PE/images/PE-138.webp"
+  },
+  {
+    "id": "PE-139",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전 계통의 한 부분이 그림과 같이 3상 변압기로 1차측은 $\\Delta$로, 2차측은 Y로 중성점이 접지되어 있을 경우, 1차측에 흐르는 영상전류는?",
+    "options": [
+      "1차측 선로에서 $\\infty$이다.",
+      "1차측 선로에서 반드시 0이다.",
+      "1차측 변압기 내부에서는 반드시 0이다.",
+      "1차측 변압기 내부와 1차측 선로에서 반드시 0이다."
+    ],
+    "answer": 2,
+    "explanation": "영상전류는 중성점이 접지되어 있는 2차측에는 선로와 변압기 내부 및 중성선과 비접지인 1차측 내부에는 흐르지만 1차측 선로에는 흐르지 않는다.",
+    "has_diagram": true,
+    "bbox": [
+      572,
+      413,
+      651,
+      630
+    ],
+    "image": "PE/images/PE-139.webp"
+  },
+  {
+    "id": "PE-140",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송·배전 계통에 발생하는 이상전압의 내부적 원인이 아닌 것은?",
+    "options": [
+      "선로의 개폐",
+      "직격뢰",
+      "아크 접지",
+      "선로의 이상상태"
+    ],
+    "answer": 2,
+    "explanation": "이상전압 발생 원인\n• 내부적 원인 : 개폐 서지, 아크 지락, 연가 불충분 등\n• 외부적 원인 : 뇌(직격뢰 및 유도뢰)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-141",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "개폐 서지의 이상전압을 감쇄할 목적으로 설치하는 것은?",
+    "options": [
+      "단로기",
+      "차단기",
+      "리액터",
+      "개폐저항기"
+    ],
+    "answer": 4,
+    "explanation": "차단기의 작동으로 인한 개폐 서지에 의한 이상전압을 억제하기 위한 방법으로 개폐저항기를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-142",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력 계통에서 내부 이상전압의 크기가 가장 큰 경우는?",
+    "options": [
+      "유도성 소전류 차단 시",
+      "수차 발전기의 부하 차단 시",
+      "무부하 선로 충전전류 차단 시",
+      "송전선로의 부하 차단기 투입 시"
+    ],
+    "answer": 3,
+    "explanation": "전력 계통에서 가장 큰 내부 이상전압은 개폐 서지로 무부하일 때 선로의 충전전류를 차단할 때이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-143",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "서지파(진행파)가 서지 임피던스 $Z_1$의 선로측에서 서지 임피던스 $Z_2$의 선로측으로 입사할 때 투과계수[투과파(침입파) 전압 $\\div$ 입사파 전압] $b$를 나타내는 식은?",
+    "options": [
+      "$b = \\frac{Z_2 - Z_1}{Z_1 + Z_2}$",
+      "$b = \\frac{2Z_2}{Z_1 + Z_2}$",
+      "$b = \\frac{Z_1 - Z_2}{Z_1 + Z_2}$",
+      "$b = \\frac{2Z_1}{Z_1 + Z_2}$"
+    ],
+    "answer": 2,
+    "explanation": "투과파 계수 $\\gamma = \\frac{2Z_2}{Z_2 + Z_1}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-144",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "파동 임피던스 $Z_1 = 400[\\Omega]$인 선로 종단에 파동 임피던스 $Z_2 = 1,200[\\Omega]$의 변압기가 접속되어 있다. 지금 선로에서 파고 $e_1 = 800[\\text{kV}]$인 전압이 입사했다면, 접속점에서 전압의 반사파의 파고값[kV]은?",
+    "options": [
+      "400",
+      "800",
+      "1,200",
+      "1,600"
+    ],
+    "answer": 1,
+    "explanation": "$e_2 = \\frac{1,200 - 400}{1,200 + 400} \\times 800 = 400[\\text{kV}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-145",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "임피던스 $Z_1$, $Z_2$ 및 $Z_3$를 그림과 같이 접속한 선로의 A쪽에서 전압파 $E$가 진행해 왔을 때, 접속점 B에서 무반사로 되기 위한 조건은?",
+    "options": [
+      "① $Z_1 = Z_2 + Z_3$",
+      "② $\\frac{1}{Z_3} = \\frac{1}{Z_1} + \\frac{1}{Z_2}$",
+      "③ $\\frac{1}{Z_1} = \\frac{1}{Z_2} + \\frac{1}{Z_3}$",
+      "④ $\\frac{1}{Z_2} = \\frac{1}{Z_1} + \\frac{1}{Z_3}$"
+    ],
+    "answer": 3,
+    "explanation": "무반사 조건은 변이점 B에서 입사쪽과 투과쪽의 특성 임피던스가 동일하여야 한다.\n즉, $\\frac{1}{Z_1} = \\frac{1}{Z_2} + \\frac{1}{Z_3}$로 한다.",
+    "has_diagram": true,
+    "bbox": [
+      197,
+      465,
+      277,
+      638
+    ],
+    "image": "PE/images/PE-145.webp"
+  },
+  {
+    "id": "PE-146",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "파동 임피던스 $Z_1 = 500[\\Omega]$, $Z_2 = 300[\\Omega]$인 두 무손실 선로 사이에 그림과 같이 저항 $R$을 접속한다. 제1선로에서 구형파가 진행하여 왔을 때 무반사로 하기 위한 $R$의 값은 몇 $[\\Omega]$인가?",
+    "options": [
+      "① 100",
+      "② 200",
+      "③ 300",
+      "④ 500"
+    ],
+    "answer": 2,
+    "explanation": "$Z_1$과 $(R+Z_2)$가 접속된 점에 반사율 $\\beta = \\frac{(R+Z_2)-Z_1}{Z_1+(R+Z_2)}$에서 무반사($\\beta = 0$)이려면\n$Z_1 = (R+Z_2)$이어야 하므로 $R = Z_1 - Z_2 = 500 - 300 = 200[\\Omega]$이다.",
+    "has_diagram": true,
+    "bbox": [
+      498,
+      442,
+      546,
+      646
+    ],
+    "image": "PE/images/PE-146.webp"
+  },
+  {
+    "id": "PE-147",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "직격뢰에 대한 방호설비로 가장 적당한 것은?",
+    "options": [
+      "① 복도체",
+      "② 가공지선",
+      "③ 서지 흡수기",
+      "④ 정전 방전기"
+    ],
+    "answer": 2,
+    "explanation": "가공지선은 직격뢰로부터 전선로를 보호한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-148",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공지선의 설치 목적이 아닌 것은?",
+    "options": [
+      "① 전압강하의 방지",
+      "② 직격뢰에 대한 차폐",
+      "③ 유도뢰에 대한 정전 차폐",
+      "④ 통신선에 대한 전자유도장해 경감"
+    ],
+    "answer": 1,
+    "explanation": "가공지선의 설치 목적은 뇌격으로부터 전선과 기기 등을 보호하고, 유도장해를 경감시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-149",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공지선에 대한 설명 중 틀린 것은?",
+    "options": [
+      "① 유도뢰 서지에 대하여도 그 가설구간 전체에 사고 방지의 효과가 있다.",
+      "② 직격뢰에 대하여 특히 유효하며, 탑 상부에 시설하므로 뇌는 주로 가공지선에 내습한다.",
+      "③ 송전선의 1선 지락 시 지락전류의 일부가 가공지선에 흘러 차폐작용을 하므로 전자유도장해를 적게 할 수 있다.",
+      "④ 가공지선 때문에 송전선로의 대지정전용량이 감소하므로 대지 사이에 방전할 때 유도전압이 특히 커서 차폐효과가 좋다."
+    ],
+    "answer": 4,
+    "explanation": "가공지선의 설치로 송전선로의 대지정전용량이 증가하므로 유도전압이 적게 되어 차폐효과가 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-150",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공지선에 대한 다음 설명 중 옳은 것은?",
+    "options": [
+      "① 차폐각은 보통 15~30° 정도로 하고 있다.",
+      "② 차폐각이 클수록 벼락에 대한 차폐효과가 크다.",
+      "③ 가공지선을 2선으로 하면 차폐각이 작아진다.",
+      "④ 가공지선으로는 연동선을 주로 사용한다."
+    ],
+    "answer": 3,
+    "explanation": "가공지선의 차폐각은 30~45° 정도이고, 차폐각은 작을수록 보호효율이 크고, 사용 전선은 주로 ACSR을 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-151",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "접지봉으로 탑각의 접지저항값을 희망하는 접지저항값까지 줄일 수 없을 때 사용하는 것은?",
+    "options": [
+      "① 가공지선",
+      "② 매설지선",
+      "③ 크로스 본드선",
+      "④ 차폐선"
+    ],
+    "answer": 2,
+    "explanation": "뇌전류가 철탑으로부터 대지로 흐를 경우, 철탑 전위의 파고값이 전선을 절연하고 있는 애자련의 절연파괴 전압 이상으로 될 경우 철탑으로부터 전선을 향해 역섬락이 발생하므로 이것을 방지하기 위해서는 매설지선을 시설하여 철탑의 탑각 접지저항을 작게 하여야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-152",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에 매설지선을 설치하는 주된 목적은?",
+    "options": [
+      "① 철탑 기초의 강도를 보강하기 위하여",
+      "② 직격뢰로부터 송전선을 차폐 보호하기 위하여",
+      "③ 현수애자 1련의 전압 부담을 균일화하기 위하여",
+      "④ 철탑으로부터 송전선로의 역섬락을 방지하기 위하여"
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-153",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 역섬락을 방지하기 위하여 가장 필요한 것은?",
+    "options": [
+      "① 피뢰기를 설치한다.",
+      "② 소호각을 설치한다.",
+      "③ 가공지선을 설치한다.",
+      "④ 탑각 접지저항을 적게 한다."
+    ],
+    "answer": "④",
+    "explanation": "철탑의 전위=탑각 접지저항×뇌전류이므로 역섬락을 방지하려면 탑각 접지저항을 줄여 뇌전류에 의한 철탑의 전위를 낮추어야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-154",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "피뢰기를 가장 적절하게 설명한 것은?",
+    "options": [
+      "① 동요 전압의 파두, 파미의 파형의 준도를 저감하는 것",
+      "② 이상전압이 내습하였을 때 방전하고 기류를 차단하는 것",
+      "③ 뇌동요 전압의 파고를 저감하는 것",
+      "④ 1선이 지락할 때 아크를 소멸시키는 것"
+    ],
+    "answer": "②",
+    "explanation": "충격파 전압의 파고치를 저감시키고 속류를 차단한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-155",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "피뢰기의 구조는?",
+    "options": [
+      "① 특성요소와 소호 리액터",
+      "② 특성요소와 콘덴서",
+      "③ 소호 리액터와 콘덴서",
+      "④ 특성요소와 직렬갭"
+    ],
+    "answer": "④",
+    "explanation": "• 직렬갭 : 평상시에는 개방상태이고, 과전압(이상 충격파)이 인가되면 도통된다.\n• 특성요소 : 비직선 전압 전류 특성에 따라 방전 시에는 대전류를 통과시키고, 방전 후에는 속류를 저지 또는 직렬갭으로 차단할 수 있는 정도로 제한하는 특성을 가진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-156",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력용 피뢰기에서 직렬갭(gap)의 주된 사용 목적은?",
+    "options": [
+      "① 방전 내량을 크게 하고, 장시간 사용하여도 열화를 적게 하기 위하여",
+      "② 충격방전 개시전압을 높게 하기 위하여",
+      "③ 상시는 누설전류를 방지하고, 충격파 방전 종료 후에는 속류를 즉시 차단하기 위하여",
+      "④ 충격파 침입 시 대지로 흐르는 방전전류를 크게 하여 제한전압을 낮게 하기 위하여"
+    ],
+    "answer": "③",
+    "explanation": "피뢰기의 직렬갭 역할은 충격파(이상전압)는 대지로 방류하고, 속류는 차단하여 회로를 정상 상태로 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-157",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "변전소, 발전소 등에 설치하는 피뢰기에 대한 설명 중 틀린 것은?",
+    "options": [
+      "① 방전전류는 뇌충격 전류의 파고값으로 표시한다.",
+      "② 피뢰기의 직렬갭은 속류를 차단 및 소호하는 역할을 한다.",
+      "③ 정격전압은 상용 주파수 정현파 전압의 최고 한도를 규정한 순시값이다.",
+      "④ 속류란 방전 현상이 실질적으로 끝난 후에도 전력 계통에서 피뢰기에 공급되어 흐르는 전류를 말한다."
+    ],
+    "answer": "③",
+    "explanation": "피뢰기의 충격방전 개시전압은 피뢰기의 단자 간에 충격전압을 인가하였을 경우 방전을 개시하는 전압으로 파고값(최댓값)으로 표시하고, 정격전압은 속류를 차단하는 최고의 전압으로 실효값으로 나타낸다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-158",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "피뢰기의 충격방전 개시전압은 무엇으로 표시하는가?",
+    "options": [
+      "① 직류전압의 크기",
+      "② 충격파의 평균치",
+      "③ 충격파의 최대치",
+      "④ 충격파의 실효치"
+    ],
+    "answer": "③",
+    "explanation": "피뢰기의 충격방전 개시전압은 피뢰기의 단자 간에 충격전압을 인가하였을 경우 방전을 개시하는 전압으로 파고치(최댓값)로 표시한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-159",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "피뢰기에서 속류를 끊을 수 있는 최고의 교류전압은?",
+    "options": [
+      "① 정격전압",
+      "② 제한전압",
+      "③ 차단전압",
+      "④ 방전개시전압"
+    ],
+    "answer": "①",
+    "explanation": "제한전압은 충격방전전류를 통하고 있을 때의 단자 전압이고, 정격전압은 속류를 차단하는 최고의 전압이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-160",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "피뢰기의 제한전압이란?",
+    "options": [
+      "① 충격파의 방전개시전압",
+      "② 상용 주파수의 방전개시전압",
+      "③ 전류가 흐르고 있을 때의 단자 전압",
+      "④ 피뢰기 동작 중 단자 전압의 파고값"
+    ],
+    "answer": "④",
+    "explanation": "피뢰기 시 동작하여 방전전류가 흐르고 있을 때 피뢰기 양단자 간 전압의 파고값을 제한전압이라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-161",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "피뢰기가 방전을 개시할 때의 단자 전압의 순시값을 방전개시전압이라 한다. 방전 중의 단자 전압의 파고값을 무엇이라 하는가?",
+    "options": [
+      "속류",
+      "제한전압",
+      "기준 충격 절연강도",
+      "상용주파 허용 단자 전압"
+    ],
+    "answer": 2,
+    "explanation": "피뢰기가 동작하고 있을 때 단자에 허용하는 파고값은 제한전압이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-162",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "피뢰기의 구비조건이 아닌 것은?",
+    "options": [
+      "상용주파 방전개시전압이 낮을 것",
+      "충격방전 개시전압이 낮을 것",
+      "속류차단능력이 클 것",
+      "제한전압이 낮을 것"
+    ],
+    "answer": 1,
+    "explanation": "피뢰기의 구비조건\n• 충격방전 개시전압이 낮을 것\n• 상용주파 방전개시전압 및 정격전압이 높을 것\n• 방전 내량이 크면서 제한전압은 낮을 것\n• 속류차단능력이 충분할 것",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-163",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전 계통에서 절연 협조의 기본이 되는 것은?",
+    "options": [
+      "애자의 섬락전압",
+      "권선의 절연내력",
+      "피뢰기의 제한전압",
+      "변압기 부싱의 섬락전압"
+    ],
+    "answer": 3,
+    "explanation": "피뢰기 제한전압(뇌전류 방전 시 직렬갭 양단에 걸린 전압)을 절연 협조에 기본이 되는 전압으로 하고, 피뢰기의 제1보호 대상은 변압기로 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-164",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전 계통의 절연 협조에 있어 절연 레벨을 가장 낮게 잡고 있는 기기는?",
+    "options": [
+      "차단기",
+      "피뢰기",
+      "단로기",
+      "변압기"
+    ],
+    "answer": 2,
+    "explanation": "절연 협조는 계통 기기에서 경제성을 유지하고 운용에 지장이 없도록 기준 충격 절연강도(BIL ; Basic-impulse Insulation Level)를 만들어 기기 절연을 표준화하고 통일된 절연체계를 구성할 목적으로 선로애자가 가장 높고, 피뢰기를 가장 낮게 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-165",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "보호계전기의 구비조건으로 틀린 것은?",
+    "options": [
+      "고장상태를 신속하게 선택할 것",
+      "조정범위가 넓고 조정이 쉬울 것",
+      "보호동작이 정확하고 감도가 예민할 것",
+      "접점의 소모가 크고, 열적·기계적 강도가 클 것"
+    ],
+    "answer": 4,
+    "explanation": "보호계전기의 접점은 다빈도의 동작에도 소모가 적어야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-166",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 즉시 동작하는 특성을 갖는 계전기는?",
+    "options": [
+      "순한시 계전기",
+      "정한시 계전기",
+      "반한시 계전기",
+      "반한시성 정한시 계전기"
+    ],
+    "answer": 1,
+    "explanation": "순한시 계전기(instantaneous time - limit relay)\n정정값 이상의 전류는 크기에 관계없이 바로 동작하는 고속도 계전기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-167",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "최소 동작전류 이상의 전류가 흐르면 한도를 넘는 양(量)과는 상관없이 즉시 동작하는 계전기는?",
+    "options": [
+      "순한시 계전기",
+      "반한시 계전기",
+      "정한시 계전기",
+      "반한시성 정한시 계전기"
+    ],
+    "answer": 1,
+    "explanation": "순한시 계전기\n정정값 이상의 전류는 크기에 관계없이 바로 동작하는 고속도 계전기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-168",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "동작 전류의 크기가 커질수록 동작시간이 짧게 되는 특성을 가진 계전기는?",
+    "options": [
+      "순한시 계전기",
+      "정한시 계전기",
+      "반한시 계전기",
+      "반한시성 정한시 계전기"
+    ],
+    "answer": 3,
+    "explanation": "반한시 계전기\n정정된 값 이상의 전류가 흐를 때 동작시간은 전류값이 크면 동작시간이 짧아지고, 전류값이 적으면 느리게 동작하는 계전기",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-169",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "보호계전기의 반한시·정한시 특성은?",
+    "options": [
+      "동작전류가 커질수록 동작시간이 짧게 되는 특성",
+      "최소 동작전류 이상의 전류가 흐르면 즉시 동작하는 특성",
+      "동작전류의 크기에 관계없이 일정한 시간에 동작하는 특성",
+      "동작전류가 커질수록 동작시간이 짧아지며, 어떤 전류 이상이 되면 동작전류의 크기에 관계없이 일정한 시간에서 동작하는 특성"
+    ],
+    "answer": 4,
+    "explanation": "반한시·정한시 계전기\n어느 전류값까지는 반한시성이고, 그 이상이면 정한시 특성을 갖는 계전기",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-170",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "과부하 또는 외부의 단락사고 시에 동작하는 계전기는?",
+    "options": [
+      "차동계전기",
+      "과전압 계전기",
+      "과전류 계전기",
+      "부족전압계전기"
+    ],
+    "answer": 3,
+    "explanation": "과부하 또는 단락사고 시 흐르는 전류는 대단히 크기 때문에 기기 및 전선은 보호하기 위해 과전류 계전장치를 하여 전로를 차단한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-171",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "선택지락계전기의 용도를 옳게 설명한 것은?",
+    "options": [
+      "단일 회선에서 지락 고장 회선의 선택 차단",
+      "단일 회선에서 지락전류의 방향 선택 차단",
+      "병행 2회선에서 지락 고장 회선의 선택 차단",
+      "병행 2회선에서 지락 고장의 지속시간 선택 차단"
+    ],
+    "answer": 3,
+    "explanation": "병행 2회선 송전선로의 지락사고 차단에 사용하는 계전기는 고장난 회선을 선택하는 선택지락계전기를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-172",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "보호계전기와 그 사용 목적이 잘못된 것은?",
+    "options": [
+      "비율차동계전기 : 발전기 내부 단락 검출용",
+      "전압평형계전기 : 발전기 출력측 PT 퓨즈 단선에 의한 오작동 방지",
+      "역상 과전류 계전기 : 발전기 부하 불평형 회전자 과열 소손",
+      "과전압 계전기 : 과부하 단락사고"
+    ],
+    "answer": 4,
+    "explanation": "과전압 계전기는 지락 등 사고 시 중성점의 전압을 검출하여 작동하는 계전기이므로 과부하 단락과는 관련이 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-173",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송·배전선로에서 선택지락계전기(SGR)의 용도는?",
+    "options": [
+      "다회선에서 접지 고장 회선의 선택",
+      "단일 회선에서 접지전류의 대·소 선택",
+      "단일 회선에서 접지전류의 방향 선택",
+      "단일 회선에서 접지사고의 지속시간 선택"
+    ],
+    "answer": 1,
+    "explanation": "동일 모선에 2개 이상의 다회선을 가진 비접지 배전 계통에서 지락(접지)사고의 보호에는 선택지락계전기(SGR)가 사용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-174",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "모선 보호용 계전기로 사용하면 가장 유리한 것은?",
+    "options": [
+      "거리방향계전기",
+      "역상 계전기",
+      "재폐로 계전기",
+      "과전류 계전기"
+    ],
+    "answer": 1,
+    "explanation": "모선 보호 계전방식에는 전류차동 계전방식, 전압차동 계전방식, 위상 비교 계전방식, 방향 비교 계전방식, 거리방향 계전방식 등이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-175",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "모선보호에 사용되는 계전방식이 아닌 것은?",
+    "options": [
+      "위상비교방식",
+      "선택접지 계전방식",
+      "방향거리 계전방식",
+      "전류차동 보호방식"
+    ],
+    "answer": 2,
+    "explanation": "모선보호 계전방식에는 전류차동방식, 전압차동방식, 위상비교방식, 방향비교방식, 거리방향방식 등이 있다. 선택접지 계전방식은 송전선로 지락보호 계전방식이다",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-176",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "보호계전기의 보호방식 중 표시선 계전방식이 아닌 것은?",
+    "options": [
+      "방향비교방식",
+      "위상비교방식",
+      "전압반향방식",
+      "전류순환방식"
+    ],
+    "answer": 2,
+    "explanation": "표시선(pilot wire) 계전방식은 송전선 보호범위 내의 사고에 대하여 고장점의 위치에 관계없이 선로 양단을 신속하게 차단하는 계전방식으로 방향비교방식, 전압반향방식, 전류순환방식 등이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-177",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "발전기 또는 주변압기의 내부 고장 보호용으로 가장 널리 쓰이는 것은?",
+    "options": [
+      "거리계전기",
+      "과전류 계전기",
+      "비율차동계전기",
+      "방향단락계전기"
+    ],
+    "answer": 3,
+    "explanation": "비율차동계전기는 발전기나 변압기의 내부 고장 보호에 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-178",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "변압기 등 전력설비 내부 고장 시 변류기에 유입하는 전류와 유출하는 전류의 차로 동작하는 보호계전기는?",
+    "options": [
+      "차동계전기",
+      "지락계전기",
+      "과전류 계전기",
+      "역상전류 계전기"
+    ],
+    "answer": 1,
+    "explanation": "유입하는 전류와 유출하는 전류의 차로 동작하는 것은 차동계전기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-179",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "3상 결선 변압기의 단상 운전에 의한 소손 방지 목적으로 설치하는 계전기는?",
+    "options": [
+      "차동계전기",
+      "역상 계전기",
+      "단락계전기",
+      "과전류 계전기"
+    ],
+    "answer": 2,
+    "explanation": "3상 운전 변압기의 단상 운전을 방지하기 위한 계전기는 역상(결상) 계전기를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-180",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "환상 선로의 단락 보호에 사용하는 계전 방식은?",
+    "options": [
+      "선택접지 계전방식",
+      "과전류 계전방식",
+      "방향단락 계전방식",
+      "비율차동 계전방식"
+    ],
+    "answer": 3,
+    "explanation": "송전선로의 환상선로 단락보호는 방향단락 계전방식과 방향거리 계전방식이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-181",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전원이 2군데 이상 있는 환상선로의 단락보호에 사용되는 계전기는?",
+    "options": [
+      "과전류 계전기(OCR)",
+      "방향단락계전기(DSR)와 과전류 계전기(OCR)의 조합",
+      "방향단락계전기(DSR)",
+      "방향거리계전기(DZR)"
+    ],
+    "answer": 4,
+    "explanation": "계전기에서 본 임피던스의 크기로 전선로의 단락 여부를 판단하는 계전기\n= 방향거리계전기(DZR)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-182",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "차단기의 정격차단시간은?",
+    "options": [
+      "고장 발생부터 소호까지의 시간",
+      "가동 접촉자 시동부터 소호까지의 시간",
+      "트립코일 여자부터 소호까지의 시간",
+      "가동 접촉자 개구부터 소호까지의 시간"
+    ],
+    "answer": 3,
+    "explanation": "차단기의 정격차단시간은 트립코일이 여자하는 순간부터 아크가 소멸하는 시간으로 약 3~8[Hz] 정도이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-183",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "차단기의 차단시간은?",
+    "options": [
+      "개극시간을 말하며 대개 3~8사이클이다.",
+      "개극시간과 아크시간을 합친 것을 말하며 3~8사이클이다.",
+      "아크시간을 말하며 8사이클 이하이다.",
+      "개극과 아크시간에 따라 3사이클 이하이다."
+    ],
+    "answer": 2,
+    "explanation": "차단시간은 트립코일의 여자 순간부터 아크가 접촉자에서 완전 소멸하여 절연을 회복할 때까지의 시간으로 3~8사이클이지만 특별고압설비에는 3~5사이클이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-184",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "부하 전류의 차단에 사용되지 않는 것은?",
+    "options": [
+      "DS",
+      "ACB",
+      "OCB",
+      "VCB"
+    ],
+    "answer": 1,
+    "explanation": "단로기(DS)는 소호능력이 없으므로 통전 중의 전로를 개폐할 수 없다. 그러므로 무부하 선로의 개폐에 이용하여야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-185",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전 계통에서 사용하는 고압용 차단기의 종류가 아닌 것은?",
+    "options": [
+      "기중차단기(ACB)",
+      "공기차단기(ABB)",
+      "진공차단기(VCB)",
+      "유입차단기(OCB)"
+    ],
+    "answer": 1,
+    "explanation": "기중차단기(ACB)는 대기압에서 소호하고, 교류 저압 차단기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-186",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "차단기와 아크 소호 원리가 바르지 않은 것은?",
+    "options": [
+      "OCB : 절연유에 분해가스 흡부력 이용",
+      "VCB : 공기 중 냉각에 의한 아크 소호",
+      "ABB : 압축공기를 아크에 불어 넣어서 차단",
+      "MBB : 전자력을 이용하여 아크를 소호 실내로 유도하여 냉각"
+    ],
+    "answer": 2,
+    "explanation": "진공차단기(VCB)의 소호 원리는 고진공(10⁻⁴[mmHg])에서 전자의 고속도 확산을 이용하여 아크를 차단한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-187",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 차단기 중 투입과 차단을 다같이 압축공기의 힘으로 하는 것은?",
+    "options": [
+      "유입차단기",
+      "팽창차단기",
+      "제호차단기",
+      "임펄스차단기"
+    ],
+    "answer": null,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-188",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력 계통에서 사용되고 있는 GCB(Gas Circuit Breaker)용 가스는?",
+    "options": [
+      "N₂ 가스",
+      "SF₆ 가스",
+      "아르곤 가스",
+      "네온 가스"
+    ],
+    "answer": 2,
+    "explanation": "가스차단기(GCB)에 사용되는 가스는 육불화황(SF₆)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-189",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "변전소의 가스차단기에 대한 설명으로 틀린 것은?",
+    "options": [
+      "근거리 차단에 유리하지 못하다.",
+      "불연성이므로 화재의 위험성이 적다.",
+      "특고압 계통의 차단기로 많이 사용된다.",
+      "이상전압의 발생이 적고, 절연 회복이 우수하다."
+    ],
+    "answer": 1,
+    "explanation": "가스차단기(GCB)는 공기차단기(ABB)에 비교하면 밀폐된 구조로 소음이 없고, 공기보다 절연내력(2~3배) 및 소호능력(100~ 200배)이 우수하고, 근거리(전류가 흐르는 거리, 즉 임피던스[Ω]가 작아 고장전류가 크다는 의미) 전류에도 안정적으로 차단되고, 과전압 발생이 적고, 아크 소멸 후 절연 회복이 신속한 특성이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-190",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 중 재점호가 가장 일어나기 쉬운 차단전류는?",
+    "options": [
+      "동상전류",
+      "지상전류",
+      "진상전류",
+      "단락전류"
+    ],
+    "answer": 3,
+    "explanation": "재점호는 무부하 선로의 충전전류 때문에 전로를 차단할 때 소호되지 않고 아크가 남아있는 것을 말한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-191",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "SF₆ 가스차단기에 대한 설명으로 옳지 않은 것은?",
+    "options": [
+      "공기에 비하여 소호능력이 약 100배 정도 된다.",
+      "절연거리를 적게 할 수 있어 차단기 전체를 소형, 경량화 할 수 있다.",
+      "SF₆ 가스를 이용한 것으로서 독성이 있으므로 취급에 유의하여야 한다.",
+      "SF₆ 가스 자체는 불활성 기체이다."
+    ],
+    "answer": 3,
+    "explanation": "SF₆ 가스는 유독가스가 발생하지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-192",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "부하 전류의 차단능력이 없는 것은?",
+    "options": [
+      "DS",
+      "NFB",
+      "OCB",
+      "VCB"
+    ],
+    "answer": 1,
+    "explanation": "단로기(DS)는 소호장치가 없으므로 통전 중인 전로를 개폐하여서는 안 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-193",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "그림과 같은 배전선이 있다. 부하에 급전 및 정전할 때 조작방법으로 옳은 것은?",
+    "options": [
+      "급전 및 정전할 때는 항상 DS, CB 순으로 한다.",
+      "급전 및 정전할 때는 항상 CB, DS 순으로 한다.",
+      "급전 시는 DS, CB 순이고, 정전 시는 CB, DS 순이다.",
+      "급전 시는 CB, DS 순이고, 정전 시는 DS, CB 순이다."
+    ],
+    "answer": 3,
+    "explanation": "단로기(DS)는 통전 중의 전로를 개폐할 수 없으므로 차단기(CB)가 열려 있을 때만 조작할 수 있다. 그러므로 급전 시에는 DS, CB 순으로 하고, 차단 시에는 CB, DS 순으로 하여야 한다.",
+    "has_diagram": true,
+    "bbox": [
+      314,
+      441,
+      368,
+      659
+    ],
+    "image": "PE/images/PE-193.webp"
+  },
+  {
+    "id": "PE-194",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "인터록(interlock)의 기능에 대한 설명으로 옳은 것은?",
+    "options": [
+      "조작자의 의중에 따라 개폐되어야 한다.",
+      "차단기가 열려 있어야 단로기를 닫을 수 있다.",
+      "차단기가 닫혀 있어야 단로기를 닫을 수 있다.",
+      "차단기와 단로기를 별도로 닫고, 열 수 있어야 한다."
+    ],
+    "answer": 2,
+    "explanation": "단로기는 소호능력이 없으므로 조작할 때에는 다음과 같이 하여야 한다.\n• 회로를 개방시킬 때 : 차단기를 먼저 열고, 단로기를 열어야 한다.\n• 회로를 투입시킬 때 : 단로기를 먼저 투입하고, 차단기를 투입하여야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-195",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "최근에 우리나라에서 많이 채용되고 있는 가스절연 개폐설비(GIS)의 특징으로 틀린 것은?",
+    "options": [
+      "대기 절연을 이용한 것에 비해 현저하게 소형화할 수 있으나 비교적 고가이다.",
+      "소음이 적고 충전부가 완전한 밀폐형으로 되어 있기 때문에 안정성이 높다.",
+      "가스압력에 대한 엄중 감시가 필요하며, 내부 점검 및 부품 교환이 번거롭다.",
+      "한랭지, 산악지방에서도 액화방지 및 산화방지 대책이 필요없다."
+    ],
+    "answer": 4,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-196",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가스절연장치(GIS)의 특징이 아닌 것은?",
+    "choices": [
+      "① 감전 사고 위험 감소",
+      "② 밀폐형이므로 배기 및 소음이 없음",
+      "③ 신뢰도가 높음",
+      "④ 변성기와 변류기는 따로 설치"
+    ],
+    "answer": 4,
+    "explanation": "가스절연 개폐장치(Gas Insulation Switch : GIS)\n금속용기 안에 모선, 변성기, 피뢰기, 개폐장치 등을 내장하고 불활성가스인 $\\text{SF}_6$으로 충전 밀폐하여 절연을 향상시켜 사용하는 종합개폐장치로 좁은 면적, 절연 신뢰도 향상, 저소음, 감전 위험 감소 등이 특징이다.\nGIS는 모선, 변성기, 피뢰기, 개폐장치를 따로 설치하지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-197",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력용 퓨즈는 주로 어떤 전류의 차단을 목적으로 사용하는가?",
+    "choices": [
+      "① 충전전류",
+      "② 과부하전류",
+      "③ 단락전류",
+      "④ 과도전류"
+    ],
+    "answer": 3,
+    "explanation": "전력퓨즈(Power fuse)는 변압기, 전동기, PT 및 배전선로 등의 보호차단기로 사용되고 동작원리에 따라 한류형(current limiting fuse)과 방출퓨즈(expulsion)로 구별한다.\n전력퓨즈는 차단기와 같이 회로 및 기기의 단락보호용으로 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-198",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "한류 리액터를 사용하는 가장 큰 목적은?",
+    "choices": [
+      "① 충전전류의 제한",
+      "② 접지전류의 제한",
+      "③ 누설전류의 제한",
+      "④ 단락전류의 제한"
+    ],
+    "answer": 4,
+    "explanation": "한류 리액터를 사용하는 이유는 단락사고로 인한 단락전류를 제한하여 기기 및 계통을 보호하기 위함이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-199",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3상으로 표준 전압 3[kV], 800[kW]를 역률 0.9로 수전하는 공장의 수전회로에 시설할 계기용 변류기의 변류비로 적당한 것은? (단, 변류기의 2차 전류는 5[A]이며, 여유율은 1.2로 한다.)",
+    "choices": [
+      "① 10",
+      "② 20",
+      "③ 30",
+      "④ 40"
+    ],
+    "answer": 4,
+    "explanation": "변류기 1차 전류 $I_1 = \\frac{800}{\\sqrt{3} \\times 3 \\times 0.9} \\times 1.2 = 205[\\text{A}]$\n$\\therefore$ 200[A]를 적용하므로 변류비는 $\\frac{200}{5} = 40$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-200",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "변류기 개방 시 2차측을 단락하는 이유는?",
+    "choices": [
+      "① 2차측 절연 보호",
+      "② 측정오차 방지",
+      "③ 2차측 과전류 보호",
+      "④ 1차측 과전류 방지"
+    ],
+    "answer": 1,
+    "explanation": "운전 중 변류기 2차측이 개방되면 부하전류가 모두 여자전류가 되어 2차 권선에 대단히 높은 전압이 인가하여 2차측 절연이 파괴된다. 그러므로 2차측에 전류계 등 기구가 연결되지 않을 때에는 단락을 하여야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-201",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "비접지 계통의 지락사고 시 계전기에 영상전류를 공급하기 위하여 설치하는 기기는?",
+    "choices": [
+      "① PT",
+      "② CT",
+      "③ ZCT",
+      "④ GPT"
+    ],
+    "answer": 3,
+    "explanation": "• ZCT : 지락사고가 발생하면 영상전류를 검출하여 계전기에 공급한다.\n• GPT : 지락사고가 발생하면 영상전압을 검출하여 계전기에 공급한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-202",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "영상 변류기를 사용하는 계전기는?",
+    "choices": [
+      "① 과전류 계전기",
+      "② 과전압 계전기",
+      "③ 부족전압계전기",
+      "④ 선택지락계전기"
+    ],
+    "answer": 4,
+    "explanation": "영상 변류기(ZCT)는 지락사고 발생 시 영상전류를 검출하여 과전류 지락계전기(OCGR), 선택지락계전기(SGR) 등을 동작시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-203",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "직류 송전방식에 관한 설명으로 틀린 것은?",
+    "choices": [
+      "① 교류 송전방식보다 안정도가 낮다.",
+      "② 직류 계통과 연계 운전 시 교류 계통의 차단용량은 작아진다.",
+      "③ 교류 송전방식에 비해 절연계급을 낮출 수 있다.",
+      "④ 비동기 연계가 가능하다."
+    ],
+    "answer": 1,
+    "explanation": "직류 송전방식\n• 무효분이 없어 손실이 없고 역률이 항상 1이며 송전 효율이 좋다.\n• 파고치가 없으므로 절연계급을 낮출 수 있다.\n• 전압강하와 전력손실이 적고, 안정도가 높아진다.\n• 비동기 연계가 가능하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-204",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "직류 송전방식이 교류 송전방식에 비하여 유리한 점이 아닌 것은?",
+    "options": [
+      "표피효과에 의한 송전 손실이 없다.",
+      "통신선에 대한 유도 잡음이 적다.",
+      "선로의 절연이 용이하다.",
+      "정류가 필요없고 승압 및 강압이 쉽다."
+    ],
+    "answer": 4,
+    "explanation": "부하와 발전 부분은 교류방식이고, 송전 부분에서만 직류방식이기 때문에 정류장치가 필요하고, 직류에서는 직접 승압, 강압이 불가능하므로 교류로 변환 후 변압을 할 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-205",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로의 용어 중 틀린 것은?",
+    "options": [
+      "궤전점 : 간선과 분기선의 접속점",
+      "분기선 : 간선으로 분기되는 변압기에 이르는 선로",
+      "간선 : 급전선에 접속되어 부하로 전력을 공급하거나 분기선을 통하여 배전하는 선로",
+      "급전선 : 배전용 변전소에서 인출되는 배전선로에서 최초의 분기점까지의 전선으로 도중에 부하가 접속되어 있지 않은 선로"
+    ],
+    "answer": 1,
+    "explanation": "배전선로에서 간선과 분기선의 접속점을 부하점이라고 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-206",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고압 배전선로 구성방식 중 고장 시 자동적으로 고장 개소의 분리 및 건전선로에 폐로하여 전력을 공급하는 개폐기를 가지며, 수요분포에 따라 임의의 분기선으로부터 전력을 공급하는 방식은?",
+    "options": [
+      "환상식",
+      "망상식",
+      "뱅킹식",
+      "가지식(수지식)"
+    ],
+    "answer": 1,
+    "explanation": "환상식(loop system)\n배전 간선을 환상(loop) 선으로 구성하고, 분기선을 연결하는 방식으로 한쪽의 공급선에 이상이 생기더라도, 다른 한쪽에 의해 공급이 가능하고 손실과 전압강하가 적고, 수요분포에 따라 임의의 분기선을 내어 전력을 공급하는 방식으로 부하가 밀집된 도시에서 적합하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-207",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "루프(Loop) 배전방식에 대한 설명으로 옳은 것은?",
+    "options": [
+      "전압강하가 작은 이점이 있다.",
+      "시설비가 적게 드는 반면에 전력손실이 크다.",
+      "부하밀도가 적은 농·어촌에 적당하다.",
+      "고장시 정전 범위가 넓은 결점이 있다."
+    ],
+    "answer": 1,
+    "explanation": "환상식(Loop System)\n배전 간선을 환상(Loop) 선으로 구성하고, 분기선을 연결하는 방식으로 한쪽의 공급선에 이상이 생기더라도, 다른 쪽에 의해 공급이 가능하고 손실과 전압강하가 적어, 부하가 밀집된 도시에서 적합하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-208",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "저압 배전 계통을 구성하는 방식 중 캐스케이딩(cascading)을 일으킬 우려가 있는 방식은?",
+    "options": [
+      "방사상 방식",
+      "저압 뱅킹 방식",
+      "저압 네트워크 방식",
+      "스포트 네트워크 방식"
+    ],
+    "answer": 2,
+    "explanation": "캐스케이딩(cascading) 현상은 저압 뱅킹 방식에서 변압기 또는 선로의 사고에 의해서 뱅킹 내의 건전한 변압기의 일부 또는 전부가 연쇄적으로 차단되는 현상으로, 방지책은 변압기의 1차측에 퓨즈, 저압선의 중간에 구분 퓨즈를 설치한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-209",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "저압 뱅킹(banking) 방식에 대한 설명으로 옳은 것은?",
+    "options": [
+      "깜박임(light flicker) 현상이 심하게 나타난다.",
+      "저압 간선의 전압강하는 줄여지나 전력손실은 줄일 수 없다.",
+      "캐스케이딩(cascading) 현상의 염려가 있다.",
+      "부하의 증가에 대한 융통성이 없다."
+    ],
+    "answer": 3,
+    "explanation": "저압 뱅킹 방식(Banking System)\n㉠ 용도 : 수용 밀도가 큰 지역\n㉡ 장점\n• 수지상식과 비교할 때 전압강하와 전력손실이 적다.\n• 플리커(Fliker)가 경감된다.\n• 변압기 용량 및 저압선 동량이 절감된다.\n• 부하 증가에 대한 탄력성이 향상된다.\n• 고장보호방법이 적당할 때 공급 신뢰도는 향상된다.\n㉢ 단점\n• 보호 방식이 복잡하다.\n• 시설비가 비싸다.\n• 캐스케이딩(Cascading) 현상이 생긴다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-210",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "네트워크 배전방식의 설명으로 옳지 않은 것은?",
+    "options": [
+      "전압 변동이 적다.",
+      "배전 신뢰도가 높다.",
+      "전력손실이 감소한다.",
+      "인축의 접촉사고가 적어진다."
+    ],
+    "answer": 4,
+    "explanation": "네트워크 방식(network system)\n• 무정전 공급이 가능하다.\n• 전압 변동이 적다.\n• 손실이 감소된다.\n• 부하 증가에 대한 적응성이 좋다.\n• 건설비가 비싸다.\n• 역류개폐장치(network protector)가 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-211",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "망상(network) 배전방식의 장점이 아닌 것은?",
+    "options": [
+      "① 전압 변동이 적다.",
+      "② 인축의 접지사고가 적어진다.",
+      "③ 부하의 증가에 대한 융통성이 크다.",
+      "④ 무정전 공급이 가능하다."
+    ],
+    "answer": "②",
+    "explanation": "network system(망상식)의 특징\n• 무정전 공급이 가능하다.\n• 전압 변동이 적고, 손실이 최소이다.\n• 부하 증가에 대한 적응성이 좋다.\n• 시설비가 고가이다.\n• 인축에 대한 사고가 증가한다.\n• 역류개폐장치(network protector)가 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-212",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "망상(network) 배전방식에 대한 설명으로 옳은 것은?",
+    "options": [
+      "① 전압 변동이 대체로 크다.",
+      "② 부하 증가에 대한 융통성이 적다.",
+      "③ 방사상 방식보다 무정전 공급의 신뢰도가 더 높다.",
+      "④ 인축에 대한 감전사고가 적어서 농촌에 적합하다."
+    ],
+    "answer": "③",
+    "explanation": "망상식(network system) 배전방식은 무정전 공급이 가능하며 전압 변동이 적고 손실이 감소되며, 부하 증가에 대한 적응성이 좋으나, 건설비가 비싸고, 인축에 대한 사고가 증가하고, 보호장치인 네트워크 변압기와 네트워크 변압기의 2차측에 설치하는 계전기와 기중차단기로 구성되는 역류개폐장치(network protector)가 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-213",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "배전전압, 배전거리 및 전력손실이 같다는 조건에서 단상 2선식 전기방식의 전선 총 중량을 100[%]라 할 때 3상 3선식 전기방식은 몇 [%]인가?",
+    "options": [
+      "① 33.3",
+      "② 37.5",
+      "③ 75.0",
+      "④ 100.0"
+    ],
+    "answer": "③",
+    "explanation": "전선 총 중량은 단상 2선식을 기준으로 단상 3선식은 3/8, 3상 3선식은 3/4, 3상 4선식은 1/3이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-214",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "단상 3선식에 사용되는 밸런서의 특성이 아닌 것은?",
+    "options": [
+      "① 여자 임피던스가 작다.",
+      "② 누설 임피던스가 작다.",
+      "③ 권수비가 1 : 1이다.",
+      "④ 단권 변압기이다."
+    ],
+    "answer": "①",
+    "explanation": "밸런서의 특징\n• 여자 임피던스가 크다.\n• 누설 임피던스가 작다.\n• 권수비가 1 : 1인 단권 변압기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-215",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "같은 선로와 같은 부하에서 교류 단상 3선식은 단상 2선식에 비하여 전압강하와 배전효율은 어떻게 되는가?",
+    "options": [
+      "① 전압강하는 적고, 배전효율은 높다.",
+      "② 전압강하는 크고, 배전효율은 낮다.",
+      "③ 전압강하는 적고, 배전효율은 낮다.",
+      "④ 전압강하는 크고, 배전효율은 높다."
+    ],
+    "answer": "①",
+    "explanation": "단상 3선식은 단상 2선식에 비하여 동일 전력일 경우 전류가 1/2이므로 전압강하는 적어지고, 1선당 전력은 1.33배이므로 배전효율은 높다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-216",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "우리나라 22.9[kV] 배전선로에서 가장 많이 사용하는 배전방식과 중성점 접지방식은?",
+    "options": [
+      "① 3상 3선식, 비접지",
+      "② 3상 4선식, 비접지",
+      "③ 3상 3선식, 다중접지",
+      "④ 3상 4선식, 다중접지"
+    ],
+    "answer": "④",
+    "explanation": "• 송전선로 : 중성점 직접접지, 3상 3선식\n• 배전선로 : 중성점 다중접지, 3상 4선식",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-217",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "공통 중성선 다중접지 3상 4선식 배전선로에서 고압측(1차측) 중성선과 저압측(2차측) 중성선을 전기적으로 연결하는 목적은?",
+    "options": [
+      "① 저압측의 단락사고를 검출하기 위함",
+      "② 저압측의 접지사고를 검출하기 위함",
+      "③ 주상 변압기의 중성선측 부싱(bushing)을 생략하기 위함",
+      "④ 고·저압 혼촉 시 수용가에 침입하는 상승 전압을 억제하기 위함"
+    ],
+    "answer": "④",
+    "explanation": "3상 4선식 중성선 다중접지식 선로에서 1차(고압)측 중성선과 2차(저압)측 중성선을 전기적으로 연결하여 저·고압 혼촉사고가 발생할 경우 저압 수용가에 침입하는 상승 전압을 억제하기 위함이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-218",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "밸런서의 설치가 가장 필요한 배전방식은?",
+    "options": [
+      "① 단상 2선식",
+      "② 단상 3선식",
+      "③ 3상 3선식",
+      "④ 3상 4선식"
+    ],
+    "answer": null,
+    "explanation": null,
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-219",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "단상 3선식에 대한 설명 중 옳지 않은 것은?",
+    "choices": [
+      "불평형 부하 시 중성선 단선 사고가 나면 전압 상승이 일어난다.",
+      "불평형 부하 시 중성선에 전류가 흐르므로 중성선에 퓨즈를 삽입한다.",
+      "선간전압 및 선로전류가 같을 때 1선당 공급전력은 단상 2선식의 133[%]이다.",
+      "전력손실이 동일할 경우 전선 총 중량은 단상 2선식의 37.5[%]이다."
+    ],
+    "answer": 2,
+    "explanation": "단상 3선식과 단상 2선식의 비교\n• 전압강하, 전력손실이 평형 부하의 경우 1/4로 감소한다.\n• 소요 전선량이 적다.\n• 110[V] 부하와 220[V] 부하의 사용이 가능하다.\n• 상시의 부하에 불평형이 있으면 부하 전압은 불평형으로 된다.\n• 중성선이 단선하면 불평형 부하일 경우 부하 전압에 심한 불평형이 발생한다.\n• 중성점과 전압선(외선)이 단락하면 단락하지 않은 쪽의 부하 전압이 이상 상승한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-220",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "선간전압, 부하 역률, 선로 손실, 전선 중량 및 배전거리가 같다고 할 경우 단상 2선식과 3상 3선식의 공급전력의 비(단상/3상)는?",
+    "choices": [
+      "\\frac{3}{2}",
+      "\\frac{1}{\\sqrt{3}}",
+      "\\sqrt{3}",
+      "\\frac{\\sqrt{3}}{2}"
+    ],
+    "answer": 4,
+    "explanation": "1선당 전력의 비(단상/3상)는 $\\frac{\\frac{VI}{2}}{\\frac{\\sqrt{3}\\,VI}{3}} = \\frac{3}{2\\sqrt{3}} = \\frac{\\sqrt{3}}{2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-221",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "송전전력, 부하 역률, 송전거리, 전력손실 및 선간전압이 같을 경우 3상 3선식에서 전선 한 가닥에 흐르는 전류는 단상 2선식에서 전선 한 가닥에 흐르는 경우의 몇 배가 되는가?",
+    "choices": [
+      "\\frac{1}{\\sqrt{3}} 배",
+      "\\frac{2}{3} 배",
+      "\\frac{3}{4} 배",
+      "\\frac{4}{9} 배"
+    ],
+    "answer": 1,
+    "explanation": "전력과 전압 등이 일정하므로 $V I_1 \\cos\\theta = \\sqrt{3}\\, V I_3 \\cos\\theta$에서 $I_1 = \\sqrt{3}\\, I_3$이므로 $I_3 = \\frac{1}{\\sqrt{3}} I_1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-222",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "선간전압, 배전거리, 선로 손실 및 전력 공급을 같게 할 경우 단상 2선식과 3상 3선식에서 전선 한 가닥의 저항비(단상/3상)는?",
+    "choices": [
+      "\\frac{1}{\\sqrt{2}}",
+      "\\frac{1}{\\sqrt{3}}",
+      "\\frac{1}{3}",
+      "\\frac{1}{2}"
+    ],
+    "answer": 4,
+    "explanation": "$\\sqrt{3}\\, V I_3 \\cos\\theta = V I_1 \\cos\\theta$에서 $\\sqrt{3}\\, I_3 = I_1$\n동일한 손실이므로 $3 I_3^2 R_3 = 2 I_1^2 R_1$\n$\\therefore 3 I_3^2 R_3 = 2(\\sqrt{3}\\, I_3)^2 R_1$이므로 $R_3 = 2 R_1$ 즉, $\\frac{R_1}{R_3} = \\frac{1}{2}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-223",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로의 전기방식 중 전선의 중량(전선 비용)이 가장 적게 소요되는 방식은? (단, 배전전압, 거리, 전력 및 선로 손실 등은 같다.)",
+    "choices": [
+      "단상 2선식",
+      "단상 3선식",
+      "3상 3선식",
+      "3상 4선식"
+    ],
+    "answer": 4,
+    "explanation": "단상 2선식을 기준으로 동일한 조건이면 3상 4선식의 전선 중량이 제일 적다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-224",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "송전전력, 부하 역률, 송전거리, 전력손실 및 선간전압을 동일하게 하였을 경우 3상 3선식에 요하는 전선 총량은 단상 2선식에 필요로 하는 전선량의 몇 배인가?",
+    "choices": [
+      "\\frac{1}{2}",
+      "\\frac{2}{3}",
+      "\\frac{3}{4}",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "전선의 중량은 전선의 저항에 반비례하므로, 저항의 비 $\\frac{R_1}{R_3} = \\frac{1}{2}$이다.\n따라서 $\\frac{3 W_3}{2 W_1} = \\frac{3}{2} \\times \\frac{R_1}{R_3} = \\frac{3}{2} \\times \\frac{1}{2} = \\frac{3}{4}$배",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-225",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전전력, 부하 역률, 송전거리, 전력손실, 선간전압이 동일할 때 3상 3선식에 의한 소요 전선량은 단상 2선식의 몇 [%]인가?",
+    "choices": [
+      "50",
+      "67",
+      "75",
+      "87"
+    ],
+    "answer": 3,
+    "explanation": "소요 전선량은 단상 2선식 기준으로 단상 3선식은 37.5[%], 3상 3선식은 75[%], 3상 4선식은 33.3[%]이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-226",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3상 3선식의 전선 소요량에 대한 3상 4선식의 전선 소요량의 비는 얼마인가? (단, 배전거리, 배전전력 및 전력손실은 같고, 4선식의 중성선의 굵기는 외선의 굵기와 같으며, 외선과 중성선간의 전압은 3선식의 선간전압과 같다.)",
+    "options": [
+      "\\frac{4}{9}",
+      "\\frac{2}{3}",
+      "\\frac{3}{4}",
+      "\\frac{1}{3}"
+    ],
+    "answer": 1,
+    "explanation": "전선 소요량비 = \\frac{3\\phi 4\\text{W}}{3\\phi 3\\text{W}} = \\frac{\\cfrac{1}{3}}{\\cfrac{3}{4}} = \\frac{4}{9}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-227",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "배전전압을 3,000[V]에서 5,200[V]로 높이면 수송전력이 같다고 할 경우에 전력손실은 몇 [%]로 되는가?",
+    "options": [
+      "25",
+      "50",
+      "33.3",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "전력손실 P_l \\propto \\frac{1}{V^2}이므로 \\frac{\\cfrac{1}{5,200^2}}{\\cfrac{1}{3,000^2}} = \\left(\\frac{3,000}{5,200}\\right)^2 = 0.333 \\quad \\therefore 33.3[\\%]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-228",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "부하전력 및 역률이 같을 때 전압을 n배 승압하면 전압강하와 전력손실은 어떻게 되는가?",
+    "options": [
+      "전압강하 : \\frac{1}{n}, 전력손실 : \\frac{1}{n^2}",
+      "전압강하 : \\frac{1}{n^2}, 전력손실 : \\frac{1}{n}",
+      "전압강하 : \\frac{1}{n}, 전력손실 : \\frac{1}{n}",
+      "전압강하 : \\frac{1}{n^2}, 전력손실 : \\frac{1}{n^2}"
+    ],
+    "answer": 1,
+    "explanation": "전압강하 e = \\sqrt{3} I(R\\cos\\theta + X\\sin\\theta) = \\sqrt{3}\\times\\frac{P}{\\sqrt{3}V\\cos\\theta}(R\\cos\\theta + X\\sin\\theta)\n= \\frac{P}{V}(R + X\\tan\\theta) \\propto \\frac{1}{V}\n전력손실 P_c = 3 I^2 R = 3\\times\\left(\\frac{P}{\\sqrt{3}V\\cos\\theta}\\right)^2 \\times \\rho\\frac{l}{A} = \\frac{P^2}{V^2\\cos^2\\theta}\\times\\rho\\frac{l}{A} \\propto \\frac{1}{V^2}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-229",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "부하 역률이 0.8인 선로의 저항 손실은 0.9인 선로의 저항 손실에 비해서 약 몇 배 정도 되는가?",
+    "options": [
+      "0.97",
+      "1.1",
+      "1.27",
+      "1.5"
+    ],
+    "answer": 3,
+    "explanation": "저항 손실 P_c \\propto \\frac{1}{\\cos^2\\theta}이므로 \\frac{\\cfrac{1}{0.8^2}}{\\cfrac{1}{0.9^2}} = \\left(\\frac{0.9}{0.8}\\right)^2 \\fallingdotseq 1.27",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-230",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "단상 2선식 배전선로의 말단에 지상 역률 \\cos\\theta인 부하 P[kW]가 접속되어 있고 선로 말단의 전압은 V[V]이다. 선로 한 가닥의 저항을 R[\\Omega]이라 할 때 송전단의 공급전력[kW]은?",
+    "options": [
+      "P + \\frac{P^2 R}{V\\cos\\theta} \\times 10^3",
+      "P + \\frac{2P^2 R}{V\\cos\\theta} \\times 10^3",
+      "P + \\frac{P^2 R}{V^2 \\cos^2\\theta} \\times 10^3",
+      "P + \\frac{2P^2 R}{V^2 \\cos^2\\theta} \\times 10^3"
+    ],
+    "answer": 4,
+    "explanation": "선로의 손실\nP_l = 2I^2 R = 2\\times\\left(\\frac{P}{V\\cos\\theta}\\right)^2 R \\,[\\text{W}]\n송전단 전력은 수전단 전력과 선로의 손실의 합이며, 문제의 단위가 전력 P[kW], 전압 V[V]이므로 P_s = P_r + P_l = P + 2\\times\\frac{P^2 R}{V^2\\cos^2\\theta}\\times 10^3 [\\text{kW}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-231",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "단상 2선식의 교류 배전선이 있다. 전선 한 줄의 저항은 0.15[\\Omega], 리액턴스는 0.25[\\Omega]이다. 부하는 무유도성으로 100[V], 3[kW]일 때 급전점의 전압은 약 몇 [V]인가?",
+    "options": [
+      "100",
+      "110",
+      "120",
+      "130"
+    ],
+    "answer": 2,
+    "explanation": "급전점 전압 V_s = V_r + I(R\\cos\\theta_r + X\\sin\\theta_r) = 100 + \\frac{3,000}{100}\\times 0.15\\times 2 = 109 \\fallingdotseq 110[\\text{V}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-232",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "왕복선의 저항 2[\\Omega], 유도 리액턴스 8[\\Omega]의 단상 2선식 배전선로의 전압강하를 보상하기 위하여 용량 리액턴스 6[\\Omega]의 콘덴서를 선로에 직렬로 삽입하였을 때 부하단 전압은 몇 [V]인가? (단, 전원은 6,900[V], 부하전류는 200[A], 역률은 80%(뒤짐)라 한다.)",
+    "options": [
+      "6,340",
+      "6,600",
+      "5,430",
+      "5,050"
+    ],
+    "answer": 1,
+    "explanation": "수전단 전압\nV_R = V_S - I(R\\cos\\theta + X\\sin\\theta) = V_S - I\\{R\\cos\\theta + (X_L - X_C)\\sin\\theta\\}\n= 6,900 - 200\\{2\\times 0.8 + (8-6)\\times 0.6\\} = 6,340[\\text{V}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-233",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전선의 굵기가 균일하고 부하가 송전단에서 말단까지 균일하게 분포되어 있을 때 배전선 말단에서 전압강하는? (단, 배전선 전체 저항 $R$, 송전단의 부하전류는 $I$이다.)",
+    "options": [
+      "① \\frac{1}{2}RI",
+      "② \\frac{1}{\\sqrt{2}}RI",
+      "③ \\frac{1}{\\sqrt{3}}RI",
+      "④ \\frac{1}{3}RI"
+    ],
+    "answer": 1,
+    "explanation": "| 구분 | 말단에 집중부하 | 균등부하분포 |\n| :---: | :---: | :---: |\n| 전압강하 | $IR$ | $\\frac{1}{2}IR$ |\n| 전력손실 | $I^2R$ | $\\frac{1}{3}I^2R$ |",
+    "has_diagram": true,
+    "bbox": [
+      280,
+      190,
+      365,
+      738
+    ],
+    "image": "PE/images/PE-233.webp"
+  },
+  {
+    "id": "PE-234",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "선로에 따라 균일하게 부하가 분포된 선로의 전력손실은 이들 부하가 선로의 말단에 집중적으로 접속되어 있을 때보다 어떻게 되는가?",
+    "options": [
+      "① 2배로 된다.",
+      "② 3배로 된다.",
+      "③ \\frac{1}{2}로 된다.",
+      "④ \\frac{1}{3}로 된다."
+    ],
+    "answer": 4,
+    "explanation": "| 구분 | 말단에 집중부하 | 균등부하분포 |\n| :---: | :---: | :---: |\n| 전압강하 | $IR$ | $\\frac{1}{2}IR$ |\n| 전력손실 | $I^2R$ | $\\frac{1}{3}I^2R$ |",
+    "has_diagram": true,
+    "bbox": [
+      542,
+      190,
+      627,
+      738
+    ],
+    "image": "PE/images/PE-234.webp"
+  },
+  {
+    "id": "PE-235",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "500[m]의 거리에 100개의 가로등을 같은 간격으로 배치하였다. 전등 하나의 소요 전류는 1[A], 전선의 단면적은 38[mm²], 도전율은 55[℧]라 한다. 한쪽 끝에서 110[V]로 급전할 때 최종 전등에 가해지는 전압[V]은?",
+    "options": [
+      "① 82",
+      "② 84",
+      "③ 86",
+      "④ 88"
+    ],
+    "answer": 3,
+    "explanation": "선로상에 균일하게 부하가 분포 시 전체 전압강하는 전체 부하가 선로의 $\\frac{1}{2}$인 점에 위치한 것과 같다.\n전압강하 $e = I_t R_t = (nI) \\times \\left( \\frac{2l \\times 0.5}{\\sigma A} \\right) = (100 \\times 1) \\times \\left( \\frac{2 \\times 500 \\times 0.5}{55 \\times 38} \\right) = 23.9[\\text{V}]$\n최종 전등 전압 $= 110 - 23.9 = 86.1[\\text{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-236",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력설비의 수용률[%]을 나타낸 것은?",
+    "options": [
+      "① 수용률=\\frac{평균전력[\\text{kW}]}{부하설비용량[\\text{kW}]} \\times 100",
+      "② 수용률=\\frac{부하설비용량[\\text{kW}]}{평균전력[\\text{kW}]} \\times 100",
+      "③ 수용률=\\frac{최대수용전력[\\text{kW}]}{부하설비용량[\\text{kW}]} \\times 100",
+      "④ 수용률=\\frac{부하설비용량[\\text{kW}]}{최대수용전력[\\text{kW}]} \\times 100"
+    ],
+    "answer": 3,
+    "explanation": "• 수용률 $=\\frac{\\text{최대수용전력}[\\text{kW}]}{\\text{부하설비용량}[\\text{kW}]} \\times 100[\\%]\n• 부하율 $=\\frac{\\text{평균부하전력}[\\text{kW}]}{\\text{최대수용전력}[\\text{kW}]} \\times 100[\\%]\n• 부등률 $=\\frac{\\text{개개의 최대수용전력의 합}[\\text{kW}]}{\\text{합성 최대수용전력}[\\text{kW}]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-237",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "어느 수용가의 부하설비는 전등설비가 500[W], 전열설비가 600[W], 전동기 설비가 400[W], 기타 설비가 100[W]이다. 이 수용가의 최대수용전력이 1,200[W]이면 수용률은 몇 [%]인가?",
+    "options": [
+      "① 55",
+      "② 65",
+      "③ 75",
+      "④ 85"
+    ],
+    "answer": 3,
+    "explanation": "수용률 $=\\frac{\\text{최대수용전력 [kW]}}{\\text{부하설비용량 [kW]}} \\times 100[\\%] = \\frac{1,200}{500+600+400+100} \\times 100 = 75[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-238",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "최대수용전력이 3[kW]인 수용가가 3세대, 5[kW]인 수용가가 6세대라고 할 때, 이 수용가군에 전력을 공급할 수 있는 주상 변압기의 최소 용량[kVA]은? (단, 역률은 1, 수용가 간의 부등률은 1.3이다.)",
+    "options": [
+      "① 25",
+      "② 30",
+      "③ 35",
+      "④ 40"
+    ],
+    "answer": 2,
+    "explanation": "변압기의 용량 $P_t = \\frac{3 \\times 3 + 5 \\times 6}{1.3 \\times 1} = 30[\\text{kVA}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-239",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 중 그 값이 항상 1 이상인 것은?",
+    "options": [
+      "① 부등률",
+      "② 부하율",
+      "③ 수용률",
+      "④ 전압강하율"
+    ],
+    "answer": 1,
+    "explanation": "부등률 $=\\frac{\\text{각 부하의 최대수용전력의 합}[\\text{kW}]}{\\text{합성 최대전력}[\\text{kW}]}$으로 이 값은 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-240",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로의 전기적 특성 중 그 값이 1 이상인 것은?",
+    "options": [
+      "전압강하율",
+      "부등률",
+      "부하율",
+      "수용률"
+    ],
+    "answer": 2,
+    "explanation": "부등률 = 각 수용가의 최대수용전력의 합[kW] / 합성(종합)최대전력[kW] 으로 이 값은 항상 1보다 크다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-241",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "설비용량이 360[kW], 수용률이 0.8, 부등률이 1.2일 때 최대수용전력은 몇 [kW]인가?",
+    "options": [
+      "120",
+      "240",
+      "360",
+      "480"
+    ],
+    "answer": 2,
+    "explanation": "최대수용전력 P_m = (360 × 0.8) / 1.2 = 240[kW]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-242",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "각 수용가의 수용설비용량이 50[kW], 100[kW], 80[kW], 60[kW], 150[kW]이며, 각각의 수용률이 0.6, 0.6, 0.5, 0.5, 0.4일 때 부하의 부등률이 1.3이라면 변압기 용량은 약 몇 [kVA]가 필요한가? (단, 평균 부하 역률은 80[%]라고 한다.)",
+    "options": [
+      "142",
+      "165",
+      "183",
+      "212"
+    ],
+    "answer": 4,
+    "explanation": "변압기 용량\nP_T = (50 × 0.6 + 100 × 0.6 + 80 × 0.5 + 60 × 0.5 + 150 × 0.4) / (1.3 × 0.8) = 212[kVA]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-243",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "연간 전력량이 E [kWh]이고, 연간 최대전력이 W [kW]인 연부하율은 몇 [%]인가?",
+    "options": [
+      "E / W × 100",
+      "√3 W / E × 100",
+      "8,760 W / E × 100",
+      "E / (8,760 W) × 100"
+    ],
+    "answer": 4,
+    "explanation": "연부하율 = (E / (365 × 24)) / W × 100 = E / (8,760 W) × 100[%]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-244",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "정격 10[kVA]의 주상 변압기가 있다. 이것의 2차측 일부하 곡선이 다음 그림과 같을 때 1일의 부하율은 몇 [%]인가?",
+    "options": [
+      "52.3",
+      "54.3",
+      "56.3",
+      "58.3"
+    ],
+    "answer": 3,
+    "explanation": "부하율 = 평균수용전력 / 최대수용전력 × 100 = ((4 × 12 + 2 × 6 + 8 × 6) ÷ 24) / 8 × 100 = 56.25[%]",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      472,
+      294,
+      651
+    ],
+    "image": "PE/images/PE-244.webp"
+  },
+  {
+    "id": "PE-245",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수용가군 총합의 부하율은 각 수용가의 수용분 및 수용가 사이의 부등률이 변화할 때 옳은 것은?",
+    "options": [
+      "부등률과 수용률에 비례한다.",
+      "부등률에 비례하고, 수용률에 반비례한다.",
+      "수용률에 비례하고, 부등률에 반비례한다.",
+      "부등률과 수용률에 반비례한다."
+    ],
+    "answer": 2,
+    "explanation": "부하율 = 평균전력 / 설비용량의 합계 × 부등률 / 수용률 이므로 부등률에 비례하고, 수용률에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-246",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 손실계수 H 와 부하율 F 사이에 성립하는 식은? (단, 부하율 F > 1이다.)",
+    "options": [
+      "H > F²",
+      "H < F²",
+      "H = F²",
+      "H > F"
+    ],
+    "answer": 1,
+    "explanation": "손실계수 H와 부하율 F의 관계는 부하율이 좋으면 H ≒ F이고, 부하율이 나쁘면 H ≒ F²이다. 따라서 0 ≤ F² ≤ H ≤ F ≤ 1 관계가 성립된다.\n즉, H > F², H < F이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-247",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 중 배전선로의 부하율이 F일 때 손실계수 H와의 관계로 옳은 것은?",
+    "options": [
+      "H = F",
+      "H = 1 / F",
+      "H = F³",
+      "0 ≤ F² ≤ H ≤ F ≤ 1"
+    ],
+    "answer": 4,
+    "explanation": null,
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-248",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로의 손실을 경감하기 위한 대책으로 적절하지 않은 것은?",
+    "options": [
+      "① 누전차단기 설치",
+      "② 배전전압의 승압",
+      "③ 전력용 콘덴서 설치",
+      "④ 전류밀도의 감소와 평형"
+    ],
+    "answer": 1,
+    "explanation": "전력손실 감소대책\n• 가능한 높은 전압 사용\n• 굵은 전선 사용으로 전류밀도 감소\n• 높은 도전율을 가진 전선 사용\n• 송전거리 단축\n• 전력용 콘덴서 설치\n• 노후설비 신속 교체",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-249",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전 계통에서 전력용 콘덴서를 설치하는 목적으로 가장 타당한 것은?",
+    "options": [
+      "① 배전선의 전력손실 감소",
+      "② 전압강하 증대",
+      "③ 고장 시 영상전류 감소",
+      "④ 변압기 여유율 감소"
+    ],
+    "answer": 1,
+    "explanation": "배전 계통에서 전력용 콘덴서를 설치하는 것은 부하의 지상 무효전력을 진상시켜 역률을 개선하여 전력손실을 줄이는 데 주목적이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-250",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력 계통의 전압을 조정하는 가장 보편적인 방법은?",
+    "options": [
+      "① 발전기의 유효전력 조정",
+      "② 부하의 유효전력 조정",
+      "③ 계통의 주파수 조정",
+      "④ 계통의 무효전력 조정"
+    ],
+    "answer": 4,
+    "explanation": "전력 계통의 전압조정은 계통의 무효전력을 흡수하는 커패시터나 리액터를 사용하여야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-251",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "어떤 콘덴서 3개를 선간전압 3,300[V], 주파수 60[Hz]의 선로에 △ 로 접속하여 60[kVA]가 되도록 하려면 콘덴서 1개의 정전용량[μF]은 얼마로 하여야 하는가?",
+    "options": [
+      "① 5",
+      "② 50",
+      "③ 0.5",
+      "④ 500"
+    ],
+    "answer": 1,
+    "explanation": "△ 결선일 때 충전용량 Q = 3ωCV²\n∴ C = 60 × 10³ / (3 × 2π × 60 × 3,300²) × 10⁶ = 4.87 ≒ 5[μF]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-252",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "역률 0.8(지상)의 5,000[kW]의 부하에 전력용 콘덴서를 병렬로 접속하여 합성 역률을 0.9로 개선하고자 할 경우 소요되는 콘덴서의 용량[kVA]으로 적당한 것은 어느 것인가?",
+    "options": [
+      "① 820",
+      "② 1,080",
+      "③ 1,350",
+      "④ 2,160"
+    ],
+    "answer": 3,
+    "explanation": "Q = 5,000(√(1 - 0.8²) / 0.8 - √(1 - 0.9²) / 0.9) = 1,350[kVA]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-253",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "3상 배전선로의 말단에 역률 80[%](뒤짐), 160[kW]의 평형 3상 부하가 있다. 부하점에 부하와 병렬로 전력용 콘덴서를 접속하여 선로 손실을 최소로 하기 위해 필요한 콘덴서 용량[kVA]은?\n(단, 여기서 부하단 전압은 변하지 않는 것으로 한다.)",
+    "options": [
+      "① 96",
+      "② 120",
+      "③ 128",
+      "④ 200"
+    ],
+    "answer": 2,
+    "explanation": "선로 손실을 최소로 하려면 역률을 1로 개선해야 한다.\n∴ Q_c = P(tanθ₁ - tanθ₂) = P(tanθ - 0) = P · (sinθ / cosθ) = 160 × (0.6 / 0.8) = 120[kVA]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-254",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "역률 80[%], 500[kVA]의 부하설비에 100[kVA]의 진상용 콘덴서를 설치하여 역률을 개선하면 수전점에서의 부하는 약 몇 [kVA]가 되는가?",
+    "options": [
+      "① 400",
+      "② 425",
+      "③ 450",
+      "④ 475"
+    ],
+    "answer": 3,
+    "explanation": "역률 개선 후 수전점의 부하(개선 후 피상전력)\nP_a' = √(유효전력² + (무효전력 - 진상용량)²) = √((500 × 0.8)² + (500 × 0.6 - 100)²) = 447.2 ≒ 450[kVA]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-255",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "수전단의 전력원 방정식이 P_r² + (Q_r + 400)² = 250,000으로 표현되는 전력 계통에서 가능한 최대로 공급할 수 있는 부하전력(P_r)과 이때 전압을 일정하게 유지하는 데 필요한 무효전력(Q_r)은 각각 얼마인가?",
+    "options": [
+      "① P_r=500, Q_r=-400",
+      "② P_r=400, Q_r=500",
+      "③ P_r=300, Q_r=100",
+      "④ P_r=200, Q_r=-300"
+    ],
+    "answer": 1,
+    "explanation": "수전단 전력원 방정식 P_r² + (Q_r + 400)² = 500² 에서 중심 좌표는 (0, -400)이고 반지름은 500이다.\n부하전력 P_r이 최대가 되기 위해서는 Q_r + 400 = 0 이어야 하므로 Q_r = -400이며, 이때 P_r = 500이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-256",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "역률 0.8, 출력 320[kW]인 부하에 전력을 공급하는 변전소의 역률 개선을 위해 전력용 콘덴서 140[kVA]를 설치했을 때 합성 역률은?",
+    "options": [
+      "① 0.93",
+      "② 0.95",
+      "③ 0.97",
+      "④ 0.99"
+    ],
+    "answer": 2,
+    "explanation": "P = 320[kW]\nP_r = \\frac{320}{0.8} \\times 0.6 = 240[kVar]\n전력용 콘덴서 140[kVA]를 설치하면\n무효전력 P_r' = 240 - 140 = 100[kVA]가 되므로\n∴ 합성 역률 \\cos\\theta = \\frac{P}{\\sqrt{P^2 + P_r'^2}} = \\frac{320}{\\sqrt{320^2 + 100^2}} \\fallingdotseq 0.95",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-257",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다중접지 계통에 사용되는 재폐로 기능을 갖는 일종의 차단기로서 과부하 또는 고장전류가 흐르면 순시 동작하고, 일정시간 후에는 자동적으로 재폐로하는 보호기기는?",
+    "options": [
+      "① 라인퓨즈",
+      "② 리클로저",
+      "③ 섹셔널라이저",
+      "④ 고장구간 자동개폐기"
+    ],
+    "answer": 2,
+    "explanation": "리클로저(recloser)\n선로에 고장이 발생하였을 때 고장전류를 검출하여 지정된 시간 내에 고속차단하고 자동 재폐로 동작을 수행하여 고장구간을 분리하거나 재송전하는 장치이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-258",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "22.9[kV-Y] 가공 배전선로에서 주공급 선로의 정전사고 시 예비전원 선로로 자동 전환되는 개폐장치는?",
+    "options": [
+      "① 기중부하개폐기",
+      "② 고장구간 자동개폐기",
+      "③ 자동선로 구분개폐기",
+      "④ 자동부하 전환개폐기"
+    ],
+    "answer": 4,
+    "explanation": "자동부하 전환개폐기(ALTS)는 주전원 정전 시나 전압이 감소될 때 예비전원으로 자동 전환되어 무정전 전원 공급을 수행하는 개폐기를 말한다",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-259",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "선로 고장 시 고장전류를 차단할 수 없어 리클로저와 같이 차단기능이 있는 후비보호장치와 직렬로 설치되어야 하는 장치는?",
+    "options": [
+      "① 배선용 차단기",
+      "② 유입개폐기",
+      "③ 컷 아웃 스위치",
+      "④ 섹셔널라이저"
+    ],
+    "answer": 4,
+    "explanation": "섹셔널라이저(sectionalizer)는 고장 발생 시 차단기능이 없으므로 고장을 차단하는 후비보호장치(리클로저)와 직렬로 설치하여 고장구간을 분리시키는 개폐기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-260",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "공통 중성선 다중접지방식의 배전선로에서 recloser(R), sectionalizer(S), line fuse(F)의 보호협조가 가장 적합한 배열은? (단, 보호 협조는 변전소를 기준으로 한다.)",
+    "options": [
+      "① S - F - R",
+      "② S - R - F",
+      "③ F - S - R",
+      "④ R - S - F"
+    ],
+    "answer": 4,
+    "explanation": "리클로저(recloser)는 선로에 고장이 발생하였을 때 고장전류를 검출하여 지정된 시간 내에 고속차단하고 자동 재폐로 동작을 수행하여 고장구간을 분리하거나 재송전하는 장치이다.\n섹셔널라이저(sectionalizer)는 부하전류는 개폐할 수 있지만 고장전류를 차단할 수 없으므로 리클로저와 직렬로 설치하여야 한다.\n그러므로 변전소 차단기 → 리클로저 → 섹셔널라이저 → 라인퓨즈로 구성한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-261",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로의 주상 변압기에서 고압측-저압측에 주로 사용되는 보호 장치의 조합으로 적합한 것은?",
+    "options": [
+      "① 고압측 : 컷 아웃 스위치, 저압측 : 캐치 홀더",
+      "② 고압측 : 캐치 홀더, 저압측 : 컷 아웃 스위치",
+      "③ 고압측 : 리클로저, 저압측 : 라인 퓨즈",
+      "④ 고압측 : 라인 퓨즈, 저압측 : 리클로저"
+    ],
+    "answer": 1,
+    "explanation": "주상 변압기 보호 장치\n• 1차(고압)측 : 피뢰기, 컷 아웃 스위치\n• 2차(저압)측 : 캐치 홀더, 중성점 접지",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-262",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전용 변전소의 주변압기로 주로 사용되는 것은?",
+    "options": [
+      "① 강압 변압기",
+      "② 체승 변압기",
+      "③ 단권 변압기",
+      "④ 3권선 변압기"
+    ],
+    "answer": 1,
+    "explanation": "발전소에 있는 주변압기는 체승용으로 되어 있고, 변전소의 주변압기는 강압용으로 되어 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-263",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "폐쇄형 배전반을 사용하는 주된 이유는 무엇인가?",
+    "options": [
+      "① 보수의 편리",
+      "② 사람에 대한 안전",
+      "③ 기기의 안전",
+      "④ 사고 파급 방지"
+    ],
+    "answer": 2,
+    "explanation": "폐쇄형 배전반은 완전 밀폐형으로 충전부분의 노출이 없어 사람에 대한 감전의 위험이 적다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-264",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선의 전압조정장치가 아닌 것은?",
+    "options": [
+      "① 승압기",
+      "② 리클로저",
+      "③ 유도전압조정기",
+      "④ 주상 변압기 탭절환장치"
+    ],
+    "answer": 2,
+    "explanation": "리클로저(recloser)는 선로에 고장이 발생하였을 때 고장전류를 검출하여 지정된 시간 내에 고속차단하고 자동 재폐로 동작을 수행하여 고장구간을 분리하거나 재송전하는 장치이므로 전압조정장치가 아니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-265",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "단상 승압기 1대를 사용하여 승압할 경우 승압 전의 전압을 $E_1$이라 하면, 승압 후의 전압 $E_2$는 어떻게 되는가? (단, 승압기의 변압비는 $\\frac{\\text{전원측 전압}}{\\text{부하측 전압}} = \\frac{e_1}{e_2}$이다.)",
+    "options": [
+      "① $E_2 = E_1 + e_1$",
+      "② $E_2 = E_1 + e_2$",
+      "③ $E_2 = E_1 + \\frac{e_2}{e_1}E_1$",
+      "④ $E_2 = E_1 + \\frac{e_1}{e_2}E_1$"
+    ],
+    "answer": 3,
+    "explanation": "승압 후 전압\n$$E_2 = E_1 \\left( 1 + \\frac{e_2}{e_1} \\right) = E_1 + \\frac{e_2}{e_1}E_1$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-266",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "승압기에 의하여 전압 $V_e$에서 $V_h$로 승압할 때, 2차 정격전압 $e$, 자기용량 $W$인 단상 승압기가 공급할 수 있는 부하 용량은?",
+    "options": [
+      "① $\\frac{V_h}{e} \\times W$",
+      "② $\\frac{V_e}{e} \\times W$",
+      "③ $\\frac{V_e}{V_h - V_e} \\times W$",
+      "④ $\\frac{V_h - V_e}{V_e} \\times W$"
+    ],
+    "answer": 1,
+    "explanation": "승압기 자기용량 $W = \\frac{e}{V_h} \\times \\text{부하 용량}$이므로, 여기서 부하의 용량을 구하면 $\\frac{V_h}{e} \\times W$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-267",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수전용 변전설비의 1차측 차단기의 차단용량은 주로 어느 것에 의하여 정해지는가?",
+    "options": [
+      "① 수전 계약용량",
+      "② 부하설비의 단락용량",
+      "③ 공급측 전원의 단락용량",
+      "④ 수전 전력의 역률과 부하율"
+    ],
+    "answer": 3,
+    "explanation": "차단기의 차단용량은 공급측 전원의 단락용량을 기준으로 정해진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-268",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력발전소를 건설할 때 낙차를 취하는 방법으로 적합하지 않은 것은?",
+    "options": [
+      "① 수로식",
+      "② 댐식",
+      "③ 유역 변경식",
+      "④ 역조정지식"
+    ],
+    "answer": 4,
+    "explanation": "수력발전소 분류에서 낙차를 얻는 방식은 댐식, 수로식, 댐수로식, 유역 변경식 등이 있고, 유량 사용 방법은 유입식, 저수지식, 조정지식, 양수식(역조정지식) 등이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-269",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력발전소의 취수방법에 따른 분류로 틀린 것은?",
+    "options": [
+      "① 댐식",
+      "② 수로식",
+      "③ 역조정지식",
+      "④ 유역 변경식"
+    ],
+    "answer": 3,
+    "explanation": "수력발전소 분류에서 낙차를 얻는 방식(취수방법)은 댐식, 수로식, 댐수로식, 유역 변경식 등이 있고, 유량 사용 방법은 유입식, 저수지식, 조정지식, 양수식(역조정지식) 등이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-270",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "전력 계통의 경부하 시나 또는 다른 발전소의 발전 전력에 여유가 있을 때 이 잉여 전력을 이용하여 전동기로 펌프를 돌려서 물을 상부의 저수지에 저장하였다가 필요에 따라 이 물을 이용해서 발전하는 발전소는?",
+    "options": [
+      "① 조력발전소",
+      "② 양수식 발전소",
+      "③ 유역 변경식 발전소",
+      "④ 수로식 발전소"
+    ],
+    "answer": 2,
+    "explanation": "양수식 발전소\n잉여 전력을 이용하여 하부 저수지의 물을 상부 저수지로 양수하여 저장하였다가 첨두부하 등에 이용하는 발전소이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-271",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력발전소의 형식을 취수방법, 운용방법에 따라 분류할 수 있다. 다음 중 취수방법에 따른 분류가 아닌 것은?",
+    "options": [
+      "① 댐식",
+      "② 수로식",
+      "③ 조정지식",
+      "④ 유역 변경식"
+    ],
+    "answer": 3,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-272",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "유효낙차 75[m], 최대사용수량 200[m³/s], 수차 및 발전기의 합성 효율이 70[%]인 수력발전소의 최대 출력은 약 몇 [MW]인가?",
+    "options": [
+      "102.9",
+      "157.3",
+      "167.5",
+      "177.8"
+    ],
+    "answer": 1,
+    "explanation": "출력\nP = 9.8HQη = 9.8 × 75 × 200 × 0.7 × 10⁻³ = 102.9[MW]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-273",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "유효낙차 100[m], 최대사용수량 20[m³/s], 수차효율 70[%]인 수력발전소의 연간 발전 전력량은 약 몇 [kWh]인가? (단, 발전기의 효율은 85[%]라고 한다.)",
+    "options": [
+      "2.5 × 10⁷",
+      "5 × 10⁷",
+      "10 × 10⁷",
+      "20 × 10⁷"
+    ],
+    "answer": 3,
+    "explanation": "연간 발전 전력량 W = P · T [kWh]\nW = P · T = 9.8HQη · T = 9.8 × 100 × 20 × 0.7 × 0.85 × 365 × 24 = 10.2 × 10⁷[kWh]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-274",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "총 낙차 300[m], 사용수량 20[m³/s]인 수력발전소의 발전기 출력은 약 몇 [kW]인가? (단, 수차 및 발전기 효율은 각각 90[%], 98[%]라 하고, 손실낙차는 총 낙차의 6[%]라고 한다.)",
+    "options": [
+      "48,750",
+      "51,860",
+      "54,170",
+      "54,970"
+    ],
+    "answer": 1,
+    "explanation": "발전기 출력 P = 9.8HQη [kW]\nP = 9.8 × 300 × (1 - 0.06) × 20 × 0.9 × 0.98 = 48,750[kW]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-275",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "유효낙차 400[m]의 수력발전소에서 펠톤 수차의 노즐에서 분출하는 물의 속도를 이론값의 0.95배로 한다면 물의 분출속도는 약 몇 [m/s]인가?",
+    "options": [
+      "42.3",
+      "59.5",
+      "62.6",
+      "84.1"
+    ],
+    "answer": 4,
+    "explanation": "물의 분출속도\nv = k√(2gH) = 0.95 × √(2 × 9.8 × 400) ≒ 84.1[m/s]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-276",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "어떤 수력발전소의 수압관에서 분출되는 물의 속도와 직접적인 관련이 없는 것은?",
+    "options": [
+      "수면에서의 연직거리",
+      "관의 경사",
+      "관의 길이",
+      "유량"
+    ],
+    "answer": 3,
+    "explanation": "물의 분출속도 v = √(2gH) [m/s]로 계산되고, 여기서 H는 낙차(수두)이므로 관의 경사에 의한 연직거리와 유량(단면적×속도)에 의해 결정되고, 관의 길이와는 관계가 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-277",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "갈수량이란 어떤 유량을 말하는가?",
+    "options": [
+      "1년 365일 중 95일간은 이보다 낮아지지 않는 유량",
+      "1년 365일 중 185일간은 이보다 낮아지지 않는 유량",
+      "1년 365일 중 275일간은 이보다 낮아지지 않는 유량",
+      "1년 365일 중 355일간은 이보다 낮아지지 않는 유량"
+    ],
+    "answer": 4,
+    "explanation": "갈수량\n1년 365일 중 355일은 이것보다 내려가지 않는 유량과 수위",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-278",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "그림과 같은 유황 곡선을 가진 수력 지점에서 최대 사용수량 OC로 1년간 계속 발전하는 데 필요한 저수지의 용량은?",
+    "options": [
+      "면적 OCPBA",
+      "면적 OCDBA",
+      "면적 DEB",
+      "면적 PCD"
+    ],
+    "answer": 3,
+    "explanation": "그림에서 유황 곡선이 PDB이고 1년간 OC의 유량으로 발전하면, D점 이후의 일수는 유량이 DEB에 해당하는 만큼 부족하므로 저수지를 이용하여 필요한 유량을 확보하여야 한다.",
+    "has_diagram": true,
+    "bbox": [
+      596,
+      465,
+      697,
+      640
+    ],
+    "image": "PE/images/PE-278.webp"
+  },
+  {
+    "id": "PE-279",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "취수구에 제수문을 설치하는 목적은?",
+    "options": [
+      "유량을 조정한다.",
+      "모래를 배제한다.",
+      "낙차를 높인다.",
+      "홍수위를 낮춘다."
+    ],
+    "answer": 1,
+    "explanation": "취수구에 설치한 모든 수문은 유량을 조절한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-280",
+    "question_number": 280,
+    "subject": "전력공학",
+    "past_exam_info": "기사 19·16년 출제",
+    "q_type": "이론",
+    "question": "수력발전소에서 흡출관을 사용하는 목적은?",
+    "options": [
+      "① 압력을 줄인다.",
+      "② 유효낙차를 늘린다.",
+      "③ 속도 변동률을 작게 한다.",
+      "④ 물의 유선을 일정하게 한다."
+    ],
+    "answer": 2,
+    "explanation": "흡출관은 중낙차 또는 저낙차용으로 적용되는 반동 수차에서 낙차를 증대시킬 목적으로 사용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-281",
+    "question_number": 281,
+    "subject": "전력공학",
+    "past_exam_info": "기사 20년 출제",
+    "q_type": "이론",
+    "question": "반동 수차의 일종으로 주요 부분은 러너, 안내 날개, 스피드링 및 흡출관 등으로 되어 있으며 50~500[m] 정도의 중낙차 발전소에 사용되는 수차는?",
+    "options": [
+      "① 카플란 수차",
+      "② 프란시스 수차",
+      "③ 펠턴 수차",
+      "④ 튜블러 수차"
+    ],
+    "answer": 2,
+    "explanation": "① 카플란 수차 : 저낙차용(약 50[m] 이하)\n② 프란시스 수차 : 중낙차용(약 50 ~ 500[m])\n③ 펠턴 수차 : 고낙차용(약 500[m] 이상)\n④ 튜블러 수차 : 15[m] 이하의 조력발전용",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-282",
+    "question_number": 282,
+    "subject": "전력공학",
+    "past_exam_info": "기사 17년 출제",
+    "q_type": "이론",
+    "question": "조속기의 폐쇄시간이 짧을수록 옳은 것은?",
+    "options": [
+      "① 수격작용은 작아진다.",
+      "② 발전기의 전압 상승률은 커진다.",
+      "③ 수차의 속도 변동률은 작아진다.",
+      "④ 수압관 내의 수압 상승률은 작아진다."
+    ],
+    "answer": 3,
+    "explanation": "조속기의 폐쇄시간이 짧을수록 속도 변동률은 작아지고, 수압 상승률은 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-283",
+    "question_number": 283,
+    "subject": "전력공학",
+    "past_exam_info": "기사 17년 출제",
+    "q_type": "이론",
+    "question": "수차 발전기에 제동권선을 설치하는 주된 목적은?",
+    "options": [
+      "① 정지시간 단축",
+      "② 회전력의 증가",
+      "③ 과부하 내량의 증대",
+      "④ 발전기 안정도의 증진"
+    ],
+    "answer": 4,
+    "explanation": "제동권선은 조속기의 난조를 방지하여 발전기의 안정도를 향상시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-284",
+    "question_number": 284,
+    "subject": "전력공학",
+    "past_exam_info": "기사 12·03년 출제",
+    "q_type": "계산",
+    "question": "최대 출력 25,600[kW], 유효낙차 100[m], 회전수 300[rpm]의 수축 프란시스 수차의 특유 속도 [rpm]는 얼마인가?",
+    "options": [
+      "① 138",
+      "② 142",
+      "③ 148",
+      "④ 152"
+    ],
+    "answer": 4,
+    "explanation": "수차의 특유 속도 $N_s = N \\cdot \\frac{P^{\\frac{1}{2}}}{H^{\\frac{5}{4}}}$ [rpm]\n\n$N_s = 300 \\times \\frac{25,600^{\\frac{1}{2}}}{100^{\\frac{5}{4}}} = 300 \\times \\frac{\\sqrt{25,600}}{100\\sqrt{10}} = 152[\\text{rpm}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-285",
+    "question_number": 285,
+    "subject": "전력공학",
+    "past_exam_info": "기사 12년 / 산업 08년 출제",
+    "q_type": "이론",
+    "question": "캐비테이션(Cavitation) 현상에 의한 결과로 적당하지 않은 것은?",
+    "options": [
+      "① 수차 러너의 부식",
+      "② 수차 레버 부분의 진동",
+      "③ 흡출관의 진동",
+      "④ 수차 효율의 증가"
+    ],
+    "answer": 4,
+    "explanation": "공동 현상(캐비테이션) 장해\n• 수차의 효율, 출력 등 저하\n• 유수에 접한 러너나 버킷 등에 침식 작용 발생\n• 소음 발생\n• 흡출관 입구에서 수압의 변동이 심함",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-286",
+    "question_number": 286,
+    "subject": "전력공학",
+    "past_exam_info": "기사 07·88년 / 산업 22·11·99년 출제",
+    "q_type": "이론",
+    "question": "다음 그림과 같은 열 사이클은?",
+    "options": [
+      "① 재열 사이클",
+      "② 재생 사이클",
+      "③ 재생 재열 사이클",
+      "④ 기본 사이클"
+    ],
+    "answer": 2,
+    "explanation": "그림은 보일러 입구에 급수 가열기가 터빈 중간에 추기하는 설비가 있으므로 재생 사이클이다.\n• 재생 사이클 : 터빈 중간에 증기를 추기하여 보일러용 급수를 가열하는 사이클\n• 재열 사이클 : 고압 터빈 출구에서 증기를 모두 추출하여 재열기로 가열시킨 다음 저압 터빈으로 공급하는 열 사이클",
+    "has_diagram": true,
+    "bbox": [
+      550,
+      390,
+      670,
+      685
+    ],
+    "image": "PE/images/PE-286.webp"
+  },
+  {
+    "id": "PE-287",
+    "question_number": 287,
+    "subject": "전력공학",
+    "past_exam_info": "기사 19년 출제",
+    "q_type": "이론",
+    "question": "터빈(turbine)의 임계속도란?",
+    "options": [
+      "① 비상 조속기를 동작시키는 회전수",
+      "② 회전자의 고유 진동수와 일치하는 위험 회전수",
+      "③ 부하를 급히 차단하였을 때의 순간 최대 회전수",
+      "④ 부하 차단 후 자동적으로 정정된 회전수"
+    ],
+    "answer": 2,
+    "explanation": null,
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-288",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력발전소에서 가장 큰 손실은?",
+    "choices": [
+      "소내용 동력",
+      "송풍기 손실",
+      "복수기에서의 손실",
+      "연돌 배출가스 손실"
+    ],
+    "answer": 3,
+    "explanation": "화력발전소의 가장 큰 손실은 복수기의 냉각 손실로 전열량의 약 50[%] 정도가 소비된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-289",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "기력발전소 내의 보조기 중 예비기를 가장 필요로 하는 것은?",
+    "choices": [
+      "미분탄 송입기",
+      "급수 펌프",
+      "강제 통풍기",
+      "급탄기"
+    ],
+    "answer": 2,
+    "explanation": "화력발전소 설비 중 급수 펌프는 예비기를 포함하여 2대 이상 확보하여야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-290",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "증기 사이클에 대한 설명 중 틀린 것은?",
+    "choices": [
+      "랭킨 사이클의 열효율은 초기 온도 및 초기 압력이 높을수록 효율이 크다.",
+      "재열 사이클은 저압 터빈에서 증기가 포화상태에 가까워졌을 때 증기를 다시 가열하여 고압 터빈으로 보낸다.",
+      "재생 사이클은 증기 원동기 내에서 증기의 팽창 도중에서 증기를 추출하여 급수를 예열한다.",
+      "재열 재생 사이클은 재생 사이클과 재열 사이클을 조합해 병용하는 방식이다."
+    ],
+    "answer": 2,
+    "explanation": "재열 사이클이란 고압 터빈 내에서 습증기가 되기 전에 증기를 모두 추출해 재열기를 이용하여 재가열시켜 저압 터빈을 돌려 열효율을 향상시키는 열사이클이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-291",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "보일러 급수 중의 염류 등이 굳어서 내벽에 부착되어 보일러 열 전도와 물의 순환을 방해하며 내면의 수관벽을 과열시켜 파열을 일으키게 하는 원인이 되는 것은?",
+    "choices": [
+      "스케일",
+      "부식",
+      "포밍",
+      "캐리오버"
+    ],
+    "answer": 1,
+    "explanation": "스케일\n급수에 포함된 염류가 보일러 물의 증발에 의해 농축되고 가열되어서 용해도가 작은 것부터 순차적으로 침전하여 보일러 벽에 부착하는 현상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-292",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "발전 전력량 $E[\\text{kWh}]$, 연료 소비량 $W[\\text{kg}]$, 연료의 발열량 $C[\\text{kcal/kg}]$인 화력발전소의 열효율 $\\eta[\\%]$은?",
+    "choices": [
+      "$\\frac{860 E}{W C} \\times 100$",
+      "$\\frac{E}{W C} \\times 100$",
+      "$\\frac{E}{860 W C} \\times 100$",
+      "$\\frac{9.8 E}{W C} \\times 100$"
+    ],
+    "answer": 1,
+    "explanation": "발전소 열효율 $\\eta = \\frac{860 W}{m H} \\times 100[\\%]$\n여기서, $W$: 전력량[$\\text{kWh}$]\n$m$: 소비된 연료량[$\\text{kg}$]\n$H$: 연료의 열량[$\\text{kcal/kg}$]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-293",
+    "subject": "전력공학",
+    "q_type": "계산",
+    "question": "어느 화력발전소에서 $40,000[\\text{kWh}]$를 발전하는 데 발열량 $860[\\text{kcal/kg}]$의 석탄이 $60\\text{톤}$ 사용된다. 이 발전소의 열효율$[\\%]$은 약 얼마인가?",
+    "choices": [
+      "56.7",
+      "66.7",
+      "76.7",
+      "86.7"
+    ],
+    "answer": 2,
+    "explanation": "열효율 $\\eta = \\frac{860 W}{m H} \\times 100 = \\frac{860 \\times 40,000}{60 \\times 10^3 \\times 860} \\times 100 = 66.7[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-294",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 ( ㉠ ), ( ㉡ ), ( ㉢ )에 들어갈 내용으로 옳은 것은?\n\n원자력이란 일반적으로 무거운 원자핵이 핵분열하여 가벼운 핵으로 바뀌면서 발생하는 핵분열에너지를 이용하는 것이고, ( ㉠ ) 발전은 가벼운 원자핵을(과) ( ㉡ )하여 무거운 핵으로 바꾸면서 ( ㉢ ) 전·후의 질량 결손에 해당하는 방출에너지를 이용하는 방식이다.",
+    "choices": [
+      "㉠ 원자핵 융합, ㉡ 융합, ㉢ 결합",
+      "㉠ 핵결합, ㉡ 반응, ㉢ 융합",
+      "㉠ 핵융합, ㉡ 융합, ㉢ 핵반응",
+      "㉠ 핵반응, ㉡ 반응, ㉢ 결합"
+    ],
+    "answer": 3,
+    "explanation": "핵융합 발전은 가벼운 원자핵을 융합하여 무거운 핵으로 바꾸면서 핵반응 전·후의 질량 결손에 해당하는 방출에너지를 이용한다",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-295",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "비등수형 원자로의 특징에 대한 설명으로 틀린 것은?",
+    "choices": [
+      "증기발생기가 필요하다.",
+      "저농축 우라늄을 연료로 사용한다.",
+      "노심에서 비등을 일으킨 증기가 직접 터빈에 공급되는 방식이다.",
+      "가압수형 원자로에 비해 출력 밀도가 낮다."
+    ],
+    "answer": 1,
+    "explanation": "",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-296",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "원자력발전소에서 비등수형 원자로에 대한 설명으로 틀린 것은?",
+    "options": [
+      "① 연료로 농축 우라늄을 사용한다.",
+      "② 냉각재로 경수를 사용한다.",
+      "③ 물을 원자로 내에서 직접 비등시킨다.",
+      "④ 가압수형 원자로에 비해 노심의 출력밀도가 높다."
+    ],
+    "answer": 4,
+    "explanation": "비등수형 원자로의 특징\n• 원자로의 내부 증기를 직접 터빈에서 이용하기 때문에 증기발생기(열교환기)가 필요 없다.\n• 증기가 직접 터빈으로 들어가기 때문에 증기 누출을 철저히 방지해야 한다.\n• 순환 펌프로서는 급수 펌프만 있으면 되므로 소내용 동력이 적다.\n• 노심의 출력밀도가 낮기 때문에 같은 노출력의 원자로에서는 노심 및 압력용기가 커진다.\n• 원자력 용기 내에 기수분리기와 증기건조기가 설치되므로 용기의 높이가 커진다.\n• 연료는 저농축 우라늄(2~3[%])을 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-297",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "원자로의 감속재에 대한 설명으로 틀린 것은?",
+    "options": [
+      "① 감속능력이 클 것",
+      "② 원자 질량이 클 것",
+      "③ 사용 재료로 경수를 사용",
+      "④ 고속 중성자를 열 중성자로 바꾸는 작용"
+    ],
+    "answer": 2,
+    "explanation": "감속재는 고속 중성자를 열 중성자까지 감속시키기 위한 것으로, 중성자 흡수가 적고 탄성 산란에 의해 감속이 크다. 중수, 경수, 베릴륨, 흑연 등이 사용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-298",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "원자로의 냉각재가 갖추어야 할 조건이 아닌 것은?",
+    "options": [
+      "① 열용량이 적을 것",
+      "② 중성자의 흡수가 적을 것",
+      "③ 열전도율 및 열전달계수가 클 것",
+      "④ 방사능을 띠기 어려울 것"
+    ],
+    "answer": 1,
+    "explanation": "냉각재는 원자로에서 발생한 열에너지를 외부로 꺼내기 위한 매개체로 경수, 중수, 탄산가스, 헬륨, 액체 금속 유체(나트륨) 등으로 열용량이 커야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-299",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "다음 물질 중 제어봉 재료는?",
+    "options": [
+      "① 하프늄",
+      "② 스테인리스강",
+      "③ 나트륨",
+      "④ 경수"
+    ],
+    "answer": 1,
+    "explanation": "제어봉 재료는 카드뮴(Cd), 붕소(B), 하프늄(Hf) 등이 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-300",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "증식비가 1보다 큰 원자로는?",
+    "options": [
+      "① 경수로",
+      "② 흑연로",
+      "③ 중수로",
+      "④ 고속 증식로"
+    ],
+    "answer": 4,
+    "explanation": "고속 증식로는 중성자가 고속이므로 증식비가 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+]

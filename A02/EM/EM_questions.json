@@ -1,0 +1,2618 @@
+[
+  {
+    "id": "EM-001",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "공기 중 두 점전하 사이에 작용하는 힘이 5[N]이었다. 두 전하 사이에 유전체를 넣었더니 힘이 2[N]으로 되었다면, 유전체의 비유전율은?",
+    "choices": [
+      "① 2",
+      "② 2.5",
+      "③ 5",
+      "④ 7.5"
+    ],
+    "answer": 2,
+    "explanation": "쿨롱의 법칙(유전체를 넣은 경우)\n$$F = \\frac{1}{4\\pi\\varepsilon_0\\varepsilon_s} \\times \\frac{Q_1 Q_2}{r^2}$$\n전하량, 거리가 일정하므로, 힘과 비유전율은 반비례한다. 따라서 힘이 $\\frac{2}{5}$배로 줄어들었으므로, 비유전율은 그 역수인 $\\frac{5}{2}$배가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-002",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "진공 중 점 (1, 3)[m]에 $-2 \\times 10^{-9}[\\text{C}]$의 점전하가 있을 때, 점 (2, 1)[m]에 있는 $+1[\\text{C}]$의 점전하에 작용하는 힘[N]은? (단, $\\hat{x}$, $\\hat{y}$는 단위벡터이다.)",
+    "choices": [
+      "① -\\frac{36}{5\\sqrt{5}}\\hat{x} - \\frac{18}{5\\sqrt{5}}\\hat{y}",
+      "② -\\frac{18}{5\\sqrt{5}}\\hat{x} + \\frac{36}{5\\sqrt{5}}\\hat{y}",
+      "③ \\frac{36}{5\\sqrt{5}}\\hat{x} + \\frac{18}{5\\sqrt{5}}\\hat{y}",
+      "④ \\frac{18}{5\\sqrt{5}}\\hat{x} - \\frac{36}{5\\sqrt{5}}\\hat{y}"
+    ],
+    "answer": 2,
+    "explanation": "쿨롱의 법칙\n\n1) 힘의 크기\n$$F = 9 \\times 10^9 \\times \\frac{Q_1 Q_2}{r^2} = 9 \\times 10^9 \\times \\frac{(-2 \\times 10^{-9}) \\times (+1)}{(\\sqrt{5})^2} = -\\frac{18}{5} [\\text{N}] \\rightarrow \\therefore |F| = \\frac{18}{5} [\\text{N}]$$\n▶ 거리 $r = \\sqrt{(1-2)^2 + (3-1)^2} = \\sqrt{5} [\\text{m}]$\n\n2) 힘의 방향(단위벡터)\n① 벡터\n$$\\vec{F_0} = \\text{종점} - \\text{시점} = (1, 3) - (2, 1) = (-1, 2), \\quad \\therefore \\vec{F_0} = -\\hat{x} + 2\\hat{y}$$\n② 벡터의 크기\n$$|\\vec{F_0}| = \\sqrt{(-1)^2 + 2^2} = \\sqrt{5}$$\n③ 단위벡터\n$$f_0 = \\frac{\\vec{F_0}}{|\\vec{F_0}|} = \\frac{-\\hat{x} + 2\\hat{y}}{\\sqrt{5}} = -\\frac{1}{\\sqrt{5}}\\hat{x} + \\frac{2}{\\sqrt{5}}\\hat{y}$$\n\n3) 최종 힘의 벡터\n$$\\vec{F} = |F| \\times \\vec{f_0} = \\frac{18}{5} \\times \\left(-\\frac{1}{\\sqrt{5}}\\hat{x} + \\frac{2}{\\sqrt{5}}\\hat{y}\\right) = -\\frac{18}{5\\sqrt{5}}\\hat{x} + \\frac{36}{5\\sqrt{5}}\\hat{y} [\\text{N}]$$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      680,
+      340,
+      878
+    ],
+    "image": "EM/images/EM-002.webp"
+  },
+  {
+    "id": "EM-003",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "진공 중 한 변의 길이가 0.1[m]인 정삼각형의 꼭짓점 $A, B, C$에 $2 \\times 10^{-6}[\\text{C}]$의 점전하가 존재할 때, 점 $A$의 전하에 작용하는 힘[N]은?",
+    "choices": [
+      "① 1.8\\sqrt{2}",
+      "② 1.8\\sqrt{3}",
+      "③ 3.6\\sqrt{2}",
+      "④ 3.6\\sqrt{3}"
+    ],
+    "answer": 4,
+    "explanation": "쿨롱의 법칙\n$$F_A = \\sqrt{3}F = \\sqrt{3} \\times 9 \\times 10^9 \\times \\frac{(2 \\times 10^{-6}) \\times (2 \\times 10^{-6})}{0.1^2} = 3.6\\sqrt{3} [\\text{N}]$$",
+    "has_diagram": true,
+    "bbox": [
+      292,
+      215,
+      497,
+      344
+    ],
+    "image": "EM/images/EM-003.webp"
+  },
+  {
+    "id": "EM-004",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "질량 $m = 10^{-10}[\\text{kg}]$, 전하량 $Q = 10^{-8}[\\text{C}]$인 전하가 전기장에 의해 가속 운동하고 있다. 가속도가 $a = 10^2 i + 10^2 j [\\text{m/s}^2]$인 경우 전기장의 세기[V/m]는?",
+    "choices": [
+      "① i + j",
+      "② 10i + 10j",
+      "③ 10^2 i + 10^2 j",
+      "④ 10^3 i + 10^3 j"
+    ],
+    "answer": 1,
+    "explanation": "전계의 세기\n$$F = QE = ma$$\n$$\\therefore E = \\frac{ma}{Q} = \\frac{10^{-10} \\times (10^2 i + 10^2 j)}{10^{-8}} = i + j$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-005",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "공기 중 반지름 0.03[m] 구도체에 줄 수 있는 최대 전하[C]는? (단, 이 구도체 주위 공기에 대한 절연 내력은 $5 \\times 10^6[\\text{V/m}]$이다.)",
+    "choices": [
+      "① 2 × 10⁻⁵",
+      "② 2 × 10⁻⁶",
+      "③ 5 × 10⁻⁷",
+      "④ 5 × 10⁻⁸"
+    ],
+    "answer": 3,
+    "explanation": "전계의 세기\n$$E = 9 \\times 10^9 \\times \\frac{Q}{r^2} [\\text{V/m}]$$\n$$\\therefore Q = \\frac{E r^2}{9 \\times 10^9} = \\frac{5 \\times 10^6 \\times 0.03^2}{9 \\times 10^9} = 5 \\times 10^{-7} [\\text{C}]$$\n\n▶ 뿌빠에게 물어봐!\nQ 왜 절연내력이 전계인가요?\nA 절연내력은 매질(공기 등)이 절연 파괴를 일으키지 않고 견딜 수 있는 최대 전계의 세기입니다. 단위가 [V/m]인 이유도 전계와 같기 때문입니다. 결론적으로, 문제에서 [V/m] 단위가 보이면, 복잡하게 생각할 것 없이 전계라고 생각하면 됩니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-006",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "전기력선의 설명 중 틀린 것은?",
+    "options": [
+      "전기력선은 부전하에서 시작하여 정전하에서 끝난다.",
+      "전기력선은 전위가 높은 점에서 낮은 점으로 향한다.",
+      "진공 중 단위 양전하에서는 $\\frac{1}{\\varepsilon_0}$개의 전기력선이 나온다.",
+      "전기력선의 방향은 그 점의 전계 방향과 일치하고, 밀도는 그 점에서의 전계의 크기와 같다."
+    ],
+    "answer": 1,
+    "explanation": "전기력선의 성질\n전기력선은 정전하(+)에서 시작하여 부전하(-)에서 끝난다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-007",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "진공 중에 놓인 $+Q[\\text{C}]$의 전하에서 나오는 전기력선의 수는?",
+    "options": [
+      "$\\varepsilon_0$",
+      "$Q$",
+      "$\\frac{Q}{\\varepsilon_0}$",
+      "$\\frac{\\varepsilon_0}{Q}$"
+    ],
+    "answer": 3,
+    "explanation": "전기력선의 수\n$Q[\\text{C}]$에서 $\\frac{Q}{\\varepsilon}$개의 전기력선이 나온다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-008",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "어떤 대전체가 진공 중 전속이 $Q[\\text{C}]$이었다. 이 대전체를 비유전율 10인 유전체 속으로 가져갈 때, 전속$[\\text{C}]$은?",
+    "options": [
+      "$Q$",
+      "$10Q$",
+      "$\\frac{Q}{10}$",
+      "$\\varepsilon_0 Q$"
+    ],
+    "answer": 1,
+    "explanation": "전속 $Q[\\text{C}]$\n전기력선의 묶음을 전속이라 하며, 전하량이 $Q[\\text{C}]$이면 $Q$개의 전속이 발생하며, 전속은 전하량과 같다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-009",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "전속 밀도에 대한 설명으로 옳은 것은?",
+    "options": [
+      "전속은 스칼라이므로 전속 밀도도 스칼라이다.",
+      "전속 밀도는 유전체 내 분극 세기와 같다.",
+      "전속 밀도는 전계의 세기와 방향이 반대이다.",
+      "전속 밀도는 유전체와 관계없이 그 크기가 일정하다."
+    ],
+    "answer": 4,
+    "explanation": "전속 밀도\n유전율 $\\varepsilon$이 증가하면, 전기력선 $\\frac{Q}{\\varepsilon}$이 감소하여 전계 $E$가 감소한다. 따라서 전속 밀도 $D$는 일정하다.\n$$D(\\text{일정}) = \\varepsilon \\uparrow \\times E \\downarrow$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-010",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "자유 공간에서 점 $P(5, -2, 4)$에서의 전계가 $E = 6a_x - 2a_y + 3a_z [\\text{V/m}]$이다. 점 $P$에서의 면전하 밀도 $\\rho [\\text{C/m}^2]$는 얼마인가?",
+    "options": [
+      "$\\varepsilon_0$",
+      "$3\\varepsilon_0$",
+      "$5\\varepsilon_0$",
+      "$7\\varepsilon_0$"
+    ],
+    "answer": 4,
+    "explanation": "전속 밀도\n$D = \\varepsilon E = \\varepsilon_0 E$\n$= \\varepsilon_0 \\times \\sqrt{6^2 + (-2)^2 + 3^2} = 7\\varepsilon_0 [\\text{C/m}^2]$\n\n▶ 뿌빠에게 물어봐!\nQ 면전하 밀도를 구하라고 했는데, 왜 전속 밀도를 계산하나요?\nA 전속 밀도의 단위는 $[\\text{C/m}^2]$으로, 이는 단위면적당 전하량인 \"전하 밀도\"와 물리적으로 동일한 차원을 갖습니다. 따라서 문제에서 전하 밀도를 묻고 단위가 $[\\text{C/m}^2]$라면, 전속 밀도의 크기를 구하면 됩니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-011",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "전위경도 $V$와 전계 $E$ 사이의 관계식은?",
+    "options": [
+      "$E = \\text{grad } V$",
+      "$E = -\\text{div } V$",
+      "$E = -\\text{grad } V$",
+      "$E = \\text{div } V$"
+    ],
+    "answer": 3,
+    "explanation": "전계의 세기와 전위의 관계\n$$E = -\\nabla V = -\\text{grad } V$$\ngrad는 기울기, 변화율을 의미한다. 즉, 전계는 전위가 낮아지는 방향으로 형성됨을 의미한다. 그 결과, 전기력선은 전위가 높은 (+)전하에서 발생하고 전위가 낮은 (-)전하에서 소멸된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-012",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "$30[\\text{V/m}]$의 전계 내의 전위가 $80[\\text{V}]$되는 점에서, $1[\\text{C}]$의 전하를 전계 방향으로 $80[\\text{cm}]$ 이동한 경우 그 점의 전위$[\\text{V}]$는 얼마인가?",
+    "options": [
+      "9",
+      "28",
+      "56",
+      "104"
+    ],
+    "answer": 3,
+    "explanation": "전위\n$$\\Delta V = 30[\\text{V/m}] \\times 0.8[\\text{m}] = 24[\\text{V}]$$\n전하가 전계 방향으로 이동하면 전위는 감소한다.\n$$\\therefore 80 - 24 = 56[\\text{V}]$$",
+    "has_diagram": true,
+    "bbox": [
+      314,
+      507,
+      394,
+      892
+    ],
+    "image": "EM/images/EM-012.webp"
+  },
+  {
+    "id": "EM-013",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "진공 중에 있는 구도체에 일정 전하를 대전시킨 경우, 정전 에너지가 존재하는 것으로 옳은 것은?",
+    "options": [
+      "도체 내에만 존재한다.",
+      "도체 표면에만 존재한다.",
+      "도체 내외 모두 존재한다.",
+      "도체 표면과 외부 공간에 존재한다."
+    ],
+    "answer": 4,
+    "explanation": "(대전된) 도체의 성질\n도체 내부는 전계가 0이라 에너지가 없고, 전하가 있는 표면과 전기력선이 나가는 외부에만 에너지가 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-014",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "대전된 도체의 표면전하 밀도는 도체 표면의 모양에 따라 어떻게 분포되는가?",
+    "options": [
+      "표면전하 밀도는 뾰족할수록 커진다.",
+      "표면전하 밀도는 평면인 경우 가장 크다.",
+      "표면전하 밀도는 표면의 모양과 관계없다.",
+      "표면전하 밀도는 곡률이 커지면 작아진다."
+    ],
+    "answer": 1,
+    "explanation": "곡률과 전하 밀도의 관계\n뾰족할수록 전하 밀도는 커진다. 【예시】 피뢰침",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-015",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "다음 정전계 식 중에서 틀린 것은?\n($D$: 전속 밀도, $V$: 전위, $\\rho$: 공간(체적)전하 밀도, $\\varepsilon$: 유전율)",
+    "options": [
+      "라플라스의 방정식 : $\\nabla^2 V = 0$",
+      "포아송의 방정식 : $\\nabla^2 V = \\frac{\\rho}{\\varepsilon}$",
+      "가우스의 정리 : $\\text{div} D = \\rho$",
+      "발산의 정리 : $\\oint_S E \\cdot ds = \\oint_v \\text{div} E \\, dv$"
+    ],
+    "answer": 2,
+    "explanation": "포아송의 방정식\n$$\\nabla^2 V = -\\frac{\\rho_v}{\\varepsilon}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-016",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "진공 중에 반지름이 $\\frac{1}{50}\\,[\\text{m}]$인 내도체와, 내반지름이 $\\frac{1}{25}\\,[\\text{m}]$, 외반지름이 $\\frac{1}{20}\\,[\\text{m}]$인 외도체로 이루어진 동심구가 있다. 내도체에 $2\\times 10^{-10}\\,[\\text{C}]$의 전하를 주고 외도체의 전하를 $0\\,[\\text{C}]$으로 하였을 때, 내도체의 전위$[\\text{V}]$는?",
+    "options": [
+      "45",
+      "76",
+      "81",
+      "89"
+    ],
+    "answer": 3,
+    "explanation": "내도체 표면전위(내도체는 $+Q$, 외도체는 $0[\\text{C}]$)\n$$V_a = \\frac{Q}{4\\pi \\varepsilon}\\left(\\frac{1}{a} - \\frac{1}{b} + \\frac{1}{c}\\right)$$\n$$= 9\\times 10^9 \\times 2\\times 10^{-10} \\times \\left(\\frac{1}{\\frac{1}{50}} - \\frac{1}{\\frac{1}{25}} + \\frac{1}{\\frac{1}{20}}\\right)$$\n$$= 81\\,[\\text{V}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-017",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "진공 중에 반지름이 $\\frac{1}{50}\\,[\\text{m}]$인 내도체와, 내반지름이 $\\frac{1}{25}\\,[\\text{m}]$, 외반지름이 $\\frac{1}{20}\\,[\\text{m}]$인 외도체로 이루어진 동심구가 있다. 내도체에 $2\\times 10^{-10}\\,[\\text{C}]$의 전하를 주고 외도체를 접지할 경우, 내도체의 전위$[\\text{V}]$는?",
+    "options": [
+      "15",
+      "30",
+      "45",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "내도체 표면전위(내도체는 $+Q$, 외도체는 접지)\n$$V_a = \\frac{Q}{4\\pi\\varepsilon}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$$\n$$= 9\\times 10^9 \\times 2\\times 10^{-10} \\times \\left(\\frac{1}{\\frac{1}{50}} - \\frac{1}{\\frac{1}{25}}\\right)$$\n$$= 45\\,[\\text{V}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-018",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "다음 중 거리 $r$과 반비례 관계인 것은?",
+    "options": [
+      "무한장 직선전하에 의한 전계",
+      "전기 쌍극자에 의한 전위",
+      "전기 쌍극자에 의한 전계",
+      "구도체 전하에 의한 전계"
+    ],
+    "answer": 1,
+    "explanation": "선전하(무한 직선 전하)에 의한 전계의 세기\n$$E = \\frac{\\lambda}{2\\pi \\varepsilon r} \\rightarrow \\therefore E \\propto \\frac{1}{r}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-019",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "축이 무한히 길고 반지름이 $a\\,[\\text{m}]$인 원주 내부에 전하가 균일하게 분포되어 있다. 반지름 $r(>a)\\,[\\text{m}]$인 동심원통면 위의 한 점에서 전계의 세기 $E\\,[\\text{V/m}]$는 얼마인가? (단, 원주의 단위 길이당 전하량은 $\\lambda\\,[\\text{C/m}]$이다.)",
+    "options": [
+      "$\\frac{\\lambda}{\\varepsilon_0}$",
+      "$\\frac{\\lambda}{\\pi a}$",
+      "$\\frac{\\lambda}{2\\pi\\varepsilon_0}$",
+      "$\\frac{\\lambda}{2\\pi\\varepsilon_0 r}$"
+    ],
+    "answer": 4,
+    "explanation": "선전하(원주)에 의한 외부 전계의 세기\n$$E = \\frac{\\lambda}{2\\pi\\varepsilon r}$$\n\n▶ 뿌빠에게 물어봐!\nQ 원주의 전계 세기를 구할 때 선전하 공식을 사용하는 이유가 무엇인가요?\nA 멀리서 원주도 결국 하나의 '선'처럼 보이기 때문입니다!",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-020",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "선전하 밀도 $\\rho\\,[\\text{C/m}]$를 갖는 코일이 반원 형태일 때, 반원의 중심에서의 전계 세기$[\\text{V/m}]$는 얼마인가? (단, 반지름은 $r\\,[\\text{m}]$이다.)",
+    "options": [
+      "$\\frac{\\rho}{2\\pi \\varepsilon r}$",
+      "$\\frac{\\rho}{4\\pi \\varepsilon r}$",
+      "$\\frac{\\rho}{8\\pi \\varepsilon r}$",
+      "$\\frac{\\rho}{16\\pi \\varepsilon r}$"
+    ],
+    "answer": 1,
+    "explanation": "선전하에 의한 전계의 세기\n$$E = \\frac{\\lambda}{2\\pi\\varepsilon r}$$\n\n【DAY 09 28번 문제와 비교】\n▶ \"전계 vs 자계\" 반원 공식 정리\n| 전계의 세기 | 자계의 세기 |\n| :--- | :--- |\n| 선전하와 동일 | 원형 코일의 $\\frac{1}{2}$배 |\n| $E = \\frac{\\lambda}{2\\pi\\varepsilon r}$ | $H = \\frac{NI}{2a}\\times\\frac{1}{2}$ |",
+    "has_diagram": true,
+    "bbox": [
+      467,
+      507,
+      585,
+      887
+    ],
+    "image": "EM/images/EM-020.webp"
+  },
+  {
+    "id": "EM-021",
+    "q_number": 21,
+    "q_type": "계산",
+    "question": "그림과 같이 $z=0$ 평면 위에 반지름 $a[\\text{m}]$인 원형 도선이 놓여 있다. 선전하 밀도가 균일하게 $\\lambda[\\text{C/m}]$인 경우, $z=h[\\text{m}]$ 위치의 전위$[\\text{V}]$는?",
+    "options": [
+      "① $\\frac{\\lambda a}{2\\varepsilon_0 \\sqrt{a^2+h^2}}$",
+      "② $\\frac{\\lambda h}{2\\varepsilon_0 (a^2+h^2)}$",
+      "③ $\\frac{\\lambda a}{2\\varepsilon_0 (a^2+h^2)}$",
+      "④ $\\frac{\\lambda h}{2\\varepsilon_0 \\sqrt{a^2+h^2}}$"
+    ],
+    "answer": 1,
+    "explanation": "선전하 밀도에 의한 전위\n$$V = \\frac{Q}{4\\pi\\varepsilon_0 r} = \\frac{\\lambda \\times 2\\pi a}{4\\pi\\varepsilon_0 \\sqrt{a^2+h^2}} = \\frac{\\lambda a}{2\\varepsilon_0 \\sqrt{a^2+h^2}}$$\n▶ $\\lambda = \\frac{Q}{l} \\rightarrow Q = \\lambda l = \\lambda \\times 2\\pi a$",
+    "has_diagram": true,
+    "bbox": [
+      197,
+      210,
+      342,
+      452
+    ],
+    "image": "EM/images/EM-021.webp"
+  },
+  {
+    "id": "EM-022",
+    "q_number": 22,
+    "q_type": "이론",
+    "question": "면전하 밀도가 $\\rho_s[\\text{C/m}^2]$인 무한히 넓은 도체판에서 $R[\\text{m}]$ 떨어진 지점에서의 전계의 세기 $[\\text{V/m}]$는 얼마인가?",
+    "options": [
+      "① $\\frac{\\rho_s}{\\varepsilon_0}$",
+      "② $\\frac{\\rho_s}{2\\varepsilon_0}$",
+      "③ $\\frac{\\rho_s}{2R}$",
+      "④ $\\frac{\\rho_s}{4R}$"
+    ],
+    "answer": 2,
+    "explanation": "무한 평면에 의한 전계의 세기\n$$E = \\frac{\\sigma}{2\\varepsilon} \\text{ (거리 무관)}$$\n무한 도체 \"표면\"이라는 말이 없으므로, 무한히 넓은 도체판은 무한 평면으로 해석한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-023",
+    "q_number": 23,
+    "q_type": "이론",
+    "question": "전하 밀도 $[\\text{C/m}^2]$를 가진 무한 판상 전하분포에 의해 형성되는 임의 지점의 전장에 대한 설명 중 옳지 않은 것은?",
+    "options": [
+      "① 전장의 세기는 매질에 따라 변한다.",
+      "② 전장의 세기는 거리 $r$에 반비례 한다.",
+      "③ 전장의 세기는 전하 밀도 $\\rho_s$에 비례한다.",
+      "④ 전장은 판에 수직방향으로만 존재한다."
+    ],
+    "answer": 2,
+    "explanation": "무한 평면에 의한 전계의 세기\n$$E = \\frac{\\sigma}{2\\varepsilon} \\text{ (거리 무관)}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-024",
+    "q_number": 24,
+    "q_type": "계산",
+    "question": "진공 중 서로 $4[\\text{m}]$ 떨어져 있는 두 개의 무한 평판 도체에 각각 $+4[\\text{C/m}^2]$, $-4[\\text{C/m}^2]$의 전하를 주었을 때, 두 도체 사이의 전위차는 약 몇 $[\\text{V}]$인가?",
+    "options": [
+      "① $1.8 \\times 10^3$",
+      "② $1.8 \\times 10^6$",
+      "③ $1.8 \\times 10^9$",
+      "④ $1.8 \\times 10^{12}$"
+    ],
+    "answer": 4,
+    "explanation": "무한 평면 사이의 전위\n$$V = \\frac{\\sigma}{\\varepsilon_0} d = \\frac{4}{8.855 \\times 10^{-12}} \\times 4 = 1.8 \\times 10^{12}[\\text{V}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-025",
+    "q_number": 25,
+    "q_type": "이론",
+    "question": "전기 쌍극자에 관한 설명으로 옳지 못한 것은?",
+    "options": [
+      "① 전계의 세기는 거리의 세제곱에 반비례한다.",
+      "② 전계의 세기는 주위 매질에 따라 달라진다.",
+      "③ 전계의 세기는 쌍극자 모멘트에 비례한다.",
+      "④ 쌍극자의 전위는 거리에 반비례한다."
+    ],
+    "answer": 4,
+    "explanation": "전기 쌍극자에 의한 전위\n$$V = \\frac{M \\cos\\theta}{4\\pi\\varepsilon r^2} [\\text{V}] \\rightarrow \\text{거리의 제곱에 반비례}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-026",
+    "q_number": 26,
+    "q_type": "이론",
+    "question": "쌍극자 모멘트가 $M[\\text{C}\\cdot\\text{m}]$인 전기 쌍극자에 의해 임의의 점 $P$에서 전계의 세기는 전기 쌍극자의 중심에서 축 방향과 점 $P$를 잇는 선분 사이의 각$[\\text{rad}]$이 얼마일 때 최대가 되는가?",
+    "options": [
+      "① $0$",
+      "② $\\frac{\\pi}{6}$",
+      "③ $\\frac{\\pi}{4}$",
+      "④ $\\frac{\\pi}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "전기 쌍극자에 의한 전계\n$$E = \\frac{M}{4\\pi\\varepsilon r^3}\\sqrt{1+3\\cos^2\\theta} [\\text{V/m}]$$\n▶ $\\theta = 0^\\circ$일 때, $\\cos 0^\\circ = 1$이므로 최대\n$\\theta = 90^\\circ$일 때, $\\cos 90^\\circ = 0$이므로 최소",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-027",
+    "q_number": 27,
+    "q_type": "이론",
+    "question": "공기 중에 반지름 $a[\\text{m}]$의 독립 금속구의 정전용량$[\\text{F}]$은?",
+    "options": [
+      "① $2\\pi\\varepsilon_0 a$",
+      "② $4\\pi\\varepsilon_0 a$",
+      "③ $6\\pi\\varepsilon_0 a$",
+      "④ $8\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 2,
+    "explanation": "구도체의 정전용량\n$$C = 4\\pi\\varepsilon_0 a$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-028",
+    "q_number": 28,
+    "q_type": "계산",
+    "question": "내도체의 반지름이 $\\frac{1}{4\\pi\\varepsilon}[\\text{cm}]$, 외도체의 반지름이 $\\frac{1}{\\pi\\varepsilon}[\\text{cm}]$인 동심구 사이를 유전율 $\\varepsilon[\\text{F/m}]$인 매질로 채운 경우, 내도체와 외도체 사이의 정전용량$[\\text{F}]$은 얼마인가?",
+    "options": [
+      "① $\\frac{1}{2}$",
+      "② $\\frac{4}{3} \\times 10^{-2}$",
+      "③ $\\frac{3}{4}$",
+      "④ $10^{-2}$"
+    ],
+    "answer": 2,
+    "explanation": "내도체와 외도체 사이 정전용량\n$$C = \\frac{4\\pi\\varepsilon}{\\frac{1}{a} - \\frac{1}{b}} = \\frac{4\\pi\\varepsilon}{\\frac{1}{\\frac{1}{4\\pi\\varepsilon} \\times 10^{-2}} - \\frac{1}{\\frac{1}{\\pi\\varepsilon} \\times 10^{-2}}} = \\frac{4}{3} \\times 10^{-2} [\\text{F}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-029",
+    "q_number": 29,
+    "q_type": "계산",
+    "question": "동심 구형 콘덴서의 내외 반지름을 각각 5배로 증가시키면 정전용량은 몇 배로 증가하는가?",
+    "options": [
+      "① $5$",
+      "② $10$",
+      "③ $15$",
+      "④ $25$"
+    ],
+    "answer": 1,
+    "explanation": "내도체와 외도체 사이 정전용량\n$$C_1 = \\frac{4\\pi\\varepsilon ab}{b - a}$$\n내외 반지름을 각각 5배로 증가시켰을 때의 새로운 정전용량을 $C_2$라고 하면,\n$$\\therefore C_2 = \\frac{4\\pi\\varepsilon(5a)(5b)}{5(b - a)} = 5 \\times \\frac{4\\pi\\varepsilon ab}{b - a} = 5C_1$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-030",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question_number": 30,
+    "question": "내부 원통의 반지름이 $a$, 외부 원통의 반지름이 $b$인 동축 원통 콘덴서의 내외 원통 사이에 공기를 넣었을 때 정전용량이 $C_1$이었다. 내외 반지름을 모두 3배로 늘리고 공기 대신 비유전율이 3인 유전체를 넣었을 경우의 정전용량 $C_2$는?",
+    "options": [
+      "① $C_2 = \\frac{C_1}{9}$",
+      "② $C_2 = 9C_1$",
+      "③ $C_2 = 3C_1$",
+      "④ $C_2 = \\frac{C_1}{3}$"
+    ],
+    "answer": "③",
+    "explanation": "동심원통, 동축케이블의 정전용량\n$C_1 = \\frac{2\\pi\\varepsilon}{\\ln\\frac{b}{a}}$\n\n내외 반지름을 각각 3배로 증가시켰을 때의 새로운 정전용량을 $C_2$라고 하면,\n$\\therefore C_2 = \\frac{2\\pi(3\\varepsilon)}{\\ln\\frac{3b}{3a}} = 3 \\times \\frac{2\\pi\\varepsilon}{\\ln\\frac{b}{a}} = 3C_1$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-031",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question_number": 31,
+    "question": "진공 중에서 반지름이 각각 2[mm]인 두 개의 무한 길이 원통 도체를 중심 간격 2[m]로 서로 평행하게 배치하였다. 이때 선로의 1[km]당 정전용량은 약 몇 [$\\mu\\text{F}$]인가?",
+    "options": [
+      "① $1 \\times 10^{-3}$",
+      "② $2 \\times 10^{-3}$",
+      "③ $4 \\times 10^{-3}$",
+      "④ $8 \\times 10^{-3}$"
+    ],
+    "answer": "③",
+    "explanation": "평행 전선 사이의 정전용량\n$C = \\frac{\\pi\\varepsilon_0}{\\ln\\frac{d}{a}} = \\frac{\\pi \\times 8.855 \\times 10^{-12}}{\\ln\\frac{2}{2 \\times 10^{-3}}}$\n$= 4 \\times 10^{-12} [\\text{F/m}]$\n$= 4 \\times 10^{-12} \\times 10^6 = 4 \\times 10^{-6} [\\mu\\text{F/m}]$\n$= 4 \\times 10^{-6} \\times 10^3 = 4 \\times 10^{-3} [\\mu\\text{F/km}]$\n\n▶ 뿌빠에게 물어봐!\nQ 단위 변환이 헷갈려요!\nA\n1) 큰 단위 → 작은 단위 변환 시 수치는 커집니다.\n• 1[km] → 1000[m]\n• 1[F] → $10^6[\\mu\\text{F}]$\n2) 분모에 있는 단위가 커질 때\n문제에서 구한 값은 1[m]당 값입니다. 이를 1[km]당 값으로 바꾼다는 것은 기준이 되는 선로의 길이가 1000배 길어졌다는 뜻입니다. 따라서 값도 1000배 커집니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-032",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question_number": 32,
+    "question": "반지름이 30[cm]인 원판 전극의 평행판 콘덴서가 있다. 전극의 간격이 0.1[cm]이며 전극 사이 유전체의 비유전율이 4라고 한다. 이 콘덴서의 정전용량은 약 몇 [$\\mu\\text{F}$]인가?",
+    "options": [
+      "① 0.01",
+      "② 0.02",
+      "③ 0.04",
+      "④ 0.06"
+    ],
+    "answer": "①",
+    "explanation": "(무한 평면 사이)(평행판 콘덴서)의 정전용량\n$C = \\varepsilon\\frac{S}{d} = \\varepsilon_0 \\varepsilon_s \\frac{S}{d}$\n$= 8.855 \\times 10^{-12} \\times 4 \\times \\frac{\\pi \\times (0.3)^2}{0.1 \\times 10^{-2}} \\times 10^6$\n$= 0.01 [\\mu\\text{F}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-033",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question_number": 33,
+    "question": "내구 반지름 2[cm], 외구 반지름 3[cm]인 동심 구도체 간의 고유저항이 $1.884 \\times 10^2 [\\Omega\\cdot\\text{m}]$인 저항 물질로 채워져 있을 때, 내구와 외구 사이의 합성저항은 약 몇 [$\\Omega$]인가?",
+    "options": [
+      "① 25",
+      "② 70",
+      "③ 250",
+      "④ 700"
+    ],
+    "answer": "③",
+    "explanation": "내구와 외구 사이 저항\n$R = \\frac{\\rho}{4\\pi}\\left(\\frac{1}{a} - \\frac{1}{b}\\right)$\n$= \\frac{1.884 \\times 10^2}{4\\pi}\\left(\\frac{1}{0.02} - \\frac{1}{0.03}\\right)$\n$= 250 [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-001",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "3개의 콘덴서 $C_1 = 1[\\mu\\text{F}]$, $C_2 = 2[\\mu\\text{F}]$, $C_3 = 3[\\mu\\text{F}]$를 직렬 연결 후 600[V]의 전압을 인가하는 경우, $C_1$ 양단 사이에 걸리는 전압은 약 몇 [V]인가?",
+    "options": [
+      "① 62",
+      "② 168",
+      "③ 327",
+      "④ 482"
+    ],
+    "answer": "③",
+    "explanation": "콘덴서의 직렬 연결\n$Q=CV$에서 전하량이 일정하므로 전압은 정전용량에 반비례하여 분배된다.\n각 정전용량의 비가 $C_1 : C_2 : C_3 = 1 : 2 : 3$이므로, 전압의 분배비율은 그 역수의 비와 같다.\n$$V_1 : V_2 : V_3 = 1 : \\frac{1}{2} : \\frac{1}{3}$$\n이를 정수비로 나타내기 위해 각 항에 최소 공배수 6을 곱하면,\n$$V_1 : V_2 : V_3 = 6 : 3 : 2$$\n이때 $C_1$에 걸리는 전압 $V_1$을 계산하면,\n$$\\therefore V_1 = 600 \\times \\frac{6}{6+3+2} \\fallingdotseq 327[\\text{V}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-002",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "정전용량이 2[F]인 공기 콘덴서 $A$와 4[F]인 공기 콘덴서 $B$가 있다. 두 콘덴서를 직렬로 접속했을 때의 합성 정전용량을 $C_1$[F]이라 하고, $A$ 콘덴서를 비유전율이 2인 매질로 채운 뒤 $B$와 직렬로 접속했을 때의 합성 정전용량을 $C_2$[F]이라 할 때, $C_1$[F]과 $C_2$[F]의 관계로 옳은 것을 고르면?",
+    "options": [
+      "① $C_2 = \\frac{1}{3} C_1$",
+      "② $C_2 = \\frac{3}{2} C_1$",
+      "③ $C_2 = \\frac{1}{4} C_1$",
+      "④ $C_2 = \\frac{2}{3} C_1$"
+    ],
+    "answer": "②",
+    "explanation": "콘덴서의 직렬 연결\n1) $C_1$ 계산하기\n$C_{A0} = 2[\\text{F}], C_B = 4[\\text{F}]$\n$$C_1 = \\frac{C_{A0} C_B}{C_{A0} + C_B} = \\frac{2 \\times 4}{2 + 4} = \\frac{8}{6} = \\frac{4}{3}[\\text{F}]$$\n\n2) $C_2$ 계산하기\n$C_A = 2 \\times 2 = 4[\\text{F}], C_B = 4[\\text{F}]$\n$$C_2 = \\frac{C_A C_B}{C_A + C_B} = \\frac{4 \\times 4}{4 + 4} = \\frac{16}{8} = 2[\\text{F}]$$\n\n3) $C_1$과 $C_2$의 관계 도출\n$$\\frac{C_2}{C_1} = \\frac{2}{\\frac{4}{3}} = \\frac{6}{4} = \\frac{3}{2} \\quad \\therefore C_2 = \\frac{3}{2} C_1$$\n\n▶정전용량은 유전율에 비례한다. $\\left(\\because C = \\varepsilon \\frac{S}{d}\\right)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-003",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "두 개의 콘덴서를 직렬접속하고 직류전압을 인가 시 설명으로 틀린 것은?",
+    "options": [
+      "① 정전용량이 작은 콘덴서에 전압이 많이 걸린다.",
+      "② 합성 정전용량은 각 콘덴서의 정전용량의 합과 같다.",
+      "③ 합성 정전용량은 각 콘덴서의 정전용량보다 작아진다.",
+      "④ 각 콘덴서의 두 전극에 정전유도에 의하여 정·부의 동일한 전하가 나타나고 전하량은 일정하다."
+    ],
+    "answer": "②",
+    "explanation": "콘덴서의 직렬 연결\n콘덴서 직렬 연결 시 합성 정전용량의 식은 아래와 같다.\n$$C = \\frac{1}{\\frac{1}{C_1} + \\frac{1}{C_2}} = \\frac{C_1 C_2}{C_1 + C_2}[\\text{F}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-004",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "정전용량이 $C$인 커패시터에 전압 $V$를 인가한 후, 정전용량이 $2C$인 커패시터를 병렬로 연결하면 연결 후의 단자 전압은?",
+    "options": [
+      "① $\\frac{V}{5}$",
+      "② $3V$",
+      "③ $5V$",
+      "④ $\\frac{V}{3}$"
+    ],
+    "answer": "④",
+    "explanation": "콘덴서의 병렬 연결\n1) 초기 상태(전하량 보존)\n$Q = CV$\n정전용량과 인가한 전압이 일정하므로 병렬로 새 커패시터를 연결해도 전하량은 일정하다.\n\n2) 병렬 연결 후 상태\n$C_{\\text{Total}} = C + 2C = 3C$\n\n3) 최종 전압 계산\n전하량이 일정하므로 전압은 정전용량에 반비례한다. 정전용량이 3배가 되었으므로 전압은 $\\frac{1}{3}$배가 된다.\n\n▶ 뿌빠에게 물어봐!\nQ 왜 전압이 낮아지나요?\nA 콘덴서를 추가로 병렬 연결하면 전압이 같아질 때까지 정전용량에 비례하여 전하가 이동합니다. 이로 인해 각 콘덴서의 전하량이 감소하여 전압도 낮아집니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-005",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "정전용량이 $C_0 [\\mu\\text{F}]$인 평행판의 공기 커패시터가 있다. 두 극판 사이에 극판과 평행한 방향으로 절반을 비유전율이 $\\varepsilon_r$인 유전체로 채우면 커패시터의 정전용량$[\\mu\\text{F}]$은 약 얼마인가?",
+    "options": [
+      "\\frac{8C_0}{1 + \\frac{1}{\\varepsilon_r}}",
+      "\\frac{4C_0}{1 + \\frac{1}{\\varepsilon_r}}",
+      "\\frac{2C_0}{1 + \\frac{1}{\\varepsilon_r}}",
+      "\\frac{C_0}{1 + \\frac{1}{\\varepsilon_r}}"
+    ],
+    "answer": 3,
+    "explanation": "유전체 삽입 시(직렬 연결)\n1) 초기 상태\n$$C_0 = \\varepsilon_0 \\frac{S}{d}$$\n\n2) 유전체 삽입 후 상태(직렬 연결)\n극판과 평행하게 유전체로 채우면 두 개의 커패시터가 위아래로 쌓인 직렬 연결 형태가 된다.\n• 상부 커패시터($C_1$, 공기)\n간격은 $\\frac{d}{2}$, 유전율은 $\\varepsilon_0$\n$$\\therefore C_1 = \\varepsilon_0 \\frac{S}{\\frac{d}{2}} = 2 \\times \\varepsilon_0 \\frac{S}{d} = 2C_0$$\n• 하부 커패시터($C_2$, 유전체)\n간격은 $\\frac{d}{2}$, 유전율은 $\\varepsilon_0\\varepsilon_r$\n$$\\therefore C_2 = \\varepsilon_0\\varepsilon_r \\frac{S}{\\frac{d}{2}} = 2\\varepsilon_r \\times \\varepsilon_0 \\frac{S}{d} = 2\\varepsilon_r C_0$$\n\n3) 합성 정전용량\n$$C_{total} = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{2C_0 \\times 2\\varepsilon_r C_0}{2C_0 + 2\\varepsilon_r C_0} = \\frac{2C_0 \\times 2\\varepsilon_r C_0}{2C_0(1 + \\varepsilon_r)}$$\n$$= \\frac{2\\varepsilon_r C_0}{1 + \\varepsilon_r} \\times \\frac{\\frac{1}{\\varepsilon_r}}{\\frac{1}{\\varepsilon_r}} = \\frac{2C_0}{1 + \\frac{1}{\\varepsilon_r}}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-006",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "1[kV]로 충전된 콘덴서의 정전 에너지가 1[J]인 경우, 이 콘덴서의 정전용량$[\\mu\\text{F}]$은 얼마인가?",
+    "options": [
+      "2",
+      "5",
+      "10",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "콘덴서의 정전용량\n정전 에너지 $W = \\frac{1}{2}CV^2 [\\text{J}]$\n$$\\therefore C = \\frac{2W}{V^2} = \\frac{2 \\times 1}{1000^2} \\times 10^6 = 2 [\\mu\\text{F}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-007",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "간격 $d\\,[\\text{m}]$의 평행판 도체에 $V\\,[\\text{V}]$의 전위차를 주었을 때 음극 도체판을 초속도 0으로 출발한 전자 $e\\,[\\text{C}]$가 양극 도체판에 도달할 때의 속도 $[\\text{m/s}]$는? (단, $m\\,[\\text{kg}]$은 전자의 질량이다.)",
+    "options": [
+      "\\sqrt{\\frac{e\\,V}{2m}}",
+      "\\sqrt{\\frac{2e\\,V}{m}}",
+      "\\frac{2e\\,V}{m}",
+      "\\sqrt{\\frac{e\\,V}{m}}"
+    ],
+    "answer": 2,
+    "explanation": "전자의 속도\n1) 전기에너지\n전하(전자)가 전위차를 이동할 때의 일\n$$W = QV = eV [\\text{J}]$$\n\n2) 운동에너지\n질량 $m$인 물체가 속도 $v$로 움직일 때의 에너지\n$$W = \\frac{1}{2}mv^2 [\\text{J}]$$\n\n3) 전자의 속도\n에너지 보존 법칙에 의해 전기에너지와 운동에너지의 크기는 동일하다.\n$$W = eV = \\frac{1}{2}mv^2 \\rightarrow v^2 = \\frac{2e\\,V}{m}$$\n$$\\therefore v = \\sqrt{\\frac{2e\\,V}{m}}\\,[\\text{m/s}]$$\n\n▶ 뿌빠에게 물어봐!\nQ 아니, 앞에서 분명 $W = \\frac{1}{2}QV$라면서요! 왜 여기선 $W = QV$인가요?\nA 핵심은 전하가 이동하느냐, 전하가 쌓이느냐의 차이입니다. 아래 표를 참고해주세요!\n\n| $W = QV$ | $W = \\frac{1}{2}QV$ |\n| :--- | :--- |\n| 전위차가 있는 두 점 사이를 전하가 이동할 때 한 일 | 콘덴서에 저장(축적)되는 에너지 |",
+    "has_diagram": true,
+    "bbox": [
+      798,
+      62,
+      908,
+      442
+    ],
+    "image": "EM/images/EM-007.webp"
+  },
+  {
+    "id": "EM-008",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "정전용량이 $0.5\\,[\\mu\\text{F}]$, $1\\,[\\mu\\text{F}]$인 콘덴서에 각각 $2 \\times 10^{-4}\\,[\\text{C}]$ 및 $3 \\times 10^{-4}\\,[\\text{C}]$의 전하를 주고 극성을 동일하게 하여 병렬로 연결할 때 콘덴서에 축적되는 에너지$[\\text{J}]$는 약 얼마인가?",
+    "options": [
+      "0.042",
+      "0.053",
+      "0.083",
+      "0.128"
+    ],
+    "answer": 3,
+    "explanation": "콘덴서에 축적되는 에너지\n1) 합성 정전용량\n$$C_{Total} = 0.5 + 1 = 1.5\\,[\\mu\\text{F}]$$\n\n2) 총 전하량\n$$Q_{Total} = (2 \\times 10^{-4}) + (3 \\times 10^{-4}) = 5 \\times 10^{-4}\\,[\\text{C}]$$\n\n3) 콘덴서에 축적되는 에너지\n$$W = \\frac{Q_{Total}^2}{2C_{Total}} = \\frac{(5 \\times 10^{-4})^2}{2 \\times (1.5 \\times 10^{-6})} = 0.083\\,[\\text{J}]$$\n\n▶ 뿌빠에게 물어봐!\nQ 각각의 에너지를 따로 구해서 더하면 왜 답이 달라지나요?\nA 문제에서 묻는 것은 \"병렬 연결 후\"의 에너지이기 때문입니다. 전하를 충전한 두 콘덴서를 병렬로 연결하면, 두 콘덴서의 전압이 같아질 때까지 전하가 이동(재분배)하게 됩니다. 이 과정에서 전하량의 구성이 변하므로, 연결 전의 각각의 에너지를 합산한 값과는 차이가 발생합니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-009",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "유전율이 9이며 전계의 세기가 100[V/m]인 유전체 내부에 저장되는 에너지의 밀도[J/m³]는 얼마인가?",
+    "options": [
+      "4.5 × 10³",
+      "4.5 × 10⁴",
+      "9 × 10³",
+      "9 × 10⁴"
+    ],
+    "answer": 2,
+    "explanation": "단위 체적당 저장되는 정전 에너지\n$$W = \\frac{1}{2} \\varepsilon E^2$$\n$$= \\frac{1}{2} \\times 9 \\times 100^2 = 4.5 \\times 10^4 [\\text{J/m}^3]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-010",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "평행판 커패시터에 어떤 유전체를 넣었을 경우, 전속 밀도가 4.8 × 10⁻⁷[C/m²]이고 단위 체적당 정전 에너지가 5.3 × 10⁻³[J/m³]이었다. 이 유전체의 유전율[F/m]은?",
+    "options": [
+      "1.17 × 10⁻¹¹",
+      "2.17 × 10⁻¹¹",
+      "3.17 × 10⁻¹¹",
+      "4.17 × 10⁻¹¹"
+    ],
+    "answer": 2,
+    "explanation": "단위 체적당 저장되는 정전 에너지\n$$W = \\frac{D^2}{2\\varepsilon} \\rightarrow \\varepsilon = \\frac{D^2}{2W}$$\n$$\\therefore \\text{유전율 } \\varepsilon = \\frac{D^2}{2W} = \\frac{(4.8 \\times 10^{-7})^2}{2 \\times (5.3 \\times 10^{-3})}$$\n$$= 2.17 \\times 10^{-11} [\\text{F/m}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-011",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "반지름 a[m]인 구도체에 전하 Q[C]가 주어진 경우, 구도체 표면에 작용하는 정전 응력[N/m²]은?",
+    "options": [
+      "\\frac{Q^2}{4\\pi^2 \\varepsilon_0 a^4}",
+      "\\frac{Q^2}{8\\pi^2 \\varepsilon_0 a^4}",
+      "\\frac{Q^2}{16\\pi^2 \\varepsilon_0 a^4}",
+      "\\frac{Q^2}{32\\pi^2 \\varepsilon_0 a^4}"
+    ],
+    "answer": 4,
+    "explanation": "정전 응력\n$$F = \\frac{1}{2} \\varepsilon E^2 = \\frac{1}{2} \\varepsilon_0 \\left( \\frac{1}{4\\pi \\varepsilon_0} \\times \\frac{Q}{a^2} \\right)^2$$\n$$= \\frac{Q^2}{32\\pi^2 \\varepsilon_0 a^4}$$\n\n▶ 반지름 a[m]인 구도체 표면의 전계의 세기\n$$E = \\frac{1}{4\\pi \\varepsilon} \\times \\frac{Q}{a^2}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-012",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "무한히 넓은 두 장의 도체판을 d[m]의 간격으로 평행하게 놓은 후, 두 판 사이에 V[V]의 전압을 가할 때 도체판의 단위 면적당 작용하는 힘[N/m²]은?",
+    "options": [
+      "f = \\frac{1}{2} \\varepsilon_0 \\frac{V^2}{d}",
+      "f = \\varepsilon_0 \\frac{V^2}{d}",
+      "f = \\frac{1}{2} \\varepsilon_0 \\left( \\frac{V}{d} \\right)^2",
+      "f = \\frac{1}{2} \\frac{1}{\\varepsilon_0} \\left( \\frac{V}{d} \\right)^2"
+    ],
+    "answer": 3,
+    "explanation": "단위 면적당 정전 흡인력\n$$F = \\frac{1}{2} \\varepsilon E^2 = \\frac{1}{2} \\varepsilon_0 \\left( \\frac{V}{d} \\right)^2 [\\text{N/m}^2]$$\n$$\\left( \\because V = Ed \\rightarrow E = \\frac{V}{d} \\right)$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-013",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "면적이 0.02[m²]이고, 판 사이 간격이 0.03[m]이며 공기로 채워진 평행 평판 커패시터에 1 × 10⁻⁶[C]의 전하를 충전할 때 두 판 사이에 작용하는 힘의 크기[N]는?",
+    "options": [
+      "1.43",
+      "1.58",
+      "2.28",
+      "2.82"
+    ],
+    "answer": 4,
+    "explanation": "두 판 사이에 작용하는 힘[N]\n$$F = \\frac{D^2}{2\\varepsilon} \\times S = \\frac{\\left(\\frac{Q}{S}\\right)^2}{2\\varepsilon} \\times S$$\n$$= \\frac{\\left(\\frac{1 \\times 10^{-6}}{0.02}\\right)^2}{2 \\times 8.855 \\times 10^{-12}} \\times 0.02 = 2.82[\\text{N}]$$\n\n▶ 전속밀도 $$D = \\frac{Q}{S}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-014",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "평등 전계 내에 수직으로 비유전율 ε_s = 2인 유전체 판을 놓았을 경우 판 내부의 전속 밀도가 D = 4 × 10⁻⁶[C/m²]이었다. 유전체 내부의 분극의 세기[C/m²]는 약 얼마인가?",
+    "options": [
+      "1 × 10⁻⁶",
+      "2 × 10⁻⁶",
+      "4 × 10⁻⁶",
+      "8 × 10⁻⁶"
+    ],
+    "answer": 2,
+    "explanation": "분극의 세기 P\n$$P = \\varepsilon_0 (\\varepsilon_s - 1)E = D\\left(1 - \\frac{1}{\\varepsilon_s}\\right)$$\n$$= 4 \\times 10^{-6} \\times \\left(1 - \\frac{1}{2}\\right) = 2 \\times 10^{-6}[\\text{C/m}^2]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-015",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "비유전율 ε_s = 5인 유전체에서 전계의 세기가 10⁴[V/m]일 경우 분극의 세기[C/m²]는 얼마인가?",
+    "options": [
+      "\\frac{10^{-5}}{9\\pi}",
+      "\\frac{10^{-5}}{18\\pi}",
+      "\\frac{10^{-9}}{9\\pi}",
+      "\\frac{10^{-9}}{18\\pi}"
+    ],
+    "answer": 1,
+    "explanation": "분극의 세기 P\n$$P = \\varepsilon_0(\\varepsilon_s - 1)E$$\n$$= 8.855 \\times 10^{-12} \\times (5 - 1) \\times 10^4$$\n$$= 3.54 \\times 10^{-7} = \\frac{10^{-5}}{9\\pi}[\\text{C/m}^2]$$\n\n▶ 빠른 풀이\n$$\\frac{1}{4\\pi \\varepsilon_0} = 9 \\times 10^9 \\rightarrow \\varepsilon_0 = \\frac{10^{-9}}{36\\pi}$$ 이므로,\n$$P = \\varepsilon_0(\\varepsilon_s - 1)E$$\n$$= \\frac{10^{-9}}{36\\pi} \\times (5 - 1) \\times 10^4 = \\frac{10^{-5}}{9\\pi}$$\n\n▶ 뿌빠에게 물어봐!\nQ 계산 결과가 선지에 있는 분수랑 달라서 당황스러워요. 이럴 땐 어떻게 하나요?\nA 계산 결과가 소수로 나왔다면, 객관식 선지에 있는 분수들을 계산기에 직접 입력하여 도출된 결괏값(3.54 × 10⁻⁷)과 일치하는 선지를 찾으시면 됩니다!",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-016",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "비유전율이 10인 유전체를 5[V/m]의 전계 속에 두었을 때 유전체의 표면 전하 밀도[C/m²]는 약 얼마인가?",
+    "options": [
+      "① 35ε₀",
+      "② 45ε₀",
+      "③ 65ε₀",
+      "④ 55ε₀"
+    ],
+    "answer": 2,
+    "explanation": "분극의 세기 P\nP = ε₀(ε_s - 1)E\n= ε₀(10 - 1) × 5 = 45ε₀[C/m²]\n\n▶ 뿌빠에게 물어봐!\nQ 왜 유전체의 표면 전하 밀도가 분극의 세기인가요?\nA 애초에 분극의 정의 자체가 \"유전체 표면에 전하가 나타나는 현상\"이기 때문입니다. 분극은 유전체 내부 전하가 양전하와 음전하로 분리되어 표면에 극이 나뉘는 현상을 말합니다. 따라서 분극의 세기와 표면에 유도된 전하 밀도는 결국 같은 말입니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-017",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "평등전계 내에 수직으로 비유전율 ε_r = 3인 유전체 판으로 놓았을 때, 판 내부의 전속 밀도 D = 4 × 10⁻⁶ [C/m²]이었다. 이 유전체의 비분극률은?",
+    "options": [
+      "① 2",
+      "② 3",
+      "③ 2 × 10⁻⁶",
+      "④ 1 × 10⁻⁶"
+    ],
+    "answer": 1,
+    "explanation": "비분극률\nP = ε₀(ε_s - 1)E[C/m²]\n∴ 비분극률 = ε_s - 1 = 3 - 1 = 2",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-018",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "정전용량이 20[μF]인 공기 평행판 커패시터에 0.1[C]의 전하를 충전하였다. 두 극판 사이에 비유전율이 10인 유전체를 채우면 유전체 표면에 생기는 분극 전하량[C]은 약 얼마인가?",
+    "options": [
+      "① 0.009",
+      "② 0.01",
+      "③ 0.1",
+      "④ 0.09"
+    ],
+    "answer": 4,
+    "explanation": "분극의 세기\nP = D(1 - 1/ε_s) → Q_p / S = Q / S (1 - 1/ε_s)\n∴ Q_p = Q × (1 - 1/ε_s)\n= 0.1 × (1 - 1/10) = 0.09[C]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-019",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "두 종류의 유전율(ε₁, ε₂)을 가진 유전체가 서로 접하고 있는 경계면에 진전하가 존재하지 않을 때, 성립하는 경계조건으로 옳은 것은 무엇인가? (단, E₁, E₂는 각 유전체에서의 전계이고, D₁, D₂는 각 유전체에서의 전속 밀도이고, θ₁, θ₂는 각각 경계면의 법선벡터와 E₁, E₂가 이루는 각이다.)",
+    "options": [
+      "① E₁cosθ₁ = E₂cosθ₂, D₁sinθ₁ = D₂sinθ₂, tanθ₁/tanθ₂ = ε₂/ε₁",
+      "② E₁cosθ₁ = E₂cosθ₂, D₁sinθ₁ = D₂sinθ₂, tanθ₁/tanθ₂ = ε₁/ε₂",
+      "③ E₁sinθ₁ = E₂sinθ₂, D₁cosθ₁ = D₂cosθ₂, tanθ₁/tanθ₂ = ε₂/ε₁",
+      "④ E₁sinθ₁ = E₂sinθ₂, D₁cosθ₁ = D₂cosθ₂, tanθ₁/tanθ₂ = ε₁/ε₂"
+    ],
+    "answer": 4,
+    "explanation": "유전체 경계 조건\n1) 전계의 수평성분(접선성분)은 같다.\nE₁sinθ₁ = E₂sinθ₂\n\n2) 전속 밀도의 수직성분(법선성분)은 같다.\nD₁cosθ₁ = D₂cosθ₂\n\n3) 유전율이 큰 쪽이 각도가 크다.\ntanθ₂ / tanθ₁ = ε₂ / ε₁",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-020",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "x > 0인 영역에 비유전율 ε_r1 = 3인 유전체, x < 0인 영역에 비유전율 ε_r2 = 5인 유전체가 있다. x < 0인 영역에서 전계 E₂ = 20a_x + 30a_y - 40a_z [V/m]일 때 x > 0인 영역에서의 전속 밀도 [C/m²]는 약 얼마인가?",
+    "options": [
+      "① 10(10a_x + 9a_y - 12a_z)ε₀",
+      "② 50(2a_x - 3a_y + 4a_z)ε₀",
+      "③ 50(2a_x + a_y - 4a_z)ε₀",
+      "④ 20(5a_x - 10a_y + 6a_z)ε₀"
+    ],
+    "answer": 1,
+    "explanation": "유전체 경계 조건\n1) 문제에서 주어진 조건 정리\n① 경계면\nx = 0 평면\n② 영역1 (x > 0)\n비유전율 ε_r1 = 3\n③ 영역2 (x < 0)\n비유전율 ε_r2 = 5\n전계 E₂ = 20a_x + 30a_y - 40a_z [V/m]\n④ 구하고자 하는 것\n영역 1에서의 전속 밀도 D₁\n\n2) 유전체 경계 조건 적용\n경계면이 x = 0이므로, x성분은 경계면의 수직성분이고 y, z성분은 경계면의 수평 성분이다.\n\n① 전계의 수평성분은 같다.\n• E_1y = E_2y = 30\n• E_1z = E_2z = -40\n\n② 전속 밀도의 수직성분은 같다.\n• D_1x = D_2x\n→ ε₀ε_r1 E_1x = ε₀ε_r2 E_2x → 3E_1x = 5 × 20\n∴ E_1x = 100 / 3\n\n3) 영역 1에서의 전계 E₁\nE₁ = E_1x a_x + E_1y a_y + E_1z a_z\n= 100/3 a_x + 30a_y - 40a_z\n\n4) 영역 2에서의 전속 밀도 D₁\nD₁ = ε₀ε_r1 E₁\n= ε₀ × 3 × (100/3 a_x + 30a_y - 40a_z)\n= (100a_x + 90a_y - 120a_z)ε₀\n= 10(10a_x + 9a_y - 12a_z)ε₀",
+    "has_diagram": true,
+    "bbox": [
+      563,
+      595,
+      765,
+      960
+    ],
+    "image": "EM/images/EM-020.webp"
+  },
+  {
+    "id": "EM-021",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "유전율이 서로 다른 두 유전체가 경계면을 이루며 접하고 있다. 다음 중 옳은 것은 무엇인가?\n(단, 이 경계면에는 진전하 분포가 없다고 한다.)",
+    "options": [
+      "전속 밀도의 접선성분은 연속이다.",
+      "두 경계면에서의 전위는 서로 같다.",
+      "전계의 법선성분은 연속이다.",
+      "전속은 유전율이 작은 유전체로 모인다."
+    ],
+    "answer": 2,
+    "explanation": "유전체 경계 조건\n경계면에 전하가 존재하지 않는 조건에서 해석한다. 즉, 경계면에서 전위는 서로 같다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-022",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "평등 전계 중에 유전체 구에 의한 전속 분포가 그림과 같을 때 $\\varepsilon_1$과 $\\varepsilon_2$의 크기 관계는?",
+    "options": [
+      "$\\varepsilon_1 > \\varepsilon_2$",
+      "$\\varepsilon_1 = \\varepsilon_2$",
+      "$\\varepsilon_1 < \\varepsilon_2$",
+      "$\\varepsilon_1 \\le \\varepsilon_2$"
+    ],
+    "answer": 1,
+    "explanation": "전속선의 성질\n전속선은 유전율이 큰 쪽으로 모인다.\n\n▶ 이 문제는 과거 \"전계 분포\"로 잘못 출제되어 전항 정답 처리된 적이 있다. 만약, CBT 시험에서 수정되지 않은 채 또다시 \"전계 분포\"로 출제되더라도, 그림과 같은 모습이라면 \"전속 분포\"로 해석하여 푼다.",
+    "has_diagram": true,
+    "bbox": [
+      462,
+      185,
+      575,
+      488
+    ],
+    "image": "EM/images/EM-022.webp"
+  },
+  {
+    "id": "EM-023",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "유전율이 각각 $\\varepsilon_1$, $\\varepsilon_2$인 두 유전체가 접한 경계면에서 전하가 존재하지 않는다고 할 때 유전율이 $\\varepsilon_1$인 유전체에서 유전율이 $\\varepsilon_2$인 유전체로 전계 $E_1$이 입사각 $\\theta_1 = 0^\\circ$ 로 입사할 경우 성립되는 식은 무엇인가?",
+    "options": [
+      "$E_1 = \\varepsilon_1 \\varepsilon_2 E_2$",
+      "$E_1 = E_2$",
+      "$\\frac{E_1}{E_2} = \\frac{\\varepsilon_1}{\\varepsilon_2}$",
+      "$\\frac{E_2}{E_1} = \\frac{\\varepsilon_1}{\\varepsilon_2}$"
+    ],
+    "answer": 4,
+    "explanation": "경계면 수직 입사($\\theta_1 = \\theta_2 = 0^\\circ$)\n$D_1 = D_2$ (전속 밀도는 같다.)\n$\\varepsilon_1 E_1 = \\varepsilon_2 E_2 \\rightarrow \\frac{E_2}{E_1} = \\frac{\\varepsilon_1}{\\varepsilon_2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-024",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "그림과 같이 극판의 면적이 $S\\,[\\text{m}^2]$인 평행판 커패시터에 유전율이 각각 $\\varepsilon_1 = 4$, $\\varepsilon_2 = 2$인 유전체를 채우고 $a$, $b$ 양단에 $V\\,[\\text{V}]$의 전압을 인가할 경우 $\\varepsilon_1$, $\\varepsilon_2$인 유전체 내부의 전계의 세기 $E_1$과 $E_2$의 관계식은 무엇인가? (단, $\\sigma\\,[\\text{C/m}^2]$는 면전하 밀도이다.)",
+    "options": [
+      "$E_1 = 2E_2$",
+      "$E_1 = E_2$",
+      "$2E_1 = E_2$",
+      "$E_1 = 4E_2$"
+    ],
+    "answer": 3,
+    "explanation": "경계면 수직 입사($\\theta_1 = \\theta_2 = 0^\\circ$)\n$D_1 = D_2$ (전속 밀도는 같다.)\n$\\varepsilon_1 E_1 = \\varepsilon_2 E_2 \\rightarrow 4E_1 = 2E_2 \\rightarrow 2E_1 = E_2$",
+    "has_diagram": true,
+    "bbox": [
+      619,
+      588,
+      755,
+      963
+    ],
+    "image": "EM/images/EM-024.webp"
+  },
+  {
+    "id": "EM-025",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "평행 극판 사이에 유전율이 각각 $\\varepsilon_1$, $\\varepsilon_2$인 유전체를 그림과 같이 채우고, 극판 사이에 일정한 전압을 인가하였을 때 두 유전체 사이에 작용하는 힘은? (단, $\\varepsilon_1 > \\varepsilon_2$)",
+    "options": [
+      "ⓐ 방향",
+      "ⓑ 방향",
+      "ⓒ 방향",
+      "ⓓ 방향"
+    ],
+    "answer": 2,
+    "explanation": "유전체 경계면에 작용하는 힘\n유전율이 큰 쪽에서 작은 쪽으로 힘이 발생한다. 따라서 힘은 위쪽 유전체 $\\varepsilon_1$에서 아래쪽 유전체 $\\varepsilon_2$ 방향인 ⓑ방향으로 힘이 발생한다.",
+    "has_diagram": true,
+    "bbox": [
+      209,
+      154,
+      362,
+      383
+    ],
+    "image": "EM/images/EM-025.webp"
+  },
+  {
+    "id": "EM-026",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "유전율이 각각 $\\varepsilon_1$, $\\varepsilon_2$인 두 유전체의 경계면에 전계가 수직으로 작용할 때, 단위 면적당 수직으로 작용하는 힘 $[\\text{N/m}^2]$은? (단, $E$는 전계 $[\\text{V/m}]$이고, $D$는 전속 밀도 $[\\text{C/m}^2]$이다.)",
+    "options": [
+      "$2 \\left( \\frac{1}{\\varepsilon_2} - \\frac{1}{\\varepsilon_1} \\right) D^2$",
+      "$2 \\left( \\frac{1}{\\varepsilon_2} - \\frac{1}{\\varepsilon_1} \\right) E^2$",
+      "$\\frac{1}{2} \\left( \\frac{1}{\\varepsilon_2} - \\frac{1}{\\varepsilon_1} \\right) E^2$",
+      "$\\frac{1}{2} \\left( \\frac{1}{\\varepsilon_2} - \\frac{1}{\\varepsilon_1} \\right) D^2$"
+    ],
+    "answer": 4,
+    "explanation": "경계면에 수직으로 입사할 때 힘의 크기\n(전속 밀도가 같다)\n$\\varepsilon_1 > \\varepsilon_2$인 경우, $F = \\frac{1}{2} \\left( \\frac{1}{\\varepsilon_2} - \\frac{1}{\\varepsilon_1} \\right) D^2\\,[\\text{N/m}^2]$\n\n▶ 뿌빠에게 물어봐!\nQ. 문제에서 유전율의 크기 조건이 없는데, 어떻게 $\\varepsilon_1 > \\varepsilon_2$라고 할 수 있나요?\nA. 정확한 식을 찾기보다는 식의 형태를 찾아주세요! 전계가 경계면에 수직 입사 시에는 전속 밀도 $D$가 일정하므로 힘의 공식은\n$F = \\frac{1}{2} \\left( \\frac{1}{\\varepsilon_2} - \\frac{1}{\\varepsilon_1} \\right) D^2$ 형태가 됩니다.\n보기 중에서 이를 정확하게 표현한 것은 오직 ④번 뿐입니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-027",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "전계 $E[\\text{V/m}]$가 두 유전체의 경계면에 평행으로 작용하는 경우 경계면에 단위면적당 작용하는 힘의 크기$[\\text{N/m}^2]$는? (단, $\\varepsilon_1$, $\\varepsilon_2$는 각 유전체의 유전율이다.)",
+    "options": [
+      "① $f = E^2(\\varepsilon_1 - \\varepsilon_2)$",
+      "② $f = \\frac{1}{2E^2}(\\varepsilon_1 - \\varepsilon_2)$",
+      "③ $f = \\frac{1}{2}E^2(\\varepsilon_1 - \\varepsilon_2)$",
+      "④ $f = \\frac{1}{E^2}(\\varepsilon_1 - \\varepsilon_2)$"
+    ],
+    "answer": 3,
+    "explanation": "경계면에 수평으로 입사할 때 (전계가 같다)\n$\\varepsilon_1 > \\varepsilon_2$인 경우, $F = \\frac{1}{2}(\\varepsilon_1 - \\varepsilon_2)E^2 \\, [\\text{N/m}^2]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-028",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "유전율이 서로 다른 두 유전체의 경계면에 작용하는 힘은? (단, 유전체의 경계면과 전계 방향은 수직이다.)",
+    "options": [
+      "① 유전율 차에 반비례",
+      "② 유전율 차에 비례",
+      "③ 경계면의 전계의 세기의 제곱에 비례",
+      "④ 경계면의 면전하 밀도 제곱에 비례"
+    ],
+    "answer": 4,
+    "explanation": "경계면에 수직으로 입사할 때 힘의 크기\n(전속 밀도가 같다)\n$\\varepsilon_1 > \\varepsilon_2$인 경우, $F = \\frac{1}{2}\\left(\\frac{1}{\\varepsilon_2} - \\frac{1}{\\varepsilon_1}\\right)D^2 \\, [\\text{N/m}^2]$\n$\\therefore$ 유전체 경계면에 작용하는 힘은 전속 밀도(면전하 밀도)의 제곱에 비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-029",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "전하 $+Q$와 전류 $+I$가 각각 무한히 긴 직선 도체에 주어지고, 이 도체들이 진공 중에서 도전율이 무한대인 물질로 이루어진 무한 도체 평면과 평행하게 놓여 있을 때, 영상법에 의한 영상 전하와 영상 전류는 각각 어떻게 되는가?\n(단, 전류는 직류이다.)",
+    "options": [
+      "① $+Q, -I$",
+      "② $+Q, +I$",
+      "③ $-Q, +I$",
+      "④ $-Q, -I$"
+    ],
+    "answer": 4,
+    "explanation": "전기 영상법\n무한 도체 평면의 전하와 전류는 평면을 기준으로 대칭인 위치에 반대 성질의 영상이 맺힌다.\n따라서 $-Q, -I$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-030",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "공기 중 무한 평면도체의 표면으로부터 $2[\\text{m}]$ 떨어진 곳에 $4[\\text{C}]$의 점전하가 있다. 이 점전하가 받는 힘$[\\text{N}]$은?",
+    "options": [
+      "① $\\frac{1}{\\pi\\varepsilon_0}$",
+      "② $\\frac{1}{4\\pi\\varepsilon_0}$",
+      "③ $\\frac{1}{16\\pi\\varepsilon_0}$",
+      "④ $\\frac{1}{8\\pi\\varepsilon_0}$"
+    ],
+    "answer": 2,
+    "explanation": "점전하와 무한 평면 도체 사이에 작용하는 힘\n$F = \\frac{1}{4\\pi\\varepsilon} \\times \\frac{Q_1 Q_2}{r^2} = \\frac{1}{4\\pi\\varepsilon} \\times \\frac{Q \\times (-Q)}{(2a)^2}$\n$= -\\frac{Q^2}{16\\pi\\varepsilon a^2} = \\frac{4^2}{16\\pi\\varepsilon_0 \\times 2^2} = \\frac{1}{4\\pi\\varepsilon_0} \\, [\\text{N}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-031",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "평면도체 표면에서 $d\\,[\\text{m}]$ 떨어진 위치에 점전하 $Q\\,[\\text{C}]$이 있을 때 이 전하를 무한원점까지 운반하는 데 필요한 일$[\\text{J}]$은 얼마인가?",
+    "options": [
+      "① $\\frac{Q^2}{4\\pi\\varepsilon_0 d}$",
+      "② $\\frac{Q^2}{32\\pi\\varepsilon_0 d}$",
+      "③ $\\frac{Q^2}{16\\pi\\varepsilon_0 d}$",
+      "④ $\\frac{Q^2}{8\\pi\\varepsilon_0 d}$"
+    ],
+    "answer": 3,
+    "explanation": "점전하 $+Q$를 무한 원까지 운반하는 데 필요한 일\n$W = \\text{힘} \\times \\text{거리} = \\frac{Q^2}{16\\pi\\varepsilon d^2} \\times d = \\frac{Q^2}{16\\pi\\varepsilon d} \\, [\\text{J}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-032",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "무한 평면도체로부터 거리 $a\\,[\\text{m}]$인 위치에 점전하 $Q\\,[\\text{C}]$가 있을 때, 도체 표면에 유도되는 최대 전하 밀도$[\\text{C/m}^2]$는 약 얼마인가?",
+    "options": [
+      "① $\\frac{Q}{2\\pi\\varepsilon_0 a^2}$",
+      "② $\\frac{Q}{4\\pi\\varepsilon_0 a^2}$",
+      "③ $-\\frac{Q}{2\\pi a^2}$",
+      "④ $\\frac{Q}{4\\pi a^2}$"
+    ],
+    "answer": 3,
+    "explanation": "표면 전하 밀도의 최댓값\n$\\sigma_{\\text{max}} = -\\frac{Q}{2\\pi a^2} \\, [\\text{C/m}^2]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-033",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "대지면에 높이 $h\\,[\\text{m}]$로 평행하게 설치된 매우 긴 선전하가 지면으로부터 받는 힘의 크기는 어떻게 되는가?",
+    "options": [
+      "① $h$에 비례",
+      "② $h$에 반비례",
+      "③ $h^2$에 반비례",
+      "④ $h^2$에 비례"
+    ],
+    "answer": 2,
+    "explanation": "선전하가 지면으로부터 받는 힘\n지면을 무한 평면도체로 해석한다.\n$F = -\\frac{\\lambda^2}{4\\pi\\varepsilon_0 h} \\, [\\text{N/m}]$\n$\\therefore$ 선전하가 지면으로부터 받는 힘은 $h$와 반비례",
+    "has_diagram": true,
+    "bbox": [
+      188,
+      508,
+      296,
+      880
+    ],
+    "image": "EM/images/EM-033.webp"
+  },
+  {
+    "id": "EM-034",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "반지름 $a\\,[\\text{m}]$인 접지 도체구의 중심에서 $r\\,[\\text{m}]$ 떨어진 위치에 점전하 $Q\\,[\\text{C}]$을 놓았을 때 도체구에 유도된 총 전하$[\\text{C}]$는 얼마인가?",
+    "options": [
+      "① $0$",
+      "② $-\\frac{r}{a}Q$",
+      "③ $-\\frac{a}{r}Q$",
+      "④ $-Q$"
+    ],
+    "answer": 3,
+    "explanation": "접지 구도체 영상전하 크기\n$Q' = -\\frac{a}{r}Q \\, [\\text{C}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-035",
+    "q_num": 35,
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "반지름 $a[\\text{m}]$인 접지된 구도체와 $Q[\\text{C}]$의 점전하가 각각 원점과 $(d, 0, 0)$ 떨어진 위치에 있다. 이 영상전하의 위치는?",
+    "options": [
+      "$\\left(0, \\frac{a^2}{d}, 0\\right)$",
+      "$\\left(\\frac{a}{d}, 0, 0\\right)$",
+      "$\\left(\\frac{a^2}{d}, 0, 0\\right)$",
+      "$\\left(0, \\frac{a^2}{d^2}, 0\\right)$"
+    ],
+    "answer": 3,
+    "explanation": "영상전하의 위치\n점전하가 $(d, 0, 0)$ 즉, x축 위에 있으므로 영상전하 역시 원점과 점전하를 잇는 직선 위인 x축 상에 존재해야 한다. 따라서 영상전하의 좌표는 $(x, 0, 0)$ 형태이며, $x = \\frac{a^2}{d}$ 이므로 영상전하의 위치는 $\\left(\\frac{a^2}{d}, 0, 0\\right)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-036",
+    "q_num": 36,
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "정상 전류계에서 $J$는 전류밀도, $\\sigma$는 도전율, $\\rho$는 고유저항, $E$는 전계의 세기일 때, 옴의 법칙의 미분형은 무엇인가?",
+    "options": [
+      "$J = \\sigma E$",
+      "$J = \\rho \\sigma E$",
+      "$J = \\rho E$",
+      "$J = \\frac{E}{\\sigma}$"
+    ],
+    "answer": 1,
+    "explanation": "전도전류 밀도 $i_c$\n$i_c = \\frac{1}{\\rho}E = kE = \\sigma E [\\text{A/m}^2]$\n($\\rho$ : 고유저항, $k(\\sigma)$ : 도전율)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-037",
+    "q_num": 37,
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "$10[\\text{mm}]$의 지름을 가진 동선에 $50[\\text{A}]$의 전류가 흐르고 있을 때 단위시간 동안 동선의 단면을 통과하는 전자의 수는 약 몇 개인가?",
+    "options": [
+      "$7.85 \\times 10^{16}$",
+      "$50 \\times 10^{19}$",
+      "$31.21 \\times 10^{19}$",
+      "$20.45 \\times 10^{15}$"
+    ],
+    "answer": 3,
+    "explanation": "전하량 공식\n$Q = CV = It = ne$\n$\\therefore n = \\frac{It}{e} = \\frac{50 \\times 1}{1.602 \\times 10^{-19}} = 31.21 \\times 10^{19} [\\text{개}]$\n\n▶ 전자 1개의 전하량 $e = 1.602 \\times 10^{-19} [\\text{C}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-038",
+    "q_num": 38,
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "사이클로트론에서 양자가 매초 $3 \\times 10^{15}$ 개의 비율로 가속되어 나오고 있다. 양자가 $15[\\text{MeV}]$의 에너지를 가지고 있는 경우, 이 사이클로트론은 가속용 고주파 전계를 만들기 위해서 $150[\\text{kW}]$의 전력을 필요로 한다면 에너지 효율$[\\%]$은?",
+    "options": [
+      "2.8",
+      "5.8",
+      "4.8",
+      "3.8"
+    ],
+    "answer": 3,
+    "explanation": "사이클로트론의 에너지 효율\n1) 양자 1개의 에너지\n$W = QV = 15 \\times 10^6 \\times (1.602 \\times 10^{-19}) \\times 1 = 2.4 \\times 10^{-12}[\\text{J}]$\n\n2) 전체 출력\n$P = \\frac{W}{t} = \\frac{(3 \\times 10^{15}) \\times (2.4 \\times 10^{-12})}{1} \\times 10^{-3} = 7.2[\\text{kW}]$\n\n3) 에너지 효율\n$\\eta = \\frac{\\text{출력}}{\\text{입력}} \\times 100 = \\frac{7.2}{150} \\times 100 = 4.8[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-039",
+    "q_num": 39,
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "다음 중 변위전류와 관계가 가장 깊은 것은?",
+    "options": [
+      "도체",
+      "자성체",
+      "반도체",
+      "유전체"
+    ],
+    "answer": 4,
+    "explanation": "변위전류\n유전체를 통해 흐르는 가상의 전류로써 자계를 발생시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-040",
+    "q_num": 40,
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "유전체에서 변위전류에 관한 설명 중 옳은 것은 무엇인가?",
+    "options": [
+      "변위전류의 크기는 투자율 값에 비례한다.",
+      "유전체의 굴절률이 2배가 되면 변위전류의 크기도 2배가 된다.",
+      "변위전류는 자계를 발생시킨다.",
+      "전속 밀도의 공간적 변화가 변위전류를 발생시킨다."
+    ],
+    "answer": 3,
+    "explanation": "변위전류\n유전체를 통해 흐르는 가상의 전류로써 자계를 발생시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-041",
+    "q_num": 41,
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "극판간격 $d[\\text{m}]$, 면적 $S[\\text{m}^2]$, 유전율 $\\varepsilon[\\text{F/m}]$이고, 정전용량이 $C[\\text{F}]$인 평행판 콘덴서에 $v = V_m \\sin\\omega t [\\text{V}]$의 전압을 가할 때의 변위전류$[\\text{A}]$는?",
+    "options": [
+      "$\\omega C V_m \\cos\\omega t$",
+      "$-\\omega C V_m \\cos\\omega t$",
+      "$-C V_m \\sin\\omega t$",
+      "$C V_m \\sin\\omega t$"
+    ],
+    "answer": 1,
+    "explanation": "변위전류\n$V = V_m \\sin\\omega t$라고 가정하면,\n$I_d = \\frac{dQ}{dt} = C\\frac{dV}{dt} = C\\frac{d}{dt}(V_m \\sin\\omega t) = \\omega C V_m \\cos\\omega t [\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-042",
+    "q_num": 42,
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "그림은 커패시터의 유전체 내부에 흐르는 변위전류를 나타낸다. 커패시터의 전극 면적을 $S[\\text{m}^2]$, 전극에 축적된 전하를 $q[\\text{C}]$, 전극의 표면 전하 밀도를 $\\sigma[\\text{C/m}^2]$, 전극 사이의 전속 밀도를 $D[\\text{C/m}^2]$라 하면, 변위전류밀도 $i_d[\\text{A/m}^2]$는?",
+    "options": [
+      "$\\frac{\\partial D}{\\partial t}$",
+      "$\\frac{1}{S}\\frac{\\partial D}{\\partial t}$",
+      "$S\\frac{\\partial D}{\\partial t}$",
+      "$\\frac{\\partial q}{\\partial t}$"
+    ],
+    "answer": 1,
+    "explanation": "변위전류 밀도\n$i_d = \\frac{dD}{dt} = \\varepsilon \\frac{dE}{dt} [\\text{A/m}^2]$",
+    "has_diagram": true,
+    "bbox": [
+      527,
+      536,
+      682,
+      838
+    ],
+    "image": "EM/images/EM-042.webp"
+  },
+  {
+    "id": "EM-043",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "도전율이 $\\sigma$이고 유전율이 $\\varepsilon$인 매질에 교류 전압을 인가할 때, 변위전류와 전도전류의 크기가 서로 같아지는 주파수는 얼마인가?",
+    "options": [
+      "① $\\frac{\\sigma}{\\pi \\varepsilon}$",
+      "② $\\frac{\\sigma}{4\\pi \\varepsilon}$",
+      "③ $\\frac{\\sigma}{2\\pi \\varepsilon}$",
+      "④ $\\sigma\\pi\\varepsilon$"
+    ],
+    "answer": 3,
+    "explanation": "임계 주파수\n전도전류와 변위전류의 크기가 같아지는 주파수\n$f_c = \\frac{\\sigma}{2\\pi\\varepsilon}$\n\n▶ 유도과정(참고)\n$i_c = i_d \\rightarrow \\sigma E = 2\\pi f \\varepsilon E \\quad \\therefore f_c = \\frac{\\sigma}{2\\pi \\varepsilon}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-044",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "도체 내부에서 변위전류의 영향을 무시할 수 있는 조건은 무엇인가? (단, $\\sigma$: 도전도 또는 도전율, $\\varepsilon$: 유전율, $f$: 교번 전자계의 주파수이다.)",
+    "options": [
+      "① $\\frac{\\sigma}{2\\pi\\varepsilon} \\gg f$",
+      "② $\\frac{\\varepsilon}{2\\pi\\sigma} \\ll f$",
+      "③ $\\frac{\\sigma}{2\\pi\\varepsilon} \\ll f$",
+      "④ $\\frac{\\varepsilon}{2\\pi\\sigma} \\gg f$"
+    ],
+    "answer": 1,
+    "explanation": "변위전류의 영향을 무시할 수 있는 조건\n변위전류의 영향을 무시하려면 전도전류가 변위전류보다 압도적으로 커야 한다.\n즉, $i_c \\gg i_d \\rightarrow \\sigma E \\gg 2\\pi f \\varepsilon E \\rightarrow \\frac{\\sigma}{2\\pi\\varepsilon} \\gg f$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-045",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "평행판 콘덴서의 극판 사이에 유전율 $\\varepsilon$, 저항률 $\\rho$인 유전체를 삽입하였을 경우, 두 전극 간의 저항 $R$과 정전용량 $C$의 관계는?",
+    "options": [
+      "① $R = \\rho\\varepsilon C$",
+      "② $RC\\rho\\varepsilon = 1$",
+      "③ $RC = \\rho\\varepsilon$",
+      "④ $RC = \\frac{\\varepsilon}{\\rho}$"
+    ],
+    "answer": 3,
+    "explanation": "저항, 정전용량의 관계\n$R \\times C = \\left( \\rho \\frac{l}{S} \\right) \\times \\left( \\varepsilon \\frac{S}{l} \\right) = \\rho\\varepsilon \\quad \\therefore RC = \\rho\\varepsilon$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-046",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "액체 유전체를 포함한 콘덴서 용량이 $C\\,[\\text{F}]$인 것에 $V\\,[\\text{V}]$의 전압을 가했을 경우에 흐르는 누설전류$[\\text{A}]$는? (단, 유전체의 유전율은 $\\varepsilon\\,[\\text{F/m}]$, 고유저항은 $\\rho\\,[\\Omega\\cdot\\text{m}]$이다.)",
+    "options": [
+      "① $\\frac{\\rho\\varepsilon}{CV}$",
+      "② $\\frac{\\rho\\varepsilon V}{C}$",
+      "③ $\\frac{CV}{\\rho\\varepsilon}$",
+      "④ $\\frac{C}{\\rho\\varepsilon V}$"
+    ],
+    "answer": 3,
+    "explanation": "누설전류\n$I_l = \\frac{CV}{\\rho\\varepsilon}\\,[\\text{A}]$\n\n▶ 유도과정(참고)\n$I_l = \\frac{V}{R} = \\frac{V}{\\frac{\\rho\\varepsilon}{C}} = \\frac{CV}{\\rho\\varepsilon}\\,[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-047",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "동일한 금속 도선의 두 점 사이에 온도차를 주고 전류를 흘렸을 때, 열의 발생 또는 흡수가 일어나는 현상은 무엇인가?",
+    "options": [
+      "① 펠티에(Peltier) 효과",
+      "② 제백(Seebeck) 효과",
+      "③ 볼타(Volta) 효과",
+      "④ 톰슨(Thomson) 효과"
+    ],
+    "answer": 4,
+    "explanation": "톰슨 효과\n동일한 금속 도선의 두 점 사이에 온도차를 주고 전류를 흘렸을 때, 열의 발생 또는 흡수가 일어나는 현상",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-048",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "두 종류의 금속으로 하나의 폐회로를 만들고 여기에 전류를 흘리면 양 접속점에서 한쪽은 온도가 올라가고, 다른 쪽은 온도가 내려가서 열의 발생 또는 흡수가 생기고, 전류를 반대 방향으로 변화시키면, 열의 발생부와 흡수부가 바뀌는 현상이 발생한다. 이 현상을 지칭하는 효과로 알맞은 것은?",
+    "options": [
+      "① Pinch 효과",
+      "② Peltier 효과",
+      "③ Seebeck 효과",
+      "④ Thomson 효과"
+    ],
+    "answer": 2,
+    "explanation": "펠티에 효과\n두 종류의 금속으로 하나의 폐회로를 만들고 전류를 흘리면, 접속점에 온도 차가 발생하는 현상",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-001",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "유전율 $\\varepsilon = 8.855 \\times 10^{-12}[\\text{F/m}]$인 진공 중을 전자파가 전파할 경우 진공 중의 투자율 $[\\text{H/m}]$은?",
+    "options": [
+      "① $12.56 \\times 10^{-5}$",
+      "② $12.56 \\times 10^{-7}$",
+      "③ $7.58 \\times 10^{-5}$",
+      "④ $7.58 \\times 10^{-7}$"
+    ],
+    "answer": 2,
+    "explanation": "진공(공기) 중의 투자율\n$\\mu_0 = 4\\pi \\times 10^{-7} = 12.56 \\times 10^{-7}[\\text{H/m}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-002",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "진공 중의 자계 $10[\\text{AT/m}]$인 점에 $5 \\times 10^{-3}[\\text{Wb}]$의 자극을 놓으면 그 자극에 작용하는 힘 $[\\text{N}]$은 얼마인가?",
+    "options": [
+      "① $5 \\times 10^{-2}$",
+      "② $2.5 \\times 10^{-2}$",
+      "③ $5 \\times 10^{-3}$",
+      "④ $2.5 \\times 10^{-3}$"
+    ],
+    "answer": 1,
+    "explanation": "힘과 자계\n$F = mH = 5 \\times 10^{-3} \\times 10 = 5 \\times 10^{-2}[\\text{N}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-003",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "단면적 $4[\\text{cm}^2]$ 의 철심에 $6 \\times 10^{-4}[\\text{Wb}]$의 자속을 통하도록 하려면 $2800[\\text{AT/m}]$의 자계가 필요하다. 이 철심의 비투자율은 약 얼마인가?",
+    "options": [
+      "① 322",
+      "② 472",
+      "③ 392",
+      "④ 426"
+    ],
+    "answer": 4,
+    "explanation": "철심의 비투자율\n$B = \\mu H = \\mu_0 \\mu_s H \\rightarrow \\mu_s = \\frac{B}{\\mu_0 H} = \\frac{\\frac{\\phi}{S}}{\\mu_0 H}$\n$\\therefore \\mu_s = \\frac{\\frac{6 \\times 10^{-4}}{4 \\times 10^{-4}}}{4\\pi \\times 10^{-7} \\times 2800} = 426$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-004",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "$4[\\text{A}]$ 전류가 흐르는 코일과 쇄교하는 자속수가 $4[\\text{Wb}]$일 경우 이 전류 회로에 축적되어 있는 자기 에너지$[\\text{J}]$는?",
+    "options": [
+      "① 4",
+      "② 6",
+      "③ 8",
+      "④ 20"
+    ],
+    "answer": 3,
+    "explanation": "인덕턴스에 저장되는 에너지\n$W = \\frac{1}{2}LI^2 = \\frac{1}{2}N\\phi I = \\frac{1}{2} \\times 4 \\times 4 = 8[\\text{J}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-005",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자기 인덕턴스 $L[\\text{H}]$인 코일에 전류 $I[\\text{A}]$를 흐를 때 자계의 세기가 $H[\\text{AT/m}]$였다. 이 코일을 진공 중에서 자화시키는 데 필요한 에너지 밀도 $[\\text{J/m}^3]$는 얼마인가?",
+    "options": [
+      "① $\\frac{1}{2}LI^2$",
+      "② $\\mu_0 H^2$",
+      "③ $\\frac{1}{2}\\mu_0 H^2$",
+      "④ $LI^2$"
+    ],
+    "answer": 3,
+    "explanation": "단위 체적당 저장되는 에너지\n$W = \\frac{1}{2}\\mu H^2 = \\frac{1}{2}BH = \\frac{B^2}{2\\mu}[\\text{J/m}^3]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-006",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "비투자율이 350인 환상 철심 내부의 평균 자계의 세기가 $342[\\text{AT/m}]$인 경우, 자화의 세기는 약 몇 $[\\text{Wb/m}^2]$ 인가?",
+    "options": [
+      "① 0.12",
+      "② 0.15",
+      "③ 0.21",
+      "④ 0.18"
+    ],
+    "answer": 2,
+    "explanation": "자화의 세기\n$J = \\mu_0(\\mu_s - 1)H$\n$= 4\\pi \\times 10^{-7} \\times (350 - 1) \\times 342$\n$= 0.15[\\text{Wb/m}^2]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-007",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "반지름 $a[\\text{m}]$이고 투자율 $\\mu$인 자성체 구의 자화의 세기가 $J[\\text{Wb/m}^2]$이다. 자성체 구의 자기 모멘트 $M[\\text{Wb}\\cdot\\text{m}]$는?",
+    "options": [
+      "① $\\frac{4}{3}\\pi a^3 J$",
+      "② $\\frac{1}{4\\pi a^3 J}$",
+      "③ $\\frac{\\pi a^3}{4J}$",
+      "④ $\\frac{4}{3\\pi a^3}J$"
+    ],
+    "answer": 1,
+    "explanation": "자화의 세기\n$J = \\frac{m}{S} = \\frac{ml}{Sl} = \\frac{M}{V} \\rightarrow M = J \\times V$\n$\\therefore M = J \\times \\frac{4}{3}\\pi a^3 = \\frac{4}{3}\\pi a^3 J$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-008",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "길이가 $l[\\text{m}]$, 단면적의 반지름이 $a[\\text{m}]$인 원통이 길이 방향으로 균일하게 자화되어 자화의 세기가 $J[\\text{Wb/m}^2]$일 때, 원통 양단에서의 자극의 세기 $m[\\text{Wb}]$은?",
+    "options": [
+      "① $alJ$",
+      "② $\\frac{J}{\\pi a^2}$",
+      "③ $\\pi a^2 J$",
+      "④ $2\\pi alJ$"
+    ],
+    "answer": 3,
+    "explanation": "자화의 세기\n$J = \\frac{m}{S} \\rightarrow m = J \\times S$\n$\\therefore m = J \\times \\pi a^2 = \\pi a^2 J$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-009",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "강자성체에서 자속밀도 $B$와 자화의 세기 $J$의 크기 사이에는 어떤 관계가 있는가?",
+    "choices": [
+      "$J$는 $B$와 같다.",
+      "$J$는 $B$보다 약간 작다.",
+      "$J$는 $B$보다 대단히 크다.",
+      "$J$는 $B$보다 약간 크다."
+    ],
+    "answer": 2,
+    "explanation": "자화의 세기\n$J = \\mu_0(\\mu_s - 1)H$\n$= \\mu_0\\mu_s H - \\mu_0 H$\n$= B - \\mu_0 H$\n$\\rightarrow J$는 $B$보다 $\\mu_0 H$만큼 작다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-010",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자성체 경계면에 전류가 없을 경우 경계 조건으로 틀린 것은?",
+    "choices": [
+      "자계 $H$의 접선성분 $H_{1T} = H_{2T}$",
+      "경계면에서 자력선의 굴절 $\\frac{\\tan\\theta_1}{\\tan\\theta_2} = \\frac{\\mu_1}{\\mu_2}$",
+      "자속밀도 $B$의 법선성분 $B_{1N} = B_{2N}$",
+      "전속 밀도 $D$의 법선성분 $D_{1N} = D_{2N} = \\frac{\\mu_2}{\\mu_1}$"
+    ],
+    "answer": 4,
+    "explanation": "자성체 경계 조건\n1) 자계의 수평성분(접선성분)은 같다.\n$H_1\\sin\\theta_1 = H_2\\sin\\theta_2$\n\n2) 자속 밀도의 수직성분(법선성분)은 같다.\n$B_1\\cos\\theta_1 = B_2\\cos\\theta_2$\n\n3) 투자율이 큰 쪽이 각도가 크다.\n$\\frac{\\tan\\theta_2}{\\tan\\theta_1} = \\frac{\\mu_2}{\\mu_1}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-011",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "그림과 같이 비투자율이 $\\mu_1$, $\\mu_2$인 각각 다른 자성체를 맞닿게 두고 $\\theta_1$을 입사각이라 하고, $\\theta_2$를 굴절각이라 할 때, 경계면에 자하가 없는 경우 미소 폐곡면을 취하여 이곳에 출입하는 자속수를 구하면?",
+    "choices": [
+      "$\\int_l B \\cdot n dl = 0$",
+      "$\\int_s B \\cdot n\\sin\\theta ds = 0$",
+      "$\\int_s B \\cdot ds = 0$",
+      "$\\int_s B \\cdot n ds = 0$"
+    ],
+    "answer": 4,
+    "explanation": "자성체 경계 조건\n자속이 연속이라면, 들어오는 자속과 나가는 자속의 합은 서로 같아야 한다. 따라서 전체 자속의 총합은 0이 된다. 즉, 경계면에서 자속밀도의 법선(수직) 성분이 연속이므로 법선 성분에 대해 다음 식이 성립한다.\n$$\\int_s B \\cdot n ds = 0$$\n▶ 이때, $n$은 크기가 1인 법선 단위 벡터이고 $B \\cdot n = B\\cos\\theta$이며, 이는 자속밀도의 법선 성분을 의미한다.\n\n▶ 빠른 풀이\n이 문제는 최근 CBT 시험에서 숫자 하나 안 바뀌고 그대로 나온 \"복붙형\" 문제이다. 따라서 문제를 풀기 어렵다면 면적 적분 식 중에서 법선벡터 $n$이 곱해진 선지를 찾는다.",
+    "has_diagram": true,
+    "bbox": [
+      229,
+      651,
+      386,
+      873
+    ],
+    "image": "EM/images/EM-011.webp"
+  },
+  {
+    "id": "EM-012",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "자속밀도가 $0.3\\text{ [Wb/m}^2]$인 평등 자계 내에 $5\\text{ [A]}$의 전류가 흐르는 길이 $2\\text{ [m]}$인 직선도체가 있다. 이 도체를 자계 방향에 대하여 $60^\\circ$의 각도로 놓았을 경우 이 도체가 받는 힘의 크기[N]는 얼마인가?",
+    "choices": [
+      "1.4",
+      "2.6",
+      "4.8",
+      "6.2"
+    ],
+    "answer": 2,
+    "explanation": "도체가 받는 힘\n$F = (I \\times B)l = BIl\\sin\\theta\\text{ [N]}$\n$= 0.3 \\times 5 \\times 2 \\times \\sin 60^\\circ$\n$= 0.3 \\times 5 \\times 2 \\times \\frac{\\sqrt{3}}{2} = 2.6\\text{ [N]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-013",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "진공 중에서 $2\\text{ [m]}$ 떨어진 두 개의 무한 평행 도선에 단위 길이당 $10^{-7}\\text{ [N]}$의 반발력이 작용할 때 각 도선에 흐르는 전류의 크기와 방향은? (단, 각 도선에 흐르는 전류의 크기는 같다.)",
+    "choices": [
+      "각 도선에 2[A]가 반대 방향으로 흐른다.",
+      "각 도선에 2[A]가 같은 방향으로 흐른다.",
+      "각 도선에 1[A]가 반대 방향으로 흐른다.",
+      "각 도선에 1[A]가 같은 방향으로 흐른다."
+    ],
+    "answer": 3,
+    "explanation": "무한 평행 도선 사이에 작용하는 힘\n1) 전류 방향\n반발력이 작용하므로 반대 방향의 전류가 흐른다는 것을 알 수 있다.\n\n2) 힘의 크기\n$F = 2 \\times \\frac{I_1 I_2}{r} \\times 10^{-7} = 2 \\times \\frac{I^2}{r} \\times 10^{-7}$\n$\\rightarrow I = \\sqrt{\\frac{r \\times F}{2 \\times 10^{-7}}} = \\sqrt{\\frac{2 \\times 10^{-7}}{2 \\times 10^{-7}}} = 1\\text{ [A]}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-014",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "진공 중에서 $e\\text{ [C]}$의 전하가 $B\\text{ [Wb/m}^2]$의 자계 내에서 자계와 수직 방향으로 $v\\text{ [m/s]}$의 속도로 움직일 때 받는 힘[N]은 얼마인가?",
+    "choices": [
+      "$\\frac{evB}{\\mu_0}$",
+      "$\\frac{eB}{v}$",
+      "$evB$",
+      "$\\mu_0 evB$"
+    ],
+    "answer": 3,
+    "explanation": "자계 내에 전하가 수직으로 입사했을 때, 전하가 받는 힘\n$F = Bvq = Bve$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-015",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "전하 $q\\text{ [C]}$가 진공 속의 자계 $H\\text{ [AT/m]}$에 수직 방향으로 $v\\text{ [m/s]}$의 속도로 움직일 때 받는 힘은 몇 [N]인가? (단, 진공 중의 투자율은 $\\mu_0$ 이다.)",
+    "choices": [
+      "$\\mu_0 qH$",
+      "$qvH$",
+      "$\\pi qvH$",
+      "$\\mu_0 qvH$"
+    ],
+    "answer": 4,
+    "explanation": "자계 내에 전하가 수직으로 입사했을 때, 전하가 받는 힘\n$F = Bvq = \\mu Hvq = \\mu_0 qvH$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-016",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "속도 $v$의 전자가 평등 자계 내에 수직으로 들어갈 경우, 이 전자에 대한 설명으로 옳은 것은?",
+    "options": [
+      "구면 위에서 회전하고 구의 반지름은 자계의 세기에 비례한다.",
+      "원운동을 하고 원의 반지름은 자계의 세기에 비례한다.",
+      "원운동을 하고 원의 반지름은 자계의 세기에 반비례한다.",
+      "원운동을 하고 원의 반지름은 전자의 처음 속도의 제곱에 비례한다."
+    ],
+    "answer": 3,
+    "explanation": "자계 내에 전하가 수직으로 입사했을 때, 전하가 받는 힘\n$$F\\uparrow = B\\uparrow vq$$\n자계가 강하면 전자를 안쪽으로 잡아끄는 힘이 매우 강해진다. 힘이 강하니까 전자가 멀리 못 나가고 아주 꽉 조이면서 작게 돌게 된다. 즉, 반지름은 작아진다. 따라서 원의 반지름과 자계의 세기는 반비례 관계이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-017",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "자극의 세기가 $8 \\times 10^{-6}[\\text{Wb}]$, 길이가 $3[\\text{cm}]$인 막대자석을 $120[\\text{AT/m}]$의 평등 자계 내에 자력선과 $30^\\circ$의 각도로 두었을 때, 이 막대자석이 받는 회전력$[\\text{N}\\cdot\\text{m}]$은 얼마인가?",
+    "options": [
+      "$1.44 \\times 10^{-4}$",
+      "$1.44 \\times 10^{-5}$",
+      "$3.02 \\times 10^{-4}$",
+      "$3.02 \\times 10^{-5}$"
+    ],
+    "answer": 2,
+    "explanation": "자계 속 발생하는 회전력(막대자석)\n$$T = M \\times H = MH\\sin\\theta = mlH\\sin\\theta$$\n$$= 8 \\times 10^{-6} \\times 0.03 \\times 120 \\times \\sin 30^\\circ$$\n$$= 8 \\times 10^{-6} \\times 0.03 \\times 120 \\times \\frac{1}{2}$$\n$$= 1.44 \\times 10^{-5}[\\text{N}\\cdot\\text{m}]$$\n▶ $\\theta$: 막대자석과 자계가 이루는 각도",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-018",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "그림과 같이 반지름 $a[\\text{m}]$의 한번 감긴 원형 코일이 균일한 자속밀도 $B[\\text{Wb/m}^2]$인 자계에 놓여 있다. 이때 코일 면을 자계와 나란하게 전류 $I[\\text{A}]$를 흘리면 원형 코일이 자계로부터 받는 회전 모멘트는 몇 $[\\text{N}\\cdot\\text{m/rad}]$인가?",
+    "options": [
+      "$\\pi a B I$",
+      "$2\\pi a^2 B I$",
+      "$\\pi a^2 B I$",
+      "$2\\pi a B I$"
+    ],
+    "answer": 3,
+    "explanation": "자계 속 발생하는 회전력(코일)\n$$T = BIN S \\cos\\theta$$\n$$= B \\times I \\times 1 \\times \\pi a^2 \\times \\cos 0^\\circ$$\n$$= B I \\pi a^2 [\\text{N}\\cdot\\text{m}]$$\n▶ 사각 코일 $S = a \\times b$, 원형 코일 $S = \\pi r^2$\n▶ $\\theta$: 코일과 자계가 이루는 각도",
+    "has_diagram": true,
+    "bbox": [
+      227,
+      576,
+      381,
+      952
+    ],
+    "image": "EM/images/EM-018.webp"
+  },
+  {
+    "id": "EM-019",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "$15[\\text{A}]$의 무한장 직선 전류로부터 $50[\\text{cm}]$ 떨어진 $P$점에서의 자계의 세기$[\\text{AT/m}]$는 얼마인가?",
+    "options": [
+      "1.59",
+      "2.45",
+      "4.77",
+      "8.51"
+    ],
+    "answer": 3,
+    "explanation": "무한히 긴 직선 전류에 의한 자계의 세기\n$$H = \\frac{NI}{l} = \\frac{I}{2\\pi r}$$\n$$= \\frac{15}{2\\pi \\times 0.5} = 4.77[\\text{AT/m}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-020",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "그림과 같이 평행한 무한장 직선의 두 도선에 $I[\\text{A}]$, $4I[\\text{A}]$인 전류가 각각 흐른다. 두 도선 사이 점 $P$에서의 자계의 세기가 0이라면, $\\frac{a}{b}$는?",
+    "options": [
+      "4",
+      "6",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 4,
+    "explanation": "무한장 직선 전류에 의한 자계의 세기\n점 $P$에서 합성 자계의 세기가 0이 되려면, 아래 두 가지 조건을 만족해야 한다.\n1) 방향\n두 도선에 의한 자계의 방향이 서로 반대여야 한다. (전류의 방향이 같아야 한다.)\n2) 크기\n두 도선에 의한 자계의 크기가 서로 같아야 한다.\n$$H = \\frac{I}{2\\pi r}[\\text{AT/m}]$$\n위 공식에서 자계가 일정할 때, 전류와 거리는 서로 비례한다. 전류의 비가 $1:4$이므로 자계의 세기가 같아지기 위한 거리의 비는 $a:b = 1:4$가 되어야 한다.\n$$\\therefore \\frac{a}{b} = \\frac{1}{4}$$",
+    "has_diagram": true,
+    "bbox": [
+      541,
+      54,
+      636,
+      456
+    ],
+    "image": "EM/images/EM-020.webp"
+  },
+  {
+    "id": "EM-021",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "무한장 솔레노이드에 전류가 흐를 때 발생되는 자장에 대한 설명으로 옳은 것은?",
+    "options": [
+      "내부 자장은 평등자장이다.",
+      "내부 자장의 세기는 0이다.",
+      "외부 자장은 평등자장이다.",
+      "외부와 내부의 자장의 세기는 같다."
+    ],
+    "answer": 1,
+    "explanation": "무한히 긴 솔레노이드에 의한 자계의 세기\n• 내부 $H = \\frac{NI}{l} = n_0 I [\\text{AT/m}]$\n• 외부 자계 $H = 0$\n\n▶ 무한장 솔레노이드 내부의 자계 세기는 거리에 관계없이 항상 일정하므로 평등 자장이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-029",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "한 변의 길이가 $l\\text{ [m]}$인 정삼각형 회로에 전류 $I\\text{ [A]}$가 흐를 때 삼각형 중심에서의 자계의 세기 $\\text{[AT/m]}$는 얼마인가?",
+    "options": [
+      "① $\\frac{\\sqrt{2}I}{3\\pi l}$",
+      "② $\\frac{9I}{\\pi l}$",
+      "③ $\\frac{2\\sqrt{2}I}{3\\pi l}$",
+      "④ $\\frac{9I}{2\\pi l}$"
+    ],
+    "answer": 4,
+    "explanation": "정삼각형 코일 중심 자계의 세기\n$$H_3 = \\frac{9}{2} \\times \\frac{I}{\\pi l}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-030",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "한 변의 길이가 $l\\text{ [m]}$인 정사각형 도체에 전류 $I\\text{ [A]}$가 흐를 때 중심점 $P$에서의 자계의 세기 $\\text{[AT/m]}$는 얼마인가?",
+    "options": [
+      "① $4\\pi lI$",
+      "② $16\\pi lI$",
+      "③ $\\frac{\\sqrt{3}\\pi I}{2l}$",
+      "④ $\\frac{2\\sqrt{2}I}{\\pi l}$"
+    ],
+    "answer": 4,
+    "explanation": "정사각형 코일 중심 자계의 세기\n$$H_4 = 2\\sqrt{2} \\times \\frac{I}{\\pi l}$$",
+    "has_diagram": true,
+    "bbox": [
+      545,
+      194,
+      676,
+      442
+    ],
+    "image": "EM/images/EM-030.webp"
+  },
+  {
+    "id": "EM-001",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "기자력(magnetomotive force)에 대한 설명으로 틀린 것은?",
+    "options": [
+      "① SI 단위는 암페어[A]이다.",
+      "② 자기회로의 자기저항과 자속의 곱과 동일하다.",
+      "③ 전기회로의 기전력에 대응한다.",
+      "④ 코일에 전류를 흘렸을 때 전류밀도와 코일의 권수의 곱의 크기와 같다."
+    ],
+    "answer": 4,
+    "explanation": "기자력\n코일에 전류를 흘렸을 때 전류와 코일의 권수의 곱의 크기와 같다.\n$$F = NI = \\phi R_m \\text{ [AT]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-002",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자기회로의 자기저항에 관한 설명 중 옳은 것은 무엇인가?",
+    "options": [
+      "① 투자율에 반비례한다.",
+      "② 자기회로의 단면적에 비례한다.",
+      "③ 자기회로의 길이에 반비례한다.",
+      "④ 단면적에 반비례하고, 길이의 제곱에 비례한다."
+    ],
+    "answer": 1,
+    "explanation": "자기저항\n투자율·단면적에 반비례, 길이에 비례한다.\n$$R_m = \\frac{l}{\\mu S} \\text{ [AT/Wb]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-003",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자기회로에서 전기회로의 도전율 $\\sigma\\,[\\mho/\\text{m}]$에 대응하는 것은 무엇인가?",
+    "options": [
+      "① 자속",
+      "② 투자율",
+      "③ 자기저항",
+      "④ 기자력"
+    ],
+    "answer": 2,
+    "explanation": "전기회로와 자기회로\n전기회로에서 전류를 잘 흐르게 하는 도전율과 자기회로에서 자속을 잘 흐르게 하는 투자율은 대응관계이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-004",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자기회로와 전기회로의 대응 관계 중 틀린 것은?",
+    "options": [
+      "① 자속 ↔ 전류",
+      "② 자계의 세기 ↔ 전계의 세기",
+      "③ 투자율 ↔ 유전율",
+      "④ 기자력 ↔ 기전력"
+    ],
+    "answer": 3,
+    "explanation": "전기회로와 자기회로\n전기회로에서 전류를 잘 흐르게 하는 도전율과 자기회로에서 자속을 잘 흐르게 하는 투자율은 대응관계이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-005",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "철심이 든 환상 솔레노이드의 권수는 500회, 평균 반지름은 10[cm], 철심의 단면적은 10[cm²], 비투자율 4000이다. 환상 솔레노이드에 2[A]의 전류를 흘릴 경우, 철심 내의 자속[Wb]은?",
+    "options": [
+      "4×10⁻³",
+      "8×10⁻³",
+      "8×10⁻⁴",
+      "4×10⁻⁴"
+    ],
+    "answer": 2,
+    "explanation": "자속\nϕ = NI / R_m = NI / (l / μS) = μSNI / l\n= (4π×10⁻⁷ × 4000 × (10×10⁻⁴) × 500 × 2) / (2π×0.1)\n= 8×10⁻³ [Wb]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-006",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "공극(air gap)이 δ[m]인 강자성체로 된 환상 영구자석에서 성립하는 식은 무엇인가? (단, l[m]는 영구자석의 길이이며 l ≫ δ이고, 자속밀도와 자계의 세기를 각각 B[Wb/m²], H[AT/m]라 한다.)",
+    "options": [
+      "B / H = - (lμ₀) / δ",
+      "B / H = (lμ₀) / δ",
+      "B / H = (δμ₀) / l",
+      "B / H = - (δμ₀) / l"
+    ],
+    "answer": 1,
+    "explanation": "공극이 있는 영구자석\n영구자석은 전류 없이도 자석 역할을 한다.\n즉, 전류 I = 0이므로 기자력 F = 0이 된다.\n따라서 F = ϕR_m = 0이 성립한다.\nF = ϕR_m = ϕ(l / (μS) + δ / (μ₀S)) = 0\n→ l / (μS) + δ / (μ₀S) = 0 → l / (μS) = - δ / (μ₀S)\n→ l / μ = - δ / μ₀ → μ = - (l / δ) / (1 / μ₀) = - (lμ₀) / δ\nB / H = μ이므로, ∴ B / H = - (lμ₀) / δ\n\n▶ 빠른 풀이\n이 문제는 최근 CBT 시험에서 숫자 하나 안 바뀌고 그대로 나온 \"복붙형\" 문제이다. 따라서 문제를 풀기 어렵다면 분자에 \"마루(-lμ₀)\"를 찾으면 답이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-007",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "강자성체가 아닌 것은?",
+    "options": [
+      "니켈",
+      "코발트",
+      "철",
+      "구리"
+    ],
+    "answer": 4,
+    "explanation": "강자성체 종류\n코발트, 철, 니켈",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-008",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "반자성체의 비투자율(μ_r) 값의 범위로 옳은 것은?",
+    "options": [
+      "μ_r = 1",
+      "μ_r < 1",
+      "μ_r = 0",
+      "μ_r > 1"
+    ],
+    "answer": 2,
+    "explanation": "자성체의 비투자율\n강자성체 : μ_s ≫ 1\n상자성체 : μ_s > 1\n반자성체(역자성체) : μ_s < 1",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-009",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "내부장치나 공간을 물질로 포위시켜 외부 자계의 영향을 차폐시키는 방식을 자기 차폐라 한다. 다음 중 자기 차폐에 가장 좋은 것은?",
+    "options": [
+      "강자성체 중에서 비투자율이 큰 물질",
+      "비투자율이 1보다 작은 역자성체",
+      "강자성체 중에서 비투자율이 작은 물질",
+      "비투자율에 관계없이 물질의 두께에만 관계되므로 되도록이면 두꺼운 물질"
+    ],
+    "answer": 1,
+    "explanation": "자기 차폐\n강자성체 중에서 비투자율이 큰 물질로 포위하여, 외부 자계의 영향을 차단하는 현상",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-010",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "히스테리시스 곡선(Hysteresis loop)에 관한 설명 중 옳지 않은 것은 무엇인가?",
+    "options": [
+      "Y축(세로축)은 자속밀도이다.",
+      "잔류자기를 상쇄시키려면 역방향의 자화력을 가해야 한다.",
+      "자화의 경력이 있을 때나 없을 때나 곡선의 형태는 항상 동일하다.",
+      "자화력이 0일 때 남아있는 자기는 잔류자기이다."
+    ],
+    "answer": 3,
+    "explanation": "히스테리시스 곡선\n자화의 경력이 있을 때와 없을 때의 곡선은 서로 다르므로, 이를 자기 이력 곡선이라고도 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-011",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "히스테리시스 곡선의 기울기의 의미는?",
+    "options": [
+      "투자율",
+      "유전율",
+      "자화율",
+      "감자율"
+    ],
+    "answer": 1,
+    "explanation": "히스테리시스 곡선의 기울기\n투자율 μ = B / H (∵ B = μH)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-012",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "영구자석의 재료로 알맞은 것은 무엇인가?",
+    "choices": [
+      "잔류 자속밀도($B_r$)는 크고, 보자력($H_c$)은 작아야 한다.",
+      "잔류 자속밀도($B_r$)와 보자력($H_c$)은 모두 작아야 한다.",
+      "잔류 자속밀도($B_r$)는 작고, 보자력($H_c$)은 커야 한다.",
+      "잔류 자속밀도($B_r$)와 보자력($H_c$)은 모두 커야 한다."
+    ],
+    "answer": 4,
+    "explanation": "영구자석의 특성\n\n| | 영구자석 | 전자석 |\n| :--- | :---: | :---: |\n| 잔류자기 $B_r$ | 크다 | 크다 |\n| 보자력 $H_c$ | 크다 | 작다 |",
+    "has_diagram": true,
+    "bbox": [
+      352,
+      78,
+      444,
+      452
+    ],
+    "image": "EM/images/EM-012.webp"
+  },
+  {
+    "id": "EM-013",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "영구자석에 대한 설명으로 옳지 않은 것은?",
+    "choices": [
+      "잔류 자속밀도가 클수록 자계가 강한 영구자석이 된다.",
+      "보자력이 클수록 자계가 강한 영구자석이 된다.",
+      "한번 자화된 다음에는 자기를 영구적으로 보존하는 자석이 된다.",
+      "자석 재료로 폐회로를 만들면 강한 영구자석이 된다."
+    ],
+    "answer": 4,
+    "explanation": "영구자석\n자석 재료를 폐회로로 만들면 자속이 외부로 방출되지 않고 내부에서만 순환하므로, 외부에서는 자석의 성질을 띠지 않는다.",
+    "has_diagram": true,
+    "bbox": [
+      777,
+      122,
+      907,
+      391
+    ],
+    "image": "EM/images/EM-013.webp"
+  },
+  {
+    "id": "EM-014",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "히스테리시스 곡선에서 히스테리시스 손실에 해당하는 것은 무엇인가?",
+    "choices": [
+      "보자력의 크기",
+      "보자력과 잔류자기의 곱",
+      "잔류자기의 크기",
+      "히스테리시스 곡선의 면"
+    ],
+    "answer": 4,
+    "explanation": "히스테리시스 곡선의 면적\n히스테리시스 손실을 의미한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-015",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자계의 시간적 변화에 의해 유도기전력이 발생하여 그 결과 코일에 유도전류가 흐르는 현상을 발견한 사람은 누구인가?",
+    "choices": [
+      "패러데이",
+      "노이만",
+      "가우스",
+      "렌츠"
+    ],
+    "answer": 1,
+    "explanation": "패러데이의 법칙\n자속이 시간에 따라 변하면 유도기전력이 발생한다는 법칙",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-016",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "패러데이법칙에서 회로와 쇄교하는 자속수를 $\\phi$ [Wb], 회로의 권선수를 $N$이라 할때 유도기전력은?",
+    "choices": [
+      "$2\\pi\\mu N\\phi$",
+      "$4\\pi\\mu N\\phi$",
+      "$-N\\frac{d\\phi}{dt}$",
+      "$-\\frac{1}{N}\\frac{d\\phi}{dt}$"
+    ],
+    "answer": 3,
+    "explanation": "패러데이·렌츠의 법칙\n$e = -N\\frac{d\\phi}{dt}$ [V]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-017",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "막대자석 위에 동축 도체 원판을 놓고, 회로의 한쪽 끝은 원판의 주변에 접촉시켜 회전하도록 해 놓은 그림과 같은 패러데이 원판 실험을 할 때 검류계에 전류가 흐르지 않는 경우는?",
+    "choices": [
+      "자석만을 일정한 방향으로 회전시킬 때",
+      "자석을 축 방향으로 전진시킨 후 후퇴시킬 때",
+      "원판만을 일정한 방향으로 회전시킬 때",
+      "원판과 자석을 동시에 같은 방향, 같은 속도로 회전시킬 때"
+    ],
+    "answer": 4,
+    "explanation": "패러데이의 법칙\n유도기전력은 자석과 도체 사이의 상대적인 위치 변화로 자속이 변할 때 발생한다. ④번은 자석과 도체가 함께 움직여 상대적인 위치 변화가 없으므로 유도기전력이 발생하지 않는다.",
+    "has_diagram": true,
+    "bbox": [
+      473,
+      212,
+      655,
+      401
+    ],
+    "image": "EM/images/EM-017.webp"
+  },
+  {
+    "id": "EM-018",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "유도기전력에 대한 설명 중 옳지 않은 것은?",
+    "choices": [
+      "시간에 따라 변하는 자기장 속에 놓인 폐회로에서는 기전력이 발생하여 유도전류가 흐른다.",
+      "유도기전력은 자속의 변화를 억제하는 방향으로 발생하며, 도체 내부의 자속은 처음 상태를 유지하려는 성질이 있다.",
+      "도체 내부에서 자속이 변화할 경우, 유도기전력은 자속의 변화를 돕는 방향으로 형성된다.",
+      "기전력의 크기는 도체를 지나는 자속량의 변화에 비례한다. 즉, 시간에 따른 자속의 변화가 클수록 그에 따른 반작용도 커져 유도기전력의 크기가 증가한다."
+    ],
+    "answer": 3,
+    "explanation": "렌츠의 법칙\n유도기전력은 시간에 따른 자속의 변화를 방해하는 방향으로 발생한다는 법칙",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-019",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "자속밀도가 10[Wb/m$^2$]인 자계 속에서 10[cm] 도체를 자계와 30°의 각도로 30[m/s]로 움직이는 경우 이 도체의 유도기전력[V]은 얼마인가?",
+    "choices": [
+      "15",
+      "$15\\sqrt{3}$",
+      "$1500\\sqrt{3}$",
+      "1500"
+    ],
+    "answer": 1,
+    "explanation": "길이 $l$의 도체가 $v$의 속도로 자속밀도 $B$를 끊을 때 발생하는 유도기전력\n$e = (v \\times B)l = Blv \\sin\\theta$\n$= 10 \\times 0.1 \\times 30 \\times \\sin 30^\\circ$\n$= 10 \\times 0.1 \\times 30 \\times \\frac{1}{2} = 15$[V]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-020",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자속밀도 $B\\ [\\text{Wb/m}^2]$의 평등 자계 내에서 길이 $l\\ [\\text{m}]$인 도체 $ab$가 속도 $v\\ [\\text{m/s}]$로 그림과 같이 도선을 따라서 자계와 수직으로 이동할 때, 도체 $ab$에 의해 유기된 기전력의 크기 $e\\ [\\text{V}]$와 폐회로 $abcd$ 내 저항 $R$에 흐르는 전류의 방향은? 단, 폐회로 $abcd$ 내 도선 및 도체의 저항은 무시한다.",
+    "options": [
+      "① $e = Blv$, 전류방향: $c \\rightarrow d$",
+      "② $e = Blv$, 전류방향: $d \\rightarrow c$",
+      "③ $e = Blv^2$, 전류방향: $d \\rightarrow c$",
+      "④ $e = Blv^2$, 전류방향: $c \\rightarrow d$"
+    ],
+    "answer": 1,
+    "explanation": "자계와 $\\theta$의 각도를 이루면서 $v\\ [\\text{m/s}]$의 속도로 이동할 때 유도기전력\n1) 도체 $ab$에 의해 유기된 기전력의 크기\n도체가 자계와 수직으로 속도 $v$로 이동하므로\n$\\therefore e = Blv[\\text{V}]$\n\n2) 저항 $R$에 흐르는 전류의 방향\n자계는 코일을 뚫고 위쪽 방향으로 나오고 있고, 도체가 이동하면 회로를 통과하는 자계가 증가한다. 렌츠의 법칙에 따라 이를 방해하는 방향으로 전류가 흐르므로, 회로에는 시계방향($c \\rightarrow d$) 전류가 흐른다.",
+    "has_diagram": true,
+    "bbox": [
+      277,
+      67,
+      445,
+      365
+    ],
+    "image": "EM/images/EM-020.webp"
+  },
+  {
+    "id": "EM-021",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "인덕턴스의 단위[H]와 같지 않은 것은?",
+    "options": [
+      "① $[\\text{J}/\\text{A}\\cdot\\text{s}]$",
+      "② $[\\text{J}/\\text{A}^2]$",
+      "③ $[\\text{Wb}/\\text{A}]$",
+      "④ $[\\Omega\\cdot\\text{s}]$"
+    ],
+    "answer": 1,
+    "explanation": "인덕턴스의 단위\n② 인덕턴스에 저장되는 에너지\n$W = \\frac{1}{2}LI^2 \\rightarrow L = \\frac{2W}{I^2} \\quad \\therefore [\\text{H}] = \\left[\\frac{\\text{J}}{\\text{A}^2}\\right]$\n\n③ 인덕턴스의 정의\n$L = \\frac{N\\phi}{I} \\quad \\therefore [\\text{H}] = \\left[\\frac{\\text{Wb}}{\\text{A}}\\right]$\n\n④ 시정수\n$\\tau = \\frac{L}{R} \\rightarrow L = R\\cdot\\tau \\quad \\therefore [\\text{H}] = [\\Omega\\cdot\\text{s}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-022",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "권수 200회, 자기 인덕턴스 20[mH]인 코일에 4[A]의 전류를 흘릴 경우, 발생하는 자속은 몇 [Wb]인가? (단, 누설자속은 없는 것으로 한다.)",
+    "options": [
+      "① $2 \\times 10^{-2}$",
+      "② $2 \\times 10^{-4}$",
+      "③ $4 \\times 10^{-2}$",
+      "④ $4 \\times 10^{-4}$"
+    ],
+    "answer": 4,
+    "explanation": "자기 인덕턴스\n$L = \\frac{N\\phi}{I}$\n$\\therefore \\phi = \\frac{LI}{N} = \\frac{(20 \\times 10^{-3}) \\times 4}{200} = 4 \\times 10^{-4}[\\text{Wb}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-023",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "권수가 $N$회인 환상 코일의 단면적이 $S\\ [\\text{m}^2]$이고 평균 길이가 $l\\ [\\text{m}]$이다. 이 코일의 권수를 2배로 증가시키면서 인덕턴스를 일정하게 유지하려 할 때, 다음 중 옳은 것은?",
+    "options": [
+      "① 길이를 2배로 한다.",
+      "② 단면적을 $\\frac{1}{4}$배로 한다.",
+      "③ 전류의 세기를 4배로 한다.",
+      "④ 비투자율을 $\\frac{1}{2}$배로 한다."
+    ],
+    "answer": 2,
+    "explanation": "환상 코일의 자기 인덕턴스 변화\n권수가 2배가 되면, 인덕턴스는 4배가 된다.\n$L = \\frac{\\mu S N^2}{l} \\rightarrow L = \\frac{\\mu S (2N)^2}{l} = 4 \\times \\frac{\\mu S N^2}{l}$\n\n인덕턴스를 일정하게 하려면,\n• 비투자율 또는 단면적을 $\\frac{1}{4}$배로 줄인다.\n• 길이를 4배로 늘린다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-024",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "철심에 25회 권선을 감고 1[A]의 전류를 흘렸을 때 0.01[Wb]의 자속이 발생하였다. 동일한 철심을 사용하여 자기 인덕턴스를 1[H]로 만들기 위한 권선수는 얼마인가?",
+    "options": [
+      "① 50",
+      "② 80",
+      "③ 150",
+      "④ 200"
+    ],
+    "answer": 1,
+    "explanation": "인덕턴스와 권선수의 관계\n1) 자기 인덕턴스\n$L = \\frac{N\\phi}{I} = \\frac{25 \\times 0.01}{1} = 0.25[\\text{H}]$\n\n2) 인덕턴스와 권선수의 관계\n$L = \\frac{\\mu S N^2}{l} \\rightarrow L \\propto N^2$\n\"동일한 철심\"을 사용한다고 했으므로 투자율 $\\mu$, 면적 $S$, 길이 $l$는 모두 일정하다. 따라서 인덕턴스는 권선수의 제곱에 비례한다는 것을 알 수 있다.\n\n3) 자기 인덕턴스를 1[H]로 만들기 위한 권선수\n• 인덕턴스 변화\n$0.25[\\text{H}] \\rightarrow 1[\\text{H}]$ (4배 증가)\n• 권선수 변화\n$L \\propto N^2$이므로 인덕턴스가 4배가 되려면, 권선수는 2배가 되어야 한다.\n\n$\\therefore 25 \\times 2 = 50[\\text{회}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-025",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "환상 철심에 권수 3000회의 $A$ 코일과 권수 200회의 $B$ 코일이 감겨져 있다. $A$ 코일의 자기 인덕턴스가 360[mH]일 경우 $A$, $B$ 두 코일의 상호 인덕턴스는 몇 [mH]인가? (단, 결합계수는 1이다.)",
+    "options": [
+      "① 18",
+      "② 24",
+      "③ 40",
+      "④ 62"
+    ],
+    "answer": 2,
+    "explanation": "상호 인덕턴스\n$M = L_A \\times \\frac{N_B}{N_A} = 360 \\times \\frac{200}{3000} = 24\\ [\\text{mH}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-026",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "그림과 같이 단면적이 균일한 환상철심에 권수 $N_1$인 A코일과 권수 $N_2$인 B코일이 있을 경우, A코일의 자기 인덕턴스가 $L_1$[H]라면 두 코일의 상호 인덕턴스 $M$은 몇 [H]인가?\n(단, 누설자속은 0이라 한다.)",
+    "options": [
+      "① $\\frac{L_1 N_2}{N_1}$",
+      "② $\\frac{L_1 N_1}{N_2}$",
+      "③ $\\frac{N_2}{L_1 N_2}$",
+      "④ $\\frac{N_1}{L_1 N_2}$"
+    ],
+    "answer": 1,
+    "explanation": "상호 인덕턴스\n$M = L_1 \\times \\frac{N_2}{N_1}$[H]",
+    "has_diagram": true,
+    "bbox": [
+      238,
+      160,
+      362,
+      404
+    ],
+    "image": "EM/images/EM-026.webp"
+  },
+  {
+    "id": "EM-027",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "같은 방향으로 감긴 두 코일의 자기 인덕턴스가 각각 10[H]이다. 이 두 코일을 직렬 접속한 뒤 5[A]의 전류를 흘렸을 때, 회로에 저장되는 에너지는 몇 [J]인가? (단, 결합계수는 0.8이다.)",
+    "options": [
+      "① 100",
+      "② 150",
+      "③ 400",
+      "④ 450"
+    ],
+    "answer": 4,
+    "explanation": "인덕턴스의 접속(직렬 연결)\n1) 합성 인덕턴스\n$L_{가동} = L_1 + L_2 + 2M$\n$= 10 + 10 + 2 \\times 0.8 \\sqrt{10 \\times 10} = 36$[H]\n($\\because M = k\\sqrt{L_1 L_2}$)\n\n2) 인덕턴스에 축적되는 에너지\n$W = \\frac{1}{2} L I^2 = \\frac{1}{2} \\times 36 \\times 5^2 = 450$[J]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-028",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "정전용량이 각각 $C_1$, $C_2$, 그 사이의 상호유도계수가 $M$인 절연된 두 도체가 있다. 두 도체를 가는 선으로 연결할 때, 정전용량은 어떻게 표현되는가?",
+    "options": [
+      "① $C_1 + C_2 - M$",
+      "② $2C_1 + 2C_2 + M$",
+      "③ $C_1 + C_2 + 2M$",
+      "④ $C_1 + C_2 + M$"
+    ],
+    "answer": 3,
+    "explanation": "두 도체 연결 시 정전용량\n정전용량에서도 아래 식이 성립한다.\n$C_1 + C_2 + 2M$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-029",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "반지름이 $a$ [m]이고, 외부 자계에 대한 권수가 $n$인 무한장 솔레노이드의 단위 길이당 자기 인덕턴스는 몇 [H/m]인가?",
+    "options": [
+      "① $\\mu \\pi a^2 n^2$",
+      "② $4\\mu \\pi a^2 n^2$",
+      "③ $\\frac{a n}{2\\mu \\pi}$",
+      "④ $\\mu \\pi a n$"
+    ],
+    "answer": 1,
+    "explanation": "무한장 솔레노이드의 인덕턴스\n$L = \\frac{\\frac{\\mu S N^2}{l}}{l} = \\frac{\\mu S N^2}{l^2} = \\mu S n^2 = \\mu \\pi a^2 n^2$[H/m]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-030",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "평균 자로의 길이가 10[cm], 평균 단면적이 2[cm$^2$]인 환상 솔레노이드가 있다. 이 코일의 자기 인덕턴스를 5.4[mH]가 되도록 하려면 필요한 코일의 권선수는 몇 회인가?\n(단, 철심의 비투자율은 15000이다.)",
+    "options": [
+      "① 8",
+      "② 12",
+      "③ 26",
+      "④ 36"
+    ],
+    "answer": 2,
+    "explanation": "환상 솔레노이드의 인덕턴스\n$L = \\frac{\\mu S N^2}{l}$ [H] $\\rightarrow N = \\sqrt{\\frac{L l}{\\mu S}}$\n$N = \\sqrt{\\frac{5.4 \\times 10^{-3} \\times 0.1}{4\\pi \\times 10^{-7} \\times 15000 \\times 2 \\times 10^{-4}}} \\fallingdotseq 12$[회]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-031",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "균일하게 원형단면을 흐르는 전류 $I$[A]에 의한, 반지름 $a$ [m], 길이 $l$ [m], 비투자율 $\\mu_s$인 원통도체의 내부 인덕턴스는 몇 [H]인가?",
+    "options": [
+      "① $3 \\times 10^{-7} \\mu_s l$",
+      "② $10^{-7} \\mu_s l$",
+      "③ $\\frac{1}{4a} \\times 10^{-7} \\mu_s l$",
+      "④ $\\frac{1}{2} \\times 10^{-7} \\mu_s l$"
+    ],
+    "answer": 4,
+    "explanation": "동축케이블의 내부 자기 인덕턴스\n1) 단위 길이당 내부 인덕턴스 계산\n$L_{내부} = \\frac{\\mu_{내부}}{8\\pi}$\n$= \\frac{4\\pi \\times 10^{-7} \\times \\mu_s}{8\\pi}$\n$= \\frac{1}{2} \\times 10^{-7} \\mu_s$ [H/m]\n\n2) 전체 길이 $l$에 대한 인덕턴스 계산\n$L = L_{내부} \\times l = \\frac{1}{2} \\times 10^{-7} \\mu_s l$[H]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-032",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "내부 도체의 반지름이 $a$ [m]이고, 외부 도체의 내반지름이 $b$ [m], 외반지름이 $c$ [m]인 동축 케이블에서 단위 길이당 자기 인덕턴스[H/m]는?",
+    "options": [
+      "① $\\frac{\\mu_0}{2\\pi} \\ln \\frac{b}{a}$",
+      "② $\\frac{\\pi}{\\mu_0} \\ln \\frac{b}{a}$",
+      "③ $\\frac{2\\pi}{\\mu_0} \\ln \\frac{b}{a}$",
+      "④ $\\frac{\\mu_0}{\\pi} \\ln \\frac{b}{a}$"
+    ],
+    "answer": 1,
+    "explanation": "동축케이블의 외부 자기 인덕턴스(ab 사이)\n$L_{외부} = \\frac{\\mu_{외부}}{2\\pi} \\ln \\frac{b}{a} = \\frac{\\mu_0}{2\\pi} \\ln \\frac{b}{a}$[H/m]\n\n▶ 뿌빠에게 물어봐!\nQ 문제에서 내부인지 외부인지 별다른 조건이 없을 때는 인덕턴스를 어떻게 구해야 하나요?\nA 문제에서 별도의 언급 없이 \"동축케이블의 자기 인덕턴스\"를 물어본다면, 기본적으로 도체 외부(두 도체 사이의 공간)의 인덕턴스를 구하라는 의미로 해석하시면 됩니다. 왜냐하면, 도체 내부의 인덕턴스 값은 매우 작아서 무시할 수 있기 때문입니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-033",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "라디오 방송의 평면파 주파수가 710[kHz]인 경우, 이 평면파가 콘크리트 벽 $\\varepsilon_s = 5$, $\\mu_s = 1$ 내부를 지날 때 전파속도[m/s]는 얼마인가?",
+    "options": [
+      "1.34 × 10⁸",
+      "2.54 × 10⁸",
+      "4.38 × 10⁸",
+      "4.86 × 10⁸"
+    ],
+    "answer": 1,
+    "explanation": "전파속도\nv = \\frac{1}{\\sqrt{\\varepsilon\\mu}} = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}} \\times \\frac{1}{\\sqrt{\\varepsilon_s\\mu_s}}\n= 3 \\times 10^8 \\times \\frac{1}{\\sqrt{5 \\times 1}} = 1.34 \\times 10^8 [\\text{m/s}]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-034",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "유전율 $\\varepsilon$, 투자율 $\\mu$인 매질 속을 주파수 $f$[Hz]의 전자파가 전파될 때의 파장[m]은 얼마인가?",
+    "options": [
+      "f \\sqrt{\\varepsilon\\mu}",
+      "\\frac{\\sqrt{\\varepsilon\\mu}}{f}",
+      "\\frac{1}{f\\sqrt{\\varepsilon\\mu}}",
+      "\\frac{f}{\\sqrt{\\varepsilon\\mu}}"
+    ],
+    "answer": 3,
+    "explanation": "파장\n\\lambda = \\frac{v}{f} = \\frac{1}{f\\sqrt{\\varepsilon\\mu}}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-035",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "$\\varepsilon_r = 81$, $\\mu_r = 1$인 매질의 고유 임피던스[Ω]는?\n(단, $\\varepsilon_r$은 비유전율이고, $\\mu_r$은 비투자율이다.)",
+    "options": [
+      "12.5",
+      "20.5",
+      "33.9",
+      "41.9"
+    ],
+    "answer": 4,
+    "explanation": "특성 임피던스(파동 임피던스, 고유 임피던스)\nZ_0 = \\frac{E}{H} = \\sqrt{\\frac{\\mu}{\\varepsilon}} = \\sqrt{\\frac{\\mu_0}{\\varepsilon_0}} \\times \\sqrt{\\frac{\\mu_s}{\\varepsilon_s}} = 377\\sqrt{\\frac{\\mu_s}{\\varepsilon_s}}\n= 377\\sqrt{\\frac{1}{81}} = 41.9[\\Omega]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-036",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "높은 주파수의 전자파가 전파될 때 일기가 좋은 날보다 비 오는 날 전자파의 감쇠가 심한 원인은 무엇인가?",
+    "options": [
+      "도전율 관계임",
+      "분극률 관계임",
+      "투자율 관계임",
+      "유전율 관계임"
+    ],
+    "answer": 1,
+    "explanation": "비 오는 날 전자파 감쇠 원인\n비 오는 날은 공기 중 수분이 많아져 매질의 도전율이 높아진다. 도전율이 높다는 것은 전기가 흐르기 쉬운 환경임을 의미하며, 이 과정에서 전자파의 에너지가 외부로 누설되거나 열로 변해 사라진다. 결과적으로 전자파의 에너지가 손실되어 신호가 약해지는 감쇠 현상이 발생한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-037",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "전계 $E$ [V/m], 자계 $H$ [AT/m]의 전자계가 평면파를 이루고 자유공간으로 전파될 때 단위면적당 전력밀도[W/m²]의 크기는 얼마인가?",
+    "options": [
+      "EH²",
+      "EH",
+      "½ EH",
+      "½ EH²"
+    ],
+    "answer": 2,
+    "explanation": "포인팅 벡터\nS = E \\times H = EH\\sin\\theta = EH [\\text{W/m}^2]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-038",
+    "subject": "전자기학",
+    "q_type": "계산",
+    "question": "최대 전계 $E_m = 6$[V/m]인 평균 포인팅 벡터의 크기[W/m²]는 얼마인가?",
+    "options": [
+      "4.77 × 10⁻²",
+      "4.77 × 10⁻³",
+      "9.55 × 10⁻²",
+      "9.55 × 10⁻³"
+    ],
+    "answer": 1,
+    "explanation": "포인팅 벡터\nS = EH = E \\times \\frac{E}{377} = \\frac{E^2}{377}\n= \\frac{\\left(\\frac{6}{\\sqrt{2}}\\right)^2}{377} = 0.0477 = 4.77 \\times 10^{-2}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-039",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "맥스웰의 전자 방정식 중 옳지 않은 것은?",
+    "options": [
+      "div D = \\rho",
+      "div B = \\phi",
+      "rot H = i + \\frac{\\partial D}{\\partial t}",
+      "rot E = -\\frac{\\partial B}{\\partial t}"
+    ],
+    "answer": 2,
+    "explanation": "맥스웰의 전자 방정식\ndiv B = 0, \\oint B \\cdot dS = 0\n자속밀도 B와 관련된 식의 결과는 모두 0이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-040",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "일반적인 전자계에서 성립되는 기본방정식이 아닌 것은? ($i$는 전류밀도, $\\rho$는 공간전하 밀도)",
+    "options": [
+      "\\nabla \\times E = -\\frac{\\partial B}{\\partial t}",
+      "\\nabla \\times H = i + \\frac{\\partial D}{\\partial t}",
+      "\\nabla \\cdot D = \\rho",
+      "\\nabla \\cdot B = \\mu H"
+    ],
+    "answer": 4,
+    "explanation": "맥스웰의 전자 방정식\ndiv B = 0, \\oint B \\cdot dS = 0\n자속밀도 B와 관련된 식의 결과는 모두 0이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-041",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "맥스웰 방정식 중 틀린 것은?",
+    "options": [
+      "\\oint_c E \\cdot dl = -\\int_s \\frac{\\partial B}{\\partial t} \\cdot dS",
+      "\\oint_c H \\cdot dl = I + \\int_s \\frac{\\partial D}{\\partial t} \\cdot dS",
+      "\\oint_s D \\cdot dS = \\int_v \\rho dv",
+      "\\oint_s B \\cdot dS = \\rho_s"
+    ],
+    "answer": 4,
+    "explanation": "맥스웰의 전자 방정식\ndiv B = 0, \\oint B \\cdot dS = 0\n자속밀도 B와 관련된 식의 결과는 모두 0이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-042",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "자계의 벡터 퍼텐셜을 $A$ 라고 할 때, $A$와 자계의 변화에 의해 생기는 전계 $E$ 사이의 관계식은?",
+    "choices": [
+      "① $E = \\frac{\\partial A}{\\partial t}$",
+      "② $E = -\\frac{\\partial A}{\\partial t}$",
+      "③ $A = \\frac{\\partial E}{\\partial t}$",
+      "④ $A = -\\frac{\\partial E}{\\partial t}$"
+    ],
+    "answer": 2,
+    "explanation": "벡터 퍼텐셜\n1) 기본 정의\n$B = rot\\, A$\n\n2) 패러데이법칙에 대입\n$rot\\, E = -\\frac{\\partial B}{\\partial t} = -\\frac{\\partial (rot\\, A)}{\\partial t} = -rot\\left(\\frac{\\partial A}{\\partial t}\\right)$\n\n3) 최종 관계식\n$E = -\\frac{\\partial A}{\\partial t}$\n\n▶ 빠른 풀이\n이 문제는 최근 CBT 시험에서 숫자 하나 안 바뀌고 그대로 나온 \"복붙형\" 문제이다. 따라서 문제를 풀기 어렵다면 마이(-) 먹자(EAt)로 기억한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-043",
+    "subject": "전자기학",
+    "q_type": "이론",
+    "question": "매질이 완전 유전체인 경우, 전자 파동 방정식을 표시하는 것은 무엇인가?",
+    "choices": [
+      "① $\\nabla^2 E = \\varepsilon\\mu\\frac{\\partial E}{\\partial t}$, $\\nabla^2 H = k\\mu\\frac{\\partial H}{\\partial t}$",
+      "② $\\nabla^2 E = \\varepsilon\\mu\\frac{\\partial^2 E}{\\partial t^2}$, $\\nabla^2 H = \\varepsilon\\mu\\frac{\\partial^2 H}{\\partial t^2}$",
+      "③ $\\nabla^2 E = \\varepsilon\\mu\\frac{\\partial E}{\\partial t}$, $\\nabla^2 H = \\varepsilon\\mu\\frac{\\partial H}{\\partial t}$",
+      "④ $\\nabla^2 E = \\varepsilon\\mu\\frac{\\partial^2 E}{\\partial t}$, $\\nabla^2 H = k\\mu\\frac{\\partial^2 H}{\\partial t^2}$"
+    ],
+    "answer": 2,
+    "explanation": "파동 방정식\n$\\nabla^2 E = \\varepsilon\\mu\\frac{\\partial^2 E}{\\partial t^2}$, $\\nabla^2 H = \\varepsilon\\mu\\frac{\\partial^2 H}{\\partial t^2}$\n\n• 모두 제곱의 형태\n• 모두 양수\n• $\\varepsilon$과 $\\mu$로만 구성",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+]

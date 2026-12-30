@@ -1,0 +1,3434 @@
+[
+  {
+    "id": "CE-001",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "전하 보존의 법칙과 가장 관계가 있는 법칙은 무엇인가?",
+    "choices": [
+      "① 키르히호프의 전류법칙",
+      "② 키르히호프의 전압법칙",
+      "③ 옴의 법칙",
+      "④ 렌츠의 법칙"
+    ],
+    "answer": "①",
+    "explanation": "키르히호프의 제1법칙 - 전류법칙(KCL)\n임의의 접속점을 기준으로 들어오는 전류의 합은 나가는 전류의 합과 같다. 즉, 들어오는 전하와 나가는 전하의 양은 같다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-002",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 회로에서 $2[\\Omega]$의 저항에 흐르는 전류는 무엇인가?",
+    "choices": [
+      "① $\\frac{10}{9}\\,[\\text{A}]$",
+      "② $\\frac{28}{31}\\,[\\text{A}]$",
+      "③ $\\frac{4}{27}\\,[\\text{A}]$",
+      "④ $\\frac{3}{29}\\,[\\text{A}]$"
+    ],
+    "answer": "②",
+    "explanation": "키르히호프의 제2법칙 - 전압법칙(KVL)\n\n1) LOOP ①\n$-1 + (I_1 - I_2) \\times 1 + (I_1 - 2) \\times \\frac{1}{2} + I_1 \\times 1 = 0$\n$\\therefore 5I_1 - 2I_2 = 4$\n\n2) LOOP ②\n$-2 + (I_2 - 2) \\times \\frac{1}{2} + (I_2 - I_1) \\times 1 + 1 + I_2 \\times 2 = 0$\n$\\therefore -2I_1 + 7I_2 = 4$\n\n$I_1$을 소거하기 위해 LOOP ①식에 2를 곱하고, LOOP ②식에 5를 곱하여 더한다.\n$$\\begin{aligned} 10I_1 - 4I_2 &= 8 \\\\ + \\quad -10I_1 + 35I_2 &= 20 \\\\ \\hline 31I_2 &= 28 \\end{aligned}$$\n$\\therefore I_2 = \\frac{28}{31}\\,[\\text{A}]$\n\n▶ 계산기를 활용하여 연립방정식 풀기\nMODE 5 + 1\n\n▶ 빠른 풀이\n이 문제는 최근 CBT 시험에서 숫자 하나 안 바뀌고 그대로 나온 \"복붙형\" 문제이다.\n따라서 문제를 풀기 어렵다면 $\\frac{28}{31}$의 답만 기억하자!",
+    "has_diagram": true,
+    "bbox": [
+      562,
+      120,
+      755,
+      529
+    ],
+    "image": "CE/images/CE-002.webp"
+  },
+  {
+    "id": "CE-003",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "스위치 S를 열었을 때 전류계의 지시는 10[A]였다. 스위치 S를 닫았을 때 전류계의 지시는 몇 [A]인가?",
+    "choices": [
+      "① 6",
+      "② 8",
+      "③ 12",
+      "④ 16"
+    ],
+    "answer": "③",
+    "explanation": "저항의 접속\n$I = \\frac{V}{R} \\rightarrow$ 전압이 일정하므로 전류는 저항에 반비례\n\n1) 스위치 S를 열었을 때\n$R_{\\text{Total}} = \\frac{3 \\times 6}{3 + 6} + 4 = 2 + 4 = 6\\,[\\Omega]$\n\n2) 스위치 S를 닫았을 때\n$R_{\\text{Total}} = \\frac{3 \\times 6}{3 + 6} + \\frac{4 \\times 12}{4 + 12} = 2 + 3 = 5\\,[\\Omega]$\n\n저항이 $\\frac{5}{6}$배로 되었으므로 전류는 $\\frac{6}{5}$배로 된다.\n$\\therefore 10 \\times \\frac{6}{5} = 12\\,[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      273,
+      64,
+      381,
+      465
+    ],
+    "image": "CE/images/CE-003.webp"
+  },
+  {
+    "id": "CE-004",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "교류 브리지가 평형상태에 있다. 이때 인덕턴스 $L$을 구하시오.",
+    "choices": [
+      "① $L = \\frac{C}{R_1 R_2}$",
+      "② $L = \\frac{R_1 R_2}{C}$",
+      "③ $L = R_1 R_2 C$",
+      "④ $L = \\frac{R_2 C}{R_1}$"
+    ],
+    "answer": "③",
+    "explanation": "휘스톤 브리지 회로\n$R_1 R_2 = \\frac{1}{j\\omega C} \\times j\\omega L = \\frac{L}{C} \\quad \\therefore L = R_1 R_2 C$\n\n▶ $L[\\text{H}] \\rightarrow j\\omega L\\,[\\Omega]$, $C[\\text{F}] \\rightarrow \\frac{1}{j\\omega C}\\,[\\Omega]$",
+    "has_diagram": true,
+    "bbox": [
+      248,
+      506,
+      426,
+      898
+    ],
+    "image": "CE/images/CE-004.webp"
+  },
+  {
+    "id": "CE-005",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 회로에서 a점과 b점의 전압이 같아지는 조건은?",
+    "choices": [
+      "R₁ + R₂ = R₃ + R₄",
+      "R₁R₃ = R₂R₄",
+      "R₁R₂ = R₃R₄",
+      "R₁ + R₃ = R₂ + R₄"
+    ],
+    "answer": 3,
+    "explanation": "휘스톤 브리지 회로\n회로 위의 b점을 잡고 오른쪽으로 옮긴다고 가정하면, 아래와 같은 평행사변형 형태의 브리지 회로가 나타난다.\n이를 다시 보기 쉽게 정리하면, 아래와 같은 표준 형태의 휘스톤 브리지 회로가 된다.\n∴ R₁R₂ = R₃R₄",
+    "has_diagram": true,
+    "bbox": [
+      168,
+      107,
+      875,
+      517
+    ],
+    "image": "CE/images/CE-005.webp"
+  },
+  {
+    "id": "CE-006",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "아래 파형의 순싯값은?",
+    "choices": [
+      "100 sin(ωt + π/6)",
+      "100√2 sin(ωt + π/6)",
+      "100√2 sin(ωt - π/6)",
+      "100 sin(ωt - π/6)"
+    ],
+    "answer": 1,
+    "explanation": "순싯값\nv(t) = V_m sin (ωt ± θ)[V]\n1) 그래프의 가장 높은 지점이 100[V]이므로 최댓값은 100[V]이다.\n(최댓값이 100√2 인 ②, ③은 선지에서 제외)\n2) 파형의 시작점이 원점보다 π/6만큼 앞서 있으므로 θ = +π/6가 된다.\n따라서 v(t) = 100 sin(ωt + π/6)[V]가 된다.\n\n▶ 빠른 풀이\n최댓값이 100이고, 0을 대입하면 양수가 나오는 선지는 ①번밖에 없다.",
+    "has_diagram": true,
+    "bbox": [
+      148,
+      550,
+      310,
+      955
+    ],
+    "image": "CE/images/CE-006.webp"
+  },
+  {
+    "id": "CE-007",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "최댓값이 10[V]인 정현파 전압이 있다. t = 0에서 순싯값이 5[V]이며, 이때 전압은 증가하는 중이다. 주파수가 60[Hz]일 때, t = 2[ms]에서의 전압의 순싯값[V]을 구하시오.",
+    "choices": [
+      "10sin43.2°",
+      "10sin30°",
+      "10sin73.2°",
+      "10sin60°"
+    ],
+    "answer": 3,
+    "explanation": "순싯값\nv(t) = V_m sin (ωt + θ)[V]\n최댓값이 10[V], t = 0을 넣었을 때 5[V]이고 증가하는 중이므로,\n1) 최댓값\nV_m = 10[V]\n2) 위상\nv(0) = 10 sin(θ) = 5 → sin(θ) = 1/2\n∴ θ = 30° 【필수개념 07】 '삼각비' 참고\n3) 순싯값\nv(t) = 10sin(ωt + 30°)\n4) t = 2[ms]에서의 순싯값\nωt = 2πft는 호도법의 형태이므로 각도를 변환해서 계산한다. (π 대신 180° 대입)\nv(t) = 10sin (2 × 180 × 60 × 2 × 10⁻³ + 30°)\n\n∴ v(t) = 10sin (73.2°)[V]",
+    "has_diagram": true,
+    "bbox": [
+      338,
+      62,
+      502,
+      442
+    ],
+    "image": "CE/images/CE-007.webp"
+  },
+  {
+    "id": "CE-008",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "처음 10초 동안은 100[A]의 전류를 흘리고, 다음 20초 동안은 20[A]의 전류가 흐르는 경우, 전류의 실효값은 얼마인가?",
+    "choices": [
+      "45[A]",
+      "60[A]",
+      "65[A]",
+      "80[A]"
+    ],
+    "answer": 2,
+    "explanation": "실효값\n실효값은 제곱의 평균에 루트를 씌운 값\nI = √( (1/T) ∫₀ᵀ i²(t)dt ) [A]\n시간에 따른 전류의 제곱의 그래프는 아래와 같다.\n\n∴ I = √( (100² × 10 + 20² × 20) / 30 ) = 60[A]",
+    "has_diagram": true,
+    "bbox": [
+      395,
+      510,
+      577,
+      880
+    ],
+    "image": "CE/images/CE-008.webp"
+  },
+  {
+    "id": "CE-009",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전류 $i(t) = I_m \\sin(\\omega t + \\theta) \\text{ [A]}$의 파고율은 얼마인가?",
+    "choices": [
+      "0.377",
+      "0.707",
+      "1.414",
+      "1.632"
+    ],
+    "answer": 3,
+    "explanation": "정현파의 파고율\n$$\\text{파고율} = \\frac{\\text{최댓값}}{\\text{실효값}}$$\n\n1) 최댓값 $= I_m$\n2) 실효값 $= \\frac{I_m}{\\sqrt{2}}$\n3) 파고율 $= \\frac{I_m}{\\frac{I_m}{\\sqrt{2}}} = \\sqrt{2} = 1.414$\n\n▶ 빠른 풀이\n정현파 실효값은 최댓값의 $\\frac{1}{\\sqrt{2}}$배이므로, 그 역수인 $\\sqrt{2}$가 파고율이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-010",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "삼각파(톱니파)의 파고율과 파형률은 무엇인가?\n\n| | 파고율 | 파형률 |\n|---|---|---|\n| ① | 1.414 | 1.155 |\n| ② | 1.732 | 1.155 |\n| ③ | 0.785 | 1.732 |\n| ④ | 0.632 | 1.732 |",
+    "choices": [
+      "파고율: 1.414, 파형률: 1.155",
+      "파고율: 1.732, 파형률: 1.155",
+      "파고율: 0.785, 파형률: 1.732",
+      "파고율: 0.632, 파형률: 1.732"
+    ],
+    "answer": 2,
+    "explanation": "삼각파(톱니파)의 파고율과 파형률\n$$\\text{파고율} = \\frac{\\text{최댓값}}{\\text{실효값}}, \\quad \\text{파형률} = \\frac{\\text{실효값}}{\\text{평균값}}$$\n\n1) 최댓값 $= I_m$\n2) 실효값 $= \\frac{I_m}{\\sqrt{3}}$\n3) 평균값 $= \\frac{I_m}{2}$\n4) 파고율 $= \\frac{I_m}{\\frac{I_m}{\\sqrt{3}}} = \\sqrt{3} = 1.732$\n5) 파형률 $= \\frac{\\frac{I_m}{\\sqrt{3}}}{\\frac{I_m}{2}} = \\frac{2}{\\sqrt{3}} = 1.155$",
+    "has_diagram": true,
+    "bbox": [
+      146,
+      568,
+      252,
+      937
+    ],
+    "image": "CE/images/CE-010.webp"
+  },
+  {
+    "id": "CE-011",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "전압 $v(t) = 125 V_m \\cos\\omega t \\text{ [V]}$를 어떤 소자에 인가하였더니, $i(t) = 50 I_m \\sin\\omega t \\text{ [A]}$의 전류가 흘렀다. 이 소자는 무엇인가?",
+    "choices": [
+      "컨덕턴스",
+      "저항",
+      "인덕터",
+      "커패시터"
+    ],
+    "answer": 3,
+    "explanation": "L 단독 회로\n$$v(t) = 125 V_m \\cos\\omega t = 125 V_m \\sin(\\omega t + 90^\\circ)$$\n$$i(t) = 50 I_m \\sin\\omega t$$\n위 식으로부터 전류가 전압보다 $90^\\circ$ 늦는다는 것을 알 수 있다. 따라서 해당 소자는 인덕터이다.\n\n▶ 참고\n$$\\cos\\theta = \\sin(\\theta + 90^\\circ)$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-012",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "인덕턴스가 0.1[H]인 코일에 실효값 100[V], 60[Hz], 위상 30°인 전압을 가했을 때 흐르는 전류의 실효값[A]은?",
+    "choices": [
+      "43.7",
+      "27.7",
+      "5.6",
+      "2.65"
+    ],
+    "answer": 4,
+    "explanation": "L 단독 회로\n$$I_L = \\frac{V}{X_L} = \\frac{V}{\\omega L} = \\frac{100}{2 \\times \\pi \\times 60 \\times 0.1} = 2.65 \\text{ [A]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-013",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "코일 $A, B$의 저항과 리액턴스가 $A$ 코일은 $3[\\Omega]$, $5[\\Omega]$이고, $B$ 코일은 $5[\\Omega]$, $1[\\Omega]$이다. 이때 $A$ 코일과 $B$ 코일을 직렬로 접속한 후 $100[\\text{V}]$의 전압을 인가했을 때, 흐르는 전류는?",
+    "choices": [
+      "10 \\angle -53^\\circ",
+      "10 \\angle 53^\\circ",
+      "10 \\angle -37^\\circ",
+      "10 \\angle -43^\\circ"
+    ],
+    "answer": 3,
+    "explanation": "RL 직렬 회로\n$$I = \\frac{100}{8 + j6} = 8 - j6 = 10 \\angle -37^\\circ \\text{ [A]}$$",
+    "has_diagram": true,
+    "bbox": [
+      366,
+      506,
+      538,
+      908
+    ],
+    "image": "CE/images/CE-013.webp"
+  },
+  {
+    "id": "CE-014",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$R = 50 \\text{ [\\Omega]}$, $L = 200 \\text{ [mH]}$가 직렬로 연결된 회로에서 교류전원에 의한 역률[%]은 얼마인가? (단, 주파수는 $50[\\text{Hz}]$이다.)",
+    "choices": [
+      "62.27",
+      "52.94",
+      "82.26",
+      "112.31"
+    ],
+    "answer": 1,
+    "explanation": "RL 직렬 회로\n$$\\cos\\theta = \\frac{R}{\\sqrt{R^2 + X_L^2}} = \\frac{R}{\\sqrt{R^2 + (\\omega L)^2}}$$\n$$= \\frac{50}{\\sqrt{50^2 + (2 \\times \\pi \\times 50 \\times 200 \\times 10^{-3})^2}}$$\n$$= 0.6227 \\rightarrow \\therefore 62.27 [\\%]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-015",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "R=100[\\Omega], C=30[\\mu\\mathrm{F}]이 직렬 연결되어 있다. f=60[\\mathrm{Hz}], V=100[\\mathrm{V}]의 전압을 인가할 때 전류는 몇 [A]인가?",
+    "options": [
+      "0.25",
+      "0.84",
+      "0.75",
+      "0.97"
+    ],
+    "answer": "③",
+    "explanation": "RC 직렬 회로\n\nI = \\frac{V}{\\sqrt{R^2 + X_C^2}} = \\frac{V}{\\sqrt{R^2 + \\left(\\frac{1}{\\omega C}\\right)^2}}\n= \\frac{100}{\\sqrt{100^2 + \\left(\\frac{1}{2 \\times \\pi \\times 60 \\times 30 \\times 10^{-6}}\\right)^2}}\n= 0.75[\\mathrm{A}]",
+    "has_diagram": true,
+    "bbox": [
+      307,
+      176,
+      407,
+      495
+    ],
+    "image": "CE/images/CE-015.webp"
+  },
+  {
+    "id": "CE-016",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 RC 병렬 회로의 역률은?",
+    "options": [
+      "\\frac{1}{\\sqrt{(\\omega RC)^2 + 1}}",
+      "\\frac{R}{\\sqrt{R^2 + (\\omega C)^2}}",
+      "\\frac{\\omega C}{\\sqrt{R^2 + (\\omega C)^2}}",
+      "\\frac{\\omega RC}{\\sqrt{(\\omega RC)^2 + 1}}"
+    ],
+    "answer": "①",
+    "explanation": "RC 병렬 회로\n\\cos\\theta = \\frac{X_C}{\\sqrt{R^2 + X_C^2}}\n= \\frac{\\frac{1}{\\omega C}}{\\sqrt{R^2 + \\left(\\frac{1}{\\omega C}\\right)^2}}\n= \\frac{\\frac{1}{\\omega C} \\times \\omega C}{\\sqrt{R^2 + \\left(\\frac{1}{\\omega C}\\right)^2} \\times \\omega C}\n= \\frac{1}{\\sqrt{(\\omega RC)^2 + 1}}",
+    "has_diagram": true,
+    "bbox": [
+      147,
+      632,
+      237,
+      923
+    ],
+    "image": "CE/images/CE-016.webp"
+  },
+  {
+    "id": "CE-017",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "아래 RC 병렬 회로에서 전압 e(t) = 3e^{-5t}인 경우, 이 회로의 임피던스를 구하시오.",
+    "options": [
+      "\\frac{R}{1 + RCs}",
+      "\\frac{1 + j\\omega RC}{R}",
+      "\\frac{j\\omega RC}{1 + j\\omega RC}",
+      "\\frac{R}{1 - 5RC}"
+    ],
+    "answer": "④",
+    "explanation": "RC 병렬 회로\nZ = \\frac{R \\times \\frac{1}{j\\omega C}}{R + \\frac{1}{j\\omega C}} = \\frac{R}{j\\omega RC + 1} = \\frac{R}{1 - 5RC}\n\n▶ 오일러 공식\nAe^{j\\omega t} = A\\angle\\omega t = A\\cos\\omega t + jA\\sin\\omega t\nAe^{j\\omega t} = 3e^{-5t} \\quad \\therefore j\\omega t = -5t \\rightarrow j\\omega = -5\n\n▶ 뿌빠에게 물어봐!\nQ ① \\frac{R}{1 + RCs} 도 j\\omega = s 로 치환했는데 왜 답이 안 되나요?\nA 문제에 주어진 전압 조건을 활용해서 풀어야 하므로 정답이 아닙니다!",
+    "has_diagram": true,
+    "bbox": [
+      174,
+      91,
+      315,
+      422
+    ],
+    "image": "CE/images/CE-017.webp"
+  },
+  {
+    "id": "CE-018",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "아래 회로에서 a와 b 사이의 전압[V]은?",
+    "options": [
+      "25",
+      "50",
+      "100",
+      "150"
+    ],
+    "answer": "②",
+    "explanation": "RC 직렬과 RL 직렬이 병렬 접속된 회로\na와 b 사이의 전압이므로, V_a - V_b를 구한다.\n\n1) V_a = \\frac{-j4}{3 - j4} \\times 50 = 32 - j24[\\mathrm{V}]\n2) V_b = \\frac{j3}{4 + j3} \\times 50 = 18 + j24[\\mathrm{V}]\n3) V_a - V_b = (32 - j24) - (18 + j24) = 14 - j48\n\\therefore |V_a - V_b| = \\sqrt{(14)^2 + (-48)^2} = 50[\\mathrm{V}]",
+    "has_diagram": true,
+    "bbox": [
+      147,
+      501,
+      314,
+      900
+    ],
+    "image": "CE/images/CE-018.webp"
+  },
+  {
+    "id": "CE-019",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "RLC 직렬 공진회로에서 R=10[\\Omega], L=10[\\mathrm{mH}], C=1[\\mu\\mathrm{F}]일 때, 100[\\mathrm{V}]를 인가하였다. 이 회로의 공진 첨예도(Q)는 얼마인가?",
+    "options": [
+      "10",
+      "100",
+      "20",
+      "200"
+    ],
+    "answer": "①",
+    "explanation": "전압 확대율(첨예도, 선택도)\nQ = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{1}{10} \\times \\sqrt{\\frac{10 \\times 10^{-3}}{1 \\times 10^{-6}}} = 10",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-020",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "자기 인덕턴스가 각각 5[mH]인 두 코일이 있다. 두 코일의 결합계수를 0.2에서 0.8까지 변화시킬 수 있을 때, 이들을 접속하여 얻을 수 있는 합성 인덕턴스의 최댓값과 최솟값은 몇 [mH]인가?",
+    "options": [
+      "18, 2",
+      "18, 8",
+      "20, 2",
+      "20, 8"
+    ],
+    "answer": 1,
+    "explanation": "인덕턴스의 접속(직렬)\n$M = k\\sqrt{L_1 L_2} = 0.8 \\times \\sqrt{5 \\times 5} = 4[\\text{mH}]$\n1) 최댓값 → 가동 접속\n$L = L_1 + L_2 + 2M$\n$= 5 + 5 + 2 \\times 4 = 18[\\text{mH}]$\n2) 최솟값 → 차동 접속\n$L = L_1 + L_2 - 2M$\n$= 5 + 5 - 2 \\times 4 = 2[\\text{mH}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-021",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "아래 회로의 합성 인덕턴스는 무엇인가?",
+    "options": [
+      "L = \\frac{L_1 L_2 - M^2}{L_1 + L_2 - 2M}",
+      "L = \\frac{L_1 L_2 + M^2}{L_1 + L_2 + 2M}",
+      "L = \\frac{L_1 L_2 + M^2}{L_1 + L_2 - 2M}",
+      "L = \\frac{L_1 L_2 - M^2}{L_1 + L_2 + 2M}"
+    ],
+    "answer": 1,
+    "explanation": "인덕턴스의 접속(병렬)\n$L = \\frac{L_1 L_2 - M^2}{L_1 + L_2 - 2M}[\\text{H}]$",
+    "has_diagram": true,
+    "bbox": [
+      156,
+      735,
+      285,
+      876
+    ],
+    "image": "CE/images/CE-021.webp"
+  },
+  {
+    "id": "CE-001",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "회로에 100 + j20[V]의 전압을 인가했을 때, 8 + j6[A]의 전류가 흘렀다. 이 회로의 소비전력[W]을 구하면?",
+    "options": [
+      "720",
+      "920",
+      "1200",
+      "1600"
+    ],
+    "answer": 2,
+    "explanation": "복소전력\n$P_a = VI^* = (100 + j20) \\times (8 - j6)$\n$= 920 - j440[\\text{VA}]$\n유효전력: 920[W]\n무효전력(용량성): 440[Var]",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-002",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "회로에 115[V]의 전압을 인가했을 때, 유효전력이 230[W], 무효전력이 345[Var]인 경우, 회로에 흐르는 전류의 크기는 몇 [A]인가?",
+    "options": [
+      "2.6",
+      "3.6",
+      "4.6",
+      "5.6"
+    ],
+    "answer": 2,
+    "explanation": "피상전력\n$P_a = \\sqrt{P^2 + P_r^2} = \\sqrt{230^2 + 345^2} = 414.64[\\text{VA}]$\n$P_a = VI$에서 $I = \\frac{P_a}{V}$이므로,\n$\\therefore I = \\frac{414.64}{115} = 3.6[\\text{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-003",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "8 + j6[\\Omega]의 임피던스에 13 + j20[V]의 전압을 인가할 때 복소전력은 몇 [VA]인가?",
+    "options": [
+      "12.17 + j34.19",
+      "12.69 + j55.25",
+      "45.52 + j55.54",
+      "45.52 + j34.14"
+    ],
+    "answer": 4,
+    "explanation": "복소전력\n전류 $I = \\frac{V}{Z} = \\frac{13 + j20}{8 + j6} = 2.24 + j0.82[\\text{A}]$\n전류에 공액을 취하면 $I^* = 2.24 - j0.82[\\text{A}]$\n$P_a = VI^* = (13 + j20) \\times (2.24 - j0.82)$\n$P_a = 45.52 + j34.14[\\text{VA}]$\n\n▶ 뿌빠에게 물어봐!\nQ $P_a = \\frac{V^2}{Z}$ 식으로 구하니까 답이 틀려요!\nA $P_a = VI^* = V\\left(\\frac{V}{Z}\\right)^* = \\frac{V^2}{Z^*}$이므로, $Z$에 켤레 복소수를 대입해야 합니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-004",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "아래 회로에서 $I_1 = 2e^{-j\\frac{\\pi}{6}}\\,[\\text{A}]$, $I_2 = 5e^{j\\frac{\\pi}{6}}\\,[\\text{A}]$, $I_3 = 5\\,[\\text{A}]$, $Z_3 = 1\\,[\\Omega]$일 때, 부하 전체에 대한 복소전력[VA]은 얼마인가?",
+    "options": [
+      "45 - j26",
+      "45 + j26",
+      "55.3 - j7.5",
+      "55.3 + j7.5"
+    ],
+    "answer": 3,
+    "explanation": "복소전력\n지수함수를 극형식(각도법 기준)으로 바꾸면,\n$I_1 = 2\\angle -30^{\\circ}\\,[\\text{A}]$, $I_2 = 5\\angle 30^{\\circ}\\,[\\text{A}]$, $I_3 = 5\\,[\\text{A}]$\n\n1) 전체 전압\n$V = I_3 Z_3 = 5 \\times 1 = 5\\,[\\text{V}]$\n\n2) 전체전류\n$I = I_1 + I_2 + I_3\\,[\\text{A}]$\n$= 11.06 + j1.5\\,[\\text{A}]$\n\n3) 복소전력\n$P_a = VI^* = 5 \\times (11.06 - 1.5j)$\n$= 55.3 - j7.5\\,[\\text{VA}]$\n\n▶ 오일러 공식\n$A e^{j\\omega t} = A\\angle \\omega t = A\\cos\\omega t + jA\\sin\\omega t$",
+    "has_diagram": true,
+    "bbox": [
+      283,
+      73,
+      426,
+      442
+    ],
+    "image": "CE/images/CE-004.webp"
+  },
+  {
+    "id": "CE-005",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "아래 회로와 같이 내부 임피던스가 $R$과 $X$로 구성되고, 외부에 부하저항 $R_L$을 연결하여 최대전력을 전달하려면 $R_L$의 값으로 적절한 것은?",
+    "options": [
+      "$R_L = \\sqrt{R^2 + X^2}$",
+      "$R_L = R - X$",
+      "$R_L = \\sqrt{R^2 - X^2}$",
+      "$R_L = R + X$"
+    ],
+    "answer": 1,
+    "explanation": "최대 전력 전달\n1) 내부 임피던스 $Z = R + jX$\n2) 부하 임피던스 $Z_L = R_L$\n(순저항 부하이므로 리액턴스 성분 $X_L = 0$)\n부하가 순저항인 경우, 부하저항 $R_L$이 내부 임피던스 크기와 같을 때 최대 전력이 전달된다. $\\therefore R_L = |Z| = \\sqrt{R^2 + X^2}$",
+    "has_diagram": true,
+    "bbox": [
+      304,
+      497,
+      424,
+      895
+    ],
+    "image": "CE/images/CE-005.webp"
+  },
+  {
+    "id": "CE-006",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "아래 회로에서 $6\\,[\\Omega]$에 흐르는 전류는 몇 [A]인가?",
+    "options": [
+      "1.5",
+      "5",
+      "7.5",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "키르히호프의 제1법칙 - 전류법칙(KCL)\n전위가 같은 지점을 기준으로 회로를 변형하면 아래 회로와 같다.\n\n전원을 하나로 합치고, 저항을 병렬 합성하면 아래의 회로가 된다.\n\n$\\therefore I = 15 \\times \\frac{3}{3 + 6} = 5\\,[\\text{A}]$",
+    "has_diagram": true,
+    "bbox": [
+      174,
+      166,
+      814,
+      521
+    ],
+    "image": "CE/images/CE-006.webp"
+  },
+  {
+    "id": "CE-007",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 회로에서 $ab$ 단자전압 $V_{ab}\\,[\\text{V}]$는?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "중첩의 정리\n1) 전류원 개방\n$V_{ab1} = 0\\,[\\text{V}]$\n\n2) 전압원 단락\n$V_{ab2} = 3 \\times 2 = 6\\,[\\text{V}]$\n$\\therefore V_{ab} = V_{ab1} + V_{ab2} = 0 + 6 = 6\\,[\\text{V}]$\n\n▶ 빠른 풀이\n$ab$ 단자가 개방 상태이므로 $3\\,[\\Omega]$에는 전류가 흐를 수 없고, $3\\,[\\text{A}]$의 전류는 전부 $2\\,[\\Omega]$를 통해 흐르므로 $V_{ab} = 3 \\times 2 = 6\\,[\\text{V}]$",
+    "has_diagram": true,
+    "bbox": [
+      152,
+      619,
+      735,
+      915
+    ],
+    "image": "CE/images/CE-007.webp"
+  },
+  {
+    "id": "CE-008",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "아래 회로의 $ab$ 단자에 걸리는 전압 $V_{ab}\\,[\\mathrm{V}]$는?",
+    "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "밀만의 정리\n$$V = IZ = \\frac{I}{Y} = \\frac{\\left(\\frac{V}{Z}\\right)}{\\left(\\frac{1}{Z}\\right)}$$\n$$V = \\frac{\\frac{9}{3} + \\frac{12}{6}}{\\frac{1}{3} + \\frac{1}{6}} = \\frac{\\left(\\frac{9}{3} + \\frac{12}{6}\\right) \\times 6}{\\left(\\frac{1}{3} + \\frac{1}{6}\\right) \\times 6} = \\frac{(9 \\times 2) + 12}{2 + 1} = 10\\,[\\mathrm{V}]$$",
+    "has_diagram": true,
+    "bbox": [
+      155,
+      100,
+      292,
+      418
+    ],
+    "image": "CE/images/CE-008.webp"
+  },
+  {
+    "id": "CE-009",
+    "subject": "회로이론",
+    "q_type": "이론",
+    "question": "아래의 3상 Y결선 불평형 회로에서, 3상 전원 $E_1$, $E_2$, $E_3$는 평형이고, 부하 $Y_1$, $Y_2$, $Y_3$는 불평형이다. 이때, 전원의 중성점 $N$과 부하의 중성점 $N'$사이 전위차는?",
+    "options": [
+      "$\\frac{E_1 Y_1 + E_2 Y_2 + E_3 Y_3}{Y_1 + Y_2 + Y_3}$",
+      "$\\frac{E_1 Y_1 - E_2 Y_2 - E_3 Y_3}{Z_1 Z_2 Z_3}$",
+      "$\\frac{E_1 Y_1 - E_2 Y_2 - E_3 Y_3}{Y_1 + Y_2 + Y_3}$",
+      "$\\frac{E_1 Y_1 + E_2 Y_2 + E_3 Y_3}{Z_1 + Z_2 + Z_3}$"
+    ],
+    "answer": 1,
+    "explanation": "밀만의 정리\n주어진 회로를 아래와 같이 변형할 수 있다.\n$$\\therefore E_{NN'} = \\frac{I}{Y} = \\frac{E_1 Y_1 + E_2 Y_2 + E_3 Y_3}{Y_1 + Y_2 + Y_3}$$",
+    "has_diagram": true,
+    "bbox": [
+      216,
+      501,
+      761,
+      897
+    ],
+    "image": "CE/images/CE-009.webp"
+  },
+  {
+    "id": "CE-010",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$ab$ 단자 전압이 $10\\,[\\mathrm{V}]$, $ab$ 단자에서 바라본 회로망 $N$의 임피던스가 $4\\,[\\Omega]$일 때, 단자 $ab$에 $1\\,[\\Omega]$의 저항을 접속하면 $ab$ 사이에 흐르는 전류는 몇 $[\\mathrm{A}]$가 되는가?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "테브난의 정리\n1) 테브난 전압\n   $ab$ 단자 개방 후, $ab$ 단자에 걸리는 전압\n   $\\therefore V_{TH} = 10\\,[\\mathrm{V}]$\n\n2) 테브난 저항\n   $ab$ 단자에서 회로망 $N$을 바라본 임피던스\n   $\\therefore R_{TH} = 4\\,[\\Omega]$\n\n이 수치를 바탕으로 테브난 등가회로를 나타내면, 아래와 같다.\n\n3) $ab$ 사이에 흐르는 전류\n   $$I = \\frac{V}{R} = \\frac{10}{5} = 2\\,[\\mathrm{A}]$$",
+    "has_diagram": true,
+    "bbox": [
+      215,
+      147,
+      726,
+      496
+    ],
+    "image": "CE/images/CE-010.webp"
+  },
+  {
+    "id": "CE-011",
+    "subject": "회로이론",
+    "q_type": "계산",
+    "question": "$ab$에서 바라본 등가 임피던스는 얼마인가?\n(단, $V_1 = 6\\,[\\mathrm{V}]$, $V_2 = 3\\,[\\mathrm{V}]$, $I = 10\\,[\\mathrm{A}]$, $R_1 = 15\\,[\\Omega]$, $R_2 = 10\\,[\\Omega]$, $L = 2\\,[\\mathrm{H}]$, $j\\omega = s$)",
+    "options": [
+      "$\\frac{3}{s+2}$",
+      "$s+3$",
+      "$2s+6$",
+      "$\\frac{1}{s+3}$"
+    ],
+    "answer": 3,
+    "explanation": "테브난의 정리\n$ab$ 단자에서 바라본 등가 임피던스를 구하기 위해서 전압원을 단락하고 전류원을 개방한다.\n\n1) $R_1$과 $R_2$의 병렬 연결\n   $$R_{\\text{병렬}} = \\frac{15 \\times 10}{15 + 10} = 6\\,[\\Omega]$$\n2) 인덕터와 직렬 연결\n   $$Z_{th} = 6 + 2s = 2s + 6\\,[\\Omega]$$",
+    "has_diagram": true,
+    "bbox": [
+      209,
+      561,
+      790,
+      966
+    ],
+    "image": "CE/images/CE-011.webp"
+  },
+  {
+    "id": "CE-012",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "각 상의 임피던스가 $Z = 6 + j8 [\\Omega]$인 평형 Y부하에 선간전압 $220 [\\text{V}]$(대칭 3상 전압)를 인가했을 때, 선전류[A]는?",
+    "options": [
+      "① 10.8",
+      "② 12.7",
+      "③ 21.8",
+      "④ 25.4"
+    ],
+    "answer": 2,
+    "explanation": "Y결선\n문제의 조건을 회로로 나타내면 다음과 같다.\n\n$$\\therefore I_p = I_l = \\frac{V_p}{Z_p} = \\frac{\\frac{220}{\\sqrt{3}}}{\\sqrt{6^2 + 8^2}} = \\frac{22}{\\sqrt{3}} = 12.7 [\\text{A}]$$",
+    "has_diagram": true,
+    "bbox": [
+      328,
+      77,
+      501,
+      461
+    ],
+    "image": "CE/images/CE-012.webp"
+  },
+  {
+    "id": "CE-013",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전원 및 부하가 모두 $\\Delta$결선된 대칭 3상 교류 회로가 있다. 전원전압이 $200 [\\text{V}]$, 부하 1상의 임피던스가 $6 + j8 [\\Omega]$인 경우, 이 회로에 흐르는 선전류의 크기는 몇 [A]인가?",
+    "options": [
+      "① 20",
+      "② 20\\sqrt{3}",
+      "③ 40",
+      "④ 40\\sqrt{3}"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta$결선\n문제의 조건을 회로로 나타내면 다음과 같다.\n\n$$I_p = \\frac{V_p}{Z_p} = \\frac{200}{\\sqrt{6^2 + 8^2}} = 20 [\\text{A}]$$\n$$\\therefore I_l = \\sqrt{3} I_p = 20\\sqrt{3} [\\text{A}]$$",
+    "has_diagram": true,
+    "bbox": [
+      350,
+      515,
+      505,
+      896
+    ],
+    "image": "CE/images/CE-013.webp"
+  },
+  {
+    "id": "CE-014",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "선간전압이 $200 [\\text{V}]$인 평형 3상 교류전원에 $\\Delta$결선된 평형 부하가 연결되어 있다. 각 상의 부하는 $10 [\\Omega]$의 저항, $15 [\\Omega]$의 유도성 리액턴스, $5 [\\Omega]$의 용량성 리액턴스가 직렬로 구성되어 있다. 이때, 선전류[A]와 3상 전체 유효전력[W]은 얼마인가?",
+    "options": [
+      "① $I_l = 10\\sqrt{3},\\ P_3 = 8000$",
+      "② $I_l = 10\\sqrt{6},\\ P_3 = 8000$",
+      "③ $I_l = 10\\sqrt{3},\\ P_3 = 6000$",
+      "④ $I_l = 10\\sqrt{6},\\ P_3 = 6000$"
+    ],
+    "answer": 4,
+    "explanation": "$\\Delta$결선\n문제의 조건을 회로로 나타내면 다음과 같다.\n\n▶ 각 상의 임피던스\n$$Z = 10 + j15 - j5 = 10 + j10 [\\Omega]$$\n\n1) 선전류\n① 상전류\n$$I_p = \\frac{V_p}{Z_p} = \\frac{200}{\\sqrt{10^2 + 10^2}} = \\frac{200}{10\\sqrt{2}} = \\frac{20}{\\sqrt{2}} = \\frac{20}{\\sqrt{2}} \\times \\frac{\\sqrt{2}}{\\sqrt{2}} = 10\\sqrt{2} [\\text{A}]$$\n\n② 선전류\n$$I_l = \\sqrt{3} I_p = \\sqrt{3} \\times 10\\sqrt{2} = 10\\sqrt{6} [\\text{A}]$$\n\n2) 3상 전체 유효전력\n$$P = 3 I_p^2 R = 3 \\times (10\\sqrt{2})^2 \\times 10 = 6000 [\\text{W}]$$",
+    "has_diagram": true,
+    "bbox": [
+      439,
+      131,
+      609,
+      437
+    ],
+    "image": "CE/images/CE-014.webp"
+  },
+  {
+    "id": "CE-015",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "평형 $\\Delta$결선 3상 부하가 $0.5 [\\Omega]$ 저항 선로를 통해 평형 3상 전압원에 접속되어있다. 이 부하의 소비전력이 $1800 [\\text{W}]$, 역률이 0.8(지상)이며, 선로에서 전력 손실이 $50 [\\text{W}]$일 때, 부하의 단자전압[V]의 크기는 얼마인가?",
+    "options": [
+      "① 225",
+      "② 400",
+      "③ 525",
+      "④ 600"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta$결선\n문제의 조건을 회로로 나타내면 다음과 같다.\n\n1) 선전류\n선로 전력 손실 $P_l = 3I_l^2 R$이므로\n$$\\therefore I_l = \\sqrt{\\frac{P_l}{3R}} = \\sqrt{\\frac{50}{3 \\times 0.5}} = 5.77 [\\text{A}]$$\n\n2) 단자전압\n3상 부하 소비전력 $P = \\sqrt{3} V_l I_l \\cos\\theta$이므로,\n$$\\therefore V_l = \\frac{P}{\\sqrt{3} I_l \\cos\\theta} = \\frac{1800}{\\sqrt{3} \\times 5.77 \\times 0.8} = 225 [\\text{V}]$$",
+    "has_diagram": true,
+    "bbox": [
+      402,
+      608,
+      592,
+      907
+    ],
+    "image": "CE/images/CE-015.webp"
+  },
+  {
+    "id": "CE-016",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전원 전압이 $V_{ab}=200[\\text{V}]$인 3상 평형회로에서 부하 한 상의 임피던스가 $Z=4+j3[\\Omega]$일 때, 전원과 부하 사이의 선전류 $I_a$는 몇 $[\\text{A}]$인가?",
+    "options": [
+      "40\\sqrt{3} \\angle 66.87^\\circ",
+      "40\\sqrt{3} \\angle -66.87^\\circ",
+      "40\\sqrt{3} \\angle 30^\\circ",
+      "40\\sqrt{3} \\angle -30^\\circ"
+    ],
+    "answer": 2,
+    "explanation": "△결선\n1) 상전류\n$$I_{a'b'} = \\frac{V_{ab}}{Z_p} = \\frac{200}{4+j3} = 40 \\angle -36.87^\\circ [\\text{A}]$$\n\n2) 선전류\n$$\\begin{aligned} I_a &= \\sqrt{3} I_{a'b'} \\angle -30^\\circ \\\\ &= \\sqrt{3} \\times 40 \\angle (-30^\\circ - 36.87^\\circ) \\\\ &= 40\\sqrt{3} \\angle -66.87^\\circ [\\text{A}] \\end{aligned}$$",
+    "has_diagram": true,
+    "bbox": [
+      194,
+      66,
+      339,
+      456
+    ],
+    "image": "CE/images/CE-016.webp"
+  },
+  {
+    "id": "CE-017",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "대칭 6상 성형 결선에서 선간전압과 상전압의 관계는? ($E_p$: 상전압, $E_l$: 선간전압)",
+    "options": [
+      "E_p = E_l",
+      "\\sqrt{3} E_p = E_l",
+      "\\frac{1}{\\sqrt{3}} E_p = E_l",
+      "2 E_p = E_l"
+    ],
+    "answer": 1,
+    "explanation": "$n$상 성형 결선 회로\n6상 성형 결선에서 선간전압과 상전압은 같다.\n$E_l = 2\\sin\\frac{\\pi}{n} E_p \\angle \\frac{\\pi}{2}\\left(1-\\frac{2}{n}\\right)$에서,\n$n=6$일 때, $2\\sin\\frac{\\pi}{6} = 1$이므로, $\\therefore E_l = E_p$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-018",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "대칭 5상 성형 결선에서 선간전압과 상전압 간의 위상차는 몇 도인가?",
+    "options": [
+      "27^\\circ",
+      "38^\\circ",
+      "54^\\circ",
+      "82^\\circ"
+    ],
+    "answer": 3,
+    "explanation": "$n$상 성형 결선 회로\n5상 성형 결선에서 선간전압과 상전압의 위상차는 $54^\\circ$이다.\n$V_l = 2\\sin\\frac{\\pi}{n} V_p \\angle \\frac{\\pi}{2}\\left(1-\\frac{2}{n}\\right)$에서,\n$n=5$일 때, $\\frac{\\pi}{2}\\left(1-\\frac{2}{5}\\right) = 54^\\circ$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-019",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "대칭 $n$상 결선에서 선전류와 상전류 간의 위상차[rad]는 얼마인가?(단, 환형 결선 회로이다.)",
+    "options": [
+      "\\frac{n}{2}\\left(1-\\frac{2}{\\pi}\\right)",
+      "\\frac{\\pi}{2}\\left(1-\\frac{2}{n}\\right)",
+      "-\\frac{2}{\\pi}\\left(1-\\frac{2}{n}\\right)",
+      "2\\left(1-\\frac{2}{n}\\right)"
+    ],
+    "answer": 2,
+    "explanation": "$n$상 환형 결선 회로\n$$I_l = 2\\sin\\frac{\\pi}{n} I_p \\angle -\\frac{\\pi}{2}\\left(1-\\frac{2}{n}\\right)$$\n\n▶ 빠른 풀이\n3상 환형결선(델타)에서는 선전류와 상전류 사이 위상차가 $30^\\circ$이므로 선지에 $n=3$을 대입 후 $30^\\circ$가 나오는 ②이 답이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-020",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "역률이 80[%]인 평형 3상 유도성 부하에 전력을 공급하고 있다. 선간전압이 150[V], 선전류가 $10\\sqrt{3}$[A]일 때, 이 부하의 무효전력[Var]은 얼마인가?",
+    "options": [
+      "900",
+      "1800",
+      "2700",
+      "3600"
+    ],
+    "answer": 3,
+    "explanation": "3상 무효전력\n$$\\begin{aligned} P_r &= \\sqrt{3} V_l I_l \\sin\\theta \\\\ &= \\sqrt{3} \\times 150 \\times 10\\sqrt{3} \\times 0.6 = 2700[\\text{Var}] \\end{aligned}$$\n▶ $\\sin^2\\theta + \\cos^2\\theta = 1$이므로,\n$$\\therefore \\sin\\theta = \\sqrt{1-\\cos^2\\theta} = \\sqrt{1-0.8^2} = 0.6$$\n\n▶ 시험에 자주 등장하는 역률과 무효율(암기 추천)\n$\\cos\\theta = 0.8 \\rightarrow \\sin\\theta = 0.6$\n$\\cos\\theta = 0.6 \\rightarrow \\sin\\theta = 0.8$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-021",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 $\\Delta$를 Y로 등가 변환하였을 때, 임피던스 $Z_a[\\Omega]$는 얼마인가?",
+    "options": [
+      "3 - j7",
+      "-3 + j6",
+      "6 + j8",
+      "4 - j8"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta$-Y 변환\n$$\\begin{aligned} Z_a &= \\frac{Z_{ca} Z_{ab}}{Z_{ab} + Z_{bc} + Z_{ca}} \\\\ &= \\frac{(4+j2) \\times (j6)}{j6 + (-j8) + (4+j2)} \\\\ &= -3 + 6j [\\Omega] \\end{aligned}$$",
+    "has_diagram": true,
+    "bbox": [
+      193,
+      563,
+      311,
+      951
+    ],
+    "image": "CE/images/CE-021.webp"
+  },
+  {
+    "id": "CE-022",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "아래 그림과 같은 Y, $\\Delta$부하에 선간전압 $V_{ab} = 100\\angle 30^{\\circ}\\text{ [V]}$인 평형 3상을 인가했을 때, 선전류 $I_a$는 몇 [A]인가?",
+    "options": [
+      "① $100\\left(\\frac{1}{R} + j3\\omega C\\right)$",
+      "② $\\frac{100}{\\sqrt{3}}\\left(\\frac{1}{R} + j\\omega C\\right)$",
+      "③ $100\\left(\\frac{1}{R} + j\\omega C\\right)$",
+      "④ $\\frac{100}{\\sqrt{3}}\\left(\\frac{1}{R} + j3\\omega C\\right)$"
+    ],
+    "answer": 4,
+    "explanation": "$\\Delta$-Y 변환\n회로의 $\\Delta$결선을 Y결선으로 변환하면, 다음과 같다.\n\n• $I_R = \\frac{V_p}{R} = \\frac{\\frac{100}{\\sqrt{3}}}{R} = \\frac{100}{\\sqrt{3}} \\times \\frac{1}{R}$\n• $I_C = \\frac{V_p}{X_C} = \\frac{\\frac{100}{\\sqrt{3}}}{\\frac{1}{j3\\omega C}} = \\frac{100}{\\sqrt{3}} \\times j3\\omega C$\n$\\therefore I_a = I_R + I_C = \\frac{100}{\\sqrt{3}} \\times \\frac{1}{R} + \\frac{100}{\\sqrt{3}} \\times j3\\omega C$\n$= \\frac{100}{\\sqrt{3}}\\left(\\frac{1}{R} + j3\\omega C\\right) \\text{[A]}$",
+    "has_diagram": true,
+    "bbox": [
+      198,
+      59,
+      326,
+      452
+    ],
+    "image": "CE/images/CE-022.webp"
+  },
+  {
+    "id": "CE-023",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$R\\text{ [}\\Omega\\text{]}$의 저항을 Y결선 한 후, 비대칭 3상 전압을 인가할 때, $a$ 단자의 중성점 $N$에 대한 전압[V]은?\n\n$$\\begin{matrix} V_{ab} = 210\\text{[V]} \\\\ V_{bc} = -90 - j180\\text{[V]} \\\\ V_{ca} = -120 + j180\\text{[V]} \\end{matrix}$$",
+    "options": [
+      "① 98",
+      "② 108",
+      "③ 120",
+      "④ 125"
+    ],
+    "answer": 4,
+    "explanation": "$\\Delta$-Y 변환\n회로의 Y결선을 $\\Delta$결선으로 변환하면, 다음과 같다.\n\n• $I_1 = \\frac{V_{ca}}{3R} = \\frac{-120 + j180}{3R} = \\frac{-40 + j60}{R}$\n• $I_2 = \\frac{V_{ab}}{3R} = \\frac{210}{3R} = \\frac{70}{R}$\nKCL에 의해 $I_l = I_2 - I_1$ 이므로,\n$\\therefore I_l = \\frac{70}{R} - \\frac{-40 + j60}{R} = \\frac{110 - j60}{R}$\nY결선에서는 선전류와 상전류가 같으므로,\n$I_l = I_p = \\frac{V_p}{R} = \\frac{110 - j60}{R}$\n$\\therefore V_p = 110 - j60 = \\sqrt{110^2 + 60^2} \\fallingdotseq 125\\text{[V]}\n\n▶ 빠른 풀이\n동일한 저항이 Y 또는 $\\Delta$결선으로 구성되어 있다면, Y-$\\Delta$ 변환으로 회로를 단순화한다.",
+    "has_diagram": true,
+    "bbox": [
+      245,
+      555,
+      360,
+      835
+    ],
+    "image": "CE/images/CE-023.webp"
+  },
+  {
+    "id": "CE-024",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$ab$ 단자 사이의 합성 저항[$\\Omega$]은 얼마인가?",
+    "options": [
+      "① 1",
+      "② 2",
+      "③ 3",
+      "④ 4"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta$-Y 변환\n주어진 회로에서 바깥쪽 $6[\\Omega]$의 저항이 $\\Delta$결선이므로, 회로를 다시 구성하면 다음과 같다.\n\n중심에 모여있는 $2[\\Omega]$의 저항이 Y결선이므로 델타결선으로 변환하면 아래와 같다.(저항 3배)\n\n$6[\\Omega]$의 저항들이 각각 2개씩 병렬 연결되고, 각 변의 합성 저항은 $\\frac{6}{2} = 3[\\Omega]$이므로,\n\n$\\therefore R_{ab} = \\frac{3 \\times 6}{3 + 6} = 2[\\Omega]$\n\n▶ 빠른 풀이\n주어진 회로 중심에 모여있는 $2[\\Omega]$이 답이다.",
+    "has_diagram": true,
+    "bbox": [
+      146,
+      134,
+      243,
+      490
+    ],
+    "image": "CE/images/CE-024.webp"
+  },
+  {
+    "id": "CE-025",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "두 대의 전력계를 사용하여 3상 유도 전동기의 역률을 측정하려고 한다. 유도 전동기의 역률은? (단, $W_1 = 2.36\\text{ [kW]}$, $W_2 = 5.95\\text{ [kW]}$, $V = 200\\text{ [V]}$, $A = 30\\text{ [A]}$)",
+    "options": [
+      "① 0.7",
+      "② 0.8",
+      "③ 0.5",
+      "④ 0.6"
+    ],
+    "answer": 2,
+    "explanation": "2전력계법\n역률 $\\cos\\theta = \\frac{P}{P_a} = \\frac{W_1 + W_2}{\\sqrt{3}V_l I_l}$\n$= \\frac{2360 + 5950}{\\sqrt{3} \\times 200 \\times 30} = 0.8$\n\n▶ 뿌빠에게 물어봐!\nQ 피상전력을 구할 때 2전력계법 공식으로 구하면 안 되나요?\nA 문제에서 선간전압과 선전류가 주어져 있다면 오차가 작은 $P_a = \\sqrt{3}V_l I_l$식으로 구해주세요! 이 개념은 실기에서도 자주 출제되는 내용이므로 꼭 기억해두세요!",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-026",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "3상 순저항 부하에 단상 전력계를 아래 그림과 같이 연결하였더니, W[W]를 지시하였다. 3상 부하의 총 소모하는 전력은?",
+    "options": [
+      "① $2W$",
+      "② $\\sqrt{2}W$",
+      "③ $3W$",
+      "④ $\\sqrt{3}W$"
+    ],
+    "answer": 3,
+    "explanation": "단상 전력계가 측정한 전력은 $W = V_p I_p = \\frac{V^2}{R}$으로 한 상의 전력이다. 따라서 3상 평형 순저항 부하의 총 소모전력 $P$는 한 상의 전력의 3배이므로 $P = 3W$이다.",
+    "has_diagram": true,
+    "bbox": [
+      698,
+      595,
+      843,
+      907
+    ],
+    "image": "CE/images/CE-026.webp"
+  },
+  {
+    "id": "CE-027",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "그림과 같은 평형 3상 회로에서 각 상의 부하는 동일한 저항 $R[\\Omega]$이다. 선간전압이 $V_{ab}$이고, $a$상과 $b$상에 연결된 전력계의 지싯값이 $W$일 때, $I_c$는?",
+    "options": [
+      "① \\frac{W}{\\sqrt{3} V_{ab}}",
+      "② \\frac{W}{V_{ab}}",
+      "③ \\frac{2 W}{\\sqrt{3} V_{ab}}",
+      "④ \\frac{2 W}{V_{ab}}"
+    ],
+    "answer": 3,
+    "explanation": "2전력계법\n순저항 부하(역률=1)이므로 $P_1 = P_2 = W$이고,\n유효전력 $P = P_1 + P_2 = W + W = 2W$\n$\\therefore P = \\sqrt{3} V_{ab} I_c = 2W \\rightarrow \\therefore I_c = \\frac{2W}{\\sqrt{3} V_{ab}}$\n\n▶평형 3상이므로 전류의 크기는 다 동일하다.\n($I_a = I_b = I_c$) 즉, 어떤 전류를 구하더라도 크기는 동일하다.",
+    "has_diagram": true,
+    "bbox": [
+      385,
+      56,
+      545,
+      456
+    ],
+    "image": "CE/images/CE-027.webp"
+  },
+  {
+    "id": "CE-028",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "평형 3상 회로에서 전압계, 전류계, 전력계를 그림과 같이 연결하였다. 전압계의 측정값이 100[V], 전류계의 측정값이 30[A], 전력계의 측정값이 1.5[kW]일 때, 이 회로의 선간전압과 선전류 사이의 위상차는 몇 도인가?",
+    "options": [
+      "① 30°",
+      "② 45°",
+      "③ 60°",
+      "④ 90°"
+    ],
+    "answer": 3,
+    "explanation": "2전력계법\n전력계의 지싯값은 한 상의 유효전력이다.\n따라서 $P = V_p I_p \\cos\\theta$에서,\n$$\\cos\\theta = \\frac{P}{V_p I_p} = \\frac{1500}{\\frac{100}{\\sqrt{3}} \\times 30} = \\frac{\\sqrt{3}}{2}$$\n$\\therefore \\theta = 30^\\circ$ 【필수개념 07】 '삼각비' 참고\n이때 $\\theta$는 상전압과 상전류 사이의 위상차이다.\n\nY결선에서 선간전압은 상전압보다 30° 앞서고 선전류는 상전류와 같으므로 선간전압과 선전류 사이의 위상차는 60°가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      240,
+      500,
+      401,
+      893
+    ],
+    "image": "CE/images/CE-028.webp"
+  },
+  {
+    "id": "CE-029",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$\\Delta$결선으로 운전하던 변압기 중 1대에 고장이 발생하여 V결선으로 운전할 경우, V결선에서 공급 가능한 전력은 기존 $\\Delta$결선 운전 시 공급 전력의 약 몇 [%]인가?",
+    "options": [
+      "① 86.6",
+      "② 60",
+      "③ 70",
+      "④ 57.7"
+    ],
+    "answer": 4,
+    "explanation": "V결선의 출력비\n$$\\frac{\\text{V결선출력}}{\\Delta\\text{결선출력}} = \\frac{\\sqrt{3} P_1}{3 P_1} = \\frac{\\sqrt{3}}{3} = 0.577$$\n$\\therefore 57.7 [\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-030",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "대칭 좌표법에서 대칭분을 상전압으로 표현한 것 중 옳지 않은 것은?",
+    "options": [
+      "① E_3 = \\frac{1}{3}(E_a^2 + E_b^2 + E_c^2)",
+      "② E_0 = \\frac{1}{3}(E_a + E_b + E_c)",
+      "③ E_1 = \\frac{1}{3}(E_a + aE_b + a^2 E_c)",
+      "④ E_2 = \\frac{1}{3}(E_a + a^2 E_b + aE_c)"
+    ],
+    "answer": 1,
+    "explanation": "대칭좌표법\n• 영상 전압 $E_0 = \\frac{1}{3}(E_a + E_b + E_c)$\n• 정상 전압 $E_1 = \\frac{1}{3}(E_a + aE_b + a^2 E_c)$\n• 역상 전압 $E_2 = \\frac{1}{3}(E_a + a^2 E_b + aE_c)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-031",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$\\Delta$ 결선된 평형 3상 부하로 흐르는 선전류가 $I_a$, $I_b$, $I_c$일 때, 부하로 흐르는 영상분 전류 $I_0$는?",
+    "options": [
+      "① 0",
+      "② 3I_a",
+      "③ \\frac{1}{3} I_a",
+      "④ I_a"
+    ],
+    "answer": 1,
+    "explanation": "영상분\n평형 3상 시, 영상분 $V_0$와 역상분 $V_2$는 존재하지 않는다. 따라서 영상분 전류 $I_0$는 0이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-032",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "상의 순서가 $a \\rightarrow b \\rightarrow c$인 불평형 3상 교류 회로에서 불평형 전류가 $I_a = 15+j2[\\text{A}]$, $I_b = -20-j14[\\text{A}]$, $I_c = -3+j10[\\text{A}]$인 경우, 영상분 전류 $I_0$는 약 몇 [A]인가?",
+    "options": [
+      "① 2.67 + j0.38",
+      "② -2.67 - j0.67",
+      "③ 2.02 + j6.98",
+      "④ 15.5 - j3.56"
+    ],
+    "answer": 2,
+    "explanation": "영상분\n$$\\begin{aligned} I_0 &= \\frac{1}{3}(I_a + I_b + I_c) \\\\ &= \\frac{1}{3}[(15+j2) + (-20-j14) + (-3+j10)] \\\\ &= -2.67 - j0.67 [\\text{A}] \\end{aligned}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-033",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "상의 순서가 $a \\rightarrow b \\rightarrow c$인 불평형 3상 교류회로에서 각 상의 전류가 $I_a = 7.28 \\angle 15.95^\\circ$, $I_b = 12.81 \\angle -128.66^\\circ$, $I_c = 7.21 \\angle 123.69^\\circ$이다. 역상분 전류는?",
+    "choices": [
+      "① $2.51 \\angle 96.55^\\circ$",
+      "② $4.51 \\angle 96.55^\\circ$",
+      "③ $2.51 \\angle -96.55^\\circ$",
+      "④ $4.51 \\angle -96.55^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "역상분\n$$I_2 = \\frac{1}{3}(I_a + a^2 I_b + a I_c)$$\n$$= \\frac{1}{3}(7.28 \\angle 15.95^\\circ + 1 \\angle 240^\\circ \\times 12.81 \\angle -128.66^\\circ + 1 \\angle 120^\\circ \\times 7.21 \\angle 123.69^\\circ)$$\n$$= 2.51 \\angle 96.55^\\circ \\text{ [A]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-034",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 전압이 $a$상 $V_a$, $b$상 $V_b = a^2 V_a$, $c$상 $V_c = a V_a$일 때, $a$상을 기준으로 한 대칭분 전압 중 정상분 $V_1$은? (단, $a = -\\frac{1}{2} + j\\frac{\\sqrt{3}}{2}$)",
+    "choices": [
+      "① $a V_a$",
+      "② $a^2 V_a$",
+      "③ $V_a$",
+      "④ $0$"
+    ],
+    "answer": 3,
+    "explanation": "정상분\n평형 3상 시 정상분만 존재하므로, $a$상의 대칭분 전압은 정상분밖에 없다. $\\therefore V_a = V_1$\n▶ $V_a = V_0 + V_1 + V_2 = V_0(\\because V_0 = V_2 = 0)$",
+    "has_diagram": true,
+    "bbox": [
+      382,
+      558,
+      545,
+      824
+    ],
+    "image": "CE/images/CE-034.webp"
+  },
+  {
+    "id": "CE-035",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "불평형률[%]로 적절한 것은?",
+    "choices": [
+      "① $\\frac{\\text{정상분}}{\\text{영상분}} \\times 100$",
+      "② $\\frac{\\text{영상분}}{\\text{역상분}} \\times 100$",
+      "③ $\\frac{\\text{역상분}}{\\text{정상분}} \\times 100$",
+      "④ $\\frac{\\text{정상분}}{\\text{역상분}} \\times 100$"
+    ],
+    "answer": 3,
+    "explanation": "불평형률\n$$\\frac{\\text{역상분}}{\\text{정상분}} \\times 100 [\\%]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-001",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음의 왜형파를 푸리에 급수로 전개할 때의 특징으로 옳은 것은?",
+    "choices": [
+      "① 우수파, 기수파 모두 포함한다.",
+      "② 푸리에 급수로 전개할 수 없다.",
+      "③ 우수파만 포함한다.",
+      "④ 기수파만 포함한다."
+    ],
+    "answer": 4,
+    "explanation": "비정현파의 대칭성\n정현 대칭 및 반파 대칭이므로 sin항의 홀수파(기수파)만 존재한다.",
+    "has_diagram": true,
+    "bbox": [
+      248,
+      140,
+      420,
+      532
+    ],
+    "image": "CE/images/CE-001.webp"
+  },
+  {
+    "id": "CE-002",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특정 소자에 걸리는 전압과 전류가 다음과 같을 때, 소비되는 전력[W]은 얼마인가?\n$$v(t) = 100\\sqrt{2}\\cos\\left(314t - \\frac{\\pi}{6}\\right) [\\text{V}]$$\n$$i(t) = 3\\sqrt{2}\\cos\\left(314t + \\frac{\\pi}{6}\\right) [\\text{A}]$$",
+    "choices": [
+      "① 100",
+      "② 150",
+      "③ 250",
+      "④ 400"
+    ],
+    "answer": 2,
+    "explanation": "유효전력\n$$P = \\frac{100\\sqrt{2}}{\\sqrt{2}} \\times \\frac{3\\sqrt{2}}{\\sqrt{2}} \\times \\cos\\left(\\frac{\\pi}{6} - \\left(-\\frac{\\pi}{6}\\right)\\right)$$\n$$= 100 \\times 3 \\times \\cos\\left(\\frac{\\pi}{3}\\right) = 150 [\\text{W}]$$\n\n▶뿌바에게 물어봐!\nQ 위상차를 계산할 때 \"전압 - 전류\"인가요? 아니면 \"전류 - 전압\"인가요?\nA 역률을 구할 때는 어느 쪽에서 빼든 결과는 같습니다. 왜냐하면, cos 함수는 음수와 양수 값의 결과가 동일한 우함수이기 때문입니다.\n$$\\cos(-\\theta) = \\cos\\theta$$\n일반적으로 큰 값에서 작은 값을 빼서 위상차를 구하는 것이 효율적입니다!",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-003",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "어떤 회로의 전압과 전류가 다음과 같을 때, 무효전력[Var]은 얼마인가?\n$$e = 50\\sin(\\omega t + \\theta) [\\text{V}]$$\n$$i = 4\\sin(\\omega t + \\theta - 30^{\\circ}) [\\text{A}]$$",
+    "options": [
+      "50",
+      "80",
+      "150",
+      "180"
+    ],
+    "answer": 1,
+    "explanation": "무효전력\n$$P_r = \\frac{50}{\\sqrt{2}} \\times \\frac{4}{\\sqrt{2}} \\times \\sin(\\theta - (\\theta - 30^{\\circ})) = 50 [\\text{Var}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-004",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 비정현파 전류의 왜형률은 얼마인가?\n$$i(t) = 30\\sin\\omega t + 10\\cos 3\\omega t + 5\\sin 5\\omega t [\\text{A}]$$",
+    "options": [
+      "0.26",
+      "0.37",
+      "0.46",
+      "0.53"
+    ],
+    "answer": 2,
+    "explanation": "왜형률\n$$\\text{왜형률} = \\frac{\\text{고조파의 실효치}}{\\text{기본파의 실효치}} = \\frac{\\sqrt{\\left(\\frac{10}{\\sqrt{2}}\\right)^2 + \\left(\\frac{5}{\\sqrt{2}}\\right)^2}}{\\frac{30}{\\sqrt{2}}} = 0.37$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-005",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음의 전압을 $R$-$L$ 직렬 회로에 인가하였을 때, 제3고조파 전류의 실효값[A]은? (단, $R = 4[\\Omega]$, $\\omega L = 1[\\Omega]$)\n$$v = 100\\sqrt{2}\\sin\\omega t + 75\\sqrt{2}\\sin 3\\omega t + 20\\sqrt{2}\\sin 5\\omega t$$",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "고조파의 실효값\n$$I_3 = \\frac{V_3}{Z_3} = \\frac{\\frac{75\\sqrt{2}}{\\sqrt{2}}}{\\sqrt{4^2 + (1 \\times 3)^2}} = 15 [\\text{A}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-006",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "구동점 임피던스 함수에 있어서 극점은?",
+    "options": [
+      "단락 회로 상태를 의미한다.",
+      "개방 회로 상태를 의미한다.",
+      "큰 전류가 흐르는 상태를 의미한다.",
+      "상태를 판단할 수 없다."
+    ],
+    "answer": 2,
+    "explanation": "구동점 임피던스\n극점: $Z(s)$의 분모가 0이 되는 s값 $\\rightarrow$ 개방 상태\n영점: $Z(s)$의 분자가 0이 되는 s값 $\\rightarrow$ 단락 상태",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-007",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 회로의 구동점 임피던스[$\\Omega$]는?",
+    "options": [
+      "\\frac{2(2s-1)}{2s^2+s-2}",
+      "\\frac{2s^2+s+2}{2(2s-1)}",
+      "\\frac{2(2s+1)}{2s^2+s+2}",
+      "\\frac{2s^2+s-2}{3(4s+1)}"
+    ],
+    "answer": 3,
+    "explanation": "구동점 임피던스\n$R = 1$, $X_L = 2s$, $X_C = \\frac{2}{s}$이므로,\n$$\\text{구동점 임피던스 } Z = \\frac{(1+2s)\\frac{2}{s}}{(1+2s)+\\frac{2}{s}}$$\n분모 분자에 $s$를 곱하면, $$Z = \\frac{2(2s+1)}{2s^2+s+2}$$",
+    "has_diagram": true,
+    "bbox": [
+      151,
+      209,
+      270,
+      448
+    ],
+    "image": "CE/images/CE-007.webp"
+  },
+  {
+    "id": "CE-008",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 회로에서 정저항 조건을 만족하는 $L[\\text{H}]$ 값은?",
+    "options": [
+      "0.001",
+      "0.01",
+      "0.1",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "정저항 회로\n$$R = \\sqrt{\\frac{L}{C}} \\rightarrow R^2 = \\frac{L}{C}$$\n$$\\therefore L = R^2 C = 10^2 \\times 100 \\times 10^{-6} = 0.01 [\\text{H}]$$",
+    "has_diagram": true,
+    "bbox": [
+      660,
+      126,
+      750,
+      521
+    ],
+    "image": "CE/images/CE-008.webp"
+  },
+  {
+    "id": "CE-009",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "4단자 정수 $A, B, C, D$ 중 전압이득의 차원을 만족하는 정수는 무엇인가?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "4단자 정수\n$V_1 = AV_2 + BI_2$, $I_1 = CV_2 + DI_2$\n\n• 전압이득 $A = \\frac{V_1}{V_2}$\n• 임피던스 $B = \\frac{V_1}{I_2}$\n• 어드미턴스 $C = \\frac{I_1}{V_2}$\n• 전류이득 $D = \\frac{I_1}{I_2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-010",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 회로의 4단자 정수로 올바른 것은?",
+    "options": [
+      "A = 1+2\\omega^2 LC, B = j2\\omega C, C = j2\\omega L, D = 0",
+      "A = 2\\omega^2 LC, B = j4\\omega C, C = j\\omega L, D = 0",
+      "A = 1-2\\omega^2 LC, B = j\\omega L, C = j2\\omega C, D = 1",
+      "A = 2\\omega^2 LC, B = j\\omega L, C = j2\\omega C, D = 1"
+    ],
+    "answer": 3,
+    "explanation": "4단자 정수\n$$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & Z \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ Y & 1 \\end{bmatrix}\\text{에서,}$$\n$$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & j\\omega L \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ j2\\omega C & 1 \\end{bmatrix} = \\begin{bmatrix} 1-2\\omega^2 LC & j\\omega L \\\\ j2\\omega C & 1 \\end{bmatrix}$$",
+    "has_diagram": true,
+    "bbox": [
+      541,
+      667,
+      666,
+      872
+    ],
+    "image": "CE/images/CE-010.webp"
+  },
+  {
+    "id": "CE-011",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음의 T형 회로에서 4단자 정수 D의 값으로 적절한 것은 무엇인가?",
+    "options": [
+      "1 + \\frac{Z_1}{Z_2}",
+      "\\frac{1}{Z_3}",
+      "\\frac{1}{Z_1 + Z_3}",
+      "1 + \\frac{Z_2}{Z_3}"
+    ],
+    "answer": 4,
+    "explanation": "4단자 정수\nT형 회로의 4단자 정수는 다음과 같다.\n\n$$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & Z_1 \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{Z_3} & 1 \\end{bmatrix} \\begin{bmatrix} 1 & Z_2 \\\\ 0 & 1 \\end{bmatrix}$$\n\n$$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 + \\frac{Z_1}{Z_3} & \\frac{Z_1 Z_2 + Z_2 Z_3 + Z_3 Z_1}{Z_3} \\\\ \\frac{1}{Z_3} & 1 + \\frac{Z_2}{Z_3} \\end{bmatrix}$$",
+    "has_diagram": true,
+    "bbox": [
+      182,
+      88,
+      287,
+      411
+    ],
+    "image": "CE/images/CE-011.webp"
+  },
+  {
+    "id": "CE-012",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 T형 4단자 회로망의 A와 C의 값은?\n(단, $Z_1 = \\frac{1}{Y_1}$, $Z_2 = \\frac{1}{Y_2}$, $Z_3 = \\frac{1}{Y_3}$)",
+    "options": [
+      "A = 1 + \\frac{Y_3}{Y_1}, C = \\frac{1}{Y_3}",
+      "A = 1 + \\frac{Y_1}{Y_3}, C = \\left(1 + \\frac{Y_1}{Y_3}\\right) \\frac{1}{Y_3} + \\frac{1}{Y_2}",
+      "A = 1 + \\frac{Y_2}{Y_1}, C = Y_2",
+      "A = 1 + \\frac{Y_3}{Y_1}, C = Y_3"
+    ],
+    "answer": 4,
+    "explanation": "4단자 정수\n주어진 T형 회로의 4단자 정수는 다음과 같다.\n\n$$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 + \\frac{Z_1}{Z_3} & \\frac{Z_1 Z_2 + Z_2 Z_3 + Z_3 Z_1}{Z_3} \\\\ \\frac{1}{Z_3} & 1 + \\frac{Z_2}{Z_3} \\end{bmatrix}$$\n\n이때 A와 C에 주어진 조건을 대입하면,\n\n$$A = 1 + \\frac{Z_1}{Z_3} = 1 + \\frac{\\frac{1}{Y_1}}{\\frac{1}{Y_3}} = 1 + \\frac{Y_3}{Y_1}$$\n\n$$C = \\frac{1}{Z_3} = \\frac{1}{\\frac{1}{Y_3}} = Y_3$$",
+    "has_diagram": true,
+    "bbox": [
+      199,
+      526,
+      305,
+      856
+    ],
+    "image": "CE/images/CE-012.webp"
+  },
+  {
+    "id": "CE-013",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "T형 회로의 임피던스 파라미터에서 $Z_{22}$의 값은?",
+    "options": [
+      "Z_2 + Z_3",
+      "Z_1",
+      "Z_1 + Z_3",
+      "Z_3"
+    ],
+    "answer": 1,
+    "explanation": "T형 회로의 Z파라미터\n주어진 T형 회로의 Z파라미터는 아래와 같다.\n\n$$\\begin{bmatrix} Z_{11} & Z_{12} \\\\ Z_{21} & Z_{22} \\end{bmatrix} = \\begin{bmatrix} Z_1 + Z_3 & Z_3 \\\\ Z_3 & Z_2 + Z_3 \\end{bmatrix}$$",
+    "has_diagram": true,
+    "bbox": [
+      159,
+      160,
+      263,
+      492
+    ],
+    "image": "CE/images/CE-013.webp"
+  },
+  {
+    "id": "CE-014",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "출력측을 개방한 조건에서 4단자 정수 A, B, C, D로 나타낸 회로의 입력측에서 본 구동점 임피던스 $Z_{11} = \\left. \\frac{V_1}{I_1} \\right|_{I_2 = 0}$ 를 표시한 것 중 올바른 것은?",
+    "options": [
+      "Z_{11} = \\frac{B}{C}",
+      "Z_{11} = \\frac{A}{B}",
+      "Z_{11} = \\frac{B}{D}",
+      "Z_{11} = \\frac{A}{C}"
+    ],
+    "answer": 4,
+    "explanation": "Z파라미터\n4단자 정수의 기본식\n• $V_1 = AV_2 + BI_2$\n• $I_1 = CV_2 + DI_2$\n이때, $I_2 = 0$이므로 $V_1 = AV_2$, $I_1 = CV_2$ 성립\n$\\therefore Z_{11} = \\frac{V_1}{I_1} = \\frac{AV_2}{CV_2} = \\frac{A}{C}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-015",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "아래 4단자 회로망에서 하이브리드 파라미터 $H_{11}$의 값으로 올바른 것은?",
+    "options": [
+      "\\frac{Z_1}{Z_1 + Z_3}",
+      "\\frac{Z_1}{Z_1 + Z_2}",
+      "\\frac{Z_1 Z_3}{Z_1 + Z_3}",
+      "\\frac{Z_1 Z_2}{Z_1 + Z_2}"
+    ],
+    "answer": 3,
+    "explanation": "하이브리드 파라미터\n• $V_1 = H_{11}I_1 + H_{12}V_2$\n• $I_2 = H_{21}I_1 + H_{22}V_2$\n$H_{11}$은 출력전압 $V_2$가 0일 때, 입력 단자에서 바라본 입력 임피던스를 의미한다.\n$$H_{11} = \\frac{V_1}{I_1} = Z(V_2 = 0)$$\n즉, $V_2 = 0$이 되도록 출력측을 단락시킨 후 입력에서 바라본 합성 임피던스가 $H_{11}$이다.\n$$H_{11} = \\frac{Z_1 Z_3}{Z_1 + Z_3}$$",
+    "has_diagram": true,
+    "bbox": [
+      174,
+      597,
+      289,
+      930
+    ],
+    "image": "CE/images/CE-015.webp"
+  },
+  {
+    "id": "CE-016",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 회로에서 영상 임피던스 $Z_{01}$이 6[$\\Omega$]일 때, 저항 $R$의 크기는 몇 [$\\Omega$]인가?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "영상 임피던스\n$Z_{01} = \\sqrt{\\frac{AB}{CD}}$ 에서,\n$\\begin{bmatrix} A & B \\\\ C & D \\end{bmatrix} = \\begin{bmatrix} 1 & R \\\\ 0 & 1 \\end{bmatrix} \\begin{bmatrix} 1 & 0 \\\\ \\frac{1}{5} & 1 \\end{bmatrix} = \\begin{bmatrix} 1 + \\frac{R}{5} & R \\\\ \\frac{1}{5} & 1 \\end{bmatrix}$ 이므로\n$Z_{01} = \\sqrt{\\frac{\\left(1 + \\frac{R}{5}\\right) \\times R}{\\frac{1}{5} \\times 1}} = \\sqrt{\\frac{\\left(R + \\frac{R^2}{5}\\right)}{\\frac{1}{5}}} = \\sqrt{R^2 + 5R} = 6 [\\Omega]$\n양변을 제곱하고 식을 정리하면,\n$Z_{01} = R^2 + 5R - 36 = (R + 9)(R - 4) = 0$\n즉, $R = -9$ or $4$이고, 저항은 음수가 존재할 수 없으므로 저항 $R = 4[\\Omega]$이 된다.",
+    "has_diagram": true,
+    "bbox": [
+      183,
+      151,
+      298,
+      345
+    ],
+    "image": "CE/images/CE-016.webp"
+  },
+  {
+    "id": "CE-017",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "4단자 회로망의 4단자 정수가 $A$, $B$, $C$, $D$일 때, 영상 임피던스 $\\frac{Z_{01}}{Z_{02}}$은 무엇인가?",
+    "options": [
+      "\\frac{A}{D}",
+      "\\frac{D}{A}",
+      "\\frac{C}{B}",
+      "\\frac{B}{C}"
+    ],
+    "answer": 1,
+    "explanation": "영상 임피던스\n• 1차 영상 임피던스 $Z_{01} = \\sqrt{\\frac{AB}{CD}}$\n• 2차 영상 임피던스 $Z_{02} = \\sqrt{\\frac{BD}{AC}}$\n$\\frac{Z_{01}}{Z_{02}} = \\frac{\\sqrt{\\frac{AB}{CD}}}{\\sqrt{\\frac{BD}{AC}}} = \\sqrt{\\frac{\\frac{AB}{CD}}{\\frac{BD}{AC}}} = \\sqrt{\\frac{A^2}{D^2}} = \\sqrt{\\left(\\frac{A}{D}\\right)^2}$\n$\\therefore \\frac{Z_{01}}{Z_{02}} = \\frac{A}{D}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-018",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "분포정수 회로에서 직렬 임피던스가 $Z$, 병렬 어드미턴스가 $Y$일 때, 선로의 특성임피던스 $Z_0$는?",
+    "options": [
+      "\\sqrt{\\frac{Y}{Z}}",
+      "\\sqrt{ZY}",
+      "\\sqrt{\\frac{Z}{Y}}",
+      "ZY"
+    ],
+    "answer": 3,
+    "explanation": "선로의 특성임피던스\n$Z_0 = \\sqrt{\\frac{Z}{Y}} = \\sqrt{\\frac{R + j\\omega L}{G + j\\omega C}} [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-019",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "직렬 임피던스 $Z = R + j\\omega L [\\Omega]$, 병렬 어드미턴스 $Y = G + j\\omega C [\\mho]$인 경우 $R$과 $G$가 모두 0이 되었다고 한다. 전파정수로 올바른 것은?",
+    "options": [
+      "j\\omega \\sqrt{\\frac{C}{L}}",
+      "j\\omega \\sqrt{LC}",
+      "j\\omega \\sqrt{LC^2}",
+      "j\\omega \\sqrt{\\frac{L^2}{C}}"
+    ],
+    "answer": 2,
+    "explanation": "전파정수\n$\\gamma = \\sqrt{ZY} = \\sqrt{(R + j\\omega L)(G + j\\omega C)}$\n이때, $R = G = 0$이므로\n$\\therefore \\gamma = \\sqrt{(j\\omega)^2 LC} = j\\omega \\sqrt{LC}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-020",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "무손실 선로에서 감쇠정수를 $\\alpha$, 위상정수를 $\\beta$라 하면 $\\alpha$와 $\\beta$의 값은? (단, $R, L, C, G$는 선로 단위 길이당의 저항, 인덕턴스, 커패시턴스, 컨덕턴스이다.)",
+    "options": [
+      "\\alpha = 0, \\beta = \\frac{1}{\\sqrt{LC}}",
+      "\\alpha = \\sqrt{RG}, \\beta = 0",
+      "\\alpha = 0, \\beta = \\omega \\sqrt{LC}",
+      "\\alpha = \\sqrt{RG}, \\beta = \\omega \\sqrt{LC}"
+    ],
+    "answer": 3,
+    "explanation": "무손실 선로\n전파정수 $\\gamma = \\sqrt{ZY} = \\alpha + j\\beta$\n→ 감쇠정수 $\\alpha = 0$\n→ 위상 정수 $\\beta = \\omega \\sqrt{LC}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-021",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "분포정수 회로가 무왜형 전송선로가 되기 위한 조건은? (단, 선로의 단위 길이당 저항은 $R$, 인덕턴스는 $L$, 정전용량은 $C$, 누설 컨덕턴스는 $G$로 정의한다.)",
+    "options": [
+      "R = \\sqrt{LC}",
+      "RC = LG",
+      "RL = CG",
+      "R = \\sqrt{\\frac{L}{C}}"
+    ],
+    "answer": 2,
+    "explanation": "무왜형 선로의 조건\n$LG = RC$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-022",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "분포정수 선로에서 선로정수가 $R, L, C, G$일 때, 무왜형 조건 $RC = LG$를 만족한다고 한다. 이 경우 선로의 특성임피던스는 얼마인가? (단, 선로의 단위 길이당 저항을 $R$, 인덕턴스를 $L$, 정전용량을 $C$, 누설 컨덕턴스를 $G$로 정의한다.)",
+    "options": [
+      "Z_0 = \\sqrt{CL}",
+      "Z_0 = \\sqrt{RG}",
+      "Z_0 = \\frac{1}{\\sqrt{CL}}",
+      "Z_0 = \\sqrt{\\frac{L}{C}}"
+    ],
+    "answer": 4,
+    "explanation": "무왜형 및 무손실 선로에서의 특성임피던스\n$Z_0 = \\sqrt{\\frac{L}{C}} [\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-023",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "무한장 무손실 전송선로의 어떤 위치에서 전압이 100[V]였다. 이 선로의 인덕턴스가 7.5[μH/m], 커패시턴스가 0.012[μF/m]일 때, 이 위치에서 전류는 몇 [A]인가?",
+    "choices": [
+      "3",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "무왜형 및 무손실 선로에서의 특성임피던스\n$$Z_0 = \\sqrt{\\frac{L}{C}} [\\Omega]$$\n$$L = 7.5 \\times 10^{-6} [\\text{H}], C = 0.012 \\times 10^{-6} [\\text{F}]$$이므로,\n$$\\therefore Z_0 = \\sqrt{\\frac{7.5 \\times 10^{-6}}{0.012 \\times 10^{-6}}} = 25 [\\Omega]$$\n$$\\therefore I = \\frac{V}{Z_0} = \\frac{100}{25} = 4 [\\text{A}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-024",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "1[km] 당 인덕턴스 25[mH], 정전용량 0.005[μF]의 선로가 있다. 무손실 선로라고 가정할 때 진행파의 전파(위상) 속도는 몇 [km/s]인가?",
+    "choices": [
+      "98.4 × 10⁴",
+      "9.84 × 10⁴",
+      "8.94 × 10⁴",
+      "89.4 × 10⁴"
+    ],
+    "answer": 3,
+    "explanation": "위상(전파) 속도\n$$v = \\frac{\\omega}{\\beta} = \\frac{\\omega}{\\omega \\sqrt{LC}} = \\frac{1}{\\sqrt{LC}} [\\text{m/s}]$$\n$$v = \\frac{1}{\\sqrt{25 \\times 10^{-3} \\times 0.005 \\times 10^{-6}}} = 89442.72 = 8.94 \\times 10^4 [\\text{km/s}]$$\n\n▶ 뿌빠에게 물어봐!\nQ 위상(전파)속도 공식 모두 암기해야 하나요?\nA 위상정수 β와 주파수 f가 주어지고 v값을 구하는 유형도 자주 출제되므로 위상(전파) 속도 공식 모두 암기해야 합니다!",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-025",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성 임피던스가 400[Ω]인 회로 종단에 1200[Ω]의 부하가 연결되어 있다. 전원 측에 20[kV]를 인가할 때, 선로의 전압 감쇠가 없다고 가정하면 반사파의 크기는 몇 [kV]인가?",
+    "choices": [
+      "4.0",
+      "5.8",
+      "8.2",
+      "10.0"
+    ],
+    "answer": 4,
+    "explanation": "반사계수\n$$Z_1 = 400 [\\Omega], Z_2 = 1200 [\\Omega]$$이므로,\n반사계수 $$\\rho = \\frac{Z_2 - Z_1}{Z_2 + Z_1} = \\frac{1200 - 400}{1200 + 400} = 0.5$$\n$$\\therefore$$ 반사파 전압 $$e_2 = \\rho \\times e_1 = 0.5 \\times 20 = 10 [\\text{kV}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-001",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "시정수의 의미를 설명한 것 중 옳지 않은 것은?",
+    "choices": [
+      "시정수가 크면 정상상태에 늦게 도달한다.",
+      "시정수가 작으면 과도현상이 짧다.",
+      "시정수는 τ로 표기하며 단위는 초(s)이다.",
+      "시정수는 과도기간 중 변화해야 할 양의 0.632[%]가 변화하는 데 소요되는 시간이다."
+    ],
+    "answer": 4,
+    "explanation": "시정수\n회로에 전원 인가 후, 전류나 전압이 최종값(목푯값)의 63.2[%]까지 도달하는 데 걸리는 시간",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-002",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "RL 직렬 회로에서 R = 20[Ω], L = 40[mH]라고 할 때, 시정수는 몇 [초]가 되는가?",
+    "choices": [
+      "\\frac{1}{2} \\times 10^{-6}",
+      "\\frac{1}{2}",
+      "2 \\times 10^{-3}",
+      "2.5"
+    ],
+    "answer": 3,
+    "explanation": "RL 직렬 회로에서의 시정수\n$$\\tau = \\frac{L}{R}$$\n$$\\therefore \\tau = \\frac{40 \\times 10^{-3}}{20} = 2 \\times 10^{-3} [\\text{초}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-003",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "저항 1[Ω], 인덕턴스 3[H], 직류전압 8[V]인 RL 직렬 회로가 있다. t = 0[s]인 순간에 스위치 S를 투입했다고 한다면, 3초 후 회로에 흐르는 전류의 값은?",
+    "choices": [
+      "5.06[A]",
+      "8.06[A]",
+      "19.25[A]",
+      "22.86[A]"
+    ],
+    "answer": 1,
+    "explanation": "RL 직렬 회로\n전원 투입 시 $$i(t) = \\frac{E}{R}\\left(1 - e^{-\\frac{R}{L}t}\\right) [\\text{A}]$$이고,\n$$R = 1 [\\Omega], L = 3 [\\text{H}], t = 3 [\\text{s}]$$이므로,\n$$\\therefore I = \\frac{8}{1}\\left(1 - e^{-\\frac{1}{3} \\times 3}\\right) = 5.06 [\\text{A}]$$",
+    "has_diagram": true,
+    "bbox": [
+      293,
+      558,
+      400,
+      940
+    ],
+    "image": "CE/images/CE-003.webp"
+  },
+  {
+    "id": "CE-004",
+    "subject": "제어공학",
+    "q_number": 4,
+    "q_type": "계산",
+    "question": "정상상태의 회로에서 $t = 0$[s]인 순간에 스위치 $S$를 열었다. 회로에 흐르는 전류는 몇 [A]인가?",
+    "options": [
+      "① $\\frac{V}{r}e^{-\\frac{R+r}{L}t}$",
+      "② $\\frac{V}{R}e^{-\\frac{R+r}{L}t}$",
+      "③ $\\frac{V}{r+R}e^{-\\frac{L}{R+r}t}$",
+      "④ $\\frac{V}{R}e^{-\\frac{L}{R+r}t}$"
+    ],
+    "answer": 1,
+    "explanation": "RL 직렬 회로\n1) 초기 전류 구하기($S$ 개방 전)\n인덕터는 단락상태이므로 회로에 영향을 주는 요소는 $r$ 뿐이다. 즉, 전류는 다음과 같다.\n$$i = \\frac{V}{r}\\text{ [A]}$$\n2) 나중 전류 구하기($S$ 개방 후)\n$R, r, L$이 직렬 연결된 폐회로가 구성된다. 즉, $L$에 충전되었던 전류가 $R$과 $r$을 통하여 방전된다.\n$$i(t) = \\frac{V}{r}e^{-\\frac{R+r}{L}t}\\text{ [A]}$$\n\n▶ 뿌빠에게 물어봐!\nQ 왜 $\\frac{R}{L}$이 아닌, $\\frac{R+r}{L}$인가요?\nA 스위치가 열리면 전원이 분리되면서, $R$과 $r$은 하나의 직렬 회로를 형성합니다! 이때 인덕터($L$)에 저장되어 있던 에너지가 $R$과 $r$을 통해 방전되기 때문에 $\\frac{R+r}{L}$의 식을 사용합니다!",
+    "has_diagram": true,
+    "bbox": [
+      251,
+      69,
+      396,
+      436
+    ],
+    "image": "CE/images/CE-004.webp"
+  },
+  {
+    "id": "CE-005",
+    "subject": "제어공학",
+    "q_number": 5,
+    "q_type": "계산",
+    "question": "$R = 1000[\\Omega]$, $C = 50[\\mu\\text{F}]$인 $RC$ 직렬 회로에 $t = 0$[s]일 때 직류전압 $100[\\text{V}]$를 가했다. 전원 투입 후 $0.1$[s]가 지났을 때 전류의 크기는 몇 [mA]가 되는가? (단, 초기 전하는 없다.)",
+    "options": [
+      "① 1.35",
+      "② 13.35",
+      "③ 4.25",
+      "④ 40.25"
+    ],
+    "answer": 2,
+    "explanation": "RC 직렬 회로\nRC 직렬 회로 전원 투입 공식에 주어진 요소들을 대입한다.\n$$i(t) = \\frac{E}{R}e^{-\\frac{1}{RC}t} = \\frac{100}{1000}e^{-\\frac{1}{1000 \\times 50 \\times 10^{-6}} \\times 0.1} = 0.01353 = 13.53 \\times 10^{-3} = 13.53\\text{ [mA]}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-006",
+    "subject": "제어공학",
+    "q_number": 6,
+    "q_type": "계산",
+    "question": "$t = 0$에서 스위치 $S$를 닫았다. 이때 $t = 0^+$에서 $i(t)$는 몇 [A]인가? (단, 초기전하는 없다.)",
+    "options": [
+      "① 0.4",
+      "② 0.03",
+      "③ 0.1",
+      "④ 0.01"
+    ],
+    "answer": 3,
+    "explanation": "RC 직렬 회로\n$$i(t) = \\frac{E}{R}e^{-\\frac{1}{RC}t} = \\frac{100}{1 \\times 10^3}e^{-0} = 0.1\\text{ [A]}$$",
+    "has_diagram": true,
+    "bbox": [
+      608,
+      545,
+      747,
+      866
+    ],
+    "image": "CE/images/CE-006.webp"
+  },
+  {
+    "id": "CE-007",
+    "subject": "제어공학",
+    "q_number": 7,
+    "q_type": "이론",
+    "question": "$RLC$ 직렬 회로의 파라미터가 $R^2 = \\frac{4L}{C}$의 관계를 갖는다. 이 회로에 직류전압을 가한다면 과도응답 특성은 어떻게 나타나는가?",
+    "options": [
+      "① 무제동",
+      "② 과제동",
+      "③ 부족제동",
+      "④ 임계제동"
+    ],
+    "answer": 4,
+    "explanation": "회로의 제동 특성\n• 과제동 $R^2 > \\frac{4L}{C}$\n• 임계제동 $R^2 = \\frac{4L}{C}$\n• 부족제동 $R^2 < \\frac{4L}{C}$\n\n▶ 뿌빠에게 물어봐!\nQ 관계식에 따라 어떤 제동인지 고르는 게 너무 헷갈려요!\nA 회로의 제동 특성을 쉽게 구분할 수 있는 방법이 있어요! 관계식이 어떻게 주어지든, 아래와 같이 저항 $R$을 기준으로 부등호가 어디를 향하는지만 봐주시면 됩니다.\n\"$R >$ 과제동, $R =$ 임계제동, $R <$ 부족제동\"",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-008",
+    "subject": "제어공학",
+    "q_number": 8,
+    "q_type": "이론",
+    "question": "함수 $f(t)$의 라플라스 변환의 정의식으로 올바른 것은?",
+    "options": [
+      "① $\\int_{0}^{\\infty} f(t)e^{at} dt$",
+      "② $\\int_{-\\infty}^{\\infty} f(-t)e^{-st} dt$",
+      "③ $\\int_{0}^{\\infty} f(t)e^{-st} dt$",
+      "④ $\\int_{0}^{\\infty} f(-t)e^{at} dt$"
+    ],
+    "answer": 3,
+    "explanation": "라플라스 변환의 정의\n$$\\mathcal{L}[f(t)] = F(s) = \\int_{0}^{\\infty} f(t)e^{-st} dt$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-009",
+    "subject": "제어공학",
+    "q_number": 9,
+    "q_type": "계산",
+    "question": "$f(t) = e^{j\\omega t}$의 라플라스 변환 값은?",
+    "options": [
+      "① $\\frac{1}{s-j\\omega}$",
+      "② $\\frac{\\omega}{s^2+\\omega^2}$",
+      "③ $\\frac{s}{s^2+\\omega^2}$",
+      "④ $\\frac{1}{s+j\\omega}$"
+    ],
+    "answer": 1,
+    "explanation": "라플라스 기본 변환\n$$\\mathcal{L}[e^{at}] = \\frac{1}{s-a}\\text{에서 } a = j\\omega\\text{이므로,}$$\n$$f(t) = e^{j\\omega t}\\text{ 를 라플라스 변환하면,}$$\n$$\\therefore \\mathcal{L}[e^{j\\omega t}] = \\frac{1}{s-j\\omega}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-010",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "f(t) = \\cos\\omega t의 라플라스 변환 값은?",
+    "options": [
+      "\\frac{s}{s^2 - \\omega^2}",
+      "\\frac{s}{s^2 + \\omega^2}",
+      "\\frac{\\omega}{s^2 - \\omega^2}",
+      "\\frac{\\omega}{s^2 + \\omega^2}"
+    ],
+    "answer": 2,
+    "explanation": "라플라스 기본 변환\nf(t) = \\cos\\omega t를 라플라스 변환하면,\n\\therefore \\mathcal{L}[\\cos\\omega t] = \\frac{s}{s^2 + \\omega^2}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-011",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "f(t) = t^2 e^{-at}의 라플라스 변환 값은?",
+    "options": [
+      "\\frac{2}{(s + a)}",
+      "\\frac{3}{(s + a)^2}",
+      "\\frac{2}{(s + a)^3}",
+      "\\frac{3}{(s + a)^3}"
+    ],
+    "answer": 3,
+    "explanation": "복소추이 정리\n1) t^2을 라플라스 변환한다.\nt^2 \\rightarrow F(s) = \\frac{2!}{s^{2+1}} = \\frac{2}{s^3}\n2) s에 s \\mp a를 대입한다\ne^{-at}이므로,\ns = s + a \\rightarrow F(s+a) = \\frac{2}{(s+a)^3}\n\\therefore \\mathcal{L}[t^2 e^{-at}] = \\frac{2}{(s+a)^3}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-012",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 전류의 초깃값 i(0^+)으로 적절한 것은?\n$$I(s) = \\frac{24}{2s(s+6)}$$",
+    "options": [
+      "0",
+      "1",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "초깃값 정리\ni(0) = \\lim_{t \\to 0} i(t) = \\lim_{s \\to \\infty} s I(s)\n= \\lim_{s \\to \\infty} s \\times \\frac{24}{2s(s+6)}\n= \\lim_{s \\to \\infty} \\frac{12}{(s+6)} = \\frac{12}{\\infty} = 0",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-013",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "F(s) = \\frac{2s + 15}{s^3 + s^2 + 3s}일 경우 f(t)의 최종값으로 적절한 것은?",
+    "options": [
+      "0",
+      "3",
+      "5",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "최종값 정리\nf(\\infty) = \\lim_{t \\to \\infty} f(t) = \\lim_{s \\to 0} s F(s)\n= \\lim_{s \\to 0} s \\times \\frac{2s + 15}{s^3 + s^2 + 3s} = \\lim_{s \\to 0} \\frac{2s + 15}{s^2 + s + 3}\n이때 s를 0으로 보내면, \\therefore f(\\infty) = \\frac{15}{3} = 5",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-014",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 함수의 라플라스 역변환 값은?\n$$F(s) = \\frac{1}{s(s+a)}$$",
+    "options": [
+      "1 + e^{-at}",
+      "e^{-at}",
+      "\\frac{1}{a}(1 - e^{-at})",
+      "\\frac{1}{a}(1 + e^{-at})"
+    ],
+    "answer": 3,
+    "explanation": "역라플라스 변환\n헤비사이드의 부분분수 법칙을 적용한다.\n1) 주어진 함수를 두 개의 구간으로 나눈다.\nF(s) = \\frac{1}{s(s+a)} = \\frac{A}{s} + \\frac{B}{s+a}\n2) A와 B의 값을 구한다.\n• A = \\left. \\frac{1}{s+a} \\right|_{s \\to 0} = \\frac{1}{a}\n• B = \\left. \\frac{1}{s} \\right|_{s \\to -a} = -\\frac{1}{a}\n3) A와 B에 구한 값을 대입한 후 라플라스 역변환을 진행한다.\n\\mathcal{L}^{-1}\\left[\\left(\\frac{1}{a} \\times \\frac{1}{s}\\right) + \\left(-\\frac{1}{a} \\times \\frac{1}{s+a}\\right)\\right]\n\\therefore \\mathcal{L}^{-1} = \\frac{1}{a} \\mathcal{L}^{-1}\\left[\\frac{1}{s} - \\frac{1}{s+a}\\right]\n= \\frac{1}{a}(1 - e^{-at})",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-015",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "전달함수에 대한 설명으로 옳지 않은 것은?",
+    "options": [
+      "전달함수가 s이면 적분요소이다.",
+      "어떤 시스템의 전달함수 분모를 0으로 두면, 그 식은 특성방정식이 된다.",
+      "어떤 시스템의 전달함수는 해당 시스템의 임펄스 응답을 라플라스 변환한 결과와 동일하다.",
+      "전달함수는 \\frac{\\text{출력의 라플라스 변환}}{\\text{입력의 라플라스 변환}}으로 정의된다."
+    ],
+    "answer": 1,
+    "explanation": "전달함수 요소의 종류\n• 비례 요소: G(s) = K\n• 미분 요소: G(s) = s\n• 적분 요소: G(s) = \\frac{1}{s}K\n• 1차 지연 요소: G(s) = \\frac{K}{1+Ts}\n• 부동작 요소: G(s) = Ke^{-Ts}",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-016",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수 G(s) = \\frac{3s-2}{2s^2+s-1}일 때, 입력을 x(t), 출력을 y(t)라고 한다면 출력 y(t)를 나타내는 미분 방정식은 무엇인가?",
+    "options": [
+      "2\\frac{d^2}{dt^2}y(t) - \\frac{d}{dt}y(t) - y(t) = 3\\frac{d}{dt}x(t) + 2x(t)",
+      "2\\frac{d^2}{dt^2}y(t) + \\frac{d}{dt}y(t) - y(t) = 3\\frac{d}{dt}x(t) - 2x(t)",
+      "3\\frac{d^2}{dt^2}y(t) + \\frac{d}{dt}y(t) - y(t) = 2\\frac{d}{dt}x(t) - 3x(t)",
+      "3\\frac{d^2}{dt^2}y(t) - \\frac{d}{dt}y(t) - y(t) = 2\\frac{d}{dt}x(t) + 3x(t)"
+    ],
+    "answer": 2,
+    "explanation": "전달함수\n전달함수는 입력과 출력의 비로 나타낼 수 있다.\nG(s) = \\frac{Y(s)}{X(s)} = \\frac{3s-2}{2s^2+s-1} 식을 정리하면,\nY(s)(2s^2+s-1) = X(s)(3s-2)\n2s^2 Y(s) + s Y(s) - Y(s) = 3s X(s) - 2X(s)\n이때, 역라플라스 변환을 하면,\n2\\frac{d^2}{dt^2}y(t) + \\frac{d}{dt}y(t) - y(t) = 3\\frac{d}{dt}x(t) - 2x(t)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-017",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 회로에서 $t=0[\\text{s}]$에 전압 $v_1(t) = e^{-4t}[\\text{V}]$를 인가하였을 때 $v_2(t)$는? (단, $R=2[\\Omega]$, $L=1[\\text{H}]$)",
+    "options": [
+      "e^{-2t} + 4e^{-4t}[\\text{V}]",
+      "-2e^{-2t} - 2e^{-4t}[\\text{V}]",
+      "-4e^{-2t} + 2e^{-4t}[\\text{V}]",
+      "e^{-2t} - e^{-4t}[\\text{V}]"
+    ],
+    "answer": 4,
+    "has_diagram": true,
+    "bbox": [
+      207,
+      54,
+      335,
+      428
+    ],
+    "explanation": "전달함수\n$R = 2[\\Omega]$, $X_L = s[\\Omega]$, $V_1(s) = \\frac{1}{s+4}$\n$V_2(s) = \\frac{R}{X_L + R} \\times V_1(s) = \\frac{2}{(s+2)(s+4)}$\n헤비사이드의 부분분수 법칙을 적용하면,\n$V_2(s) = \\frac{A}{s+2} + \\frac{B}{s+4}$\n• $A = \\left. \\frac{2}{s+4} \\right|_{s \\to -2} = 1$\n• $B = \\left. \\frac{2}{s+2} \\right|_{s \\to -4} = -1$\n$\\therefore V_2(s) = \\frac{1}{s+2} - \\frac{1}{s-4}$\n라플라스 역변환을 하면 $v_2(t) = e^{-2t} - e^{-4t}$",
+    "image": "CE/images/CE-017.webp"
+  },
+  {
+    "id": "CE-018",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 $RLC$ 회로에서 입력 전압이 $e_i(t)$, 출력 전류가 $i(t)$라고 할 때, 회로의 전달함수 $\\frac{I(s)}{E_i(s)}$는?\n(단, 초기조건은 0이라고 가정한다.)",
+    "options": [
+      "\\frac{1}{RCs^2 + 1}",
+      "\\frac{Cs}{LCs^2 + RCs + 1}",
+      "\\frac{Ls}{LCs^2 + RCs + 1}",
+      "\\frac{Cs}{RCs^2 + LCs + 1}"
+    ],
+    "answer": 2,
+    "has_diagram": true,
+    "bbox": [
+      221,
+      546,
+      344,
+      834
+    ],
+    "explanation": "전달함수\n$R = R[\\Omega]$, $X_L = sL[\\Omega]$, $X_C = \\frac{1}{sC}[\\Omega]$\nKVL에 의하여, 공급전압=전압강하\n$E_i(s) = RI(s) + sLI(s) + \\frac{1}{sC}I(s)$\n$= (R + sL + \\frac{1}{sC})I(s)$\n$\\therefore \\frac{I(s)}{E_i(s)} = \\frac{1}{R + sL + \\frac{1}{sC}}$\n\n이때, 분모와 분자에 $sC$를 곱하면,\n$\\therefore \\frac{I(s)}{E_i(s)} = \\frac{sC}{s^2 LC + sCR + 1}$",
+    "image": "CE/images/CE-018.webp"
+  },
+  {
+    "id": "CE-019",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "여파기(filter)의 종류에 해당하지 않는 것은 무엇인가?",
+    "options": [
+      "정 K형 고역 여파기(filter)",
+      "정 K형 대역 여파기(filter)",
+      "정 K형 전역 여파기(filter)",
+      "정 K형 저역 여파기(filter)"
+    ],
+    "answer": 3,
+    "has_diagram": false,
+    "bbox": null,
+    "explanation": "여파기(filter)의 종류\n• 정 K형 저역 여파기\n• 정 K형 고역 여파기\n• 정 K형 대역 여파기\n\n필터는 특정 주파수 대역을 선택적으로 통과시키거나 차단하는 장치이므로, 전체를 그대로 통과시키는 개념의 전역 여파기는 일반적인 여파기 종류에 해당하지 않는다.",
+    "image": ""
+  },
+  {
+    "id": "CE-001",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "블록선도에서 ⓐ에 해당하는 신호로 옳은 것은?",
+    "options": [
+      "① 조작량",
+      "② 제어량",
+      "③ 동작신호",
+      "④ 기준입력"
+    ],
+    "answer": 2,
+    "explanation": "폐루프 제어계\n제어대상에서 나오는 부분이므로 출력에 해당되며 이를 \"제어량\"이라고 정의한다.",
+    "has_diagram": true,
+    "bbox": [
+      215,
+      126,
+      335,
+      508
+    ],
+    "image": "CE/images/CE-001.webp"
+  },
+  {
+    "id": "CE-002",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "폐루프 시스템에서 조절부와 조작부로 구성되는 요소는?",
+    "options": [
+      "① 기준입력요소",
+      "② 제어량",
+      "③ 피드백요소",
+      "④ 제어요소"
+    ],
+    "answer": 4,
+    "explanation": "폐루프 제어계\n제어요소: 조절부 + 조작부",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-003",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어장치가 제어대상에 가하는 제어신호로, 제어장치의 출력인 동시에 제어대상에 입력되는 신호는 무엇인가?",
+    "options": [
+      "① 동작신호",
+      "② 제어량",
+      "③ 기준입력",
+      "④ 조작량"
+    ],
+    "answer": 4,
+    "explanation": "조작량\n제어 요소의 출력으로 생성되어 제어 대상에 전달되는 제어용 신호",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-004",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수가 $G(s) = \\frac{s^2 + 3s + 5}{2s}$ 인 제어기는 어떤 제어기인가?",
+    "options": [
+      "① 비례 미분 제어기",
+      "② 비례 적분 미분 제어기",
+      "③ 적분 제어기",
+      "④ 비례 적분 제어기"
+    ],
+    "answer": 2,
+    "explanation": "제어계의 분류\n주어진 전달함수의 분수를 각 항별로 쪼갠다.\n$G(s) = \\frac{s^2}{2s} + \\frac{3s}{2s} + \\frac{5}{2s} = \\frac{1}{2}s + \\frac{3}{2} + \\frac{5}{2}\\frac{1}{s}$\n• $\\frac{3}{2}(\\text{상수}) \\rightarrow$ 비례 제어\n• $\\frac{5}{2s}(\\frac{1}{s}\\text{ 포함}) \\rightarrow$ 적분 제어\n• $\\frac{1}{2}s(s\\text{ 포함}) \\rightarrow$ 미분 제어\n즉, 세 가지 제어 형태가 모두 포함된 식이므로 \"비례, 적분, 미분 제어기\"이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-005",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "적분시간 4[s], 비례감도가 4인 비례적분 동작을 하는 제어계에 동작신호 $z(t) = 2t$를 주었을 때, 이 시스템의 조작량 $y(t)$로 옳은 것은?",
+    "options": [
+      "① $t^2 + 8t$",
+      "② $t^2 + 4t$",
+      "③ $t^2 - 4t$",
+      "④ $t^2 - 8t$"
+    ],
+    "answer": 1,
+    "explanation": "제어계의 분류\n• 비례감도 $K = 4$\n• 적분시간 $T_i = 4[\\text{s}]$\n• 동작신호 $z(t) = 2t \\rightarrow Z(s) = \\frac{2}{s^2}$\n이때, 비례적분 제어의 식은 아래와 같다.\n$Y(s) = KZ(s)\\left(1 + \\frac{1}{T_i s}\\right)$ 각 요소를 대입하면,\n$Y(s) = 4 \\times \\frac{2}{s^2} \\times \\left(1 + \\frac{1}{4s}\\right) = \\frac{2}{s^3} + \\frac{8}{s^2}$\n위 식을 역라플라스 변환하면,\n$y(t) = t^2 + 8t$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-006",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "잔류 편차를 발생시키는 제어로 올바른 것은?",
+    "options": [
+      "① on - off 제어",
+      "② 적분 제어",
+      "③ 미분 제어",
+      "④ 비례 제어"
+    ],
+    "answer": 4,
+    "explanation": "제어계의 분류\n• 비례 제어 : 잔류 편차 발생\n• 적분 제어 : 잔류 편차 제거",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-007",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "자동제어의 분류 중 제어량의 종류에 따른 분류에 포함되지 않는 것은 무엇인가?",
+    "options": [
+      "① 서보기구",
+      "② 자동 조정",
+      "③ 적응 제어",
+      "④ 프로세스 제어"
+    ],
+    "answer": 3,
+    "explanation": "제어량의 종류에 따른 분류\n• 프로세스 제어\n• 자동 조정 기구\n• 서보 기구 제어\n'세스'코는 '자동'으로 벌레를 잡아요. '서보'세요.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-008",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "유도미사일이나 비행기 추력제어기에 적용되며, 물체의 위치, 각도, 자세 등 기계적 양을 제어량으로 하는 것은?",
+    "options": [
+      "① 정치 제어",
+      "② 프로세스제어",
+      "③ 서보기구",
+      "④ 비율제어"
+    ],
+    "answer": 3,
+    "explanation": "서보 기구 제어\n기계적 변위를 제어량으로 하는 제어\n【예시】 자세, 방위, 거리, 위치",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-009",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "자동제어의 분류 중 추치 제어의 세 가지 유형에 포함되지 않는 것은 무엇인가?",
+    "options": [
+      "프로세스 제어",
+      "추종 제어",
+      "프로그램 제어",
+      "비율 제어"
+    ],
+    "answer": 1,
+    "explanation": "추치제어의 분류\n• 추종 제어\n• 프로그램 제어\n• 비율 제어\n\n'추'어탕의 미꾸라지 '그램' '비율'",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-010",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "피드백 제어계에서 시간이 지남에 따라 변하는 목표값을 출력이 따라가도록 하는 제어 방식으로 올바른 것은 무엇인가?",
+    "options": [
+      "프로그램 제어",
+      "추종 제어",
+      "비율 제어",
+      "정치 제어"
+    ],
+    "answer": 2,
+    "explanation": "추종 제어\n임의로 변하는 목표값을 따라가는 제어(서보기구에 주로 사용)\n【예시】 추적용 레이더, 대공 유도탄",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-011",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "무인열차, 엘리베이터 운전을 위해 필요한 제어로 올바른 것은 무엇인가?",
+    "options": [
+      "프로그램 제어",
+      "프로세스 제어",
+      "비율 제어",
+      "정치 제어"
+    ],
+    "answer": 1,
+    "explanation": "프로그램 제어\n사전에 설정된 신호 순서에 따라 진행되는 제어\n【예시】 무인 열차, 무인 엘리베이터",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-012",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도의 전달함수 $\\frac{C(s)}{R(s)}$는?",
+    "options": [
+      "$\\frac{G(s)}{1+H(s)}$",
+      "$\\frac{1}{1+G(s)H(s)}$",
+      "$\\frac{1}{1+H(s)}$",
+      "$\\frac{G(s)}{1+G(s)H(s)}$"
+    ],
+    "answer": 1,
+    "explanation": "블록선도\n메이슨의 정리를 사용한다.\n$$\\frac{C(s)}{R(s)} = \\frac{\\sum G\\Delta}{1-(\\sum L_1)+(\\sum L_2)-(\\sum L_3)}$$\n\n1) 전향 경로\n$$\\sum G\\Delta = G(s)(1-0) = G(s)$$\n\n2) 모든 루프 이득의 합(루프 접촉 여부 관계 X)\n$$\\sum L_1 = -H(s)$$\n$$\\therefore \\frac{C(s)}{R(s)} = \\frac{G(s)}{1-(-H(s))} = \\frac{G(s)}{1+H(s)}$$",
+    "has_diagram": true,
+    "bbox": [
+      439,
+      554,
+      501,
+      933
+    ],
+    "image": "CE/images/CE-012.webp"
+  },
+  {
+    "id": "CE-013",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도의 전달함수는 무엇인가?",
+    "options": [
+      "$\\frac{G_1 G_2}{1-G_1 G_3}$",
+      "$\\frac{G_2}{1+G_1 G_3}$",
+      "$\\frac{G_1}{1-G_1 G_2 G_3}$",
+      "$\\frac{G_1 G_2}{1+G_1 G_2 G_3}$"
+    ],
+    "answer": 4,
+    "explanation": "블록선도\n메이슨의 정리를 사용한다.\n$$\\frac{C(s)}{R(s)} = \\frac{\\sum G\\Delta}{1-(\\sum L_1)+(\\sum L_2)-(\\sum L_3)}$$\n\n1) 전향 경로\n$$\\sum G\\Delta = G_1 G_2(1-0) = G_1 G_2$$\n\n2) 모든 루프 이득의 합(루프 접촉 여부 관계 X)\n$$\\sum L_1 = -G_1 G_2 G_3$$\n$$\\therefore \\frac{C(s)}{R(s)} = \\frac{G_1 G_2}{1-(-G_1 G_2 G_3)} = \\frac{G_1 G_2}{1+G_1 G_2 G_3}$$",
+    "has_diagram": true,
+    "bbox": [
+      147,
+      67,
+      211,
+      432
+    ],
+    "image": "CE/images/CE-013.webp"
+  },
+  {
+    "id": "CE-014",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도에 대한 전달함수 $\\frac{C}{R}$는?",
+    "options": [
+      "$\\frac{G_1 G_2 G_3}{1+G_1 G_2 + G_1 G_2 G_4}$",
+      "$\\frac{G_1 G_2 G_4}{1+G_1 G_2 + G_1 G_2 G_3}$",
+      "$\\frac{G_1 G_2 G_3}{1+G_2 G_3 + G_1 G_2 G_4}$",
+      "$\\frac{G_1 G_2 G_4}{1+G_2 G_3 + G_1 G_2 G_3}$"
+    ],
+    "answer": 3,
+    "explanation": "블록선도\n메이슨의 정리를 사용한다.\n$$\\frac{C(s)}{R(s)} = \\frac{\\sum G\\Delta}{1-(\\sum L_1)+(\\sum L_2)-(\\sum L_3)}$$\n\n1) 전향 경로\n$$\\sum G\\Delta = G_1 G_2 G_3(1-0) = G_1 G_2 G_3$$\n\n2) 모든 루프 이득의 합(루프 접촉 여부 관계 X)\n$$\\sum L_1 = -G_1 G_2 G_4 - G_2 G_3$$\n$$\\therefore \\frac{C(s)}{R(s)} = \\frac{G_1 G_2 G_3}{1-(-G_1 G_2 G_4 - G_2 G_3)} = \\frac{G_1 G_2 G_3}{1+G_2 G_3 + G_1 G_2 G_4}$$",
+    "has_diagram": true,
+    "bbox": [
+      165,
+      495,
+      242,
+      887
+    ],
+    "image": "CE/images/CE-014.webp"
+  },
+  {
+    "id": "CE-015",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "블록선도 변환이 잘못된 것은?",
+    "options": [
+      "① 좌측 그림에서 $X_1$이 $G$를 거치고 가산점(+$X_2$)을 거쳐 $X_3$가 되는 회로 $\\Rightarrow$ 우측 그림에서 $X_1$과 $X_2$가 각각 $G$를 거친 뒤 합쳐지는 회로",
+      "② $X_1$이 $G$를 거쳐 $X_2$가 되고 인출점에서 $X_1$으로 분기하는 회로 $\\Rightarrow$ $X_1$이 $G$를 거쳐 $X_2$가 되고 인출점에서 $1/G$를 거쳐 $X_1$으로 분기하는 회로",
+      "③ $X_1$에서 $X_2$로 분기한 뒤 $G$를 거쳐 $X_2$가 되는 회로 $\\Rightarrow$ $X_1$이 $G$를 거쳐 $X_2$가 되고 분기되어 $G$를 거쳐 $X_2$가 되는 회로",
+      "④ $X_1$과 $X_2$가 가산점을 거쳐 $G$를 통과해 $X_3$가 되는 회로 $\\Rightarrow$ $X_1$이 $G$를 거치고 가산점에서 $X_2$가 $G$를 거쳐 합쳐지는 회로"
+    ],
+    "answer": 1,
+    "explanation": "블록선도\n① 좌 그림 : $X_3 = X_1 G + X_2$\n우 그림 : $X_3 = X_1 G + X_2 G^2 = (X_1 + X_2 G) G$\n② 좌 그림 : $X_1$, $X_2 = X_1 G$\n우 그림 : $X_1 G \\times \\frac{1}{G} = X_1$, $X_2 = X_1 G$\n③ 좌 그림 : $X_2 = X_1 G$\n우 그림 : $X_2 = X_1 G$\n④ 좌 그림 : $X_3 = (X_1 + X_2)G = X_1 G + X_2 G$\n우 그림 : $X_3 = X_1 G + X_2 G$",
+    "has_diagram": true,
+    "bbox": [
+      146,
+      100,
+      452,
+      485
+    ],
+    "image": "CE/images/CE-015.webp"
+  },
+  {
+    "id": "CE-016",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "두 블록선도가 서로 등가일 때, $X$에 들어갈 값으로 적절한 것은?",
+    "options": [
+      "① $\\frac{s-1}{s+3}$",
+      "② $\\frac{-s+3}{s+1}$",
+      "③ $\\frac{s+1}{(s+3)^2}$",
+      "④ $\\frac{-s-3}{s^2+1}$"
+    ],
+    "answer": 2,
+    "explanation": "블록선도\n위쪽 블록선도의 전달함수는 다음과 같다.\n$C(s) = XR(s) + R(s) = R(s)(X+1)$에서,\n$\\frac{C(s)}{R(s)} = X+1$\n\n아래쪽 블록선도의 전달함수는 다음과 같다.\n$\\frac{C(s)}{R(s)} = \\frac{4}{s+1}$\n\n두 블록선도가 서로 등가라고 주어졌으므로,\n$X+1 = \\frac{4}{s+1} \\rightarrow X = \\frac{4}{s+1} - 1$\n$\\therefore X = \\frac{4}{s+1} - \\frac{s+1}{s+1} = \\frac{-s+3}{s+1}$",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      550,
+      303,
+      937
+    ],
+    "image": "CE/images/CE-016.webp"
+  },
+  {
+    "id": "CE-017",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도의 전달함수는?",
+    "options": [
+      "① $\\frac{10}{9}$",
+      "② $\\frac{12}{9}$",
+      "③ $\\frac{10}{13}$",
+      "④ $\\frac{15}{14}$"
+    ],
+    "answer": 3,
+    "explanation": "블록선도\n메이슨의 정리를 사용한다.\n$\\frac{C(s)}{R(s)} = \\frac{\\sum G\\Delta}{1 - (\\sum L_1) + (\\sum L_2) - (\\sum L_3)}$\n\n1) 전향 경로\n$\\sum G\\Delta = 6(1-0) + 4(1-0) = 10$\n\n2) 모든 루프 이득의 합(루프 접촉 여부 관계 X)\n$\\sum L_1 = (-2) + (-6) + (-4) = -12$\n$\\therefore \\frac{C(s)}{R(s)} = \\frac{10}{1-(-12)} = \\frac{10}{13}$",
+    "has_diagram": true,
+    "bbox": [
+      152,
+      49,
+      281,
+      452
+    ],
+    "image": "CE/images/CE-017.webp"
+  },
+  {
+    "id": "CE-018",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "신호흐름선도가 그림과 같을 때 $\\frac{C(s)}{R(s)}$는?",
+    "options": [
+      "① $\\frac{G_1 + G_2}{1 + (G_1 H_1)}$",
+      "② $\\frac{G_1 + G_2}{1 - (G_1 H_1)}$",
+      "③ $\\frac{G_1 - G_2}{1 - (G_1 H_1)}$",
+      "④ $\\frac{G_1 G_2}{1 - (G_1 H_1)}$"
+    ],
+    "answer": 2,
+    "explanation": "신호흐름선도\n메이슨의 정리를 사용한다.\n$\\frac{C(s)}{R(s)} = \\frac{\\sum G\\Delta}{1 - (\\sum L_1) + (\\sum L_2) - (\\sum L_3)}$\n\n1) 전향 경로\n$\\sum G\\Delta = G_1(1-0) + G_2(1-0) = G_1 + G_2$\n\n2) 모든 루프 이득의 합(루프 접촉 여부 관계 X)\n$\\sum L_1 = G_1 H_1$\n$\\therefore \\frac{C(s)}{R(s)} = \\frac{G_1 + G_2}{1 - (G_1 H_1)}$",
+    "has_diagram": true,
+    "bbox": [
+      155,
+      526,
+      273,
+      858
+    ],
+    "image": "CE/images/CE-018.webp"
+  },
+  {
+    "id": "CE-019",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 신호흐름선도에서 전달함수 $\\frac{y_2}{y_1}$은?",
+    "choices": [
+      "$\\frac{a^3}{(1-ab)^3}$",
+      "$\\frac{a^3}{1-3ab}$",
+      "$\\frac{a^3}{1-3ab+2ab}$",
+      "$\\frac{a^3}{(1-3ab+ab)}$"
+    ],
+    "answer": 1,
+    "explanation": "신호흐름선도\n메이슨의 정리를 사용한다.\n$\\frac{C(s)}{R(s)} = \\frac{\\sum G\\Delta}{1-(\\sum L_1)+(\\sum L_2)-(\\sum L_3)}$\n\n1) 전향 경로\n$\\sum G\\Delta = a^3(1-0) = a^3$\n\n2) 모든 루프 이득의 합(루프 접촉 여부 관계 X)\n$\\sum L_1 = ab+ab+ab = 3ab$\n\n3) 두 개의 루프 이득의 곱(서로 접촉 X)\n$\\sum L_2 = a^2 b^2 + a^2 b^2 + a^2 b^2 = 3a^2 b^2$\n\n4) 세 개의 루프 이득의 곱(서로 접촉 X)\n$\\sum L_3 = a^3 b^3$\n\n$\\frac{y_2}{y_1} = \\frac{a^3}{1-(3ab)+(3a^2 b^2)-(a^3 b^3)}$\n$\\frac{y_2}{y_1} = \\frac{a^3}{(1-ab)^3}$\n$(\\because (a-b)^3 = a^3 - 3a^2 b + 3ab^2 - b^3)$\n\n▶ 빠른 풀이\n전달함수 $\\frac{a}{1-ab}$가 3개 있고, 순방향으로 이어져 있으므로 아래와 같이 간단히 풀이할 수 있다.\n$\\frac{y_2}{y_1} = \\frac{a}{1-ab} \\times \\frac{a}{1-ab} \\times \\frac{a}{1-ab} = \\frac{a^3}{(1-ab)^3}$",
+    "has_diagram": true,
+    "bbox": [
+      171,
+      107,
+      234,
+      508
+    ],
+    "image": "CE/images/CE-019.webp"
+  },
+  {
+    "id": "CE-020",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도에서 특성방정식의 근은 무엇인가?",
+    "choices": [
+      "-2, -5",
+      "3, 4",
+      "-3, -4",
+      "2, 5"
+    ],
+    "answer": 3,
+    "explanation": "특성방정식\n메이슨의 정리를 사용한다.\n$\\frac{C(s)}{R(s)} = \\frac{\\sum G\\Delta}{1-(\\sum L_1)+(\\sum L_2)-(\\sum L_3)}$\n\n1) 전향 경로\n$\\sum G\\Delta = 2 \\times \\frac{1}{s+2}(1-0) = \\frac{2}{s+2}$\n\n2) 모든 루프 이득의 합(루프 접촉 여부 관계 X)\n$\\sum L_1 = 2 \\times \\frac{1}{s+2} \\times \\frac{1}{s+5} = \\frac{-2}{(s+2)(s+5)}$\n\n$\\therefore \\frac{C(s)}{R(s)} = \\frac{\\frac{2}{s+2}}{1+\\frac{2}{(s+2)(s+5)}}$\n\n특성방정식은 전체전달함수의 분모가 0이 되어야 한다. $F(s) = 1 + \\frac{2}{(s+2)(s+5)} = 0$\n$F(s) = (s+2)(s+5)+2 = 0$\n$F(s) = s^2 + 7s + 12 = 0$\n$F(s) = (s+3)(s+4) = 0$\n\n$\\therefore s = -3, -4$",
+    "has_diagram": true,
+    "bbox": [
+      164,
+      545,
+      276,
+      942
+    ],
+    "image": "CE/images/CE-020.webp"
+  },
+  {
+    "id": "CE-021",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "어떤 제어계에 단위 계단 입력을 인가하였더니 출력이 $1-e^{-2t}$가 되었다. 이 계의 전달함수는?",
+    "choices": [
+      "$\\frac{1}{s+2}$",
+      "$\\frac{2}{s+2}$",
+      "$\\frac{2}{s(s+2)}$",
+      "$\\frac{1}{s(s+2)}$"
+    ],
+    "answer": 2,
+    "explanation": "과도응답\n• 입력 $\\rightarrow$ 단위계단입력 $R(s) = \\frac{1}{s}$\n• 출력 $\\rightarrow c(t) = 1-e^{-2t} \\rightarrow C(s) = \\frac{1}{s} - \\frac{1}{s+2}$\n\n출력식을 통분하면, $C(s) = \\frac{2}{s(s+2)}$\n\n$G(s) = \\frac{C(s)}{R(s)} = \\frac{\\frac{2}{s(s+2)}}{\\frac{1}{s}} = \\frac{2}{s+2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-022",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "계단응답이 입력 신호와 같은 파형이고 시간이 뒤쳐졌을 때 이 계의 요소는 무엇인가?",
+    "choices": [
+      "1차 뒤진 요소",
+      "2차 뒤진 요소",
+      "부동작 시간요소",
+      "미분요소"
+    ],
+    "answer": 3,
+    "explanation": "과도응답\n부동작 시간요소는 입력 파형의 왜곡 없이 오직 일정한 시간 동안만 지연시켜 출력하는 요소로, 일정 시간 동안 출력이 전혀 발생하지 않아 '부동작'이라고 한다.",
+    "has_diagram": true,
+    "bbox": [
+      759,
+      48,
+      866,
+      429
+    ],
+    "image": "CE/images/CE-022.webp"
+  },
+  {
+    "id": "CE-023",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "자동제어계의 과도응답의 설명으로 옳지 않은 것은?",
+    "choices": [
+      "지연시간은 최종값의 50[%]에 도달하는 시간이다.",
+      "정정시간은 응답의 최종값의 허용범위가 $\\pm 5$[%] 이내에 안정되기까지 요하는 시간이다.",
+      "백분율 오버슈트 = $\\frac{\\text{최대오버슈트}}{\\text{최종목표값}} \\times 100$[%]",
+      "상승시간은 최종값의 10[%] ~ 100[%]까지 도달하는 데 요하는 시간이다."
+    ],
+    "answer": 4,
+    "explanation": "과도응답 곡선\n• 지연 시간 : 최종값의 50[%]에 도달할 때까지 걸리는 시간\n• 상승 시간 : 최종값의 10~90[%] 구간에 도달할 때까지 걸리는 시간\n• 정정 시간 : 최종값의 허용 오차 범위인 $\\pm 5$[%] 안에 들어가 이후 계속 유지되기까지의 시간\n【필수개념 06】 참고",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-024",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "제어계의 과도응답에서 감쇠비란?",
+    "options": [
+      "① 제2 오버슈트를 최대 오버슈트로 나눈 값",
+      "② 최대 오버슈트를 제2 오버슈트로 나눈 값",
+      "③ 제2 오버슈트와 최대 오버슈트를 더한 값",
+      "④ 제2 오버슈트와 최대 오버슈트를 곱한 값"
+    ],
+    "answer": 1,
+    "explanation": "감쇠비\n과도응답이 시간에 따라 얼마나 빠르게 소멸되는지에 대한 척도\n∴ 제2 오버슈트를 최대 오버슈트로 나눈 값\n→ 감쇠비 = $\\frac{\\text{제2오버슈트}}{\\text{최대오버슈트}}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-025",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "폐루프 전달함수 $\\frac{C(s)}{R(s)}$가 다음과 같을 때, 2차 제어계에 대한 설명 중 틀린 것은?\n$$\\frac{C(s)}{R(s)} = \\frac{\\omega_n^2}{s^2 + 2\\delta\\omega_n s + \\omega_n^2}$$",
+    "options": [
+      "① 최대 오버슈트는 $e^{-\\frac{\\pi\\delta}{\\sqrt{1-\\delta^2}}}$ 이다.",
+      "② 이 폐루프 제어계의 특성방정식은 $s^2 + 2\\delta\\omega_n s + \\omega_n^2 = 0$이다.",
+      "③ 이 계는 $\\delta = 0.1$일 때 부족제동 상태이다.",
+      "④ $\\delta$값을 작게 할수록 제동은 많이 걸리게 되므로 비교 안정도는 향상된다."
+    ],
+    "answer": 4,
+    "explanation": "감쇠비(제동비)\n제동비 $\\delta$가 클 경우 : 제동력 강화 $\\rightarrow$ 안정\n제동비 $\\delta$가 작을 경우 : 제동력 약화 $\\rightarrow$ 불안정",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-026",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "제어시스템의 전달함수가 $T(s) = \\frac{1}{4s^2+s+1}$ 일 때, 이 제어시스템의 고유 주파수 $\\omega_n$과 감쇠율 $\\zeta$는?",
+    "options": [
+      "① $\\omega_n = 0.25, \\zeta = 1.0$",
+      "② $\\omega_n = 0.5, \\zeta = 0.25$",
+      "③ $\\omega_n = 1.0, \\zeta = 0.5$",
+      "④ $\\omega_n = 0.5, \\zeta = 0.1$"
+    ],
+    "answer": 2,
+    "explanation": "고유 주파수와 감쇠율(감쇠비, 제동비)\n$$\\frac{C(s)}{R(s)} = \\frac{\\omega_n^2}{s^2 + 2\\zeta\\omega_n s + \\omega_n^2}$$\n2차 지연 제어계의 전달함수 형태를 맞추기 위해 주어진 전달함수의 분모와 분자를 4로 나눠 나타낸다.\n• $T(s) = \\frac{\\frac{1}{4}}{\\frac{4s^2}{4} + \\frac{s}{4} + \\frac{1}{4}} = \\frac{\\frac{1}{4}}{s^2 + \\frac{1}{4}s + \\frac{1}{4}}$\n• $\\omega_n^2 = \\frac{1}{4} \\rightarrow \\omega_n = \\frac{1}{2} = 0.5$\n$2\\zeta\\omega_n = \\frac{1}{4} \\rightarrow 2 \\times \\zeta \\times \\frac{1}{2} = \\frac{1}{4} \\rightarrow \\zeta = \\frac{1}{4} = 0.25$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-027",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수가 다음과 같을 때 2차 제어시스템의 감쇠 진동 주파수 $\\omega_d$는 몇 [rad/sec]인가?\n$$\\frac{C(s)}{R(s)} = \\frac{25}{s^2 + 6s + 25}$$",
+    "options": [
+      "① 8",
+      "② 5",
+      "③ 4",
+      "④ 2"
+    ],
+    "answer": 3,
+    "explanation": "감쇠 진동 주파수\n감쇠 진동 주파수는 다음과 같으므로 $\\omega_n$과 $\\zeta$ 값을 구하여 문제를 해결한다.\n$$\\omega_d = \\omega_n \\sqrt{1 - \\zeta^2}$$\n2차 지연 제어계의 전달함수의 분모와 주어진 전달함수의 분모를 비교하면,\n$s^2 + 2\\zeta\\omega_n s + \\omega_n^2 = s^2 + 6s + 25$\n$\\omega_n^2 = 25 \\rightarrow \\omega_n = 5$\n$2\\zeta\\omega_n = 6 \\rightarrow 2 \\times \\zeta \\times 5 = 6 \\rightarrow \\zeta = 0.6$\n$\\therefore \\omega_d = 5\\sqrt{1 - 0.6^2} = 4$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-028",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "2차 제어계의 감쇠비 $\\zeta$가 적절히 표현된 것은 무엇인가?",
+    "options": [
+      "① 과제동: $\\zeta=0$, 임계제동: $\\zeta>1$, 부족제동: $0<\\zeta<1$, 무제동: $\\zeta<0$, 발산: $\\zeta=0$",
+      "② 과제동: $\\zeta>1$, 임계제동: $\\zeta=1$, 부족제동: $0<\\zeta<1$, 무제동: $\\zeta=0$, 발산: $\\zeta<0$",
+      "③ 과제동: $\\zeta=1$, 임계제동: $\\zeta>1$, 부족제동: $0<\\zeta<1$, 무제동: $\\zeta=0$, 발산: $\\zeta<0$",
+      "④ 과제동: $\\zeta>1$, 임계제동: $\\zeta=1$, 부족제동: $0<\\zeta<1$, 무제동: $\\zeta<0$, 발산: $\\zeta=0$"
+    ],
+    "answer": 2,
+    "explanation": "감쇠비의 범위별 제동 특성\n• 과제동(비진동) : $\\zeta > 1$\n• 임계제동(임계진동) : $\\zeta = 1$\n• 부족제동(감쇠진동) : $0 < \\zeta < 1$\n• 무제동 : $\\zeta = 0$\n• 발산 : $\\zeta < 0$",
+    "has_diagram": true,
+    "bbox": [
+      642,
+      45,
+      755,
+      442
+    ],
+    "image": "CE/images/CE-028.webp"
+  },
+  {
+    "id": "CE-029",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s) = \\frac{\\omega_n^2}{s^2 + 2\\zeta\\omega_n s + \\omega_n^2}$ 인 2차 제어계에서 $\\zeta = 1$이고, $\\omega_n = 1$일 때, 단위 임펄스 응답은?",
+    "options": [
+      "① $1 - e^{-t}$",
+      "② $e^{-t}$",
+      "③ $t e^{-t}$",
+      "④ $1 - t e^{-t}$"
+    ],
+    "answer": 3,
+    "explanation": "2차 지연 제어계의 임펄스 응답\n주어진 조건을 전달함수에 대입한다.\n$G(s) = \\frac{1}{s^2 + 2s + 1}$ 분모를 인수분해 하면,\n$G(s) = \\frac{1}{(s+1)(s+1)} = \\frac{1}{(s+1)^2}$\n$c(t) = \\mathcal{L}^{-1}[R(s)G(s)]$에서,\n단위 임펄스 응답이므로, $R(s) = 1$\n$c(t) = \\mathcal{L}^{-1}\\left[1 \\times \\frac{1}{(s+1)^2}\\right] = te^{-t}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-030",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도의 제어시스템에 단위 계단 함수가 입력되었을 때 정상상태 오차가 0.01이 되는 $a$의 값은?\n\n[도면 삽입: $U(s) \\longrightarrow \\oplus \\longrightarrow \\boxed{\\frac{19.8}{s+a}} \\longrightarrow Y(s)$, 단위 부귀환 루프]",
+    "options": [
+      "0.2",
+      "0.6",
+      "0.8",
+      "1.0"
+    ],
+    "answer": 1,
+    "explanation": "정상 편차\n단위 계단 입력에 대한 정상 편차이므로,\n\"정상 위치 편차\"를 구해야 한다.\n$$e_{ss} = \\frac{1}{1 + \\lim_{s \\to 0} G(s)}$$\n\n개루프 전달함수 $G(s) = \\frac{19.8}{s+a}$이므로,\n$$e_{ss} = \\frac{1}{1 + \\lim_{s \\to 0} \\frac{19.8}{s+a}} = \\frac{1}{1 + \\frac{19.8}{a}} = 0.01$$\n\n이때, $\\frac{1}{1 + \\frac{19.8}{a}} = \\frac{1}{100}$이므로, $1 + \\frac{19.8}{a} = 100$\n$$\\therefore a = \\frac{19.8}{99} = 0.2$$",
+    "has_diagram": true,
+    "bbox": [
+      184,
+      113,
+      255,
+      508
+    ],
+    "image": "CE/images/CE-030.webp"
+  },
+  {
+    "id": "CE-031",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도의 제어시스템은 단위 램프 입력에 대한 정상상태 오차(정상 편차)가 0.01이다. 이 제어시스템의 제어 요소인 $G_1$의 K값은?\n• $G_1 = K$\n• $G_2 = \\frac{1+0.4s}{1+0.8s}$\n• $G_3 = \\frac{100}{s(s+1)(s+2)}$\n\n[도면 삽입: $R \\longrightarrow \\oplus \\longrightarrow \\boxed{G_1} \\longrightarrow \\boxed{G_2} \\longrightarrow \\boxed{G_3} \\longrightarrow C$, 단위 부귀환 루프]",
+    "options": [
+      "1",
+      "2",
+      "25",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "정상 편차\n단위 램프 입력에 대한 정상 편차이므로,\n\"정상 속도 편차\"를 구해야 한다.\n• 정상 속도 편차 $e_{ss} = \\frac{1}{\\lim_{s \\to 0} s G(s)}$\n• 정상 속도 편차 상수 $K_v = \\lim_{s \\to 0} s G(s)$\n\n개루프 전달함수\n$$G(s) = K \\times \\frac{1+0.4s}{1+0.8s} \\times \\frac{100}{s(s+1)(s+2)}$$\n$$e_{ss} = \\frac{1}{\\lim_{s \\to 0} s \\times K \\times \\frac{1+0.4s}{1+0.8s} \\times \\frac{100}{s(s+1)(s+2)}}$$\n$$e_{ss} = \\frac{1}{50K} = 0.01, \\quad \\frac{1}{50K} = \\frac{1}{100}\\text{이므로},$$\n$$K = 2$$",
+    "has_diagram": true,
+    "bbox": [
+      293,
+      558,
+      348,
+      944
+    ],
+    "image": "CE/images/CE-031.webp"
+  },
+  {
+    "id": "CE-032",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(j\\omega) = \\frac{1}{j\\omega T + 1}$의 크기와 위상각으로 적절한 것은?",
+    "options": [
+      "$G(j\\omega) = \\frac{1}{\\sqrt{\\omega^2 T^2 + 1}} \\angle -\\tan^{-1}(\\omega T)$",
+      "$G(j\\omega) = \\sqrt{\\omega^2 T^2 + 1} \\angle -\\tan^{-1}(\\omega T)$",
+      "$G(j\\omega) = \\frac{1}{\\sqrt{\\omega^2 T^2 + 1}} \\angle \\tan(\\omega T)$",
+      "$G(j\\omega) = \\sqrt{\\omega^2 T^2 + 1} \\angle \\tan(\\omega T)$"
+    ],
+    "answer": 1,
+    "explanation": "주파수 전달함수\n$G(j\\omega) = \\frac{1}{a + jb}$의 형태이므로,\n$$= \\frac{1}{\\sqrt{a^2 + b^2}} \\angle -\\tan^{-1}\\frac{b}{a}$$\n이때, $a = 1, b = \\omega T$\n$$G(j\\omega) = \\frac{1}{\\sqrt{1 + \\omega^2 T^2}} \\angle -\\tan^{-1}\\omega T$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-033",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "개루프 전달함수 $G(s)H(s) = \\frac{K}{Ts+1}$이다. 이 계통은 어떤 형의 제어계인가?",
+    "options": [
+      "0형",
+      "1형",
+      "2형",
+      "3형"
+    ],
+    "answer": 1,
+    "explanation": "제어계의 형에 의한 분류\n$$G(s)H(s) = \\frac{K(\\quad)(\\quad)(\\quad)\\cdots}{s^l(\\quad)(\\quad)(\\quad)\\cdots}\\text{일 때},$$\n$l$값에 의해 제어계의 형이 결정되므로,\n$$G(s)H(s) = \\frac{K}{s^0(Ts+1)}\\text{로 표현할 수 있으므로}$$\n0형 제어계이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-034",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "전달함수가 $G(s) = \\frac{1}{0.1s(0.01s+1)}$인 제어시스템이 있다. $\\omega = 0.1[\\mathrm{rad/s}]$일 경우, 이득[dB]과 위상각[$^\\circ$]은 얼마인가?",
+    "options": [
+      "40[dB], -90°",
+      "-40[dB], 90°",
+      "20[dB], -180°",
+      "-20[dB], -180°"
+    ],
+    "answer": 1,
+    "explanation": "주파수 전달함수\n주어진 전달함수를 주파수 전달함수로 변환\n$$G(j\\omega) = \\frac{1}{0.1j\\omega(0.01j\\omega + 1)}$$\n$$= \\frac{1}{j0.1 \\times 0.1(j0.01 \\times 0.1 + 1)}$$\n$$= \\frac{1}{j0.01 - 0.00001}$$\n$0.00001$은 $j0.01$에 비하여 매우 작으므로,\n$$G(j\\omega) = \\frac{1}{j0.01}\\text{로 놓을 수 있다.}$$\n$$G(j\\omega) = \\frac{1}{j0.01} = -j100\\text{이므로},$$\n\n• 이득\n$$g = 20\\log|100| = 20\\log|10^2| = 40\\log 10 = 40[\\mathrm{dB}]$$\n\n• 위상\n$$-j = -90^\\circ$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-035",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "제어계의 전달함수가 $G(s)=\\frac{10}{s^2+3s+2}$일 때, 직류 이득은?",
+    "choices": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": 4,
+    "explanation": "직류 이득\n직류는 주파수 값을 갖지 않으므로 $f=0$\n이때, $s=j\\omega=j2\\pi f$이므로 $f=0$을 대입하면, $s=j2\\pi \\times 0 = 0$\n$\\therefore G(s)=\\frac{10}{(0^2)+(3\\times 0)+(2)} = 5$\n\n▶ 빠른 풀이\n문제에서 \"직류 이득\"을 구하라고 하면, s가 포함된 글자는 전부 손가락으로 가리고, 남은 숫자(상수항)끼리만 계산합니다!",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-036",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "아래와 같은 벡터 궤적을 갖는 제어계의 주파수 전달함수는?",
+    "choices": [
+      "\\frac{1}{j2\\omega+1}",
+      "\\frac{j\\omega+1}{j2\\omega+1}",
+      "\\frac{1}{j\\omega+1}",
+      "\\frac{j2\\omega+1}{j\\omega+1}"
+    ],
+    "answer": 4,
+    "explanation": "궤적\n주어진 궤적은 $\\omega$가 0일 때 1을 나타내고, $\\omega$가 $\\infty$일 때 2를 나타낸다. 즉,\n• $\\omega$에 0을 대입하면 1\n• $\\omega$에 $\\infty$를 대입하면 2\n위 두 조건을 만족하는 보기는 ④번이다.",
+    "has_diagram": true,
+    "bbox": [
+      165,
+      610,
+      273,
+      885
+    ],
+    "image": "CE/images/CE-036.webp"
+  },
+  {
+    "id": "CE-037",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "아래와 같은 벡터 궤적을 그리는 요소로 옳은 것은 무엇인가?",
+    "choices": [
+      "1차 지연요소",
+      "2차 지연요소",
+      "부동작 시간요소",
+      "비례요소"
+    ],
+    "answer": 3,
+    "explanation": "궤적\n부동작 요소의 궤적은 원의 형태로 나타난다.",
+    "has_diagram": true,
+    "bbox": [
+      645,
+      626,
+      804,
+      885
+    ],
+    "image": "CE/images/CE-037.webp"
+  },
+  {
+    "id": "CE-001",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주어진 특성방정식 중 안정한 제어시스템은?",
+    "choices": [
+      "s^3+3s^2+4s+5=0",
+      "s^5+s^3+2s^2+4s+3=0",
+      "s^4+3s^3-s^2+s+10=0",
+      "s^4-2s^3-3s^2+4s+5=0"
+    ],
+    "answer": 1,
+    "explanation": "루스 안정도 판별법 안정 조건\n• 특성방정식의 모든 계수는 같은 부호여야 안정하다.\n• 특성방정식의 계수는 차수별로 빠짐없이 존재해야 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-002",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 블록선도에서 제어시스템이 안정하기 위한 $K$의 범위는?",
+    "choices": [
+      "K > 0",
+      "K > 1",
+      "0 < K < 1",
+      "0 < K < 2"
+    ],
+    "answer": 4,
+    "explanation": "루스 안정도 판별법\n제어시스템의 안정도를 판별하기 위해서 블록선도의 특성방정식을 이끌어내고, 루스표를 작성해야 한다.\n\n$$\\frac{C(s)}{R(s)} = \\frac{\\frac{K}{s(s+1)^2}}{1-\\left(-\\frac{K}{s(s+1)^2}\\right)} = \\frac{\\frac{K}{s(s+1)^2}}{1+\\frac{K}{s(s+1)^2}}$$\n\n전체전달함수의 \"분모=0\"이 특성방정식이므로,\n$F(s) = 1 + \\frac{K}{s(s+1)^2} = 0$\n$F(s) = s(s+1)^2 + K = 0$\n$F(s) = s^3 + 2s^2 + s + K = 0$\n\n| | 제1열 | 제2열 |\n|---|---|---|\n| $s^3$ | 1 | 1 |\n| $s^2$ | 2 | $K$ |\n| $s^1$ | $\\frac{2-K}{2}$ | 0 |\n| $s^0$ | $\\frac{\\frac{2-K}{2}\\times K - 0}{\\frac{2-K}{2}} = K$ | 0 |\n\n시스템이 안정하려면 루스표 제1열의 부호 변화가 없어야 하므로 아래 두 조건을 만족해야 한다.\n1) $\\frac{2-K}{2} > 0 \\rightarrow 2 > K$\n2) $K > 0 \\qquad \\therefore 0 < K < 2$\n\n▶ 빠른 풀이\n$2 > K$ (안 > 밖) 이어야 시스템이 안정하다.\n또한, 특성방정식의 모든 차수 계수는 동일한 부호를 가져야 하므로 $K > 0$이어야 한다.\n$\\therefore$ 두 조건을 만족하는 범위는 $0 < K < 2$가 된다.",
+    "has_diagram": true,
+    "bbox": [
+      508,
+      126,
+      584,
+      517
+    ],
+    "image": "CE/images/CE-002.webp"
+  },
+  {
+    "id": "CE-003",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "특성방정식이 $s^5 + 3s^4 + 2s^3 + 2s^2 + 3s + 1 = 0$인 경우 불안정한 근의 수는 몇 개인가?",
+    "options": [
+      "① 0",
+      "② 1",
+      "③ 2",
+      "④ 3"
+    ],
+    "answer": "③",
+    "explanation": "루스 안정도 판별법\n\n| | 제1열 | 제2열 | 제3열 |\n| :---: | :---: | :---: | :---: |\n| $s^5$ | 1 | 2 | 3 |\n| $s^4$ | 3 | 2 | 1 |\n| $s^3$ | $\\frac{4}{3}$ | $\\frac{8}{3}$ | 0 |\n| $s^2$ | $-4$ | 1 | 0 |\n| $s^1$ | 3 | 0 | 0 |\n| $s^0$ | 1 | 0 | 0 |\n\n루스표의 제1열에서 부호 변화가 발생하면 시스템은 불안정하다. 또한, 부호 변화의 개수는 복소평면 우반평면에 존재하는 특성근의 개수를 의미한다. $\\frac{4}{3}$에서 -4로, -4에서 3으로 부호가 두 번 바뀌었기 때문에 불안정한 근의 수는 2개이다.",
+    "has_diagram": true,
+    "bbox": [
+      336,
+      43,
+      532,
+      436
+    ],
+    "image": "CE/images/CE-003.webp"
+  },
+  {
+    "id": "CE-004",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "특성방정식의 근이 모두 $s$ 평면(복소평면)의 $j\\omega$ 축(허수축)에 있을 때 이 제어시스템의 안정도는 어떻게 되는가?",
+    "options": [
+      "① 알 수 없음",
+      "② 안정",
+      "③ 불안정",
+      "④ 임계안정"
+    ],
+    "answer": "④",
+    "explanation": "특성방정식 근의 위치에 따른 제어계의 안정도\n• 안정 조건\n$F(s)$의 근 $s$가 복소평면의 좌반 평면에 존재\n• 임계 조건\n$F(s)$의 근 $s$가 복소평면의 허수축에 존재\n• 불안정 조건\n$F(s)$의 근 $s$가 복소평면의 우반 평면에 존재",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-005",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트(Nyquist) 판정법의 설명으로 옳지 않은 것은?",
+    "options": [
+      "① 안정성을 판정함과 동시에 안정도를 제시해준다.",
+      "② 계의 안정도를 개선하는 방법에 대한 정보를 제공해 준다.",
+      "③ 나이퀴스트 선도는 제어계의 오차 응답에 관한 정보를 준다.",
+      "④ 루스-후르비츠(Routh-Hurwitz) 판정법과 같이 계의 안정 여부를 직접 판정해 준다."
+    ],
+    "answer": "③",
+    "explanation": "나이퀴스트 선도\n시스템 주파수 영역에서의 응답 특성을 나타내는 것으로, 시간 영역에서의 오차 응답 특성을 직접적으로 제시하지는 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-006",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$G(j\\omega) = \\frac{K}{j\\omega(j\\omega + 1)}$의 나이퀴스트 선도를 도시한 것은 무엇인가? (단, $K > 0$)",
+    "options": [
+      "① ",
+      "② ",
+      "③ ",
+      "④ "
+    ],
+    "answer": "②",
+    "explanation": "나이퀴스트 선도\n$$G(j\\omega) = \\frac{K}{j\\omega(j\\omega + 1)} = \\frac{K}{s(s+1)}$$\n• 제어계 : 1형 제어계\n• 괄호의 개수 : 1개\n즉, 3사분면에서 출발하여 원점으로 도착하고 면은 1개만 통과하는 궤적인 ②번이 올바른 궤적이 된다.",
+    "has_diagram": true,
+    "bbox": [
+      193,
+      107,
+      727,
+      401
+    ],
+    "image": "CE/images/CE-006.webp"
+  },
+  {
+    "id": "CE-007",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s) = \\frac{20}{s(s-1)(s+2)}$ 인 계의 이득 여유는?",
+    "options": [
+      "① -20[dB]",
+      "② -10[dB]",
+      "③ 10[dB]",
+      "④ 20[dB]"
+    ],
+    "answer": "①",
+    "explanation": "이득 여유\n주어진 식의 분모를 정리하면,\n$$G(s)H(s) = \\frac{20}{s^3 + s^2 - 2s}$$\n주어진 개루프 전달함수를 주파수 전달함수로 변환한다.\n$$G(j\\omega)H(j\\omega) = \\frac{20}{-j\\omega^3 - \\omega^2 - j2\\omega} = \\frac{20}{-\\omega^2 - j(\\omega^3 + 2\\omega)}$$\n이득 여유를 계산할 때는 \"허수부=0\"이므로,\n$$\\omega^3 + 2\\omega = 0 \\rightarrow \\omega(\\omega^2 + 2) = 0 \\rightarrow \\omega^2 = -2$$\n즉, $\\omega = j\\sqrt{2}$\n$$G(j\\omega)H(j\\omega) = \\frac{20}{-\\omega^2} = \\frac{20}{-(-2)} = 10$$\n$$\\therefore g_m = 20\\log\\left|\\frac{1}{G(j\\omega)H(j\\omega)}\\right| = 20\\log\\frac{1}{10} = -20[\\text{dB}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-008",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 선도의 임계점 $(-1, j0)$에 대응하는 보드 선도의 이득과 위상은?",
+    "options": [
+      "① 1[dB], 0°",
+      "② 0[dB], -90°",
+      "③ 0[dB], 90°",
+      "④ 0[dB], -180°"
+    ],
+    "answer": "④",
+    "explanation": "보드 선도\n• 나이퀴스트 선도의 안정도 임계점 : (-1, j0)\n• 보드 선도의 안정도 임계점 : (0[dB], -180°)",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-009",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "보드 선도 상의 안정조건을 옳게 나타낸 것은?\n($g_m$: 이득 여유, $\\phi_m$: 위상 여유)",
+    "options": [
+      "① $g_m > 0, \\phi_m > 0$",
+      "② $g_m < 0, \\phi_m > 0$",
+      "③ $g_m > 0, \\phi_m < 0$",
+      "④ $g_m < 0, \\phi_m < 0$"
+    ],
+    "answer": 1,
+    "explanation": "보드 선도\n이득 여유와 위상 여유 모두 양수일 때 제어계는 안정하다.\n$\\therefore g_m > 0, \\phi_m > 0$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-010",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "보드 선도의 이득 교차점에서 위상각의 선도가 -180° 축의 상부에 있을 경우, 이 제어계의 안정도는?",
+    "options": [
+      "① 불안정하다.",
+      "② 임계 안정이다.",
+      "③ 판정 불능이다.",
+      "④ 안정하다."
+    ],
+    "answer": 4,
+    "explanation": "보드 선도의 안정조건\n• 이득 곡선이 0[dB]와 만날 때, 위상 곡선이 -180°보다 크면 위상 여유가 존재 → 안정\n• 위상 곡선이 -180°와 만날 때, 이득 곡선이 0[dB]보다 작으면 이득 여유가 존재 → 안정",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-011",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "안정한 제어시스템의 보드 선도에서 이득 여유의 설명으로 옳은 것은?",
+    "options": [
+      "① 0~20[dB] 사이에 있는 크기 선도의 길이다.",
+      "② -20~20[dB] 사이에 있는 크기[dB] 값이다.",
+      "③ 위상이 0°가 될 때의 주파수에서 이득의 크기 [dB]이다.",
+      "④ 위상이 -180°가 될 때의 주파수에서 이득의 크기[dB]이다."
+    ],
+    "answer": 4,
+    "explanation": "보드 선도의 안정조건\n• 이득 곡선이 0[dB]와 만날 때, 위상 곡선이 -180°보다 크면 위상 여유가 존재 → 안정\n• 위상 곡선이 -180°와 만날 때, 이득 곡선이 0[dB]보다 작으면 이득 여유가 존재 → 안정",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-012",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음과 같이 1차 지연요소가 포함된 제어계가 있다. 절점 주파수의 이득은 몇 [dB]인가?\n$$G(s) = \\frac{1}{1 + Ts}$$",
+    "options": [
+      "① -1",
+      "② -3",
+      "③ -5",
+      "④ -6"
+    ],
+    "answer": 2,
+    "explanation": "절점 주파수\n절점 주파수는 \"실수부=허수부\"일 때의 주파수이므로, $\\frac{1}{1 + Ts} = \\frac{1}{1 + j\\omega T}$에서 $1 = \\omega T$\n즉, $\\omega = \\frac{1}{T}$이어야 하므로\n$$G(j\\omega) = \\frac{1}{1 + j\\omega T} = \\frac{1}{1 + j\\frac{1}{T}T} = \\frac{1}{1 + j}$$\n$$g = 20\\log\\left|\\frac{1}{1 + j}\\right| = 20\\log\\frac{1}{\\sqrt{1^2 + 1^2}}$$\n$$\\therefore g = 20\\log\\frac{1}{\\sqrt{2}} = -3[\\text{dB}]$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-013",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s) = \\frac{s + 3}{s^2 + 4}$의 극점과 영점으로 옳은 것은?",
+    "options": [
+      "① 극점 : -3    영점 : -4",
+      "② 극점 : $j2$    영점 : 3",
+      "③ 극점 : $\\pm j2$    영점 : $-3, \\infty$",
+      "④ 극점 : -2    영점 : $\\pm j3$"
+    ],
+    "answer": 3,
+    "explanation": "극점과 영점\n1) 극점 : $G(s)$의 분모가 0이 되는 s값 : $\\pm j2$\n2) 영점 : $G(s)$의 분자가 0이 되는 s값 : $-3, \\infty$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-014",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "폐루프(전체) 전달함수 $\\frac{G(s)}{1 + G(s)H(s)}$의 극의 위치를 개루프 전달함수 $G(s)H(s)$의 이득상수인 $K$의 함수로 나타내는 기법은?",
+    "options": [
+      "① 근궤적법",
+      "② 보드 선도법",
+      "③ 나이퀴스트(Nyquist) 판정법",
+      "④ 이득 선도법"
+    ],
+    "answer": 1,
+    "explanation": "근궤적법\n개루프 전달함수 $G(s)H(s)$의 이득 $K$를 $K=0 \\sim \\infty$까지 증가시킬 때 특성근의 위치가 복소평면상에서 어떻게 이동하는지를 나타낸 것이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-015",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "근궤적의 성질로 옳지 않은 것은?",
+    "options": [
+      "① 근궤적의 가지 수는 특성방정식의 차수와 같다.",
+      "② 점근선은 허수축 상에서 교차한다.",
+      "③ 근궤적은 실수축 기준으로 대칭이다.",
+      "④ 근궤적은 개루프 전달함수의 극점에서 출발한다."
+    ],
+    "answer": 2,
+    "explanation": "근궤적법\n점근선은 허수축 상에서 교차하는 것이 아닌 실수축 상에서 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-016",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음의 개루프 전달함수의 근궤적의 개수(가지수)는 몇 개인가?\n$$G(s)H(s) = \\frac{K(s + 5)}{s^2(s + 1)(s + 3)(s + 4)}$$",
+    "options": [
+      "① 5",
+      "② 4",
+      "③ 3",
+      "④ 2"
+    ],
+    "answer": 1,
+    "explanation": "근궤적의 개수(가지수)\n극점과 영점의 개수 중 더 큰 값이 근궤적의 개수이다.(= 특성방정식의 '최고 차수와 일치')\n• 극점 : 0, 0, -1, -3, -4\n• 영점 : -5",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-017",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수 $G(s)H(s) = \\frac{K(s+2)}{s^2(s+3)(s+5)}$에서 점근선의 교차점으로 적절한 값은 무엇인가?",
+    "choices": [
+      "① -\\frac{1}{3}",
+      "② -6",
+      "③ -2",
+      "④ -\\frac{5}{6}"
+    ],
+    "answer": 3,
+    "explanation": "점근선의 교차점\n$G(s)H(s) = \\frac{K(s+2)}{s^2(s+3)(s+5)}$에서\n• 극점 : 4개(0, 0, -3, -5)\n• 영점 : 1개(-2)\n• 점근선의 교차점 $\\delta$\n$\\delta = \\frac{\\text{극점의 총합} - \\text{영점의 총합}}{\\text{극점의 개수}(P) - \\text{영점의 개수}(Z)}$\n$= \\frac{(0+0-3-5)-(-2)}{4-1} = -\\frac{6}{3} = -2$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-018",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "제어시스템의 개루프 전달함수가\n$G(s)H(s) = \\frac{K(s+30)}{s^4+s^3+2s^2+s+7}$ 이다.\n다음 중 $K > 0$일 때, 근궤적의 점근선이 실수축과 이루는 각[°]은?",
+    "choices": [
+      "① 30°",
+      "② 60°",
+      "③ 90°",
+      "④ 120°"
+    ],
+    "answer": 2,
+    "explanation": "점근선의 각도\n• 극점(최고 차수) : 4개\n• 영점(-30) : 1개\n\n점근선 각도 $\\theta = \\frac{\\pi(2k+1)}{P-Z}$\n$k$의 개수 = \"극점(P) - 영점(Z)\" = $4-1=3$\n즉, $k = 0, 1, 2$\n\n1) $\\theta_0 = \\frac{\\pi(2\\times 0+1)}{4-1} = 60^\\circ \\quad (k=0)$\n2) $\\theta_1 = \\frac{\\pi(2\\times 1+1)}{4-1} = 180^\\circ \\quad (k=1)$\n3) $\\theta_2 = \\frac{\\pi(2\\times 2+1)}{4-1} = 300^\\circ \\quad (k=2)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-019",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$F(s) = (s+1)(s+2)+K(s+3)=0$인 특성방정식이 있다. 근궤적의 분지점(이탈점)으로 적절한 것은?",
+    "choices": [
+      "① $s = -3 \\pm \\sqrt{2}$",
+      "② $s = -6 \\pm \\sqrt{3}$",
+      "③ $s = -2 \\pm \\sqrt{5}$",
+      "④ $s = -1 \\pm \\sqrt{6}$"
+    ],
+    "answer": 1,
+    "explanation": "분지점(이탈점)\n주어진 특성방정식에서 $K$에 대해 식을 정리하면,\n$K = -\\frac{(s+1)(s+2)}{(s+3)} = -\\frac{s^2+3s+2}{s+3}$\n분지점(이탈점)은 $\\frac{d}{ds}K=0$이므로,\n분수의 미분 적용\n$\\left(\\frac{f}{g}\\right)' = \\frac{f'g-fg'}{g^2}$\n분자 미분 $(s^2+3s+2)' = 2s+3$\n분모 미분 $(s+3)' = 1$\n$\\frac{dK}{ds} = -\\frac{(2s+3)(s+3)-(s^2+3s+2)(1)}{(s+3)^2} = 0$\n이때, 분자가 0이 되어야 식을 만족하므로,\n$2s^2+9s+9-s^2-3s-2 = s^2+6s+7=0$\n근의 공식을 적용하면,\n$\\therefore s = \\frac{-6 \\pm \\sqrt{6^2-4\\times 1\\times 7}}{2} = -3 \\pm \\sqrt{2}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-020",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "개루프 전달함수 $G(s)H(s) = \\frac{K}{s(s+3)(s+4)}$일 때, 근궤적이 허수축과 교차하였다. $K$값은?",
+    "choices": [
+      "① 25",
+      "② 38",
+      "③ 54",
+      "④ 84"
+    ],
+    "answer": 4,
+    "explanation": "허수축과의 교차점\n특성방정식은 개루프 전달함수의 \"분모+분자=0\"이므로,\n$F(s) = s(s+3)(s+4)+K = 0$\n$\\therefore F(s) = s^3+7s^2+12s+K=0$\n\n| | 제1열 | 제2열 |\n| :---: | :---: | :---: |\n| $s^3$ | $1$ | $12$ |\n| $s^2$ | $7$ | $K$ |\n| $s^1$ | $\\frac{(12\\times 7)-K}{7} = \\frac{84-K}{7}$ | $0$ |\n| $s^0$ | $K$ | $0$ |\n\n근궤적이 허수축과 교차하기 때문에 루스표 제1열에 0이 존재해야 한다.\n$\\frac{84-K}{7} = 0 \\rightarrow K = 84$\n$\\therefore$ 허수축과 교차하기 위한 $K$의 값은 84이다.\n\n▶ 뿌빠에게 물어봐!\nQ. 루스표 제1열의 $s^0$에서 $K=0$으로 나와 있는데 왜 $K=84$로 계산되는 건가요?\nA. 문제에서 \"허수축과 교차하였다\"는 표현은 시스템의 이득($K$)을 변화시키며 궤적이 이동하던 중 안정 영역(좌반평면)에서 불안정 영역(우반평면)으로 넘어가는 임계상태에 도달했음을 의미합니다. $K=0$인 지점($s=0$)은 이미 원점(허수축 위)에 고정된 출발점일 뿐, 궤적이 이동하며 허수축을 뚫고 지나가는(교차하는) 지점으로 보지 않아요!",
+    "has_diagram": true,
+    "bbox": [
+      340,
+      564,
+      487,
+      946
+    ],
+    "image": "CE/images/CE-020.webp"
+  },
+  {
+    "id": "CE-021",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "$G(s)H(s) = \\frac{K}{s(s+4)(s+5)}$인 개루프 전달함수가 있다. 근궤적이 허수축과 교차하였다면, 교차점의 값으로 적절한 것은 무엇인가?",
+    "options": [
+      "① $\\pm j2.47$",
+      "② $\\pm j4.48$",
+      "③ $\\pm j6.35$",
+      "④ $\\pm j8.45$"
+    ],
+    "answer": "②",
+    "explanation": "허수축과의 교차점\n특성방정식은 개루프 전달함수의 \"분모+분자=0\"이므로,\n$F(s) = s(s+4)(s+5) + K = 0$\n$F(s) = s^3 + 9s^2 + 20s + K = 0$\n\n| | 제1열 | 제2열 |\n| :---: | :---: | :---: |\n| $s^3$ | 1 | 20 |\n| $s^2$ | 9 | $K$ |\n| $s^1$ | $\\frac{(20 \\times 9) - K}{9} = \\frac{180 - K}{9}$ | 0 |\n| $s^0$ | $K$ | 0 |\n\n근궤적이 허수축과 교차한다는 것은 시스템이 임계 안정 상태가 되는 것이므로, $s^1$행이 0이 되어야 한다. $\\frac{180 - K}{9} = 0 \\rightarrow K = 180$\n\n$s^2$행으로 보조방정식을 만들고, $K$값을 대입\n$9s^2 + K = 0 \\rightarrow 9s^2 + 180 = 0 \\rightarrow s^2 = -20$\n$s = \\pm j\\sqrt{20} = \\pm j4.48$\n\n▶ 빠른 풀이\n$\\frac{K}{s(s+a)(s+b)}$의 형태일 때만 적용 가능해요!\n$s = \\pm j\\sqrt{a \\times b} = \\pm j\\sqrt{4 \\times 5} = \\pm j\\sqrt{20} \\fallingdotseq \\pm j4.48$\n$\\rightarrow$ 시험 문제에서 개루프 전달함수의 형태가 어떻게 주어지는지 모르므로 정석 풀이와 빠른 풀이 모두 학습하시는 것이 좋습니다!",
+    "has_diagram": true,
+    "bbox": [
+      370,
+      60,
+      494,
+      445
+    ],
+    "image": "CE/images/CE-021.webp"
+  },
+  {
+    "id": "CE-022",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음의 미분방정식과 같이 표현되는 제어시스템이 있다. 상태방정식이 $\\dot{x} = Ax + Bu$로 나타날 때 시스템 행렬 A는 무엇인가?\n$$\\frac{d^3 c(t)}{dt^3} + 5\\frac{d^2 c(t)}{dt^2} + \\frac{dc(t)}{dt} + 2c(t) = r(t)$$",
+    "options": [
+      "① $\\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & 1 & 5 \\end{bmatrix}$",
+      "② $\\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix}$",
+      "③ $\\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & -1 \\\\ -2 & -1 & -5 \\end{bmatrix}$",
+      "④ $\\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ 2 & 1 & 5 \\end{bmatrix}$"
+    ],
+    "answer": "②",
+    "explanation": "상태방정식\n▶ 빠른 풀이\n$K_1 \\frac{d^3 c(t)}{dt^3} + K_2 \\frac{d^2 c(t)}{dt^2} + K_3 \\frac{dc(t)}{dt} + K_4 c(t) = r(t)$\n$A = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -K_4 & -K_3 & -K_2 \\end{bmatrix} = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix}$\n\n[유도과정]\n상태 변수 선언\n$x_1(t) = c(t)$\n$x_2(t) = \\dot{c}(t) = \\dot{x}_1(t)$\n$x_3(t) = \\ddot{c}(t) = \\dot{x}_2(t)$\n\n미분방정식 작성\n$\\dot{x}_1(t) = x_2(t)$\n$\\dot{x}_2(t) = x_3(t)$\n$\\dot{x}_3(t) = \\frac{d^3}{dt^3}c(t) = -2c(t) - \\dot{c}(t) - 5\\ddot{c}(t) + r(t)$\n$= -2x_1(t) - x_2(t) - 5x_3(t) + r(t)$\n$\\therefore \\begin{bmatrix} \\dot{x}_1(t) \\\\ \\dot{x}_2(t) \\\\ \\dot{x}_3(t) \\end{bmatrix} = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix} \\begin{bmatrix} x_1(t) \\\\ x_2(t) \\\\ x_3(t) \\end{bmatrix} + \\begin{bmatrix} 0 \\\\ 0 \\\\ 1 \\end{bmatrix} r(t)$\n\n즉, 시스템 행렬 $A = \\begin{bmatrix} 0 & 1 & 0 \\\\ 0 & 0 & 1 \\\\ -2 & -1 & -5 \\end{bmatrix}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-023",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "상태방정식 $\\frac{d}{dt}x = \\dot{x} = Ax(t) + Bu(t)$에서 $A = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix}$인 시스템의 안정도는 어떤 상태인가?",
+    "options": [
+      "① 판정 불능",
+      "② 안정",
+      "③ 임계안정",
+      "④ 불안정"
+    ],
+    "answer": "②",
+    "explanation": "특성방정식\n주어진 시스템 행렬 A에서,\n특성방정식 $F(s) = |sI - A| = 0$\n\n$sI - A = s \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} = \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix}$\n$= \\begin{bmatrix} s & -1 \\\\ 2 & s+3 \\end{bmatrix}$\n\n$|sI - A| = s(s+3) - (-2) = s^2 + 3s + 2 = 0$\n$F(s) = |sI - A| = (s+1)(s+2) = 0$\n$\\therefore s = -1, -2$\n\n특성근이 음의 실수축에 존재하므로 좌반 평면에 위치한다. 즉, 시스템은 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-024",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음의 상태방정식으로 모델링된 제어시스템에 대해 설명한 내용 중 옳지 않은 것은 무엇인가?\n$$\\dot{x}(t) = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} x(t) + \\begin{bmatrix} 1 & 1 \\\\ 0 & -2 \\end{bmatrix} u(t)$$",
+    "options": [
+      "① $(s+1)(s+2) = 0$의 특성방정식을 갖는다.",
+      "② $x(t)$는 $[2 \\times 1]$의 벡터 형태를 갖는다.",
+      "③ 제어시스템은 2차 제어계이다.",
+      "④ 제어계는 부족 제동 상태에 있다."
+    ],
+    "answer": "④",
+    "explanation": "특성방정식\n특성방정식 $F(s) = |sI - A| = 0$에서,\n$sI - A = \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} = \\begin{bmatrix} s & -1 \\\\ 2 & s+3 \\end{bmatrix}$\n$|sI - A| = s(s+3) - (-2) = s^2 + 3s + 2 = 0$\n$F(s) = |sI - A| = (s+1)(s+2) = 0$\n$\\therefore s = -1, -2$\n\n주어진 제어시스템은 특성근이 서로 다른 두 개의 음의 실근을 갖기 때문에 과제동 상태에 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-025",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "시스템 행렬 $A$가 다음과 같다. 상태 천이 행렬은 무엇인가?\n$$A = \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix}$$",
+    "options": [
+      "\\begin{bmatrix} 2e^t - e^{2t} & -e^t + e^{-2t} \\\\ -2e^t + 2e^{2t} & -e^t - 2e^{2t} \\end{bmatrix}",
+      "\\begin{bmatrix} -2e^{-t} - e^{2t} & e^{-t} + e^{-2t} \\\\ -2e^{-t} + 2e^{-2t} & e^{-t} - 2e^{2t} \\end{bmatrix}",
+      "\\begin{bmatrix} 2e^{-t} - e^{-2t} & -e^{-t} + e^{-2t} \\\\ -2e^{-t} - 2e^{-2t} & -e^{-t} - 2e^{2t} \\end{bmatrix}",
+      "\\begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\\\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \\end{bmatrix}"
+    ],
+    "answer": 4,
+    "explanation": "상태 천이 행렬\n$\\phi(t) = \\mathcal{L}^{-1}[(sI - A)^{-1}]$\n$sI - A = \\begin{bmatrix} s & 0 \\\\ 0 & s \\end{bmatrix} - \\begin{bmatrix} 0 & 1 \\\\ -2 & -3 \\end{bmatrix} = \\begin{bmatrix} s & -1 \\\\ 2 & s+3 \\end{bmatrix}$\n$(sI - A)^{-1} = \\frac{1}{s(s+3) + 2} \\begin{bmatrix} s+3 & 1 \\\\ -2 & s \\end{bmatrix}$\n$(sI - A)^{-1} = \\frac{1}{(s+1)(s+2)} \\begin{bmatrix} s+3 & 1 \\\\ -2 & s \\end{bmatrix}$\n$(sI - A)^{-1} = \\begin{bmatrix} \\frac{s+3}{(s+1)(s+2)} & \\frac{1}{(s+1)(s+2)} \\\\ \\frac{-2}{(s+1)(s+2)} & \\frac{s}{(s+1)(s+2)} \\end{bmatrix}$\n$\\phi(t) = \\mathcal{L}^{-1}[(sI - A)^{-1}]$이므로\n각 행렬 요소를 역라플라스 변환하면,\n$\\therefore \\phi(t) = \\begin{bmatrix} 2e^{-t} - e^{-2t} & e^{-t} - e^{-2t} \\\\ -2e^{-t} + 2e^{-2t} & -e^{-t} + 2e^{-2t} \\end{bmatrix}$\n\n▶ 빠른 풀이\n1) 부호 패턴 매칭 : (+ - + -) / (- + - +) 형태를 찾는다.\n2) 지수 확인 : 시스템 행렬의 $\\swarrow$ 방향의 원소가 지수에 들어간 것을 찾는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-026",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$z$ 변환과 라플라스 변환이 같은 함수는?",
+    "options": [
+      "1",
+      "$e^{-at}$",
+      "$\\delta(t)$",
+      "$t^3$"
+    ],
+    "answer": 3,
+    "explanation": "$t$ 함수에 대한 $\\mathcal{L}$ 변환과 $z$ 변환\n| 구분 | $f(t)$ | $F(z)$ | $F(s)$ |\n| :--- | :---: | :---: | :---: |\n| 단위 계단 함수 | $u(t)$ | $\\frac{z}{z-1}$ | $\\frac{1}{s}$ |\n| 임펄스 함수 | $\\delta(t)$ | $1$ | $1$ |\n| 지수 함수 | $e^{-at}$ | $\\frac{z}{z-e^{-aT}}$ | $\\frac{1}{s+a}$ |\n\n임펄스 함수 $\\delta(t)$는 $z$변환과 라플라스 변환이 같다.",
+    "has_diagram": true,
+    "bbox": [
+      204,
+      497,
+      384,
+      882
+    ],
+    "image": "CE/images/CE-026.webp"
+  },
+  {
+    "id": "CE-027",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 중 $z$ 변환이 잘못된 함수는 무엇인가?",
+    "options": [
+      "$u(t) \\rightarrow \\frac{z}{z-1}$",
+      "$\\delta(t) \\rightarrow 1$",
+      "$e^{-at} \\rightarrow \\frac{z}{z-e^{aT}}$",
+      "$e^{at} \\rightarrow \\frac{z}{z-e^{aT}}$"
+    ],
+    "answer": 3,
+    "explanation": "$t$ 함수에 대한 $\\mathcal{L}$ 변환과 $z$ 변환\n| 구분 | $f(t)$ | $F(z)$ | $F(s)$ |\n| :--- | :---: | :---: | :---: |\n| 단위 계단 함수 | $u(t)$ | $\\frac{z}{z-1}$ | $\\frac{1}{s}$ |\n| 임펄스 함수 | $\\delta(t)$ | $1$ | $1$ |\n| 지수 함수 | $e^{-at}$ | $\\frac{z}{z-e^{-aT}}$ | $\\frac{1}{s+a}$ |",
+    "has_diagram": true,
+    "bbox": [
+      643,
+      496,
+      826,
+      883
+    ],
+    "image": "CE/images/CE-027.webp"
+  },
+  {
+    "id": "CE-028",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$z$ 변환으로 표현되는 샘플값 제어계가 안정되기 위해서는 특성방정식의 근이 $z$ 평면의 어디에 위치해야 하는가?",
+    "options": [
+      "$z$ 평면에서 단위원 내에 근이 존재",
+      "$z$ 평면에서 단위원 경계에 근이 존재",
+      "$z$ 평면에서 단위원 밖에 근이 존재",
+      "$z$ 평면의 좌반면에 근이 위치할 때"
+    ],
+    "answer": 1,
+    "explanation": "$z$ 평면 내의 안정 조건(이산 시스템의 안정도)\n1) 안정 조건\n$z$ 평면에서 단위원 내에 근이 존재\n2) 임계 조건\n$z$ 평면에서 단위원 경계에 근이 존재\n3) 불안정 조건\n$z$ 평면에서 단위원 밖에 근이 존재",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-029",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "$e(t)$를 $z$변환하면 $E(z)$가 된다고 한다. 최종값 정리는 무엇인가?",
+    "options": [
+      "$\\lim_{z \\to 0}(1-z^{-1})E(z)$",
+      "$\\lim_{z \\to 1}(1-z^{-1})E(z)$",
+      "$\\lim_{z \\to \\infty}E(z)$",
+      "$\\lim_{z \\to \\infty}zE(z)$"
+    ],
+    "answer": 2,
+    "explanation": "$z$ 변환의 정리\n1) 초깃값 정리\n$f(0) = \\lim_{t \\to 0}f(t) = \\lim_{z \\to \\infty}(1-z^{-1})F(z) = \\lim_{z \\to \\infty}F(z)$\n2) 최종값 정리\n$f(\\infty) = \\lim_{t \\to \\infty}f(t) = \\lim_{z \\to 1}(1-z^{-1})F(z)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-030",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 논리식을 간소화 시킨 것은?\n$$L = \\overline{A}\\overline{B} + \\overline{A}B + AB$$",
+    "options": [
+      "$AB + B$",
+      "$\\overline{A} + B$",
+      "$A + \\overline{B}$",
+      "$AB + \\overline{A}B$"
+    ],
+    "answer": 2,
+    "explanation": "논리식의 간소화\n$L = \\overline{A}\\overline{B} + \\overline{A}B + AB$\n$L = \\overline{A}(B + \\overline{B}) + AB = \\overline{A} + AB$\n$L = \\overline{A} + B \\quad \\because L = (\\overline{A} + A)(\\overline{A} + B)$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-031",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 논리식을 간소화 시킨 것은?\n$$L = \\overline{x}\\overline{y} + \\overline{x}y + xy$$",
+    "options": [
+      "$x + y$",
+      "$\\overline{x} + y$",
+      "$\\overline{x} + \\overline{y}$",
+      "$x + \\overline{y}$"
+    ],
+    "answer": 2,
+    "explanation": "논리식의 간소화\n주어진 논리식에 $\\overline{x}y$를 더하여 정리한다.\n이것이 가능한 이유는 불대수 법칙에 의해\n$\\overline{x}y + \\overline{x}y = \\overline{x}y$이기 때문이다.\n\n$\\therefore L = \\overline{x}\\overline{y} + \\overline{x}y + xy + \\overline{x}y$\n$= \\overline{x}(\\overline{y} + y) + y(\\overline{x} + x)$\n$= \\overline{x} + y$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-032",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 논리식과 등가인 식은?\n$$\\overline{A} + \\overline{B}\\overline{C}$$",
+    "options": [
+      "\\(\\overline{A(B + C)}\\)",
+      "\\(\\overline{AB} + C\\)",
+      "\\(AB + C\\)",
+      "\\(\\overline{A + BC}\\)"
+    ],
+    "answer": 1,
+    "explanation": "드모르간 정리\n$$\\overline{A(B + C)} = \\overline{A} + \\overline{B + C} = \\overline{A} + \\overline{B}\\overline{C}$$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-033",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "시퀀스 제어의 특성에 대한 설명 중 옳지 않은 것은 무엇인가?",
+    "options": [
+      "시스템이 간단하고, 비교적 저가이다.",
+      "오차가 발생할 가능성이 크다.",
+      "미리 정해진 순서에 따라 순차적인 제어가 진행된다.",
+      "입·출력 간 오차를 제어시스템 내부에서 조절할 수 있다."
+    ],
+    "answer": 4,
+    "explanation": "시퀀스 제어\n미리 정해진 순서와 조건에 따라 각 동작이 순차적으로 진행되는 제어 방식이다. 일반적으로 출력 결과를 되돌려 비교하는 피드백 기능이 없으므로, 발생한 오차를 시스템 내부에서 자동으로 보정할 수 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CE-034",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주어진 시퀀스 회로는 어떤 회로를 의미하는가?",
+    "options": [
+      "전자접촉기 회로",
+      "타이머 회로",
+      "자기유지회로",
+      "인터록 회로"
+    ],
+    "answer": 4,
+    "explanation": "인터록 회로\n$A$ 스위치를 동작시키면 코일 $X_1$이 여자된다. 이때, $X_1$의 $b$접점(평상시 닫힌 접점)이 열리므로 $X_2$ 회로가 차단되어 $B$ 스위치를 눌러도 $X_2$는 여자될 수 없다.\n반대로 $B$ 스위치를 동작시키면, 코일 $X_2$가 여자되고, $X_2$의 $b$접점이 열려 $X_1$ 회로가 차단된다. 따라서 $X_1$과 $X_2$는 동시에 여자될 수 없다.\n이처럼 한쪽 회로가 동작하면 다른 회로의 동작을 차단하여 상호 동시 동작을 방지하는 회로를 인터록(Interlock) 회로라 한다.",
+    "has_diagram": true,
+    "bbox": [
+      138,
+      618,
+      314,
+      773
+    ],
+    "image": "CE/images/CE-034.webp"
+  },
+  {
+    "id": "CE-035",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주어진 시퀀스 회로에서 전자접촉기 $X$에 의한 $a$ 접점의 사용 목적은 무엇인가?",
+    "options": [
+      "자기유지회로",
+      "지연회로",
+      "우선 선택회로",
+      "인터록(interlock) 회로"
+    ],
+    "answer": 1,
+    "explanation": "시퀀스 회로 내의 자기유지 회로\n기기가 한 번 동작하면 기동신호가 제거되어도 정지 신호가 입력될 때까지 현재의 동작 상태를 지속적으로 유지하는 회로\n\n▶ 자기유지 회로는 시작 버튼을 한 번 누르면 버튼에서 손을 떼어도 동작이 계속 유지되며, 정지 버튼을 눌러야 동작이 멈추는 회로이다.",
+    "has_diagram": true,
+    "bbox": [
+      151,
+      229,
+      310,
+      382
+    ],
+    "image": "CE/images/CE-035.webp"
+  },
+  {
+    "id": "CE-036",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "다음 회로는 무엇을 나타낸 것인가?",
+    "options": [
+      "Exclusive OR(EX-OR)",
+      "NOR",
+      "AND",
+      "OR"
+    ],
+    "answer": 1,
+    "explanation": "배타적 논리합(XOR(=EX-OR)) 회로\n배타적 논리합은 서로 다른 입력 신호가 인가될 때만 출력 신호를 내보내며, 아래와 같은 논리식으로 나타낼 수 있다.\n• $Y = A\\overline{B} + \\overline{A}B$\n• $Y = A \\oplus B$",
+    "has_diagram": true,
+    "bbox": [
+      134,
+      686,
+      273,
+      826
+    ],
+    "image": "CE/images/CE-036.webp"
+  },
+  {
+    "id": "CE-037",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주어진 진리표는 어떤 회로를 나타내는가?\n\n| A | B | Y |\n| :-: | :-: | :-: |\n| 0 | 0 | 0 |\n| 0 | 1 | 1 |\n| 1 | 0 | 1 |\n| 1 | 1 | 0 |",
+    "options": [
+      "NAND",
+      "NOR",
+      "AND",
+      "EX-OR"
+    ],
+    "answer": 4,
+    "explanation": "배타적 논리합(XOR(=EX-OR)) 회로\n배타적 논리합은 서로 다른 입력 신호가 인가될 때만 출력 신호를 내보내며, 아래와 같은 논리식으로 나타낼 수 있다.\n• $Y = A\\overline{B} + \\overline{A}B$\n• $Y = A \\oplus B$",
+    "has_diagram": true,
+    "bbox": [
+      603,
+      623,
+      705,
+      873
+    ],
+    "image": "CE/images/CE-037.webp"
+  },
+  {
+    "id": "CE-038",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주어진 회로에서 구현되는 논리 게이트의 종류는 무엇인가?",
+    "options": [
+      "NAND gate",
+      "OR gate",
+      "AND gate",
+      "NOR gate"
+    ],
+    "answer": "1",
+    "explanation": "논리 회로의 종류\n입력 A, B, C 중 하나라도 0이 되면 트랜지스터가 차단되어 출력 Z는 1이 되고, 입력 A, B, C가 모두 1이 될 때만 트랜지스터가 도통하여 출력 Z가 0이 된다. 즉, AND의 출력을 반전시킨 형태이므로, 주어진 회로는 NAND 게이트이다.\n\n▶ 빠른 풀이\n• AND 회로 : 다이오드가 왼쪽 방향일 때\n• OR 회로 : 다이오드가 오른쪽 방향일 때\n• NOT 회로 : 트랜지스터가 있을 때\n• NAND : 다이오드가 왼쪽 방향이고, 트랜지스터가 존재할 때\n• NOR : 다이오드가 오른쪽 방향이고, 트랜지스터가 존재할 때",
+    "has_diagram": true,
+    "bbox": [
+      178,
+      62,
+      396,
+      428
+    ],
+    "image": "CE/images/CE-038.webp"
+  },
+  {
+    "id": "CE-039",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "주어진 논리 회로의 출력 X는 무엇인가?",
+    "options": [
+      "AB+A",
+      "AB",
+      "A+B",
+      "B"
+    ],
+    "answer": "4",
+    "explanation": "논리 회로의 출력\n(A + B)B = X\nAB + BB = AB + B = B(A + 1) = B = X",
+    "has_diagram": true,
+    "bbox": [
+      151,
+      524,
+      224,
+      856
+    ],
+    "image": "CE/images/CE-039.webp"
+  },
+  {
+    "id": "CE-040",
+    "subject": "제어공학",
+    "q_type": "계산",
+    "question": "다음 논리 회로가 나타내는 식은?",
+    "options": [
+      "X = \\overline{AB} + C",
+      "X = AB + \\overline{C}",
+      "X = \\overline{(A + B)}C",
+      "X = (A + B)\\overline{C}"
+    ],
+    "answer": "2",
+    "explanation": "논리 회로의 출력\nAB + \\overline{C} = X",
+    "has_diagram": true,
+    "bbox": [
+      496,
+      523,
+      570,
+      856
+    ],
+    "image": "CE/images/CE-040.webp"
+  },
+  {
+    "id": "CE-041",
+    "subject": "제어공학",
+    "q_type": "이론",
+    "question": "주어진 회로와 동일한 논리 게이트는 무엇인가?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④"
+    ],
+    "answer": "2",
+    "explanation": "논리 회로의 종류\nX 또는 Y 중 하나라도 1이면 트랜지스터가 도통하여 출력 D가 0이 되며, 두 입력이 모두 0일 때만 출력이 1이 되므로, NOR 게이트이다.\n\n| X | Y | D |\n|---|---|---|\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 0 |",
+    "has_diagram": true,
+    "bbox": [
+      145,
+      126,
+      495,
+      452
+    ],
+    "image": "CE/images/CE-041.webp"
+  }
+]
