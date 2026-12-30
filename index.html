@@ -766,8 +766,17 @@
     const opts = Array.isArray(q.options) ? q.options : Array.isArray(q.choices) ? q.choices : [q.opt_1, q.opt_2, q.opt_3, q.opt_4];
     const nums = ["①", "②", "③", "④"];
 
+	// $ 기호가 누락된 LaTeX 수식을 자동으로 감싸주는 헬퍼
+    const autoWrapMath = (str) => {
+      if (/\$|\\\(|\\\[/.test(str)) return str; // 이미 수식 기호가 있으면 유지
+      if (/\\[a-zA-Z]+/.test(str)) return `$${str}$`; // \frac, \mu 등이 있으면 $로 감싸기
+      return str;
+    };
+
     opts.forEach((rawText, idx) => {
-      const clean = String(rawText ?? "").replace(/^\s*(?:[①②③④]|[1-4][.)])\s*/, "");
+      const clean = autoWrapMath(
+        String(rawText ?? "").replace(/^\s*(?:[①②③④]|[1-4][.)])\s*/, "").trim()
+      );
       const btn = document.createElement("button");
       btn.className = "opt-btn";
       btn.innerHTML = `<strong>${nums[idx]}</strong> ${clean}`;
