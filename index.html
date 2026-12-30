@@ -757,7 +757,7 @@
     const hintText = (q.explanation || "").split("\n")[0] || q.chapter || "등록된 힌트가 없습니다.";
     hintBox.textContent = "💡 힌트: " + hintText.slice(0, 140);
 
-    document.getElementById("btn-star").textContent = p.is_starred ? "★ 별표됨" : "☆ 별표";
+    document.getElementById("btn-star").textContent = p.is_starred ? "★ 별표" : "☆ 별표";
     document.getElementById("feedback-box").style.display = "none";
     document.getElementById("memo-input").value = p.memo || "";
 
@@ -848,7 +848,7 @@
     const prev = progressMap[pKey] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10 };
     prev.is_starred = !prev.is_starred;
     progressMap[pKey] = prev;
-    document.getElementById("btn-star").textContent = prev.is_starred ? "★ 별표됨" : "☆ 별표";
+    document.getElementById("btn-star").textContent = prev.is_starred ? "★ 별표" : "☆ 별표";
     await saveProgressToCloud(pKey, prev);
   };
 
