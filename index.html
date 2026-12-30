@@ -66,6 +66,17 @@
     .pad-btn:active { background:#64748b; }
 
     .q-meta { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:10px; font-size:12px; color:var(--muted); }
+
+    /* 문제번호·과목 행 + 우측 네비게이션 및 관리자 찾기 */
+    .q-header-row { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; position:relative; z-index:12; }
+    .q-nav-group { display:flex; align-items:center; gap:5px; margin-left:auto; flex-wrap:nowrap; }
+    .admin-find-wrap { display:none; align-items:center; gap:4px; margin-right:2px; }
+    .admin-find-input { width:118px; padding:4px 7px; font-size:12px; border-radius:6px; border:1px solid #475569; background:#0f172a; color:#f8fafc; outline:none; }
+    .admin-find-input:focus { border-color:#38bdf8; }
+    .nav-mini-btn { padding:4px 8px; font-size:12px; font-weight:700; border-radius:6px; border:1px solid var(--border); background:#0f172a; color:#e2e8f0; cursor:pointer; white-space:nowrap; }
+    .nav-mini-btn:hover { background:#334155; }
+    .nav-mini-btn:disabled { opacity:.38; cursor:not-allowed; }
+
     .q-text { font-size:16px; line-height:1.6; margin-bottom:12px; white-space:pre-line; }
     .q-img { max-width:100%; border-radius:8px; margin:10px 0; cursor:zoom-in; background:#fff; padding:4px; }
     .hint-box { display:none; background:rgba(245,158,11,.12); border:1px solid rgba(245,158,11,.4); color:#fde68a; padding:10px 12px; border-radius:10px; font-size:13px; margin-bottom:12px; white-space:pre-line; }
@@ -102,6 +113,8 @@
       .icon-btn { width:30px; height:30px; }
       .icon-btn svg { width:17px; height:17px; }
       .pad-btn { height:30px; padding:0 6px; font-size:11px; }
+      .admin-find-input { width:92px; font-size:11px; padding:3px 6px; }
+      .nav-mini-btn { padding:3px 7px; font-size:11px; }
     }
   </style>
 </head>
@@ -217,7 +230,20 @@
 
     <div class="quiz-stage" id="quiz-stage">
       <canvas id="ink-canvas"></canvas>
-      <div id="q-header" class="muted" style="margin-bottom:6px;"></div>
+
+      <!-- 문제번호·과목 + 우측 관리자 찾기 & 이전/다음 이동 -->
+      <div class="q-header-row">
+        <div id="q-header" class="muted"></div>
+        <div class="q-nav-group">
+          <div id="admin-find-wrap" class="admin-find-wrap">
+            <input id="admin-find-input" class="admin-find-input" type="text" placeholder="번호 (예: EM-180)" />
+            <button id="admin-find-btn" class="nav-mini-btn" type="button">찾기</button>
+          </div>
+          <button id="btn-prev-q" class="nav-mini-btn" type="button">← 이전</button>
+          <button id="btn-next-q" class="nav-mini-btn" type="button">다음 →</button>
+        </div>
+      </div>
+
       <div id="q-text" class="q-text"></div>
       <img id="q-img" class="q-img" style="display:none;" alt="도면" />
       <div id="hint-box" class="hint-box"></div>
@@ -309,7 +335,9 @@
   let progressMap = {};
   let activePool = [];
   let activeSubjectCode = "";
-  let seqIndex = 0;
+  let currentSeqPos = -1;
+  let qHistory = [];
+  let qHistoryIdx = -1;
   let currentQ = null;
   let answered = false;
 
@@ -482,7 +510,6 @@
         lastLogin: now
       };
       await setDoc(ref, data);
-      // 신규 회원 생성 시 관리자 메일로 알림 발송
       notifyAdminNewMember(data);
       return data;
     } else {
@@ -496,6 +523,7 @@
     await loadProgramConfig();
 
     const badge = document.getElementById("user-badge");
+    const adminFindWrap = document.getElementById("admin-find-wrap");
     if (user) {
       const pType = user.providerData[0]?.providerId === "password" ? "password" : "google";
       try { memberDoc = await ensureMemberDoc(user, pType); } catch { memberDoc = null; }
@@ -505,6 +533,7 @@
       document.getElementById("btn-open-auth").style.display = "none";
       document.getElementById("btn-logout").style.display = "inline-block";
       document.getElementById("btn-admin-link").style.display = isAdmin() ? "inline-block" : "none";
+      if (adminFindWrap) adminFindWrap.style.display = isAdmin() ? "flex" : "none";
       await loadUserProgress(user.uid);
     } else {
       memberDoc = null;
@@ -514,6 +543,7 @@
       document.getElementById("btn-open-auth").style.display = "inline-block";
       document.getElementById("btn-logout").style.display = "none";
       document.getElementById("btn-admin-link").style.display = "none";
+      if (adminFindWrap) adminFindWrap.style.display = "none";
     }
 
     if (!canAccessProgram(currentProg)) {
@@ -636,7 +666,9 @@
         if (filtered.length === 0) return;
         activeSubjectCode = s.code;
         activePool = filtered;
-        seqIndex = 0;
+        currentSeqPos = -1;
+        qHistory = [];
+        qHistoryIdx = -1;
         setInkMode(false);
         document.getElementById("view-dashboard").style.display = "none";
         document.getElementById("view-quiz").style.display = "block";
@@ -671,7 +703,7 @@
     renderSubjectGrid();
   };
 
-  // ---------- 문제 출제 및 표시 ----------
+  // ---------- 문제 출제, 이전/다음 이동 및 관리자 검색 ----------
   function pickWeightedQuestion(pool) {
     const weights = pool.map(q => {
       const p = progressMap[getProgressKey(currentProg, q.id)];
@@ -686,17 +718,117 @@
     return pool[pool.length - 1];
   }
 
+  function updateNavButtons() {
+    const prevBtn = document.getElementById("btn-prev-q");
+    if (!prevBtn) return;
+    prevBtn.disabled = currentOrder === "sequential" ? currentSeqPos <= 0 : qHistoryIdx <= 0;
+  }
+
   function nextQuestion() {
     if (activePool.length === 0) return;
     if (currentOrder === "sequential") {
-      currentQ = activePool[seqIndex % activePool.length];
-      document.getElementById("q-pos").textContent = `${(seqIndex % activePool.length) + 1} / ${activePool.length}`;
-      seqIndex++;
+      currentSeqPos = (currentSeqPos + 1) % activePool.length;
+      currentQ = activePool[currentSeqPos];
+      document.getElementById("q-pos").textContent = `${currentSeqPos + 1} / ${activePool.length}`;
+      showQuestion(currentQ);
     } else {
-      currentQ = pickWeightedQuestion(activePool);
-      document.getElementById("q-pos").textContent = `랜덤 (${activePool.length}문제)`;
+      if (qHistoryIdx < qHistory.length - 1) {
+        qHistoryIdx += 1;
+        const entry = qHistory[qHistoryIdx];
+        activeSubjectCode = entry.subjCode;
+        currentQ = entry.q;
+        document.getElementById("q-pos").textContent = `랜덤 (${activePool.length}문제)`;
+        showQuestion(currentQ, true);
+      } else {
+        currentQ = pickWeightedQuestion(activePool);
+        document.getElementById("q-pos").textContent = `랜덤 (${activePool.length}문제)`;
+        showQuestion(currentQ);
+      }
     }
-    showQuestion(currentQ);
+  }
+
+  function prevQuestion() {
+    if (activePool.length === 0) return;
+    if (currentOrder === "sequential") {
+      if (currentSeqPos > 0) {
+        currentSeqPos -= 1;
+        currentQ = activePool[currentSeqPos];
+        document.getElementById("q-pos").textContent = `${currentSeqPos + 1} / ${activePool.length}`;
+        showQuestion(currentQ);
+      }
+    } else {
+      if (qHistoryIdx > 0) {
+        qHistoryIdx -= 1;
+        const entry = qHistory[qHistoryIdx];
+        activeSubjectCode = entry.subjCode;
+        currentQ = entry.q;
+        document.getElementById("q-pos").textContent = `랜덤 (${activePool.length}문제)`;
+        showQuestion(currentQ, true);
+      }
+    }
+  }
+
+  function findQuestionByAdmin() {
+    if (!isAdmin()) return;
+    const input = document.getElementById("admin-find-input");
+    const raw = (input?.value || "").trim();
+    if (!raw) return;
+
+    const keyword = raw.toLowerCase();
+    const isNumOnly = /^\d+$/.test(raw);
+    const padded = isNumOnly ? raw.padStart(3, "0") : "";
+
+    const searchInList = (list) => {
+      // 1순위: ID 정확 일치 (예: EM-180)
+      let idx = list.findIndex(q => String(q.id || "").toLowerCase() === keyword);
+      // 2순위: 숫자만 입력 시 뒷번호 일치 (예: 180 -> EM-180)
+      if (idx === -1 && isNumOnly) {
+        idx = list.findIndex(q => {
+          const id = String(q.id || "");
+          return id.endsWith(`-${padded}`) || id.endsWith(`-${raw}`);
+        });
+      }
+      // 3순위: ID 부분 일치 또는 문제 본문 키워드 포함
+      if (idx === -1) {
+        idx = list.findIndex(q =>
+          String(q.id || "").toLowerCase().includes(keyword) ||
+          String(q.question || "").toLowerCase().includes(keyword)
+        );
+      }
+      return idx;
+    };
+
+    // 현재 출제 풀 우선 검색
+    let idx = searchInList(activePool);
+    if (idx !== -1) {
+      currentSeqPos = idx;
+      currentQ = activePool[idx];
+      document.getElementById("q-pos").textContent = currentOrder === "sequential"
+        ? `${idx + 1} / ${activePool.length}`
+        : `랜덤 (${activePool.length}문제)`;
+      showQuestion(currentQ);
+      input.select();
+      return;
+    }
+
+    // 현재 풀에 없으면 현재 프로그램의 전체 로드된 과목에서 검색
+    for (const [subjCode, list] of Object.entries(loadedSubjects)) {
+      const foundIdx = searchInList(list);
+      if (foundIdx !== -1) {
+        activeSubjectCode = subjCode;
+        activePool = list;
+        currentSeqPos = foundIdx;
+        currentQ = list[foundIdx];
+        document.getElementById("q-pos").textContent = currentOrder === "sequential"
+          ? `${foundIdx + 1} / ${activePool.length}`
+          : `랜덤 (${activePool.length}문제)`;
+        showQuestion(currentQ);
+        input.select();
+        return;
+      }
+    }
+
+    alert(`"${raw}"에 해당하는 문제를 찾지 못했습니다.`);
   }
 
   function resolveImgPath(progCode, subjCode, imgField) {
@@ -730,7 +862,16 @@
     return out.join("\n");
   }
 
-  function showQuestion(q) {
+  function showQuestion(q, fromHistory = false) {
+    if (!fromHistory && q) {
+      if (qHistory[qHistoryIdx]?.q?.id !== q.id) {
+        qHistory = qHistory.slice(0, qHistoryIdx + 1);
+        qHistory.push({ q, subjCode: activeSubjectCode });
+        qHistoryIdx = qHistory.length - 1;
+      }
+    }
+    updateNavButtons();
+
     answered = false;
     extraPadHeight = 20;
     document.getElementById("extra-pad").style.height = "20px";
@@ -766,10 +907,10 @@
     const opts = Array.isArray(q.options) ? q.options : Array.isArray(q.choices) ? q.choices : [q.opt_1, q.opt_2, q.opt_3, q.opt_4];
     const nums = ["①", "②", "③", "④"];
 
-	// $ 기호가 누락된 LaTeX 수식을 자동으로 감싸주는 헬퍼
+    // $ 기호가 누락된 LaTeX 수식을 자동으로 감싸주는 헬퍼
     const autoWrapMath = (str) => {
-      if (/\$|\\\(|\\\[/.test(str)) return str; // 이미 수식 기호가 있으면 유지
-      if (/\\[a-zA-Z]+/.test(str)) return `$${str}$`; // \frac, \mu 등이 있으면 $로 감싸기
+      if (/\$|\\\(|\\\[/.test(str)) return str;
+      if (/\\[a-zA-Z]+/.test(str)) return `$${str}$`;
       return str;
     };
 
@@ -836,6 +977,13 @@
   }
 
   document.getElementById("btn-next").onclick = () => nextQuestion();
+  document.getElementById("btn-prev-q").onclick = () => prevQuestion();
+  document.getElementById("btn-next-q").onclick = () => nextQuestion();
+  document.getElementById("admin-find-btn").onclick = () => findQuestionByAdmin();
+  document.getElementById("admin-find-input").addEventListener("keydown", (e) => {
+    if (e.key === "Enter") findQuestionByAdmin();
+  });
+
   document.getElementById("btn-hint").onclick = () => {
     const box = document.getElementById("hint-box");
     box.style.display = box.style.display === "block" ? "none" : "block";
