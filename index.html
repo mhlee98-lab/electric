@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>스마트 기출 학습 프로그램</title>
+  <title>스마트 학습</title>
   <link rel="manifest" href="./manifest.json" />
   <meta name="theme-color" content="#0f172a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -21,22 +21,27 @@
   <style>
     :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --text:#f8fafc; --muted:#94a3b8; --blue:#3b82f6; --green:#10b981; --red:#ef4444; --amber:#f59e0b; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif; background:var(--bg); color:var(--text); padding:12px; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic",sans-serif; background:var(--bg); color:var(--text); padding:10px; }
     .container { max-width:760px; margin:0 auto; padding-bottom:60px; }
-    .top-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; background:var(--card); padding:12px 14px; border-radius:14px; border:1px solid var(--border); }
-    .brand { font-size:17px; font-weight:800; }
-    .btn { padding:8px 12px; border:none; border-radius:8px; font-weight:700; cursor:pointer; font-size:13px; color:#fff; background:var(--blue); }
+
+    /* 상단 바: 모바일 한 줄 최적화 */
+    .top-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:nowrap; gap:6px; margin-bottom:10px; background:var(--card); padding:10px 12px; border-radius:14px; border:1px solid var(--border); }
+    .brand { font-size:15px; font-weight:800; white-space:nowrap; flex-shrink:0; letter-spacing:-0.3px; }
+    .top-actions { display:flex; align-items:center; gap:5px; flex-wrap:nowrap; min-width:0; justify-content:flex-end; }
+    #user-badge { font-size:11px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:110px; }
+
+    .btn { padding:8px 12px; border:none; border-radius:8px; font-weight:700; cursor:pointer; font-size:13px; color:#fff; background:var(--blue); white-space:nowrap; flex-shrink:0; }
     .btn.gray { background:#475569; }
     .btn.green { background:var(--green); }
     .btn.amber { background:var(--amber); color:#0f172a; }
     .btn.red { background:var(--red); }
-    .btn.sm { padding:6px 10px; font-size:12px; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:12px; }
+    .btn.sm { padding:5px 9px; font-size:12px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:14px; margin-bottom:12px; }
 
-    /* 다중 기출문제 드롭다운 선택 영역 */
-    .prog-select-wrap { display:flex; align-items:center; gap:10px; margin-bottom:12px; background:var(--card); padding:10px 14px; border-radius:12px; border:1px solid var(--border); }
+    /* 학습선택 드롭다운 */
+    .prog-select-wrap { display:flex; align-items:center; gap:8px; margin-bottom:10px; background:var(--card); padding:9px 12px; border-radius:12px; border:1px solid var(--border); }
     .prog-select-wrap label { font-size:13px; font-weight:700; color:var(--muted); white-space:nowrap; }
-    .prog-select { flex:1; padding:9px 12px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:#f8fafc; font-size:14px; font-weight:700; cursor:pointer; outline:none; }
+    .prog-select { flex:1; min-width:0; padding:8px 10px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:#f8fafc; font-size:14px; font-weight:700; cursor:pointer; outline:none; }
     .prog-select:focus { border-color:var(--blue); }
 
     .grid-subjects { display:grid; grid-template-columns:repeat(auto-fill,minmax(145px,1fr)); gap:8px; margin:10px 0; }
@@ -51,12 +56,14 @@
     #ink-canvas { position:absolute; top:0; left:0; width:100%; height:100%; z-index:10; pointer-events:none; touch-action:none; }
     #ink-canvas.drawing { pointer-events:auto; cursor:crosshair; }
 
-    /* 아이콘 전용 필기 도구 모음 (초기 숨김) */
-    .ink-toolbar { display:none; gap:6px; flex-wrap:wrap; align-items:center; margin-bottom:10px; padding:8px; background:#0f172a; border-radius:10px; border:1px solid var(--border); }
-    .icon-btn { width:36px; height:34px; padding:0; display:inline-flex; align-items:center; justify-content:center; font-size:17px; background:#1e293b; border:2px solid transparent; border-radius:8px; cursor:pointer; }
+    /* 아이콘 전용 필기 도구 모음: 모바일 한 줄 고정 (초기 숨김) */
+    .ink-toolbar { display:none; flex-wrap:nowrap; align-items:center; justify-content:space-between; gap:4px; margin-bottom:10px; padding:6px 8px; background:#0f172a; border-radius:10px; border:1px solid var(--border); overflow-x:auto; }
+    .icon-btn { width:34px; height:32px; padding:0; display:inline-flex; align-items:center; justify-content:center; background:#1e293b; border:2px solid transparent; border-radius:8px; cursor:pointer; flex-shrink:0; color:#e2e8f0; }
     .icon-btn:hover { background:#334155; }
     .icon-btn.active { border-color:#38bdf8; background:#334155; }
-    .ink-divider { width:1px; height:22px; background:var(--border); margin:0 2px; }
+    .icon-btn svg { width:19px; height:19px; display:block; }
+    .pad-btn { height:32px; padding:0 8px; border:none; border-radius:8px; background:#475569; color:#fff; font-size:11px; font-weight:700; cursor:pointer; white-space:nowrap; flex-shrink:0; }
+    .pad-btn:active { background:#64748b; }
 
     .q-meta { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:10px; font-size:12px; color:var(--muted); }
     .q-text { font-size:16px; line-height:1.6; margin-bottom:12px; white-space:pre-line; }
@@ -81,23 +88,39 @@
     .img-modal { position:fixed; inset:0; background:rgba(0,0,0,.9); display:none; justify-content:center; align-items:center; z-index:100; padding:12px; }
     .img-modal img { max-width:96%; max-height:92%; background:#fff; border-radius:8px; }
     .muted { color:var(--muted); font-size:12px; }
+
+    /* 모바일 좁은 화면(430px 이하) 한 줄 맞춤 미세 조정 */
+    @media (max-width: 430px) {
+      body { padding:8px; }
+      .top-bar { padding:8px 10px; gap:4px; }
+      .brand { font-size:14px; }
+      .top-actions { gap:4px; }
+      #user-badge { max-width:72px; font-size:11px; }
+      .top-bar .btn.sm { padding:5px 7px; font-size:11px; }
+      .card { padding:12px; }
+      .ink-toolbar { padding:5px 6px; gap:3px; }
+      .icon-btn { width:30px; height:30px; }
+      .icon-btn svg { width:17px; height:17px; }
+      .pad-btn { height:30px; padding:0 6px; font-size:11px; }
+    }
   </style>
 </head>
 <body>
 <div class="container">
+  <!-- 상단 바: 모바일 한 줄 고정 -->
   <div class="top-bar">
-    <div class="brand">⚡ 스마트 기출 학습</div>
-    <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-      <span id="user-badge" class="muted">비로그인</span>
-      <button id="btn-admin-link" class="btn amber sm" style="display:none;" onclick="location.href='./admin.html'">⚙️ 관리콘솔</button>
-      <button id="btn-open-auth" class="btn sm">로그인 / 가입</button>
+    <div class="brand">⚡ 스마트 학습</div>
+    <div class="top-actions">
+      <span id="user-badge" title="">비로그인</span>
+      <button id="btn-admin-link" class="btn amber sm" style="display:none;" onclick="location.href='./admin.html'">관리모드</button>
+      <button id="btn-open-auth" class="btn sm">로그인</button>
       <button id="btn-logout" class="btn gray sm" style="display:none;">로그아웃</button>
     </div>
   </div>
 
-  <!-- 다중 기출문제 드롭다운 선택 리스트 -->
+  <!-- 다중 학습 선택 드롭다운 -->
   <div class="prog-select-wrap">
-    <label for="prog-select">📚 기출 선택</label>
+    <label for="prog-select">📚 학습선택</label>
     <select id="prog-select" class="prog-select"></select>
   </div>
 
@@ -126,29 +149,70 @@
   <div id="view-quiz" class="card" style="display:none;">
     <div class="q-meta">
       <div>
-        <button id="btn-back" class="btn gray sm">← 과목목록</button>
+        <button id="btn-back" class="btn gray sm">← 목록</button>
         <span id="q-pos" style="margin-left:6px;font-weight:700;color:#38bdf8;"></span>
       </div>
       <!-- 필기 ON을 힌트 좌측에 배치 -->
-      <div style="display:flex;gap:6px;align-items:center;">
+      <div style="display:flex;gap:5px;align-items:center;">
         <button id="btn-ink-toggle" class="btn gray sm">✏️ 필기 ON</button>
         <button id="btn-hint" class="btn amber sm">💡 힌트</button>
         <button id="btn-star" class="btn gray sm">☆ 별표</button>
       </div>
     </div>
 
-    <!-- 아이콘 전용 필기 도구 모음 (필기 ON 클릭 시 표시) -->
+    <!-- 전용 SVG 필기 도구 모음 + 여백+/여백- (모바일 한 줄, 초기 숨김) -->
     <div id="ink-toolbar" class="ink-toolbar">
-      <button class="icon-btn ink-tool active" data-tool="red" title="빨간펜">🔴</button>
-      <button class="icon-btn ink-tool" data-tool="blue" title="파란펜">🔵</button>
-      <button class="icon-btn ink-tool" data-tool="hl" title="형광펜">🖍️</button>
-      <button class="icon-btn ink-tool" data-tool="eraser" title="지우개">🧽</button>
-      <span class="ink-divider"></span>
-      <button id="btn-ink-undo" class="icon-btn" title="되돌리기">↩️</button>
-      <button id="btn-ink-clear" class="icon-btn" title="전체 지우기">🗑️</button>
-      <span class="ink-divider"></span>
-      <button id="btn-pad-plus" class="btn gray sm" title="여백 늘리기">여백+</button>
-      <button id="btn-pad-minus" class="btn gray sm" title="여백 줄이기">여백-</button>
+      <!-- 빨간색 펜 -->
+      <button class="icon-btn ink-tool active" data-tool="red" title="빨간색 펜">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M16.5 3.5l4 4L8.5 19.5l-5 1 1-5L16.5 3.5z" fill="#ef4444" stroke="#fca5a5" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M14 6l4 4" stroke="#fee2e2" stroke-width="1.6"/>
+          <path d="M4.5 15.5l4 4-5 1 1-5z" fill="#f8fafc"/>
+        </svg>
+      </button>
+      <!-- 파란색 펜 -->
+      <button class="icon-btn ink-tool" data-tool="blue" title="파란색 펜">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M16.5 3.5l4 4L8.5 19.5l-5 1 1-5L16.5 3.5z" fill="#3b82f6" stroke="#93c5fd" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M14 6l4 4" stroke="#dbeafe" stroke-width="1.6"/>
+          <path d="M4.5 15.5l4 4-5 1 1-5z" fill="#f8fafc"/>
+        </svg>
+      </button>
+      <!-- 노란색 형광펜 -->
+      <button class="icon-btn ink-tool" data-tool="hl" title="노란색 형광펜">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M15.2 3.8l5 5-8.4 8.4-5-5 8.4-8.4z" fill="#facc15" stroke="#fef08a" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M6.8 12.2l5 5-3.2 2.2-4-1.2 2.2-6z" fill="#fde047"/>
+          <path d="M3 20.5h9" stroke="#facc15" stroke-width="2.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <!-- 고무지우개 -->
+      <button class="icon-btn ink-tool" data-tool="eraser" title="고무지우개">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M14.2 4.8l5.8 5.8c.8.8.8 2 0 2.8l-5.6 5.6H8.8l-4.6-4.6c-.8-.8-.8-2 0-2.8l7.2-6.8c.8-.8 2-.8 2.8 0z" fill="#f472b6" stroke="#fbcfe8" stroke-width="1.3" stroke-linejoin="round"/>
+          <path d="M10.5 8.3l6.2 6.2-2.3 2.5H8.8l-4.6-4.6c-.5-.5-.5-1.4 0-1.9l2.6-2.5 3.7.3z" fill="#e2e8f0"/>
+          <path d="M8.5 19h11" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <!-- 되돌리기 -->
+      <button id="btn-ink-undo" class="icon-btn" title="되돌리기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 14L4 9l5-5"/>
+          <path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>
+        </svg>
+      </button>
+      <!-- 전체 지우기 (휴지통) -->
+      <button id="btn-ink-clear" class="icon-btn" title="전체 지우기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="3 6 5 6 21 6"/>
+          <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
+          <path d="M10 11v6M14 11v6"/>
+          <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"/>
+        </svg>
+      </button>
+      <!-- 여백 조절 -->
+      <button id="btn-pad-plus" class="pad-btn" title="여백 늘리기">여백+</button>
+      <button id="btn-pad-minus" class="pad-btn" title="여백 줄이기">여백-</button>
     </div>
 
     <div class="quiz-stage" id="quiz-stage">
@@ -201,6 +265,7 @@
   import { getFirestore, doc, setDoc, getDoc, collection, getDocs } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
   const ADMIN_EMAILS = ["mhlee98@gmail.com"];
+  const ADMIN_NOTIFY_EMAIL = "mhlee98@gmail.com";
 
   const FALLBACK_PROGRAMS = {
     A01: {
@@ -259,6 +324,28 @@
   const ctx = canvas.getContext("2d");
   const inkToolbar = document.getElementById("ink-toolbar");
   const inkToggleBtn = document.getElementById("btn-ink-toggle");
+
+  // ---------- 신규 회원 가입 시 관리자 이메일로 알림 발송 ----------
+  async function notifyAdminNewMember(member) {
+    if (!ADMIN_NOTIFY_EMAIL || member.email === ADMIN_NOTIFY_EMAIL) return;
+    try {
+      await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(ADMIN_NOTIFY_EMAIL)}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          _subject: `[스마트 학습] 신규 회원 가입 알림 (${member.name})`,
+          _captcha: "false",
+          이름: member.name || "미입력",
+          이메일: member.email || "-",
+          가입방식: member.provider === "password" ? "이메일 회원가입" : "Google 로그인",
+          가입시각: new Date().toLocaleString("ko-KR"),
+          관리모드바로가기: "https://mhlee98-lab.github.io/electric/admin.html"
+        })
+      });
+    } catch (e) {
+      console.warn("관리자 메일 알림 실패:", e);
+    }
+  }
 
   // ---------- Firebase 인증 오류 한글 변환 ----------
   function getKoreanAuthError(code) {
@@ -368,7 +455,7 @@
         const cred = await createUserWithEmailAndPassword(auth, email, pw);
         if (name) await updateProfile(cred.user, { displayName: name });
         await ensureMemberDoc(cred.user, "password", name);
-        alert("회원가입이 완료되었습니다. 비공개 대분류는 관리자 승인 후 이용할 수 있습니다.");
+        alert("회원가입이 완료되었습니다. 관리자에게 알림이 전송되었으며 승인 후 비공개 학습을 이용할 수 있습니다.");
       } else {
         await signInWithEmailAndPassword(auth, email, pw);
       }
@@ -395,6 +482,8 @@
         lastLogin: now
       };
       await setDoc(ref, data);
+      // 신규 회원 생성 시 관리자 메일로 알림 발송
+      notifyAdminNewMember(data);
       return data;
     } else {
       await setDoc(ref, { lastLogin: now, name: user.displayName || snap.data().name || "" }, { merge: true });
@@ -406,10 +495,13 @@
     currentUser = user;
     await loadProgramConfig();
 
+    const badge = document.getElementById("user-badge");
     if (user) {
       const pType = user.providerData[0]?.providerId === "password" ? "password" : "google";
       try { memberDoc = await ensureMemberDoc(user, pType); } catch { memberDoc = null; }
-      document.getElementById("user-badge").textContent = `${user.displayName || user.email}${memberDoc?.approved ? " (승인)" : ""}`;
+      const shortName = user.displayName || (user.email ? user.email.split("@")[0] : "회원");
+      badge.textContent = shortName;
+      badge.title = `${shortName} (${user.email})`;
       document.getElementById("btn-open-auth").style.display = "none";
       document.getElementById("btn-logout").style.display = "inline-block";
       document.getElementById("btn-admin-link").style.display = isAdmin() ? "inline-block" : "none";
@@ -417,7 +509,8 @@
     } else {
       memberDoc = null;
       progressMap = {};
-      document.getElementById("user-badge").textContent = "비로그인";
+      badge.textContent = "비로그인";
+      badge.title = "";
       document.getElementById("btn-open-auth").style.display = "inline-block";
       document.getElementById("btn-logout").style.display = "none";
       document.getElementById("btn-admin-link").style.display = "none";
@@ -439,7 +532,7 @@
     } catch (e) { console.error(e); }
   }
 
-  // ---------- 다중 기출문제 드롭다운 렌더링 ----------
+  // ---------- 다중 학습 드롭다운 렌더링 ----------
   function renderProgramSelect() {
     const sel = document.getElementById("prog-select");
     sel.innerHTML = "";
