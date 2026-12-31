@@ -1,0 +1,5104 @@
+[
+  {
+    "id": "KEC-001",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-002",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-003",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-004",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-005",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-006",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-007",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-008",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-009",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-010",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-011",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-012",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-013",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-014",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-015",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-016",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-017",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-018",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-019",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-020",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-021",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-022",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-023",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-024",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-025",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-026",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-027",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-028",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-029",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-030",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-031",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-032",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-033",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-034",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-035",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-036",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-037",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-038",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-039",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-040",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-041",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-042",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-043",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-044",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-045",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-046",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-047",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-048",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-049",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-050",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "KEC/images/KEC-050.webp"
+  },
+  {
+    "id": "KEC-051",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-052",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-053",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-054",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-055",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-056",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-057",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-058",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-059",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-060",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-061",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-062",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-063",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-064",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-065",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-066",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-067",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-068",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-069",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-070",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-071",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-072",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-073",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-074",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-075",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-076",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-077",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-078",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-079",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-080",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-081",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-082",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-083",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-084",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-085",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-086",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-087",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-088",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-089",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-090",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-091",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-092",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-093",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-094",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-095",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-096",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-097",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-098",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-099",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-100",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "KEC/images/KEC-100.webp"
+  }
+][
+  {
+    "id": "KEC-101",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-102",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-103",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-104",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-105",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-106",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-107",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-108",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-109",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-110",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-111",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-112",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-113",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-114",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-115",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-116",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-117",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-118",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-119",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-120",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-121",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-122",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-123",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-124",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-125",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-126",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-127",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-128",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-129",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-130",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-131",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-132",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-133",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-134",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-135",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-136",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-137",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-138",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-139",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-140",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-141",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-142",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-143",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-144",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-145",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-146",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-147",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-148",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-149",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-150",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "KEC/images/KEC-150.webp"
+  },
+  {
+    "id": "KEC-151",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-152",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-153",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-154",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-155",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-156",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-157",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-158",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-159",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-160",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-161",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-162",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-163",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-164",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-165",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-166",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-167",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-168",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-169",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-170",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-171",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-172",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-173",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-174",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-175",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-176",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-177",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-178",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-179",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-180",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-181",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-182",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-183",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-184",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-185",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-186",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-187",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-188",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-189",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-190",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-191",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-192",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-193",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-194",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-195",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-196",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-197",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-198",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-199",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-200",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "KEC/images/KEC-200.webp"
+  }
+][
+  {
+    "id": "KEC-201",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-202",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-203",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-204",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-205",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-206",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-207",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-208",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-209",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-210",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-211",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-212",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-213",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-214",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-215",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-216",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-217",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-218",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-219",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-220",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-221",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-222",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-223",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-224",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-225",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-226",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-227",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-228",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-229",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-230",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-231",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-232",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-233",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-234",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-235",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-236",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-237",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-238",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-239",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-240",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-241",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-242",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-243",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-244",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-245",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-246",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-247",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-248",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-249",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-250",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "KEC/images/KEC-250.webp"
+  },
+  {
+    "id": "KEC-251",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-252",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-253",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-254",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-255",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-256",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-257",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-258",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-259",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-260",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-261",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-262",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-263",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-264",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-265",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-266",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-267",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-268",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-269",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-270",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-271",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-272",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-273",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-274",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-275",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-276",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-277",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-278",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-279",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-280",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-281",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-282",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-283",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-284",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-285",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-286",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-287",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-288",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-289",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-290",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-291",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 저압(교류 및 직류)의 전압 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000 V 이하, 직류 1,500 V 이하",
+      "교류 600 V 이하, 직류 750 V 이하",
+      "교류 1,500 V 이하, 직류 1,000 V 이하",
+      "교류 750 V 이하, 직류 1,000 V 이하"
+    ],
+    "answer": 1,
+    "explanation": "KEC 도입 이후 저압은 AC 1,000V 이하, DC 1,500V 이하로 규정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-292",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 규정하는 전선 색상 식별 기준 중 보호도체(PE)에 사용하는 색상은?",
+    "options": [
+      "녹색-노란색(녹-황색)",
+      "청색",
+      "갈색",
+      "회색"
+    ],
+    "answer": 1,
+    "explanation": "보호도체(PE)는 녹색-노란색 교차 표시, 중성선(N)은 청색, L1 갈색, L2 흑색, L3 회색이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-293",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 교류 3상 전로의 L1, L2, L3 상에 해당하는 전선 색상을 순서대로 바르게 나열한 것은?",
+    "options": [
+      "갈색 - 흑색 - 회색",
+      "흑색 - 적색 - 청색",
+      "적색 - 황색 - 청색",
+      "갈색 - 청색 - 녹황색"
+    ],
+    "answer": 1,
+    "explanation": "KEC 전선 식별 색상: L1(갈색), L2(흑색), L3(회색), N(청색), PE(녹색-노란색).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-294",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "한국전기설비규정(KEC)에서 고압의 범위로 옳은 것은?",
+    "options": [
+      "교류 1,000V 초과 7,000V 이하",
+      "교류 600V 초과 7,000V 이하",
+      "교류 1,000V 초과 10,000V 이하",
+      "교류 7,000V 초과"
+    ],
+    "answer": 1,
+    "explanation": "고압은 AC 1,000V 초과 7,000V 이하, DC 1,500V 초과 7,000V 이하이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-295",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "특고압의 전압 범위는 몇 [V]를 초과하는 것인가?",
+    "options": [
+      "7,000V 초과",
+      "10,000V 초과",
+      "22,900V 초과",
+      "6,600V 초과"
+    ],
+    "answer": 1,
+    "explanation": "직류와 교류 모두 7,000V를 초과하면 특고압으로 분류한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-296",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "KEC에서 접지 시스템의 종류가 아닌 것은?",
+    "options": [
+      "TT 계통",
+      "TN 계통",
+      "IT 계통",
+      "제1종 접지공사"
+    ],
+    "answer": 4,
+    "explanation": "KEC에서는 기존 종별 접지(제1·2·3·특3종)를 폐지하고 단독·공통·통합 접지 및 TN·TT·IT 계통을 적용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-297",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "피뢰 설비에서 외부 피뢰 시스템의 구성 요소 3가지로 옳은 것은?",
+    "options": [
+      "수뢰부, 인하도선, 접지극",
+      "피뢰기, 단로기, 차단기",
+      "변압기, 피뢰기, 계전기",
+      "접지극, 모선, 애자"
+    ],
+    "answer": 1,
+    "explanation": "외부 피뢰 시스템은 수뢰부 시스템, 인하도선 시스템, 접지극 시스템으로 구성된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-298",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "저압 옥내 배선에서 전로의 절연 저항 측정 시 사용전압이 220V(500V 이하)인 경우 최소 절연 저항값[MΩ]은?",
+    "options": [
+      "1.0 MΩ 이상",
+      "0.5 MΩ 이상",
+      "0.2 MΩ 이상",
+      "0.1 MΩ 이상"
+    ],
+    "answer": 1,
+    "explanation": "KEC 기준: SELV/PELV 0.5MΩ, 500V 이하 1.0MΩ, 500V 초과 1.0MΩ(시험전압 1,000V DC) 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-299",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "주택 등 옥내 전로에서 인체 감전 보호용 누전차단기(RCD)의 정격감도전류 기준은?",
+    "options": [
+      "30mA 이하",
+      "100mA 이하",
+      "200mA 이하",
+      "500mA 이하"
+    ],
+    "answer": 1,
+    "explanation": "인체 감전 보호용 누전차단기는 정격감도전류 30mA 이하, 동작시간 0.03초 이하를 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "KEC-300",
+    "subject": "전기설비기술기준(KEC)",
+    "q_type": "이론",
+    "question": "가공 전선로의 지지물에서 철탑의 표준 경간(또는 강도) 설계 시 풍압 하중의 종류가 아닌 것은?",
+    "options": [
+      "갑종 풍압 하중",
+      "을종 풍압 하중",
+      "병종 풍압 하중",
+      "정종 풍압 하중"
+    ],
+    "answer": 4,
+    "explanation": "풍압 하중은 갑종(고온계절), 을종(저온계절·빙설 부착), 병종(인가 밀집지) 3가지이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "KEC/images/KEC-300.webp"
+  }
+]

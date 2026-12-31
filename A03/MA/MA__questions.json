@@ -1,0 +1,5104 @@
+[
+  {
+    "id": "MA-001",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "보통 전기기계에서는 규소 강판을 성층하여 사용하는 경우가 많다. 성층하는 이유는 다음 중 어느 것을 줄이기 위한 것인가?",
+    "options": [
+      "히스테리시스손",
+      "와전류손",
+      "동손",
+      "기계손"
+    ],
+    "answer": 2,
+    "explanation": "철손($P_i$)은 히스테리시스손($P_h$)과 와전류손($P_e$)의 합이다. 규소를 함유하면 히스테리시스손이 줄어들고, 얇은 강판을 절연 성층하면 와전류 경로의 저항이 커져 와전류손($P_e \\propto t^2 f^2 B_m^2$)을 줄일 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-002",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "다음 권선법 중 직류기에서 주로 사용되는 것은?",
+    "options": [
+      "폐로권, 환상권, 2층권",
+      "폐로권, 고상권, 2층권",
+      "개로권, 환상권, 단층권",
+      "개로권, 고상권, 2층권"
+    ],
+    "answer": 2,
+    "explanation": "직류기의 전기자 권선법은 주로 고상권, 폐로권, 2층권을 사용하며 중권과 파권으로 나뉜다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-002.webp"
+  },
+  {
+    "id": "MA-003",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 분권 발전기의 전기자 권선을 단중 중권으로 감으면?",
+    "options": [
+      "브러시수는 극수와 같아야 한다.",
+      "균압선이 필요 없다.",
+      "높은 전압, 작은 전류에 적당하다.",
+      "병렬 회로수는 항상 2이다."
+    ],
+    "answer": 1,
+    "explanation": "단중 중권은 병렬 회로수와 브러시수가 극수($p$)와 같으며 저전압·대전류에 적합하고 균압환(균압선)이 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-004",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "전기자 도체의 굵기, 권수가 모두 같을 때 단중 중권에 비해 단중 파권 권선의 이점은?",
+    "options": [
+      "전류는 커지며 저전압이 이루어진다.",
+      "전류는 적으나 저전압이 이루어진다.",
+      "전류는 적으나 고전압이 이루어진다.",
+      "전류가 커지며 고전압이 이루어진다."
+    ],
+    "answer": 3,
+    "explanation": "단중 중권은 병렬권으로 저전압·대전류에 유리하고, 단중 파권은 직렬권($a=2$)으로 고전압·소전류에 유리하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-005",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류기 권선법에 대한 설명 중 틀린 것은?",
+    "options": [
+      "단중 파권은 균압환이 필요하다.",
+      "단중 중권의 병렬 회로수는 극수와 같다.",
+      "저전류·고전압 출력은 파권이 유리하다.",
+      "단중 파권의 유기 전압은 단중 중권의 $\\frac{P}{2}$이다."
+    ],
+    "answer": 1,
+    "explanation": "균압환은 병렬 회로가 2개 이상인 중권에서 회로 간 불평형 전류(순환 전류)를 방지하기 위해 설치한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-006",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류기에서 계자 자속을 만들기 위하여 전자석의 권선에 전류를 흘리는 것을 무엇이라 하는가?",
+    "options": [
+      "보극",
+      "여자",
+      "보상 권선",
+      "자화 작용"
+    ],
+    "answer": 2,
+    "explanation": "계자 권선에 전류를 흘려 자속을 발생시키는 과정을 여자(excitation)라고 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-007",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 유기기전력과 반비례하는 것은?",
+    "options": [
+      "자속",
+      "회전수",
+      "전체 도체수",
+      "병렬 회로수"
+    ],
+    "answer": 4,
+    "explanation": "직류 발전기의 유기기전력 $E = \\frac{Z}{a} p \\phi \\frac{N}{60} [\\mathrm{V}]$이므로 병렬 회로수 $a$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-008",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "극수 8, 중권 직류기의 전기자 총 도체수 960, 매극 자속 0.04[Wb], 회전수 400[rpm]이라면 유기기전력은 몇 [V]인가?",
+    "options": [
+      "256",
+      "327",
+      "425",
+      "625"
+    ],
+    "answer": 1,
+    "explanation": "중권이므로 $a = p = 8$이다. $E = \\frac{960}{8} \\times 8 \\times 0.04 \\times \\frac{400}{60} = 256[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-009",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "4극, 중권, 총 도체수 500, 극당 자속이 0.01[Wb]인 직류 발전기가 100[V]의 기전력을 발생시키는 데 필요한 회전수는 몇 [rpm]인가?",
+    "options": [
+      "800",
+      "1,000",
+      "1,200",
+      "1,600"
+    ],
+    "answer": 3,
+    "explanation": "중권이므로 $a=p=4$이다. $N = E \\cdot \\frac{60a}{pZ\\phi} = 100 \\times \\frac{60 \\times 4}{4 \\times 500 \\times 0.01} = 1,200[\\mathrm{rpm}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-010",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "극수 4이며 전기자 권선은 파권, 전기자 도체수가 250인 직류 발전기가 있다. 이 발전기가 1,200[rpm]으로 회전할 때 600[V]의 기전력을 유기하려면 1극당 자속은 몇 [Wb]인가?",
+    "options": [
+      "0.04",
+      "0.05",
+      "0.06",
+      "0.07"
+    ],
+    "answer": 3,
+    "explanation": "파권이므로 $a=2$이다. $\\phi = E \\cdot \\frac{60a}{pZN} = 600 \\times \\frac{60 \\times 2}{4 \\times 250 \\times 1,200} = 0.06[\\mathrm{Wb}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-011",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "계자 저항 50[Ω], 계자 전류 2[A], 전기자 저항 3[Ω]인 분권 발전기가 무부하 정격 속도로 회전할 때 유기기전력[V]은?",
+    "options": [
+      "106",
+      "112",
+      "115",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "단자 전압 $V = I_f R_f = 2 \\times 50 = 100[\\mathrm{V}]$, 무부하 시 $I_a = I_f = 2[\\mathrm{A}]$이므로 $E = V + I_a R_a = 100 + 2 \\times 3 = 106[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-012",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "정격이 5[kW], 100[V], 50[A], 1,800[rpm]인 타여자 직류 발전기가 있다. 무부하 시의 단자 전압[V]은? (단, 계자 전압 50[V], 계자 전류 5[A], 전기자 저항 0.2[Ω], 브러시의 전압강하는 2[V]이다.)",
+    "options": [
+      "100",
+      "112",
+      "115",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "무부하 단자 전압 $V_0 = E = V + I_a R_a + e_b = 100 + 50 \\times 0.2 + 2 = 112[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-013",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "정격 속도로 회전하고 있는 무부하의 분권 발전기가 있다. 계자 저항 40[Ω], 계자 전류 3[A], 전기자 저항이 2[Ω]일 때 유기기전력[V]은?",
+    "options": [
+      "126",
+      "132",
+      "156",
+      "185"
+    ],
+    "answer": 1,
+    "explanation": "단자 전압 $V = I_f R_f = 3 \\times 40 = 120[\\mathrm{V}]$, 무부하 시 $I_a = I_f = 3[\\mathrm{A}]$이므로 $E = 120 + 3 \\times 2 = 126[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-014",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기에 P[N·m/s]의 기계적 동력을 주면 전력은 몇 [W]로 변환되는가? (단, 손실은 없으며, $i_a$는 전기자 도체의 전류, $e$는 전기자 도체의 유도기전력, $Z$는 총 도체수이다.)",
+    "options": [
+      "$P = i_a e Z$",
+      "$P = \\frac{i_a e}{Z}$",
+      "$P = \\frac{i_a Z}{e}$",
+      "$P = \\frac{e Z}{i_a}$"
+    ],
+    "answer": 1,
+    "explanation": "유기기전력 $E = e\\frac{Z}{a}$, 전기자 전류 $I_a = a i_a$이므로 전력 $P = E I_a = e Z i_a [\\mathrm{W}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-015",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 전기자 반작용의 영향이 아닌 것은?",
+    "options": [
+      "주자속이 증가한다.",
+      "전기적 중성축이 이동한다.",
+      "정류 작용에 악영향을 준다.",
+      "정류자편 사이의 전압이 불균일하게 된다."
+    ],
+    "answer": 1,
+    "explanation": "전기자 반작용은 자기 포화 효과로 인해 주자속을 감소시키며, 중성축 이동 및 편간 전압 불균일을 초래한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-016",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 전기자 반작용에 대한 설명으로 틀린 것은?",
+    "options": [
+      "전기자 반작용으로 인하여 전기적 중성축을 이동시킨다.",
+      "정류자 편간 전압이 불균일하게 되어 섬락의 원인이 된다.",
+      "전기자 반작용이 생기면 주자속이 왜곡되고 증가하게 된다.",
+      "전기자 반작용이란, 전기자 전류에 의하여 생긴 자속이 계자에 의해 발생되는 주자속에 영향을 주는 현상을 말한다."
+    ],
+    "answer": 3,
+    "explanation": "전기자 반작용이 발생하면 주자속이 왜곡되고 감소한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-017",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 전기자 반작용을 설명함에 있어서 그 영향을 없애는 데 가장 유효한 것은?",
+    "options": [
+      "균압환",
+      "탄소 브러시",
+      "보상 권선",
+      "보극"
+    ],
+    "answer": 3,
+    "explanation": "보상 권선은 자극면에 설치하여 전기자 전류와 반대 방향의 전류를 흘림으로써 전기자 반작용을 근본적으로 상쇄한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-018",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "보극이 없는 직류기에서 브러시를 부하에 따라 이동시키는 이유는?",
+    "options": [
+      "공극 자속의 일그러짐을 없애기 위하여",
+      "유기기전력을 없애기 위하여",
+      "전기자 반작용의 감자 분력을 없애기 위하여",
+      "정류 작용을 잘 되게 하기 위하여"
+    ],
+    "answer": 4,
+    "explanation": "보극이 없는 직류기에서는 정류를 양호하게 하기 위해 중성축 이동 방향(발전기는 회전 방향, 전동기는 반대 방향)으로 브러시를 이동시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-019",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류 발전기의 유기기전력이 230[V], 극수가 4, 정류자 편수가 162인 정류자 편간 평균 전압은 약 몇 [V]인가? (단, 권선법은 중권이다.)",
+    "options": [
+      "5.68",
+      "6.28",
+      "9.42",
+      "10.2"
+    ],
+    "answer": 1,
+    "explanation": "편간 평균 전압 $e = \\frac{p E}{K} = \\frac{4 \\times 230}{162} \\approx 5.68[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-020",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "6극 직류 발전기의 정류자 편수가 132, 유기기전력이 210[V], 직렬 도체수가 132개이고, 중권이다. 정류자 편간 전압은 약 몇 [V]인가?",
+    "options": [
+      "4",
+      "9.5",
+      "12",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "편간 평균 전압 $e = \\frac{p E}{K} = \\frac{6 \\times 210}{132} \\approx 9.54[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-021",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류기에서 정류 코일의 자기 인덕턴스를 $L$이라 할 때 정류 코일의 전류가 정류 주기 $T_c$ 사이에 $I_c$에서 $-I_c$로 변한다면 정류 코일의 리액턴스 전압[V]의 평균값은?",
+    "options": [
+      "$L\\frac{T_c}{2I_c}$",
+      "$L\\frac{I_c}{2T_c}$",
+      "$L\\frac{2I_c}{T_c}$",
+      "$L\\frac{I_c}{T_c}$"
+    ],
+    "answer": 3,
+    "explanation": "정류 주기 $T_c$ 동안 전류 변화량이 $2I_c$이므로 평균 리액턴스 전압은 $e = L\\frac{2I_c}{T_c}[\\mathrm{V}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-022",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류기 발전기에서 양호한 정류를 얻는 조건으로 틀린 것은?",
+    "options": [
+      "정류 주기를 크게 할 것",
+      "리액턴스 전압을 크게 할 것",
+      "브러시의 접촉 저항을 크게 할 것",
+      "전기자 코일의 인덕턴스를 작게 할 것"
+    ],
+    "answer": 2,
+    "explanation": "양호한 정류를 얻기 위해서는 리액턴스 전압($e = L\\frac{2I_c}{T_c}$)을 작게 해야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-023",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 정류 초기에 전류 변화가 크며 이때 발생되는 불꽃 정류로 옳은 것은?",
+    "options": [
+      "과정류",
+      "직선 정류",
+      "부족 정류",
+      "정현파 정류"
+    ],
+    "answer": 1,
+    "explanation": "정류 초기에 전류가 급격히 변화하여 초기에 불꽃이 생기는 현상을 과정류라고 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-024",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류기에 보극을 설치하는 목적은?",
+    "options": [
+      "정류 개선",
+      "토크의 증가",
+      "회전수 일정",
+      "기동 토크의 증가"
+    ],
+    "answer": 1,
+    "explanation": "보극은 평균 리액턴스 전압을 상쇄하여 불꽃 없는 양호한 정류를 얻기 위해 설치한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-025",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류기의 정류 작용에 관한 설명으로 틀린 것은?",
+    "options": [
+      "리액턴스 전압을 상쇄시키기 위해 보극을 둔다.",
+      "정류 작용은 직선 정류가 되도록 한다.",
+      "보상 권선은 정류 작용에 큰 도움이 된다.",
+      "보상 권선이 있으면 보극은 필요 없다."
+    ],
+    "answer": 4,
+    "explanation": "보상 권선은 전기자 반작용 상쇄가 주 목적이며, 리액턴스 전압을 상쇄하는 정류 개선을 위해서는 보극이 별도로 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-026",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "불꽃 없는 정류를 하기 위해 평균 리액턴스 전압(A)과 브러시 접촉면 전압강하(B) 사이에 필요한 조건은?",
+    "options": [
+      "A ＞ B",
+      "A ＜ B",
+      "A ＝ B",
+      "A, B에 관계없다."
+    ],
+    "answer": 2,
+    "explanation": "불꽃 없는 정류를 위해서는 리액턴스 전압(A)보다 브러시 접촉 전압강하(B)가 커야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-027",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 단자 전압을 조정하려면 어느 것을 조정하여야 하는가?",
+    "options": [
+      "기동 저항",
+      "계자 저항",
+      "방전 저항",
+      "전기자 저항"
+    ],
+    "answer": 2,
+    "explanation": "유기기전력 $E = K\\phi N$이므로 계자 권선에 직렬로 연결된 계자 저항을 조정하여 자속 $\\phi$를 바꾼다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-028",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "분권 발전기의 회전 방향을 반대로 하면 일어나는 현상은?",
+    "options": [
+      "전압이 유기된다.",
+      "발전기가 소손된다.",
+      "잔류 자기가 소멸된다.",
+      "높은 전압이 발생한다."
+    ],
+    "answer": 3,
+    "explanation": "회전 방향이 반대가 되면 잔류 자기에 의한 기전력과 계자 전류 방향이 반대가 되어 잔류 자기를 소멸시키므로 발전이 되지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-029",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 특성 곡선에서 각 축에 해당하는 항목으로 틀린 것은?",
+    "options": [
+      "외부 특성 곡선 : 부하 전류와 단자 전압",
+      "부하 특성 곡선 : 계자 전류와 단자 전압",
+      "내부 특성 곡선 : 무부하 전류와 단자 전압",
+      "무부하 특성 곡선 : 계자 전류와 유도기전력"
+    ],
+    "answer": 3,
+    "explanation": "내부 특성 곡선은 부하 전류와 유도기전력($E$) 사이의 관계를 나타낸 곡선이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-030",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 발전기의 병렬 운전에서 부하 분담의 방법은?",
+    "options": [
+      "계자 전류와 무관하다.",
+      "계자 전류를 증가시키면 부하 분담은 증가한다.",
+      "계자 전류를 감소시키면 부하 분담은 증가한다.",
+      "계자 전류를 증가시키면 부하 분담은 감소한다."
+    ],
+    "answer": 2,
+    "explanation": "병렬 운전 중인 발전기 중 한쪽의 계자 전류를 증가시키면 유기기전력이 커져 해당 발전기의 부하 분담이 증가한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-031",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 분권 발전기를 서서히 단락 상태로 하면 어떤 상태로 되는가?",
+    "options": [
+      "과전류로 소손된다.",
+      "과전압이 된다.",
+      "소전류가 흐른다.",
+      "운전이 정지된다."
+    ],
+    "answer": 3,
+    "explanation": "단락 시 단자 전압이 0에 가까워져 계자 전류가 사라지므로 잔류 자기에 의한 소전류만 흐른다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-032",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "정격 200[V], 10[kW] 직류 분권 발전기의 전압변동률은 몇 [%]인가? (단, 전기자 및 분권 계자 저항은 각각 0.1[Ω], 100[Ω]이다.)",
+    "options": [
+      "2.6",
+      "3.0",
+      "3.6",
+      "4.5"
+    ],
+    "answer": 1,
+    "explanation": "$I_a = \\frac{10000}{200} + \\frac{200}{100} = 52[\\mathrm{A}]$, $\\varepsilon = \\frac{I_a R_a}{V} \\times 100 = \\frac{52 \\times 0.1}{200} \\times 100 = 2.6[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-033",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 복권 발전기의 병렬 운전에 있어 균압선을 붙이는 목적은 무엇인가?",
+    "options": [
+      "손실을 경감한다.",
+      "운전을 안정하게 한다.",
+      "고조파의 발생을 방지한다.",
+      "직권 계자 간의 전류 증가를 방지한다."
+    ],
+    "answer": 2,
+    "explanation": "직권 계자 권선이 있는 발전기는 한쪽으로 부하가 쏠리는 불안정한 현상을 방지하기 위해 균압선을 설치해 안정 운전한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-034",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "220[V], 10[A], 전기자 저항이 1[Ω], 회전수가 1,800[rpm]인 전동기의 역기전력은 몇 [V]인가?",
+    "options": [
+      "90",
+      "140",
+      "175",
+      "210"
+    ],
+    "answer": 4,
+    "explanation": "역기전력 $E = V - I_a R_a = 220 - 10 \\times 1 = 210[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-035",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 전동기에서 정속도 전동기라고 볼 수 있는 전동기는?",
+    "options": [
+      "직권 전동기",
+      "타여자 전동기",
+      "가동 복권 전동기",
+      "차동 복권 전동기"
+    ],
+    "answer": 2,
+    "explanation": "타여자 전동기와 분권 전동기는 부하 변동에 따른 속도 변동률이 작아 정속도 전동기에 속한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-036",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "그림의 속도 특성 곡선 및 토크 특성 곡선을 나타낸 전동기는?",
+    "options": [
+      "직류 분권 전동기",
+      "직류 직권 전동기",
+      "직류 복권 전동기",
+      "타여자 전동기"
+    ],
+    "answer": 2,
+    "explanation": "속도가 전류에 반비례($N \\propto 1/I$)하고 토크가 전류 제곱에 비례($T \\propto I^2$)하는 것은 직류 직권 전동기이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-036.webp"
+  },
+  {
+    "id": "MA-037",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "전기 철도에 가장 적합한 직류 전동기는?",
+    "options": [
+      "분권 전동기",
+      "직권 전동기",
+      "복권 전동기",
+      "자여자 분권 전동기"
+    ],
+    "answer": 2,
+    "explanation": "직권 전동기는 저속에서 큰 기동 토크를 발생하고 고속에서는 토크가 작아지는 특성이 있어 전기 철도에 적합하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-038",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 분권 전동기의 기동 시에는 계자 저항기의 저항값을 어떻게 해 두어야 하는가?",
+    "options": [
+      "0(영)으로 해 둔다.",
+      "최대로 해 둔다.",
+      "중위로 해 둔다.",
+      "끊어 놔둔다."
+    ],
+    "answer": 1,
+    "explanation": "기동 시 자속을 최대로 하여 큰 기동 토크를 얻고 과속을 방지하기 위해 계자 저항은 0으로 둔다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-039",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류 분권 전동기의 정격전압이 300[V], 전부하 전기자 전류 50[A], 전기자 저항 0.2[Ω]이다. 이 전동기의 기동 전류를 전부하 전류의 120[%]로 제한시키기 위한 기동 저항값은 몇 [Ω]인가?",
+    "options": [
+      "3.5",
+      "4.8",
+      "5.0",
+      "5.5"
+    ],
+    "answer": 2,
+    "explanation": "기동 시 $E=0$이므로 $R_s = \\frac{V}{1.2 I_a} - R_a = \\frac{300}{60} - 0.2 = 4.8[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-040",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "다음 직류 전동기 중에서 속도 변동률이 가장 큰 것은?",
+    "options": [
+      "직권 전동기",
+      "분권 전동기",
+      "차동 복권 전동기",
+      "가동 복권 전동기"
+    ],
+    "answer": 1,
+    "explanation": "직권 전동기는 자속이 부하 전류에 비례하므로 부하 변화에 따른 속도 변동률이 가장 크다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-041",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 직권 전동기에서 위험한 상태로 놓인 것은?",
+    "options": [
+      "정격전압, 무여자",
+      "저전압, 과여자",
+      "전기자에 고저항이 접속",
+      "계자에 저저항 접속"
+    ],
+    "answer": 1,
+    "explanation": "무여자(무부하) 시 자속 $\\phi \\approx 0$이 되어 속도가 이론상 무한대로 상승(폭주)하여 매우 위험하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-042",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 분권 전동기를 무부하로 운전 중 계자 회로에 단선이 생긴 경우 발생하는 현상으로 옳은 것은?",
+    "options": [
+      "역전한다.",
+      "즉시 정지한다.",
+      "과속도로 되어 위험하다.",
+      "무부하이므로 서서히 정지한다."
+    ],
+    "answer": 3,
+    "explanation": "계자 회로가 단선되면 자속이 잔류 자기만 남아 속도가 급상승하여 위험해진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-043",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 전동기의 속도 제어 방법이 아닌 것은?",
+    "options": [
+      "계자 제어법",
+      "전압 제어법",
+      "주파수 제어법",
+      "직렬 저항 제어법"
+    ],
+    "answer": 3,
+    "explanation": "주파수 제어법은 교류 전동기(유도/동기 전동기)의 속도 제어법이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-044",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "그림은 여러 직류 전동기의 속도 특성 곡선을 나타낸 것이다. (1)부터 (4)까지 차례로 옳은 것은?",
+    "options": [
+      "차동 복권, 분권, 가동 복권, 직권",
+      "직권, 가동 복권, 분권, 차동 복권",
+      "가동 복권, 차동 복권, 직권, 분권",
+      "분권, 직권, 가동 복권, 차동 복권"
+    ],
+    "answer": 2,
+    "explanation": "부하 증가 시 속도 감소가 큰 순서대로 (1) 직권, (2) 가동 복권, (3) 분권, (4) 차동 복권이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-044.webp"
+  },
+  {
+    "id": "MA-045",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 전동기의 워드 레오나드 속도 제어 방식으로 옳은 것은?",
+    "options": [
+      "전압 제어",
+      "저항 제어",
+      "계자 제어",
+      "직·병렬 제어"
+    ],
+    "answer": 1,
+    "explanation": "워드 레오나드 방식과 일그너 방식은 대표적인 전압 제어법이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-046",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 전동기에서 정출력 가변 속도의 용도에 적합한 속도 제어법은?",
+    "options": [
+      "일그너 제어",
+      "계자 제어",
+      "저항 제어",
+      "전압 제어"
+    ],
+    "answer": 2,
+    "explanation": "계자 제어법은 자속과 속도의 곱이 일정하므로 정출력 제어에 해당한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-047",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 분권 전동기의 공급 전압의 극성을 반대로 하면 회전 방향은?",
+    "options": [
+      "변하지 않는다.",
+      "반대로 된다.",
+      "회전하지 않는다.",
+      "발전기로 된다."
+    ],
+    "answer": 1,
+    "explanation": "계자 전류와 전기자 전류 방향이 동시에 반대가 되므로 플레밍의 왼손 법칙에 의해 회전 방향은 변하지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-048",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "어느 분권 전동기의 정격 회전수가 1,500[rpm]이다. 속도 변동률이 5[%]라 하면 공급 전압과 계자 저항의 값을 변화시키지 않고 이것을 무부하로 하였을 때의 회전수[rpm]는?",
+    "options": [
+      "1,265",
+      "1,365",
+      "1,436",
+      "1,575"
+    ],
+    "answer": 4,
+    "explanation": "$N_0 = N_n(1 + \\varepsilon) = 1,500 \\times (1 + 0.05) = 1,575[\\mathrm{rpm}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-049",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "부하 전류가 크지 않을 때 직류 직권 전동기 발생 토크는? (단, 자기 회로가 불포화인 경우이다.)",
+    "options": [
+      "전류에 비례한다.",
+      "전류에 반비례한다.",
+      "전류의 제곱에 비례한다.",
+      "전류의 제곱에 반비례한다."
+    ],
+    "answer": 3,
+    "explanation": "불포화 상태에서 자속 $\\phi \\propto I_a$이므로 토크 $T \\propto \\phi I_a \\propto I_a^2$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-050",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 전동기에서 전기자 전 도체수 Z, 극수 p, 전기자 병렬 회로수 a, 1극당의 자속 Φ[Wb], 전기자 전류가 $I_a$[A]일 경우 토크[N·m]를 나타내는 것은?",
+    "options": [
+      "$\\frac{a Z \\Phi I_a}{2\\pi p}$",
+      "$\\frac{p Z \\Phi I_a}{2\\pi a}$",
+      "$\\frac{a p Z I_a}{2\\pi \\Phi}$",
+      "$\\frac{a p Z \\Phi}{2\\pi I_a}$"
+    ],
+    "answer": 2,
+    "explanation": "직류 전동기의 발생 토크 $T = \\frac{p Z}{2\\pi a} \\Phi I_a [\\mathrm{N\\cdot m}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-051",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "전체 도체수는 100, 단중 중권이며 자극수는 4, 자속수는 극당 0.628[Wb]인 직류 분권 전동기가 있다. 이 전동기의 부하 시 전기자에 5[A]가 흐르고 있었다면 이때의 토크[N·m]는?",
+    "options": [
+      "12.5",
+      "25",
+      "50",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "중권이므로 $a=p=4$. $T = \\frac{4 \\times 100}{2\\pi \\times 4} \\times 0.628 \\times 5 = 50[\\mathrm{N\\cdot m}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-052",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 분권 전동기의 전압이 일정할 때 부하 토크가 2배로 증가하면 부하 전류는 약 몇 배가 되는가?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "분권 전동기는 자속이 일정하므로 토크 $T \\propto I_a$이다. 따라서 부하 전류도 2배가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-053",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "어떤 직류 전동기가 역기전력 200[V], 매분 1,200회전으로 토크 158.76[N·m]를 발생하고 있을 때의 전기자 전류는 약 몇 [A]인가? (단, 기계손 및 철손은 무시한다.)",
+    "options": [
+      "90",
+      "95",
+      "100",
+      "105"
+    ],
+    "answer": 3,
+    "explanation": "$I_a = T \\cdot \\frac{2\\pi N / 60}{E} = 158.76 \\times \\frac{2\\pi \\times 1200 / 60}{200} \\approx 100[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-054",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류 전동기의 전기자 전류가 10[A]일 때 5[kg·m]의 토크가 발생하였다. 이 전동기의 계자속이 80[%]로 감소되고, 전기자 전류가 12[A]로 되면 토크는 약 몇 [kg·m]인가?",
+    "options": [
+      "5.2",
+      "4.8",
+      "4.3",
+      "3.9"
+    ],
+    "answer": 2,
+    "explanation": "$T' = 5 \\times 0.8 \\times \\frac{12}{10} = 4.8[\\mathrm{kg\\cdot m}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-055",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류 발전기가 90[%] 부하에서 최대 효율이 된다면 이 발전기의 전부하에 있어서 고정손과 부하손의 비는?",
+    "options": [
+      "1.1",
+      "1.0",
+      "0.9",
+      "0.81"
+    ],
+    "answer": 4,
+    "explanation": "부하율 $m=0.9$에서 최대 효율 조건 $P_i = m^2 P_c$이므로 $\\frac{P_i}{P_c} = 0.9^2 = 0.81$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-056",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "출력 20[kW]인 직류 발전기의 효율이 80[%]이면 전 손실은 약 몇 [kW]인가?",
+    "options": [
+      "0.8",
+      "1.25",
+      "5",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "효율 $\\eta = \\frac{P}{P + P_l} = 0.8$에서 $P + P_l = 25[\\mathrm{kW}]$이므로 손실 $P_l = 5[\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-057",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 전동기의 규약 효율을 나타낸 식으로 옳은 것은?",
+    "options": [
+      "$\\frac{\\text{출력}}{\\text{입력}} \\times 100[\\%]$",
+      "$\\frac{\\text{입력}}{\\text{입력}+\\text{손실}} \\times 100[\\%]$",
+      "$\\frac{\\text{출력}}{\\text{출력}+\\text{손실}} \\times 100[\\%]$",
+      "$\\frac{\\text{입력}-\\text{손실}}{\\text{입력}} \\times 100[\\%]$"
+    ],
+    "answer": 4,
+    "explanation": "전동기의 규약 효율은 $\\frac{\\text{입력}-\\text{손실}}{\\text{입력}} \\times 100[\\%]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-058",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류 발전기를 3상 유도 전동기에서 구동하고 있다. 이 발전기에 55[kW]의 부하를 걸 때 전동기의 전류는 약 몇 [A]인가? (단, 발전기의 효율은 88[%], 전동기의 단자 전압은 400[V], 전동기의 효율은 88[%], 전동기의 역률은 82[%]로 한다.)",
+    "options": [
+      "125",
+      "225",
+      "325",
+      "425"
+    ],
+    "answer": 1,
+    "explanation": "$I = \\frac{55 \\times 10^3 / 0.88}{\\sqrt{3} \\times 400 \\times 0.82 \\times 0.88} \\approx 125[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-059",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류 발전기에 직결한 3상 유도 전동기가 있다. 발전기의 부하 100[kW], 효율 90[%]이며 전동기 단자 전압 3,300[V], 효율 90[%], 역률 90[%]이다. 전동기에 흘러들어가는 전류는 약 몇 [A]인가?",
+    "options": [
+      "2.4",
+      "4.8",
+      "19",
+      "24"
+    ],
+    "answer": 4,
+    "explanation": "$I = \\frac{100 \\times 10^3 / 0.9}{\\sqrt{3} \\times 3,300 \\times 0.9 \\times 0.9} \\approx 24[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-060",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류 분권 전동기의 기동 시에 정격전압을 공급하면 전기자 전류가 많이 흐르다가 회전 속도가 점점 증가함에 따라 전기자 전류가 감소하는 원인은?",
+    "options": [
+      "전기자 반작용의 증가",
+      "전기자 권선의 저항 증가",
+      "브러시의 접촉 저항 증가",
+      "전동기의 역기전력 상승"
+    ],
+    "answer": 4,
+    "explanation": "회전 속도가 증가하면 역기전력 $E$가 커져 전기자 전류 $I_a = \\frac{V - E}{R_a}$가 감소한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-061",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류기의 온도 상승 시험 방법 중 반환 부하법의 종류가 아닌 것은?",
+    "options": [
+      "카프법",
+      "홉킨슨법",
+      "스코트법",
+      "블론델법"
+    ],
+    "answer": 3,
+    "explanation": "반환 부하법에는 카프법, 홉킨슨법, 블론델법이 있다. 스코트법은 3상→2상 변환 변압기 결선이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-062",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "대형 직류 전동기의 토크를 측정하는 데 가장 적당한 방법은?",
+    "options": [
+      "전기 동력계",
+      "와전류 제동기",
+      "프로니 브레이크법",
+      "앰플리다인"
+    ],
+    "answer": 1,
+    "explanation": "대형 직류 전동기의 출력 및 토크 측정에는 전기 동력계가 가장 적합하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-063",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "우리나라 발전소에 설치되어 3상 교류를 발생하는 발전기는?",
+    "options": [
+      "동기 발전기",
+      "분권 발전기",
+      "직권 발전기",
+      "복권 발전기"
+    ],
+    "answer": 1,
+    "explanation": "발전소의 3상 교류 발전기는 동기 속도로 회전하는 동기 발전기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-064",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기의 구동 설비에서 계자 권선에 직류 전류를 공급하기 위해 함께 설치하는 기기는?",
+    "options": [
+      "전동기",
+      "여자기",
+      "원동기",
+      "제동기"
+    ],
+    "answer": 2,
+    "explanation": "여자기(exciter)는 동기 발전기의 계자 권선에 직류 여자 전류를 공급한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-065",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "회전 계자형 동기 발전기에 대한 설명으로 틀린 것은?",
+    "options": [
+      "전기자 권선은 전압이 높고 결선이 복잡하다.",
+      "대용량의 경우에도 전류는 작다.",
+      "계자 회로는 직류의 저압 회로이며 소요 전력도 적다.",
+      "계자극은 기계적으로 튼튼하게 만들기 쉽다."
+    ],
+    "answer": 2,
+    "explanation": "대용량 동기 발전기는 전기자측이 고전압·대전류이므로 고정자(전기자)를 고정하고 회전자(계자)를 회전시키는 회전 계자형을 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-066",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "수백~20,000[Hz] 정도의 고주파 발전기에 쓰이는 회전자형은?",
+    "options": [
+      "농형",
+      "유도자형",
+      "회전 전기자형",
+      "회전 계자형"
+    ],
+    "answer": 2,
+    "explanation": "유도자형 동기 발전기는 전기자와 계자를 모두 고정시키고 철심 유도자만 고속 회전시켜 고주파를 얻는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-067",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기에서 동기 속도와 극수와의 관계를 나타낸 그래프는?",
+    "options": [
+      "직선 비례",
+      "반비례 곡선",
+      "일정함",
+      "제곱 비례"
+    ],
+    "answer": 2,
+    "explanation": "동기 속도 $N_s = \\frac{120f}{P}$이므로 극수 $P$에 반비례하는 곡선이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-067.webp"
+  },
+  {
+    "id": "MA-068",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기에서 전기자 권선과 계자 권선이 모두 고정되고 유도자가 회전하는 것은?",
+    "options": [
+      "수차 발전기",
+      "고주파 발전기",
+      "터빈 발전기",
+      "엔진 발전기"
+    ],
+    "answer": 2,
+    "explanation": "유도자형 발전기는 주로 고주파 발전기로 사용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-069",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "터빈 발전기의 냉각을 수소 냉각 방식으로 하는 이유로 틀린 것은?",
+    "options": [
+      "풍손이 공기 냉각 시의 약 1/10로 줄어든다.",
+      "열전도율이 좋고 가스 냉각기의 크기가 작아진다.",
+      "절연물의 산화 작용이 없으므로 절연 열화가 작아서 수명이 길다.",
+      "반폐형으로 하기 때문에 이물질의 침입이 없고 소음이 감소한다."
+    ],
+    "answer": 4,
+    "explanation": "수소 가스의 폭발 및 누설을 방지하기 위해 전폐형 구조로 제작한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-070",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "12극의 3상 동기 발전기가 있다. 기계각 15°에 대응하는 전기각은?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기각 $\\theta_e = \\frac{P}{2} \\theta_m = \\frac{12}{2} \\times 15^\\circ = 90^\\circ$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-071",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기의 전기자 권선을 분포권으로 하면 어떻게 되는가?",
+    "options": [
+      "난조를 방지한다.",
+      "기전력의 파형이 좋아진다.",
+      "권선의 리액턴스가 커진다.",
+      "집중권에 비하여 합성 유기기전력이 증가한다."
+    ],
+    "answer": 2,
+    "explanation": "분포권을 사용하면 고조파가 억제되어 기전력의 파형이 정현파에 가까워진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-072",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "슬롯수 36의 고정자 철심이 있다. 여기에 3상 4극의 2층권으로 권선할 때 매극 매상의 슬롯수와 코일수는?",
+    "options": [
+      "3과 18",
+      "9와 36",
+      "3과 36",
+      "8과 18"
+    ],
+    "answer": 3,
+    "explanation": "매극 매상 슬롯수 $q = \\frac{36}{4 \\times 3} = 3$, 2층권이므로 코일수는 슬롯수와 같은 36이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-073",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "3상 동기 발전기의 매극 매상의 슬롯수를 3이라 할 때, 분포권 계수는?",
+    "options": [
+      "$6\\sin(\\pi/18)$",
+      "$3\\sin(\\pi/36)$",
+      "$\\frac{1}{6\\sin(\\pi/18)}$",
+      "$\\frac{1}{12\\sin(\\pi/36)}$"
+    ],
+    "answer": 3,
+    "explanation": "$k_d = \\frac{\\sin(\\pi/2m)}{q\\sin(\\pi/2mq)} = \\frac{\\sin 30^\\circ}{3\\sin 10^\\circ} = \\frac{1}{6\\sin(\\pi/18)}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-074",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "동기기의 전기자 권선이 매극 매상당 슬롯수가 4, 상수가 3인 권선의 분포 계수는? (단, sin7.5°=0.1305)",
+    "options": [
+      "0.487",
+      "0.844",
+      "0.866",
+      "0.958"
+    ],
+    "answer": 4,
+    "explanation": "$k_d = \\frac{\\sin 30^\\circ}{4\\sin 7.5^\\circ} = \\frac{0.5}{4 \\times 0.1305} \\approx 0.958$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-075",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기기의 권선법 중 기전력의 파형이 좋게 되는 권선법은?",
+    "options": [
+      "단절권, 분포권",
+      "단절권, 집중권",
+      "전절권, 집중권",
+      "전절권, 2층권"
+    ],
+    "answer": 1,
+    "explanation": "고조파를 억제하여 파형을 개선하는 권선법은 단절권과 분포권이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-076",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기 단절권의 특징이 아닌 것은?",
+    "options": [
+      "코일 간격이 극 간격보다 작다.",
+      "전절권에 비해 합성 유기기전력이 증가한다.",
+      "전절권에 비해 코일 단이 짧게 되므로 재료가 절약된다.",
+      "고조파를 제거해서 전절권에 비해 기전력의 파형이 좋아진다."
+    ],
+    "answer": 2,
+    "explanation": "단절권을 사용하면 단절권 계수가 1보다 작아지므로 합성 유기기전력은 전절권보다 감소한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-077",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "3상 동기 발전기에서 1상의 권선을 서로 똑같은 2조로 나누어서 그 1조의 권선 전압을 E[V], 각 권선의 전류를 I[A]라 하고, 지그재그 Y형으로 결선하는 경우 선간 전압, 선전류 및 피상 전력은?",
+    "options": [
+      "3E, I, 5.2EI",
+      "$\\sqrt{3}E$, 2I, 6EI",
+      "E, $2\\sqrt{3}I$, 6EI",
+      "$\\sqrt{3}E$, $\\sqrt{3}I$, 5.2EI"
+    ],
+    "answer": 1,
+    "explanation": "상전압이 $\\sqrt{3}E$이므로 선간전압은 $3E$, 선전류는 $I$, 피상전력은 $\\sqrt{3} \\times 3E \\times I \\approx 5.2EI$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-078",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "6극 60[Hz] Y결선 3상 동기 발전기의 극당 자속이 0.16[Wb], 회전수 1,200[rpm], 1상의 권수 186, 권선 계수 0.96이면 단자 전압[V]은?",
+    "options": [
+      "13,183",
+      "12,254",
+      "26,366",
+      "27,456"
+    ],
+    "answer": 1,
+    "explanation": "$V = \\sqrt{3} \\times 4.44 \\times 0.96 \\times 60 \\times 0.16 \\times 186 \\approx 13,183[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-079",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기에서 유기기전력과 전기자 전류가 동상인 경우의 전기자 반작용은?",
+    "options": [
+      "교차 자화 작용",
+      "증자 작용",
+      "감자 작용",
+      "직축 반작용"
+    ],
+    "answer": 1,
+    "explanation": "동상일 때는 교차 자화 작용(횡축 반작용)이 발생한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-080",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기기의 전기자 저항을 $r$, 전기자 반작용 리액턴스를 $X_a$, 누설 리액턴스를 $X_l$이라고 하면 동기 임피던스를 표시하는 식은?",
+    "options": [
+      "$\\sqrt{r^2 + (X_a/X_l)^2}$",
+      "$\\sqrt{r^2 + X_l^2}$",
+      "$\\sqrt{r^2 + X_a^2}$",
+      "$\\sqrt{r^2 + (X_a + X_l)^2}$"
+    ],
+    "answer": 4,
+    "explanation": "동기 리액턴스 $X_s = X_a + X_l$이므로 동기 임피던스 $Z_s = \\sqrt{r^2 + (X_a + X_l)^2}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-081",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "돌극형 동기 발전기의 특성이 아닌 것은?",
+    "options": [
+      "직축 리액턴스 및 횡축 리액턴스의 값이 다르다.",
+      "내부 유기기전력과 관계없는 토크가 존재한다.",
+      "최대 출력의 출력각이 90°이다.",
+      "리액션 토크가 존재한다."
+    ],
+    "answer": 3,
+    "explanation": "돌극형 동기 발전기는 리액션 토크 성분($\\sin 2\\delta$) 때문에 최대 출력각이 약 60° 부근에서 나타난다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-081.webp"
+  },
+  {
+    "id": "MA-082",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "비철극형 3상 동기 발전기의 동기 리액턴스 $X_s=10[\\Omega]$, 유도기전력 $E=6,000[\\mathrm{V}]$, 단자 전압 $V=5,000[\\mathrm{V}]$, 부하각 $\\delta=30^\\circ$일 때 출력은 몇 [kW]인가?",
+    "options": [
+      "1,500",
+      "3,500",
+      "4,500",
+      "5,500"
+    ],
+    "answer": 3,
+    "explanation": "$P_3 = 3\\frac{EV}{X_s}\\sin\\delta = 3 \\times \\frac{6000 \\times 5000}{10} \\times 0.5 \\times 10^{-3} = 4,500[\\mathrm{kW}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-083",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "돌극형 동기 발전기에서 직축 동기 리액턴스를 $X_d$, 횡축 동기 리액턴스를 $X_q$라 할 때의 관계는?",
+    "options": [
+      "$X_d < X_q$",
+      "$X_d > X_q$",
+      "$X_d = X_q$",
+      "$X_d \\ll X_q$"
+    ],
+    "answer": 2,
+    "explanation": "돌극형은 공극이 짧은 직축의 리액턴스 $X_d$가 횡축 리액턴스 $X_q$보다 크다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-084",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "비돌극형 동기 발전기 한 상의 단자 전압을 $V$, 유기기전력을 $E$, 동기 리액턴스를 $X_s$, 전기자 저항을 무시할 때 한 상의 최대 출력[W]은?",
+    "options": [
+      "$\\frac{EV}{X_s}$",
+      "$\\frac{3EV}{X_s}$",
+      "$\\frac{E^2V}{X_s}\\sin\\delta$",
+      "$\\frac{EV^2}{X_s}\\sin\\delta$"
+    ],
+    "answer": 1,
+    "explanation": "부하각 $\\delta=90^\\circ$일 때 최대 출력 $P_m = \\frac{EV}{X_s}[\\mathrm{W}]$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-085",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "동기 리액턴스 $X_s=10[\\Omega]$, 3상 중 1상의 유도기전력 $E=6,400[\\mathrm{V}]$, 단자 전압 $V=4,000[\\mathrm{V}]$, 부하각 $\\delta=30^\\circ$이다. 비철극기 3상 동기 발전기의 출력은 약 몇 [kW]인가?",
+    "options": [
+      "1,280",
+      "3,840",
+      "5,560",
+      "6,650"
+    ],
+    "answer": 2,
+    "explanation": "$P_3 = 3 \\times \\frac{6400 \\times 4000}{10} \\times 0.5 \\times 10^{-3} = 3,840[\\mathrm{kW}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-086",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "원통형 회전자를 가진 동기 발전기는 부하각 $\\delta$가 몇 도일 때 최대 출력을 낼 수 있는가?",
+    "options": [
+      "0°",
+      "30°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "원통형(비돌극형) 동기 발전기는 $\\delta = 90^\\circ$에서 최대 출력을 낸다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-087",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기의 단락비를 계산하는 데 필요한 시험은?",
+    "options": [
+      "부하 시험과 돌발 단락 시험",
+      "단상 단락 시험과 3상 단락 시험",
+      "무부하 포화 시험과 3상 단락 시험",
+      "정상, 역상, 영상 리액턴스의 측정 시험"
+    ],
+    "answer": 3,
+    "explanation": "단락비 $K_s = \\frac{I_{f0}}{I_{fs}}$를 구하기 위해 무부하 포화 시험과 3상 단락 시험을 실시한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-087.webp"
+  },
+  {
+    "id": "MA-088",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "정격출력 5,000[kVA], 정격전압 3.3[kV], 동기 임피던스가 매상 1.8[Ω]인 3상 동기 발전기의 단락비는 약 얼마인가?",
+    "options": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4"
+    ],
+    "answer": 2,
+    "explanation": "$K_s = \\frac{10^3 V^2}{P_n Z_s} = \\frac{1000 \\times 3.3^2}{5000 \\times 1.8} \\approx 1.21$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-089",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "동기 발전기의 단락비가 1.2이면 이 발전기의 동기 임피던스[p.u]는?",
+    "options": [
+      "0.12",
+      "0.25",
+      "0.52",
+      "0.83"
+    ],
+    "answer": 4,
+    "explanation": "$Z_s'[\\mathrm{pu}] = \\frac{1}{K_s} = \\frac{1}{1.2} \\approx 0.83[\\mathrm{pu}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-090",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "10,000[kVA], 6,000[V], 60[Hz], 24극, 단락비 1.2인 3상 동기 발전기의 동기 임피던스[Ω]는?",
+    "options": [
+      "1",
+      "3",
+      "10",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "$Z_s = \\frac{10^3 V^2}{P_n K_s} = \\frac{1000 \\times 6^2}{10000 \\times 1.2} = 3[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-091",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단락비가 큰 동기기에 대한 설명으로 옳은 것은?",
+    "options": [
+      "안정도가 높다.",
+      "기계가 소형이다.",
+      "전압변동률이 크다.",
+      "전기자 반작용이 크다."
+    ],
+    "answer": 1,
+    "explanation": "단락비가 크면 동기 임피던스와 전압변동률이 작고, 과부하 내량 및 안정도가 높다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-092",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기에서 무부하 정격전압일 때의 여자 전류를 $I_{f0}$, 3상 단락 정격전류에 대한 여자 전류를 $I_{fs}$라 하면 단락비 $K_s$는?",
+    "options": [
+      "$\\frac{I_{fs}}{I_{f0}}$",
+      "$\\frac{I_{f0}}{I_{fs}}$",
+      "$\\frac{I_{fs}}{I_{f1}}$",
+      "$\\frac{I_{f1}}{I_{fs}}$"
+    ],
+    "answer": 2,
+    "explanation": "단락비 $K_s = \\frac{I_{f0}}{I_{fs}}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-093",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기의 자기 여자 현상 방지법이 아닌 것은?",
+    "options": [
+      "수전단에 리액턴스를 병렬로 접속한다.",
+      "발전기 2대 또는 3대를 병렬로 모선에 접속한다.",
+      "송전 선로의 수전단에 변압기를 접속한다.",
+      "단락비가 작은 발전기로 충전한다."
+    ],
+    "answer": 4,
+    "explanation": "자기 여자 현상을 방지하려면 단락비가 큰 발전기를 사용해야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-094",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "무부하의 장거리 송전 선로에서 자기 여자 현상을 방지하기 위해 동기 조상기를 사용할 때 계자 전류는 어떻게 하는가?",
+    "options": [
+      "계자 전류를 0으로 한다.",
+      "부족 여자로 한다.",
+      "과여자로 한다.",
+      "역률이 1인 상태에서 일정하게 한다."
+    ],
+    "answer": 2,
+    "explanation": "충전 전류(진상)를 상쇄하기 위해 리액터로 작용하는 부족 여자로 운전한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-095",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기를 병렬 운전하는 데 필요하지 않은 조건은?",
+    "options": [
+      "기전력의 용량이 같을 것",
+      "기전력의 파형이 같을 것",
+      "기전력의 크기가 같을 것",
+      "기전력의 주파수가 같을 것"
+    ],
+    "answer": 1,
+    "explanation": "동기 발전기 병렬 운전 조건은 기전력의 크기, 위상, 주파수, 파형, 상회전 방향이 같아야 하며 용량은 달라도 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-096",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "병렬 운전을 하고 있는 두 대의 3상 동기 발전기 사이에 무효 순환 전류가 흐르는 경우는?",
+    "options": [
+      "여자 전류의 변화",
+      "부하의 증가",
+      "부하의 감소",
+      "원동기 출력 변화"
+    ],
+    "answer": 1,
+    "explanation": "여자 전류가 변해 기전력 크기에 차이가 생기면 무효 순환 전류가 흐른다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-097",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기의 병렬 운전 중 위상차가 생기면 어떤 현상이 발생하는가?",
+    "options": [
+      "무효 횡류가 흐른다.",
+      "무효 전력이 생긴다.",
+      "유효 횡류가 흐른다.",
+      "출력이 요동하고 권선이 가열된다."
+    ],
+    "answer": 3,
+    "explanation": "기전력의 위상차가 생기면 유효 횡류(동기화 전류)가 흘러 위상을 맞춘다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-098",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도기전력의 크기가 서로 같은 A, B 2대의 동기 발전기를 병렬 운전할 때, A 발전기의 유기기전력 위상이 B보다 앞설 때 발생하는 현상이 아닌 것은?",
+    "options": [
+      "동기화력이 발생한다.",
+      "고조파 무효 순환 전류가 발생된다.",
+      "유효 전류인 동기화 전류가 발생된다.",
+      "전기자 동손을 증가시키며 과열의 원인이 된다."
+    ],
+    "answer": 2,
+    "explanation": "위상차에 의해 발생하는 것은 유효 순환 전류(동기화 전류)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-099",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "8극, 900[rpm] 동기 발전기와 병렬 운전하는 6극 동기 발전기의 회전수는 몇 [rpm]인가?",
+    "options": [
+      "900",
+      "1,000",
+      "1,200",
+      "1,400"
+    ],
+    "answer": 3,
+    "explanation": "주파수 $f = \\frac{8 \\times 900}{120} = 60[\\mathrm{Hz}]$이므로 6극기의 회전수 $N = \\frac{120 \\times 60}{6} = 1,200[\\mathrm{rpm}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-100",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기의 병렬 운전 중 여자 전류를 증가시키면 그 발전기는?",
+    "options": [
+      "전압이 높아진다.",
+      "출력이 커진다.",
+      "역률이 좋아진다.",
+      "역률이 나빠진다."
+    ],
+    "answer": 4,
+    "explanation": "여자 전류를 증가시키면 지상 무효 전류가 증가해 해당 발전기의 역률이 나빠진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+][
+  {
+    "id": "MA-101",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "병렬 운전 중인 A, B 두 동기 발전기 중에서 A 발전기의 여자를 B 발전기보다 강하게 하였을 경우 B 발전기는?",
+    "options": [
+      "90° 앞선 전류가 흐른다.",
+      "90° 뒤진 전류가 흐른다.",
+      "동기화 전류가 흐른다.",
+      "부하 전류가 증가한다."
+    ],
+    "answer": 1,
+    "explanation": "A 발전기의 여자를 강하게 하면 A에는 90° 뒤진(지상) 전류가 흐르고, 상대적으로 약한 B에는 90° 앞선(진상) 무효 순환 전류가 흐른다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-102",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "기전력(1상)이 $E_0$이고 동기 임피던스(1상)가 $Z_s$인 2대의 3상 동기 발전기를 무부하로 병렬 운전시킬 때 위상차 $\\delta_s$가 있으면 1상당 수수 전력[W]은?",
+    "options": [
+      "$\\frac{E_0}{Z_s}\\sin\\delta_s$",
+      "$\\frac{E_0}{Z_s}\\cos\\delta_s$",
+      "$\\frac{E_0^2}{2Z_s}\\sin\\delta_s$",
+      "$\\frac{E_0^2}{2Z_s}\\cos\\delta_s$"
+    ],
+    "answer": 3,
+    "explanation": "동기화 전류 $I_s = \\frac{E_0}{Z_s}\\sin\\frac{\\delta_s}{2}$이므로 수수 전력 $P = E_0 I_s \\cos\\frac{\\delta_s}{2} = \\frac{E_0^2}{2Z_s}\\sin\\delta_s [\\mathrm{W}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-103",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기의 돌발 단락 시 발생되는 현상으로 틀린 것은?",
+    "options": [
+      "큰 과도 전류가 흘러 권선 소손",
+      "단락 전류는 전기자 저항으로 제한",
+      "코일 상호간 큰 전자력에 의한 코일 파손",
+      "큰 단락 전류 후 점차 감소하여 지속 단락 전류 유지"
+    ],
+    "answer": 2,
+    "explanation": "돌발 단락 시 초기 단락 전류는 주로 누설 리액턴스($x_l$)로 제한되며, 이후 반작용 리액턴스가 더해져 지속 단락 전류로 줄어든다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-104",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "정격 출력 10,000[kVA], 정격전압 6,600[V], 정격 역률 0.6인 3상 동기 발전기가 있다. 동기 리액턴스 0.6[p.u]인 경우의 전압변동률[%]은?",
+    "options": [
+      "21",
+      "31",
+      "40",
+      "52"
+    ],
+    "answer": 4,
+    "explanation": "$e = \\sqrt{0.6^2 + (0.8 + 0.6)^2} = 1.52[\\mathrm{p.u}]$이므로 전압변동률 $\\varepsilon = (1.52 - 1) \\times 100 = 52[\\%]$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-104.webp"
+  },
+  {
+    "id": "MA-105",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "부하 급변 시 부하각과 부하 속도가 진동하는 난조 현상을 일으키는 원인이 아닌 것은?",
+    "options": [
+      "원동기의 조속기 감도가 너무 예민한 경우",
+      "자속의 분포가 기울어져 자속의 크기가 감소한 경우",
+      "전기자 회로의 저항이 너무 큰 경우",
+      "원동기의 토크에 고조파가 포함된 경우"
+    ],
+    "answer": 2,
+    "explanation": "자속 분포 왜곡은 전기자 반작용에 의한 현상이며, 난조의 직접 원인이 아니다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-106",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 발전기에 설치된 제동 권선의 효과로 틀린 것은?",
+    "options": [
+      "난조 방지",
+      "과부하 내량의 증대",
+      "송전선의 불평형 단락 시 이상 전압 방지",
+      "불평형 부하 시 전류·전압 파형의 개선"
+    ],
+    "answer": 2,
+    "explanation": "제동 권선은 난조 방지, 이상 전압 억제, 파형 개선, 기동 토크 발생 등의 효과가 있으나 과부하 내량 증대와는 무관하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-107",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기기의 안정도를 증진시키는 방법이 아닌 것은?",
+    "options": [
+      "단락비를 크게 할 것",
+      "속응 여자 방식을 채용할 것",
+      "정상 리액턴스를 크게 할 것",
+      "영상 및 역상 임피던스를 크게 할 것"
+    ],
+    "answer": 3,
+    "explanation": "동기기의 안정도를 높이려면 정상(동기) 리액턴스를 작게 해야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-108",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기에 대한 설명으로 옳은 것은?",
+    "options": [
+      "기동 토크가 크다.",
+      "역률 조정을 할 수 있다.",
+      "가변속 전동기로서 다양하게 응용된다.",
+      "공극이 매우 작아 설치 및 보수가 어렵다."
+    ],
+    "answer": 2,
+    "explanation": "동기 전동기는 여자 전류를 조정하여 진상·지상 및 역률 1로 운전할 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-109",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기의 기동법 중 자기동법에서 계자 권선을 저항을 통해서 단락시키는 이유는?",
+    "options": [
+      "기동이 쉽다.",
+      "기동 권선으로 이용한다.",
+      "고전압의 유도를 방지한다.",
+      "전기자 반작용을 방지한다."
+    ],
+    "answer": 3,
+    "explanation": "기동 시 계자 회로를 개방하면 고정자 회전 자계에 의해 계자 권선에 고전압이 유도되어 절연이 파괴될 수 있으므로 저항으로 단락시킨다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-110",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기에 대한 설명으로 틀린 것은?",
+    "options": [
+      "동기 전동기는 주로 회전 계자형이다.",
+      "동기 전동기는 무효 전력을 공급할 수 있다.",
+      "동기 전동기는 제동 권선을 이용한 기동법이 일반적으로 많이 사용된다.",
+      "3상 동기 전동기의 회전 방향을 바꾸려면 계자 권선 전류의 방향을 반대로 한다."
+    ],
+    "answer": 4,
+    "explanation": "3상 동기 전동기의 회전 방향을 바꾸려면 고정자(전기자) 3선 중 2선의 접속을 서로 바꾼다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-111",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "다음 전동기 중 역률이 가장 좋은 전동기는?",
+    "options": [
+      "동기 전동기",
+      "반발 기동 전동기",
+      "농형 유도 전동기",
+      "교류 정류자 전동기"
+    ],
+    "answer": 1,
+    "explanation": "동기 전동기는 여자 전류 조정으로 역률을 1로 운전할 수 있어 역률이 가장 우수하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-112",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기에서 전기자 반작용을 설명한 것 중 옳은 것은?",
+    "options": [
+      "공급 전압보다 앞선 전류는 감자 작용을 한다.",
+      "공급 전압보다 뒤진 전류는 감자 작용을 한다.",
+      "공급 전압보다 앞선 전류는 교차 자화 작용을 한다.",
+      "공급 전압보다 뒤진 전류는 교차 자화 작용을 한다."
+    ],
+    "answer": 1,
+    "explanation": "동기 전동기의 전기자 반작용은 발전기와 반대이므로, 앞선 전류는 감자 작용, 뒤진 전류는 증자 작용을 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-113",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기의 위상 특성 곡선(V곡선)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "출력을 일정하게 유지할 때 부하 전류와 전기자 전류의 관계를 나타낸 곡선",
+      "역률을 일정하게 유지할 때 계자 전류와 전기자 전류의 관계를 나타낸 곡선",
+      "계자 전류를 일정하게 유지할 때 전기자 전류와 출력 사이의 관계를 나타낸 곡선",
+      "공급 전압 V와 부하가 일정할 때 계자 전류의 변화에 대한 전기자 전류의 변화를 나타낸 곡선"
+    ],
+    "answer": 4,
+    "explanation": "V곡선은 공급 전압과 부하(출력)가 일정할 때 계자 전류($I_f$) 변화에 따른 전기자 전류($I_a$)의 변화를 나타낸다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-114",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기의 위상 특성 곡선을 나타낸 것은? (단, P: 출력, $I_f$: 계자 전류, $I_a$: 전기자 전류)",
+    "options": [
+      "$I_f - I_a$ 곡선, P는 일정",
+      "$P - I_a$ 곡선, $I_f$는 일정",
+      "$P - I_f$ 곡선, $I_a$는 일정",
+      "$I_f - I_a$ 곡선, $\\cos\\phi$는 일정"
+    ],
+    "answer": 1,
+    "explanation": "출력 P와 전압이 일정할 때의 $I_f - I_a$ 곡선이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-115",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기의 위상 특성 곡선에서 공급 전압 및 부하를 일정하게 유지하면서 여자 전류를 변화시키면?",
+    "options": [
+      "속도가 변한다.",
+      "토크가 변한다.",
+      "전기자 전류가 변하고 역률이 변한다.",
+      "별다른 변화가 없다."
+    ],
+    "answer": 3,
+    "explanation": "동기 속도는 주파수와 극수에 의해 일정하며, 여자 전류를 바꾸면 전기자 전류와 역률이 변한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-116",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "역률 1로 운전하고 있는 동기 조상기의 여자 전류를 증가시키면 이 전동기는 어떻게 되는가?",
+    "options": [
+      "역률은 앞서고, 전기자 전류는 증가한다.",
+      "역률은 앞서고, 전기자 전류는 감소한다.",
+      "역률은 뒤지고, 전기자 전류는 증가한다.",
+      "역률은 뒤지고, 전기자 전류는 감소한다."
+    ],
+    "answer": 1,
+    "explanation": "과여자 시 진상 전류가 흘러 콘덴서로 작용하며, 역률 1에서 최소였던 전기자 전류는 증가한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-117",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기에 일정한 부하를 걸고 계자 전류를 0[A]에서 계속 증가시킬 때 옳은 것은?",
+    "options": [
+      "$I_a$는 증가하다가 감소한다.",
+      "$I_a$가 최소일 때 역률이 1이다.",
+      "$I_a$가 감소 상태일 때 앞선 역률이다.",
+      "$I_a$가 증가 상태일 때 뒤진 역률이다."
+    ],
+    "answer": 2,
+    "explanation": "V곡선의 최저점($I_a$ 최소)에서 역률이 1이 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-118",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 조상기의 계자를 과여자로 해서 운전할 경우 틀린 것은?",
+    "options": [
+      "콘덴서로 작용한다.",
+      "위상이 뒤진 전류가 흐른다.",
+      "송전선의 역률을 좋게 한다.",
+      "송전선의 전압강하를 감소시킨다."
+    ],
+    "answer": 2,
+    "explanation": "과여자 운전 시 전압보다 위상이 앞선(진상) 전류가 흘러 콘덴서로 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-119",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 조상기의 여자 전류를 줄이면?",
+    "options": [
+      "콘덴서로 작용",
+      "리액터로 작용",
+      "진상 전류로 됨",
+      "저항손의 보상"
+    ],
+    "answer": 2,
+    "explanation": "부족 여자로 운전하면 지상 전류가 흘러 리액터(분로 리액터)로 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-120",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 조상기의 회전수는 무엇에 의하여 결정되는가?",
+    "options": [
+      "효율",
+      "역률",
+      "토크 속도",
+      "$N_s = \\frac{120f}{P}$의 속도"
+    ],
+    "answer": 4,
+    "explanation": "동기 조상기는 무부하 동기 전동기이므로 항상 동기 속도 $N_s = \\frac{120f}{P}$로 회전한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-121",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 조상기의 구조상 특징으로 틀린 것은?",
+    "options": [
+      "고정자는 수차 발전기와 같다.",
+      "안전 운전용 제동 권선이 설치된다.",
+      "계자 코일이나 자극이 대단히 크다.",
+      "전동기 축은 동력을 전달하는 관계로 비교적 굵다."
+    ],
+    "answer": 4,
+    "explanation": "기계적 동력을 전달하지 않으므로 회전축을 굵게 할 필요가 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-122",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 성층 철심 강판 재료의 규소 함유량은 대략 몇 [%]인가?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "변압기 철심은 약 4~4.5[%] 규소를 함유한 0.35[mm] 규소 강판을 성층한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-123",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "이상적인 변압기의 무부하에서 위상 관계로 옳은 것은?",
+    "options": [
+      "자속과 여자 전류는 동위상이다.",
+      "자속은 인가 전압보다 90° 앞선다.",
+      "인가 전압은 1차 유기기전력보다 90° 앞선다.",
+      "1차 유기기전력과 2차 유기기전력의 위상은 반대이다."
+    ],
+    "answer": 1,
+    "explanation": "이상적인 변압기는 철손이 없으므로 여자 전류와 자속이 동위상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-124",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "전력용 변압기에서 1차에 정현파 전압을 인가했을 때 2차에 정현파 전압이 유기되기 위해 여자 전류에 포함되는 주된 고조파는?",
+    "options": [
+      "제2고조파",
+      "제3고조파",
+      "제4고조파",
+      "제5고조파"
+    ],
+    "answer": 2,
+    "explanation": "철심의 히스테리시스 특성 때문에 여자 전류에는 제3고조파가 포함되어야 정현파 자속 및 기전력이 유지된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-125",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기에 있어서 부하와는 관계없이 자속만을 발생시키는 전류는?",
+    "options": [
+      "1차 전류",
+      "자화 전류",
+      "여자 전류",
+      "철손 전류"
+    ],
+    "answer": 2,
+    "explanation": "자속 형성만을 담당하는 무효 성분 전류를 자화 전류라고 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-126",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "1차 전압 3,300[V], 무부하 전류 0.15[A], 철손 330[W]인 단상 변압기의 자화 전류는 약 몇 [A]인가?",
+    "options": [
+      "0.112",
+      "0.145",
+      "0.181",
+      "0.231"
+    ],
+    "answer": 1,
+    "explanation": "$I_i = \\frac{330}{3300} = 0.1[\\mathrm{A}]$, $I_\\phi = \\sqrt{0.15^2 - 0.1^2} \\approx 0.112[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-127",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "권수비 $a=6600/220$, 60[Hz], 철심 단면적 0.02[$\\mathrm{m}^2$], 최대 자속밀도 1.2[$\\mathrm{Wb/m}^2$]일 때 1차 유기기전력은 약 몇 [V]인가?",
+    "options": [
+      "1,407",
+      "3,521",
+      "42,198",
+      "49,814"
+    ],
+    "answer": 3,
+    "explanation": "$E_1 = 4.44 f N_1 B_m S = 4.44 \\times 60 \\times 6600 \\times 1.2 \\times 0.02 \\approx 42,198[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-128",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단면적 10[$\\mathrm{cm}^2$] 철심에 200회 권선을 감고 60[Hz], 60[V]를 인가할 때 최대 자속밀도는 약 몇 [$\\mathrm{Wb/m}^2$]인가?",
+    "options": [
+      "$1.126 \\times 10^{-3}$",
+      "1.126",
+      "$2.252 \\times 10^{-3}$",
+      "2.252"
+    ],
+    "answer": 2,
+    "explanation": "$B_m = \\frac{60}{4.44 \\times 60 \\times 200 \\times 10 \\times 10^{-4}} \\approx 1.126[\\mathrm{Wb/m}^2]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-129",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 권수를 $N$이라고 할 때 누설 리액턴스는?",
+    "options": [
+      "$N$에 비례한다.",
+      "$N^2$에 비례한다.",
+      "$N$에 반비례한다.",
+      "$N^2$에 반비례한다."
+    ],
+    "answer": 2,
+    "explanation": "인덕턴스와 리액턴스는 권수 제곱($N^2$)에 비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-130",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기 여자 회로의 어드미턴스 $Y_0$를 구하는 식은?",
+    "options": [
+      "$\\frac{I_0}{V_1}$",
+      "$\\frac{I_i}{V_1}$",
+      "$\\frac{I_\\phi}{V_1}$",
+      "$\\frac{g_0}{V_1}$"
+    ],
+    "answer": 1,
+    "explanation": "여자 어드미턴스 $Y_0 = \\frac{I_0}{V_1}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-131",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "1차 전압 2,200[V], 무부하 전류 0.088[A], 철손 110[W]인 변압기의 자화 전류는 약 몇 [A]인가?",
+    "options": [
+      "0.055",
+      "0.038",
+      "0.072",
+      "0.088"
+    ],
+    "answer": 3,
+    "explanation": "$I_i = \\frac{110}{2200} = 0.05[\\mathrm{A}]$, $I_\\phi = \\sqrt{0.088^2 - 0.05^2} \\approx 0.072[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-132",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "1차 전압 6,600[V], 권수비 30인 단상 변압기로 전등 부하에 30[A]를 공급할 때 입력[kW]은? (단, 손실 무시)",
+    "options": [
+      "4.4",
+      "5.5",
+      "6.6",
+      "7.7"
+    ],
+    "answer": 3,
+    "explanation": "$I_1 = \\frac{30}{30} = 1[\\mathrm{A}]$, $P_1 = 6600 \\times 1 \\times 1 = 6.6[\\mathrm{kW}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-133",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "변압기 1차 환산 임피던스 484[Ω], 2차 환산 임피던스 1[Ω]이다. 2차 전압이 400[V]이면 1차 전압[V]은?",
+    "options": [
+      "8,800",
+      "6,000",
+      "3,000",
+      "1,500"
+    ],
+    "answer": 1,
+    "explanation": "$a = \\sqrt{484/1} = 22$이므로 $V_1 = 22 \\times 400 = 8,800[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-134",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "그림과 같은 변압기 회로에서 부하 $R_2=100[\\Omega]$에 공급되는 전력이 최대가 되는 권수비 $a$는? (단, $R_1=1000[\\Omega]$)",
+    "options": [
+      "$\\sqrt{5}$",
+      "$\\sqrt{10}$",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "최대 전력 전달 조건 $R_1 = a^2 R_2$에서 $a = \\sqrt{1000/100} = \\sqrt{10}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-134.webp"
+  },
+  {
+    "id": "MA-135",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 무부하 시험, 단락 시험에서 구할 수 없는 것은?",
+    "options": [
+      "철손",
+      "동손",
+      "절연 내력",
+      "전압변동률"
+    ],
+    "answer": 3,
+    "explanation": "절연 내력은 내전압(가압·유도·충격전압) 시험으로 확인한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-136",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 등가회로 구성에 필요한 시험이 아닌 것은?",
+    "options": [
+      "단락 시험",
+      "부하 시험",
+      "무부하 시험",
+      "권선 저항 측정"
+    ],
+    "answer": 2,
+    "explanation": "등가회로 정수는 무부하 시험, 단락 시험, 권선 저항 측정으로 구한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-137",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "3,000/200[V] 변압기의 1차 임피던스가 225[Ω]이면 2차 환산 임피던스는 몇 [Ω]인가?",
+    "options": [
+      "1.0",
+      "1.5",
+      "2.1",
+      "2.8"
+    ],
+    "answer": 1,
+    "explanation": "$a = 15$이므로 $Z_1' = \\frac{225}{15^2} = 1.0[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-138",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "역률 0.6에서 전압변동률이 최대인 변압기가 역률 1.0에서 전압변동률 3[%]일 때, 역률 0.8에서의 전압변동률[%]은?",
+    "options": [
+      "4.4",
+      "4.6",
+      "4.8",
+      "5.0"
+    ],
+    "answer": 3,
+    "explanation": "$p=3[\\%]$, $\\frac{p}{\\sqrt{p^2+q^2}}=0.6 \\Rightarrow q=4[\\%]$. $\\varepsilon = 3(0.8) + 4(0.6) = 4.8[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-139",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "역률 100[%]일 때의 전압변동률 $\\varepsilon$은?",
+    "options": [
+      "%저항 강하",
+      "%리액턴스 강하",
+      "%서셉턴스 강하",
+      "%임피던스 강하"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos\\theta=1, \\sin\\theta=0$이므로 $\\varepsilon = p$ (%저항 강하)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-140",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "변압기의 %저항 강하 3[%], %리액턴스 강하 4[%]일 때 뒤진 역률 80[%]의 전압변동률[%]은?",
+    "options": [
+      "2.5",
+      "3.4",
+      "4.8",
+      "-3.6"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon = 3(0.8) + 4(0.6) = 4.8[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-141",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "3[kVA], 3,000/200[V] 변압기의 단락 시험에서 동손이 150[W]이면 %저항 강하는 몇 [%]인가?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "$p = \\frac{150}{3000} \\times 100 = 5[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-142",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "변압기의 %저항 강하 3[%], %누설 리액턴스 강하 4[%]일 때 지상 역률 60[%]의 전압변동률[%]은?",
+    "options": [
+      "4.8",
+      "4",
+      "5",
+      "1.4"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon = 3(0.6) + 4(0.8) = 5[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-143",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "권수비 60인 단상 변압기의 전부하 2차 단자 전압 200[V], 전압변동률 3[%]일 때 1차 단자 전압[V]은?",
+    "options": [
+      "12,180",
+      "12,360",
+      "12,720",
+      "12,930"
+    ],
+    "answer": 2,
+    "explanation": "$V_1 = 60 \\times 200 \\times 1.03 = 12,360[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-144",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "10[kVA], 2,000/100[V] 변압기 1차 환산 등가 임피던스가 $6.2 + j7[\\Omega]$일 때 %임피던스 강하[%]는?",
+    "options": [
+      "약 9.4",
+      "약 8.35",
+      "약 6.75",
+      "약 2.3"
+    ],
+    "answer": 4,
+    "explanation": "$I_1 = 5[\\mathrm{A}]$, $\\%Z = \\frac{5\\sqrt{6.2^2+7^2}}{2000} \\times 100 \\approx 2.33[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-145",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "5[kVA], 3,300/210[V] 단상 변압기의 단락 시험에서 동손 150[W]일 때 %저항 강하[%]는?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "$p = \\frac{150}{5000} \\times 100 = 3[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-146",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 전압변동률에 대한 설명으로 틀린 것은?",
+    "options": [
+      "일반적으로 부하 변동에 대하여 2차 단자 전압의 변동이 작을수록 좋다.",
+      "전부하 시와 무부하 시의 2차 단자 전압이 서로 다른 정도를 표시하는 것이다.",
+      "인가 전압이 일정한 상태에서 무부하 2차 단자 전압에 반비례한다.",
+      "전압변동률은 전등의 광도, 수명, 전동기의 출력 등에 영향을 미친다."
+    ],
+    "answer": 3,
+    "explanation": "전압변동률은 2차 정격(전부하) 전압에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-147",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 %Z가 커지면 단락 전류는 어떻게 변화하는가?",
+    "options": [
+      "커진다.",
+      "변동없다.",
+      "작아진다.",
+      "무한대로 커진다."
+    ],
+    "answer": 3,
+    "explanation": "단락 전류 $I_s = \\frac{100}{\\%Z} I_n$이므로 %Z가 커지면 단락 전류는 작아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-148",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "임피던스 전압강하 5[%]인 변압기가 단락되었을 때 단락 전류는 정격전류의 몇 배인가?",
+    "options": [
+      "15배",
+      "20배",
+      "25배",
+      "30배"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{100}{5} = 20$배이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-149",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 전압변동률 계산에 필요한 수치를 얻기 위한 필수적인 시험은?",
+    "options": [
+      "단락 시험",
+      "내전압 시험",
+      "변압비 시험",
+      "온도 상승 시험"
+    ],
+    "answer": 1,
+    "explanation": "단락 시험에서 임피던스 전압과 동손을 구해 전압변동률을 산출한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-150",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기 단락 시험에서 변압기의 임피던스 전압이란?",
+    "options": [
+      "1차 전류가 여자 전류에 도달했을 때의 2차측 단자 전압",
+      "1차 전류가 정격전류에 도달했을 때의 2차측 단자 전압",
+      "1차 전류가 정격전류에 도달했을 때의 변압기 내의 전압강하",
+      "1차 전류가 2차 단락 전류에 도달했을 때의 변압기 내의 전압강하"
+    ],
+    "answer": 3,
+    "explanation": "2차 단락 상태에서 1차에 정격전류가 흐를 때의 인가 전압(내부 전압강하)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-151",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기유에 요구되는 특성으로 틀린 것은?",
+    "options": [
+      "점도가 클 것",
+      "응고점이 낮을 것",
+      "인화점이 높을 것",
+      "절연 내력이 클 것"
+    ],
+    "answer": 1,
+    "explanation": "냉각 순환을 원활하게 하려면 점도가 낮아야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-152",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기에서 콘서베이터의 용도는?",
+    "options": [
+      "통풍 장치",
+      "변압유의 열화 방지",
+      "강제 순환",
+      "코로나 방지"
+    ],
+    "answer": 2,
+    "explanation": "절연유의 팽창·수축 시 외부 공기 접촉 면적을 줄여 산화 및 열화를 방지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-153",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "일정 전압 및 파형에서 주파수가 상승하면 변압기 철손은 어떻게 변하는가?",
+    "options": [
+      "증가한다.",
+      "감소한다.",
+      "불변이다.",
+      "증가와 감소를 반복한다."
+    ],
+    "answer": 2,
+    "explanation": "전압 일정 시 와전류손은 일정하고 히스테리시스손은 주파수에 반비례하므로 전체 철손은 감소한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-154",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "6,600/220[V], 60[Hz], 와류손 720[W]인 변압기를 3,300[V], 50[Hz]에서 사용하면 와류손은 몇 [W]인가?",
+    "options": [
+      "120",
+      "150",
+      "180",
+      "200"
+    ],
+    "answer": 3,
+    "explanation": "$P_e \\propto V^2$이므로 $720 \\times (3300/6600)^2 = 180[\\mathrm{W}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-155",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "전부하 시 철손과 동손의 비가 1:2인 변압기의 효율이 최대인 부하율은 약 몇 [%]인가?",
+    "options": [
+      "50",
+      "60",
+      "70",
+      "80"
+    ],
+    "answer": 3,
+    "explanation": "$m = \\sqrt{1/2} \\approx 0.707$ (약 70[%])이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-156",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "철손 $P_i$, 전부하 동손 $P_c$일 때 정격 출력의 $1/m$ 부하 시 전 손실[kW]은?",
+    "options": [
+      "$(P_i+P_c)(1/m)^2$",
+      "$P_i(1/m)^2+P_c$",
+      "$P_i+P_c(1/m)^2$",
+      "$P_i+P_c(1/m)$"
+    ],
+    "answer": 3,
+    "explanation": "철손은 일정하고 동손은 부하율 제곱에 비례하므로 $P_i + (1/m)^2 P_c$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-157",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "3/4 부하에서 효율이 최대인 주상 변압기의 전부하 시 철손과 동손의 비는?",
+    "options": [
+      "8 : 4",
+      "4 : 8",
+      "9 : 16",
+      "16 : 9"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{P_i}{P_c} = (3/4)^2 = 9 : 16$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-158",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "210/105[V] 가극성 변압기의 고압측에 200[V]를 가하면 전압계의 지시는 몇 [V]인가?",
+    "options": [
+      "100",
+      "200",
+      "300",
+      "400"
+    ],
+    "answer": 3,
+    "explanation": "가극성이므로 $V = E_1 + E_2 = 200 + 100 = 300[\\mathrm{V}]$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-158.webp"
+  },
+  {
+    "id": "MA-159",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "전압비 30:1인 3상 변압기를 Y-Δ 결선하고 1차 선간전압 3,300[V]를 가할 때 2차 선간전압[V]은?",
+    "options": [
+      "63.5",
+      "110",
+      "173",
+      "190.5"
+    ],
+    "answer": 1,
+    "explanation": "$V_2 = \\frac{3300/\\sqrt{3}}{30} \\approx 63.5[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-160",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단상 변압기 3대를 Δ-Y 결선하고 1차 전압 $V_1$, 1차 전류 $I_1$일 때 2차 전압 $V_2$와 전류 $I_2$는?",
+    "options": [
+      "$\\sqrt{3}\\frac{V_1}{a}, \\sqrt{3}aI_1$",
+      "$V_1, \\frac{a}{\\sqrt{3}}I_1$",
+      "$\\sqrt{3}\\frac{V_1}{a}, \\frac{a}{\\sqrt{3}}I_1$",
+      "$\\frac{V_1}{a}, I_1$"
+    ],
+    "answer": 3,
+    "explanation": "$V_2 = \\sqrt{3}\\frac{V_1}{a}, I_2 = a\\frac{I_1}{\\sqrt{3}}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-161",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 1차 Y결선, 2차 Δ결선 시 1·2차 전압의 위상 변위는?",
+    "options": [
+      "0°",
+      "30°",
+      "45°",
+      "60°"
+    ],
+    "answer": 2,
+    "explanation": "Y-Δ 결선은 선간전압 사이에 30° 위상 변위가 발생한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-162",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "Δ-Y 결선 2차측 단상 전열기 소비전력이 15[kW]일 때, Δ-Δ로 바꾸면 소비전력[kW]은?",
+    "options": [
+      "5",
+      "12",
+      "15",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "전압이 $1/\\sqrt{3}$배가 되므로 소비전력은 $15 \\times (1/3) = 5[\\mathrm{kW}]$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-163",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 결선 방식에 대한 설명으로 틀린 것은?",
+    "options": [
+      "Δ-Δ 결선에서 1상분 고장 시 V결선 운전이 가능하다.",
+      "Y-Y 결선에서 중성점을 접지할 수 있다.",
+      "Y-Y 결선 중성점 접지 시 제5고조파가 흘러 통신 유도 장해를 일으킨다.",
+      "Y-Δ 결선에서 1상 고장 시 전원 공급이 불가능하다."
+    ],
+    "answer": 3,
+    "explanation": "Y-Y 결선 중성점 접지 시 대지를 귀로로 흐르는 고조파는 제3고조파이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-164",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "2대의 변압기로 V결선하여 3상 변압하는 경우 변압기 이용률은 약 몇 [%]인가?",
+    "options": [
+      "57.8",
+      "66.6",
+      "86.6",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "이용률 $= \\frac{\\sqrt{3}}{2} \\approx 86.6[\\%]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-165",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "Δ결선 변압기 1대 고장으로 V결선 운전 시 고장 전 전력의 약 몇 [%]를 공급할 수 있는가?",
+    "options": [
+      "81.6",
+      "75.0",
+      "66.7",
+      "57.7"
+    ],
+    "answer": 4,
+    "explanation": "출력비 $= \\frac{\\sqrt{3}}{3} \\approx 57.7[\\%]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-166",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 변압기의 병렬 운전 시 요구 사항으로 틀린 것은?",
+    "options": [
+      "극성이 같을 것",
+      "정격 출력이 같을 것",
+      "정격전압과 권수비가 같을 것",
+      "저항과 리액턴스의 비가 같을 것"
+    ],
+    "answer": 2,
+    "explanation": "정격 용량(출력)은 달라도 %임피던스가 같으면 병렬 운전이 가능하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-167",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 변압기를 병렬 운전하는 조건으로 틀린 것은?",
+    "options": [
+      "각 변압기의 극성이 같을 것",
+      "각 변압기의 %임피던스 강하가 같을 것",
+      "각 변압기의 1차 및 2차 정격전압과 변압비가 같을 것",
+      "각 변압기의 1차와 2차 선간전압의 위상 변위가 다를 것"
+    ],
+    "answer": 4,
+    "explanation": "1·2차 선간전압의 위상 변위가 같아야 병렬 운전이 가능하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-168",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 변압기를 병렬 운전할 경우 부하 전류의 분담은?",
+    "options": [
+      "용량에 비례하고 누설 임피던스에 비례",
+      "용량에 비례하고 누설 임피던스에 반비례",
+      "용량에 반비례하고 누설 리액턴스에 비례",
+      "용량에 반비례하고 누설 리액턴스의 제곱에 비례"
+    ],
+    "answer": 2,
+    "explanation": "부하 분담은 각 변압기 용량에 비례하고 누설 임피던스에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-169",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "A(400kVA, 2.4%), B(300kVA, 3.6%) 변압기를 병렬 운전할 때 걸 수 있는 최대 합성 부하 용량[kVA]은?",
+    "options": [
+      "550",
+      "600",
+      "650",
+      "700"
+    ],
+    "answer": 2,
+    "explanation": "$P_b = 300 \\times \\frac{2.4}{3.6} = 200[\\mathrm{kVA}]$이므로 합성 용량은 $400 + 200 = 600[\\mathrm{kVA}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-170",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 변압기의 병렬 운전 조건으로 틀린 것은?",
+    "options": [
+      "각 군의 임피던스가 용량에 비례할 것",
+      "각 변압기의 백분율 임피던스 강하가 같을 것",
+      "각 변압기의 권수비가 같고 1·2차 정격전압이 같을 것",
+      "각 변압기의 상회전 방향 및 위상 변위가 같을 것"
+    ],
+    "answer": 1,
+    "explanation": "각 변압기의 임피던스(옴값)는 용량에 반비례해야 %임피던스가 같아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-171",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 변압기를 병렬 운전하는 경우 불가능한 조합은?",
+    "options": [
+      "Δ-Y와 Y-Δ",
+      "Δ-Δ와 Y-Y",
+      "Δ-Y와 Δ-Y",
+      "Δ-Y와 Δ-Δ"
+    ],
+    "answer": 4,
+    "explanation": "Δ-Y와 Δ-Δ는 30° 위상 변위 차이가 있어 병렬 운전이 불가능하다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-171.webp"
+  },
+  {
+    "id": "MA-172",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 전원을 이용하여 2상 전압을 얻고자 할 때 사용하는 결선 방법은?",
+    "options": [
+      "Scott 결선",
+      "Fork 결선",
+      "환상 결선",
+      "2중 3각 결선"
+    ],
+    "answer": 1,
+    "explanation": "스코트 결선은 3상→2상 변환에 사용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-173",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기 결선 방식 중 3상에서 6상으로 변환할 수 없는 것은?",
+    "options": [
+      "환상 결선",
+      "2중 3각 결선",
+      "포크 결선",
+      "우드 브리지 결선"
+    ],
+    "answer": 4,
+    "explanation": "우드 브리지 결선은 3상→2상 변환 결선이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-174",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단권 변압기의 설명으로 틀린 것은?",
+    "options": [
+      "분로 권선과 직렬 권선으로 구분된다.",
+      "1차 권선과 2차 권선의 일부가 공통으로 사용된다.",
+      "3상에는 사용할 수 없고 단상으로만 사용한다.",
+      "누설 자속이 작아 전압변동률이 작다."
+    ],
+    "answer": 3,
+    "explanation": "단권 변압기는 단상과 3상 모두에 사용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-175",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "1[kVA], 3,000/200[V] 단상 변압기를 3,000/3,200[V] 승압 단권 변압기로 사용할 때 부하 용량[kVA]은?",
+    "options": [
+      "1/16",
+      "1",
+      "15",
+      "16"
+    ],
+    "answer": 4,
+    "explanation": "$W = 1 \\times \\frac{3200}{3200-3000} = 16[\\mathrm{kVA}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-176",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "1차 $V_1$, 2차 $V_2$($V_1>V_2$)인 단권 변압기 Y결선의 등가 용량과 부하 용량의 비는?",
+    "options": [
+      "$\\frac{V_1-V_2}{\\sqrt{3}V_1}$",
+      "$\\frac{V_1-V_2}{V_1}$",
+      "$\\frac{V_1^2-V_2^2}{\\sqrt{3}V_1 V_2}$",
+      "$\\frac{\\sqrt{3}(V_1-V_2)}{2V_1}$"
+    ],
+    "answer": 2,
+    "explanation": "자기(등가) 용량/부하 용량 $= \\frac{V_h - V_l}{V_h} = \\frac{V_1-V_2}{V_1}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-177",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "평형 3상 회로에서 변류비 200:5 CT 2대의 전류계 지시가 1.5[A]이면 1차 전류는 몇 [A]인가?",
+    "options": [
+      "60",
+      "$60\\sqrt{3}$",
+      "30",
+      "$30\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$I_1 = 1.5 \\times \\frac{200}{5} = 60[\\mathrm{A}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-178",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "60/5[A] CT 2대를 차동 접속하여 전류계에 2.5[A]가 흘렀을 때 1차 전류는 몇 [A]인가?",
+    "options": [
+      "5",
+      "$5\\sqrt{3}$",
+      "10",
+      "$10\\sqrt{3}$"
+    ],
+    "answer": 4,
+    "explanation": "차동 접속이므로 $I_1 = \\frac{60}{5} \\times \\frac{2.5}{\\sqrt{3}} = 10\\sqrt{3}[\\mathrm{A}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-179",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "전류계를 교체하기 위해 우선 변류기(CT) 2차측을 단락시켜야 하는 이유는?",
+    "options": [
+      "측정 오차 방지",
+      "2차측 절연 보호",
+      "2차측 과전류 보호",
+      "1차측 과전류 방지"
+    ],
+    "answer": 2,
+    "explanation": "개방 시 2차측에 고전압이 유기되어 절연이 파괴되는 것을 방지하기 위함이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-180",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 보호 방식 중 비율 차동 계전기를 사용하는 경우는?",
+    "options": [
+      "고조파 발생을 억제하기 위하여",
+      "과여자 전류를 억제하기 위하여",
+      "과전압 발생을 억제하기 위하여",
+      "변압기 상간 단락 보호를 위하여"
+    ],
+    "answer": 4,
+    "explanation": "비율 차동 계전기는 변압기 내부 고장(상간 단락, 권선 지락 등) 보호용이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-181",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "변압기의 절연 내력 시험 방법이 아닌 것은?",
+    "options": [
+      "가압 시험",
+      "유도 시험",
+      "무부하 시험",
+      "충격 전압 시험"
+    ],
+    "answer": 3,
+    "explanation": "무부하 시험은 철손과 여자 전류를 측정하는 시험이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-182",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "몰드 변압기의 특징으로 틀린 것은?",
+    "options": [
+      "자기 소화성이 우수하다.",
+      "소형 경량화가 가능하다.",
+      "건식 변압기에 비해 소음이 적다.",
+      "유입 변압기에 비해 절연 레벨이 낮다."
+    ],
+    "answer": 4,
+    "explanation": "몰드 변압기는 에폭시 수지로 진공 몰딩하여 유입 변압기 대비 절연 신뢰성이 높다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-183",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 동작 원리로 옳은 것은?",
+    "options": [
+      "전자 유도와 플레밍의 왼손 법칙",
+      "전자 유도와 플레밍의 오른손 법칙",
+      "정전 유도와 플레밍의 왼손 법칙",
+      "정전 유도와 플레밍의 오른손 법칙"
+    ],
+    "answer": 1,
+    "explanation": "회전자 도체에 전자 유도로 전류가 흐르고 플레밍의 왼손 법칙에 의해 회전력을 얻는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-184",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기에서 권선형 회전자에 비해 농형 회전자의 특성이 아닌 것은?",
+    "options": [
+      "구조가 간단하고 효율이 좋다.",
+      "견고하고 보수가 용이하다.",
+      "대용량에서 기동이 용이하다.",
+      "중·소형 전동기에 사용된다."
+    ],
+    "answer": 3,
+    "explanation": "대용량에서 기동 토크 확보 및 기동 전류 제한이 용이한 것은 권선형이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-185",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "슬립 $s$로 회전 중인 유도 전동기에서 정지 시 실효 권수비가 $\\alpha$일 때 $E_1 / E_{2s}$는?",
+    "options": [
+      "$\\frac{\\alpha}{s}$",
+      "$s\\alpha$",
+      "$(1-s)\\alpha$",
+      "$\\frac{\\alpha}{1-s}$"
+    ],
+    "answer": 1,
+    "explanation": "$E_{2s} = sE_2$이므로 $\\frac{E_1}{sE_2} = \\frac{\\alpha}{s}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-186",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "슬립 $s$로 회전 시 2차 유기 전압 $E_{2s}$와 2차 주파수 $f_{2s}$의 관계는?",
+    "options": [
+      "$E_{2s}=sE_2, f_{2s}=sf_1$",
+      "$E_{2s}=sE_2, f_{2s}=f_1/s$",
+      "$E_{2s}=E_2/s, f_{2s}=f_1/s$",
+      "$E_{2s}=(1-s)E_2, f_{2s}=(1-s)f_1$"
+    ],
+    "answer": 1,
+    "explanation": "운전 중 2차 전압과 주파수는 모두 슬립 $s$에 비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-187",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "4극, 60[Hz] 3상 유도 전동기가 1,725[rpm]으로 회전할 때 2차 기전력 주파수[Hz]는?",
+    "options": [
+      "2.5",
+      "5",
+      "7.5",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "$s = \\frac{1800-1725}{1800} = 0.04167$, $f_2 = s f_1 = 2.5[\\mathrm{Hz}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-188",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "10극, 50[Hz], 정지 시 2차 전압 150[V]인 3상 유도 전동기가 400[rpm]으로 회전할 때 2차 전압[V]은?",
+    "options": [
+      "50",
+      "75",
+      "100",
+      "150"
+    ],
+    "answer": 1,
+    "explanation": "$N_s = 600$, $s = 1/3$이므로 $E_{2s} = 150/3 = 50[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-189",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기에서 회전자 전류에 의해 생기는 회전 자계는 고정자 회전 자계 속도 $n_s$와 어떤 관계인가?",
+    "options": [
+      "$n_s$와 같다.",
+      "$n_s$보다 작다.",
+      "$n_s$보다 크다.",
+      "$n$ 속도이다."
+    ],
+    "answer": 1,
+    "explanation": "공간적으로 고정자에 대해 $n + s n_s = n_s$의 속도로 동기 회전한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-190",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전동기에서 2차 입력 $P_2$, 2차 동손 $P_{2c}$, 출력 $P_o$ 및 슬립 $s$의 비례 관계는?",
+    "options": [
+      "$1 : s : (1-s)$",
+      "$1 : (1-s) : s$",
+      "$1 : s^2 : (1-s)$",
+      "$1 : (1-s) : s^2$"
+    ],
+    "answer": 1,
+    "explanation": "$P_2 : P_{2c} : P_o = 1 : s : (1-s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-191",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전동기의 2차 입력 $P_2$, 슬립 $s$일 때 2차 동손 $P_{2c}$는?",
+    "options": [
+      "$P_2 / s$",
+      "$s P_2$",
+      "$s^2 P_2$",
+      "$(1-s)P_2$"
+    ],
+    "answer": 2,
+    "explanation": "$P_{2c} = s P_2$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-192",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "정격 출력 7.5[kW], 2차 동손 300[W]인 3상 유도 전동기의 슬립은 약 몇 [%]인가?",
+    "options": [
+      "3.85",
+      "4.61",
+      "7.51",
+      "9.42"
+    ],
+    "answer": 1,
+    "explanation": "$s = \\frac{0.3}{7.5 + 0.3} \\times 100 \\approx 3.85[\\%]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-193",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도기에서 출력의 변환식으로 옳은 것은?",
+    "options": [
+      "$P_o = P_2 + P_{2c} = (2-s)P_2$",
+      "$(1-s)P_2 = P_o - P_{2c}$",
+      "$P_o = P_2 - P_{2c} = (1-s)P_2$",
+      "$P_o = P_2 + P_{2c} = (1+s)P_2$"
+    ],
+    "answer": 3,
+    "explanation": "기계적 출력 $P_o = P_2 - P_{2c} = (1-s)P_2$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-194",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "50[Hz], 12극, 출력 10[HP], 회전자 동손 350[W]인 3상 유도 전동기의 회전수[rpm]는?",
+    "options": [
+      "468",
+      "478",
+      "488",
+      "500"
+    ],
+    "answer": 2,
+    "explanation": "$P_2 = 7460 + 350 = 7810$, $s = 350/7810 = 0.0448$, $N = 500(1-0.0448) \\approx 478[\\mathrm{rpm}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-195",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "슬립 5[%]인 유도 전동기의 등가 부하 저항은 2차 저항의 몇 배인가?",
+    "options": [
+      "19",
+      "20",
+      "29",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1-s}{s} = \\frac{0.95}{0.05} = 19$배이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-196",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "60[Hz], 4극 유도 전동기 슬립 3[%]일 때 회전수[rpm]는?",
+    "options": [
+      "1,260",
+      "1,440",
+      "1,455",
+      "1,746"
+    ],
+    "answer": 4,
+    "explanation": "$N = 1800(1 - 0.03) = 1,746[\\mathrm{rpm}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-197",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "주파수 60[Hz], 슬립 0.2, 회전수 720[rpm]인 유도 전동기의 극수는?",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "$N_s = 720/0.8 = 900$, $P = 120(60)/900 = 8$극이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-198",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 전동기 기동용 유도 전동기의 극수를 2극 적게 하는 이유는?",
+    "options": [
+      "같은 극수면 $sN_s$만큼 느리므로",
+      "같은 극수면 $(1-s)N_s$만큼 느리므로",
+      "같은 극수면 $sN_s$만큼 빠르므로",
+      "같은 극수면 $(1-s)N_s$만큼 빠르므로"
+    ],
+    "answer": 1,
+    "explanation": "유도 전동기는 항상 동기 속도보다 슬립($sN_s$)만큼 느리게 회전하기 때문이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-199",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "출력 $P$[kW], 회전수 $N$[rpm]인 3상 유도 전동기의 토크[$\\mathrm{N\\cdot m}$]는?",
+    "options": [
+      "$0.46 P/N$",
+      "$0.855 P/N$",
+      "$975 P/N$",
+      "$9,549.3 P/N$"
+    ],
+    "answer": 4,
+    "explanation": "$T = \\frac{60 \\times 1000}{2\\pi} \\frac{P}{N} \\approx 9,549.3 \\frac{P}{N}$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-200",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "60[Hz], 6극, 10[kW], 슬립 5[%] 유도 전동기의 전부하 토크[$\\mathrm{kg\\cdot m}$]는?",
+    "options": [
+      "약 4.3",
+      "약 8.5",
+      "약 41.8",
+      "약 83.5"
+    ],
+    "answer": 2,
+    "explanation": "$N = 1200(0.95) = 1140$, $\\tau = 975 \\times \\frac{10}{1140} \\approx 8.55[\\mathrm{kg\\cdot m}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+][
+  {
+    "id": "MA-201",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "권선형 유도 전동기의 슬립 $s$에 있어서의 2차 전류[A]는? (단, $E_2, x_2$: 정지 시 2차 전압·리액턴스, $r_2$: 2차 저항)",
+    "options": [
+      "$\\frac{E_2}{\\sqrt{(r_2/s)^2 + x_2^2}}$",
+      "$\\frac{s E_2}{\\sqrt{r_2^2 + (x_2/s)^2}}$",
+      "$\\frac{E_2}{\\sqrt{(r_2/(1-s))^2 + x_2^2}}$",
+      "$\\frac{E_2}{\\sqrt{(s r_2)^2 + x_2^2}}$"
+    ],
+    "answer": 1,
+    "explanation": "운전 중 2차 전류 $I_2 = \\frac{s E_2}{\\sqrt{r_2^2 + (s x_2)^2}} = \\frac{E_2}{\\sqrt{(r_2/s)^2 + x_2^2}}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-202",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전동기에서 회전력(토크)과 단자 전압의 관계는?",
+    "options": [
+      "단자 전압과 무관하다.",
+      "단자 전압에 비례한다.",
+      "단자 전압의 2승에 비례한다.",
+      "단자 전압의 2승에 반비례한다."
+    ],
+    "answer": 3,
+    "explanation": "유도 전동기의 토크는 단자 전압의 제곱($T \\propto V_1^2$)에 비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-203",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 특성에서 토크와 2차 입력, 동기 속도의 관계는?",
+    "options": [
+      "토크는 2차 입력과 동기 속도의 자승에 비례한다.",
+      "토크는 2차 입력에 비례하고, 회전 속도에 반비례한다.",
+      "토크는 2차 입력에 비례하고, 동기 속도에 반비례한다.",
+      "토크는 2차 입력과 동기 속도의 곱에 비례한다."
+    ],
+    "answer": 3,
+    "explanation": "$T = \\frac{P_2}{\\omega_s} \\propto \\frac{P_2}{N_s}$이므로 토크는 2차 입력에 비례하고 동기 속도에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-204",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 권선형 유도 전동기의 토크 속도 곡선이 비례 추이한다는 것은 그 곡선이 무엇에 비례해서 이동하는 것을 말하는가?",
+    "options": [
+      "슬립",
+      "회전수",
+      "2차 저항",
+      "공급 전압의 크기"
+    ],
+    "answer": 3,
+    "explanation": "비례 추이는 동일 토크에서 슬립이 2차 합성 저항($r_2 + R$)에 비례하여 이동하는 현상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-205",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "비례 추이를 하는 전동기는?",
+    "options": [
+      "단상 유도 전동기",
+      "권선형 유도 전동기",
+      "동기 전동기",
+      "정류자 전동기"
+    ],
+    "answer": 2,
+    "explanation": "비례 추이는 2차 회전에 외부 저항을 삽입할 수 있는 권선형 유도 전동기의 특징이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-206",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 권선형 유도 전동기 기동 시 2차측에 외부 가변 저항을 넣는 이유는?",
+    "options": [
+      "회전수 감소",
+      "기동 전류 증가",
+      "기동 토크 감소",
+      "기동 전류 감소와 기동 토크 증가"
+    ],
+    "answer": 4,
+    "explanation": "비례 추이 원리를 이용해 기동 전류를 줄이고 기동 토크를 높이기 위해 외부 저항을 삽입한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-207",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "60[Hz], 6극, 정격 속도 1,140[rpm]인 3상 권선형 유도 전동기를 전부하 토크로 기동하기 위한 외부 저항[Ω]은? (단, Y결선, 슬립링 간 저항 0.1[Ω])",
+    "options": [
+      "0.5",
+      "0.85",
+      "0.95",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "$s=0.05, r_2=0.1/2=0.05[\\Omega]$. $\\frac{0.05}{0.05} = \\frac{0.05+R}{1} \\Rightarrow R=0.95[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-208",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "슬립 $s_t$에서 최대 토크를 발생하는 3상 유도 전동기(2차 저항 $r_2$)가 최대 토크로 기동하기 위한 외부 저항[Ω]은?",
+    "options": [
+      "$\\frac{1-s_t}{s_t} r_2$",
+      "$\\frac{1+s_t}{s_t} r_2$",
+      "$\\frac{r_2}{1-s_t}$",
+      "$\\frac{r_2}{s_t}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{r_2}{s_t} = \\frac{r_2+R}{1} \\Rightarrow R = \\frac{1-s_t}{s_t}r_2$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-209",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 권선형 유도 전동기에서 2차측 저항을 2배로 하면 그 최대 토크는 어떻게 되는가?",
+    "options": [
+      "불변이다.",
+      "2배 증가한다.",
+      "1/2로 감소한다.",
+      "$\\sqrt{2}$배 증가한다."
+    ],
+    "answer": 1,
+    "explanation": "최대 토크의 크기는 2차 저항 $r_2$와 무관하므로 불변이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-210",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "전부하 슬립 5[%], 2차 1상 저항 0.5[Ω]인 권선형 유도 전동기의 기동 토크를 전부하 토크와 같게 하려면 외부 저항[Ω]은?",
+    "options": [
+      "8.5",
+      "9",
+      "9.5",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{0.5}{0.05} = \\frac{0.5+R}{1} \\Rightarrow R = 9.5[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-211",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전동기의 특성에서 비례 추이하지 않는 것은?",
+    "options": [
+      "출력",
+      "1차 전류",
+      "역률",
+      "2차 전류"
+    ],
+    "answer": 1,
+    "explanation": "비례 추이하는 것은 전류, 역률, 토크 등 $r_2/s$의 함수이며, 출력·효율·2차 동손은 비례 추이하지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-212",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 최대 토크를 발생하는 슬립을 $s_t$, 최대 출력을 발생하는 슬립을 $s_p$라 하면 대소 관계는?",
+    "options": [
+      "$s_p = s_t$",
+      "$s_p > s_t$",
+      "$s_p < s_t$",
+      "일정치 않다."
+    ],
+    "answer": 3,
+    "explanation": "최대 출력 슬립 $s_p$는 항상 최대 토크 슬립 $s_t$보다 작다($s_p < s_t$).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-213",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전동기의 원선도 작성 시 필요하지 않은 시험은?",
+    "options": [
+      "무부하 시험",
+      "구속 시험",
+      "고정자 권선의 저항 측정",
+      "슬립 측정"
+    ],
+    "answer": 4,
+    "explanation": "원선도 작성에는 무부하 시험, 구속 시험, 1차 권선 저항 측정이 필요하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-214",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "그림과 같은 3상 유도 전동기 원선도에서 역률[%]을 표시하는 것은?",
+    "options": [
+      "$\\frac{\\overline{OS'}}{\\overline{OS}} \\times 100$",
+      "$\\frac{\\overline{SS'}}{\\overline{OS}} \\times 100$",
+      "$\\frac{\\overline{OP'}}{\\overline{OP}} \\times 100$",
+      "$\\frac{\\overline{OS}}{\\overline{OP}} \\times 100$"
+    ],
+    "answer": 3,
+    "explanation": "전압축 투영 길이 $\\overline{OP'}$를 전류 $\\overline{OP}$로 나눈 값이 역률이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-214.webp"
+  },
+  {
+    "id": "MA-215",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 원선도에서 원의 지름을 나타내는 것은? (단, $E$: 전압, $x$: 리액턴스)",
+    "options": [
+      "$E \\cdot r$",
+      "$E \\cdot x$",
+      "$E / x$",
+      "$E / r$"
+    ],
+    "answer": 3,
+    "explanation": "원의 지름은 저항이 0일 때의 전류 크기인 $E/x$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-216",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 2차 효율은? (단, $s$: 슬립)",
+    "options": [
+      "$1/s$",
+      "$s$",
+      "$1-s$",
+      "$s^2$"
+    ],
+    "answer": 3,
+    "explanation": "2차 효율 $\\eta_2 = \\frac{P_o}{P_2} = 1 - s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-217",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "동기 각속도 $\\omega_0$, 회전자 각속도 $\\omega$인 유도 전동기의 2차 효율은?",
+    "options": [
+      "$\\omega_0/\\omega$",
+      "$\\omega/\\omega_0$",
+      "$(\\omega_0-\\omega)/\\omega_0$",
+      "$(\\omega_0-\\omega)/\\omega$"
+    ],
+    "answer": 2,
+    "explanation": "$\\eta_2 = 1-s = \\frac{N}{N_s} = \\frac{\\omega}{\\omega_0}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-218",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 농형 유도 전동기의 기동 방법으로 틀린 것은?",
+    "options": [
+      "Y-Δ 기동",
+      "전전압 기동",
+      "리액터 기동",
+      "2차 저항에 의한 기동"
+    ],
+    "answer": 4,
+    "explanation": "2차 저항 기동법은 권선형 유도 전동기에만 적용된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-219",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "Y-Δ 기동 시 1차 권선 각 상에 가해지는 전압은 기동 시와 운전 시 각각 정격전압의 몇 배인가?",
+    "options": [
+      "$1, 1/\\sqrt{3}$",
+      "$1/\\sqrt{3}, 1$",
+      "$\\sqrt{3}, 1/\\sqrt{3}$",
+      "$1/\\sqrt{3}, \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "기동 시 Y결선이므로 $1/\\sqrt{3}$배, 운전 시 Δ결선이므로 1배가 인가된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-220",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단권 변압기를 이용해 일시적으로 전압을 낮춰 기동 전류를 제한하는 유도 전동기 기동법은?",
+    "options": [
+      "Y-Δ 기동",
+      "저항 기동",
+      "직접 기동",
+      "기동 보상기 기동"
+    ],
+    "answer": 4,
+    "explanation": "강압용 단권 변압기를 사용하는 대용량 농형 기동법은 기동 보상기 기동이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-221",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "다음 중 권선형 유도 전동기의 기동법은?",
+    "options": [
+      "분상 기동법",
+      "2차 저항 기동법",
+      "콘덴서 기동법",
+      "반발 기동법"
+    ],
+    "answer": 2,
+    "explanation": "권선형 유도 전동기는 2차 저항 기동법을 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-222",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "농형 유도 전동기에 주로 사용되는 속도 제어법은?",
+    "options": [
+      "극수 제어법",
+      "종속 제어법",
+      "2차 여자 제어법",
+      "2차 저항 제어법"
+    ],
+    "answer": 1,
+    "explanation": "농형은 극수 변환 제어와 주파수(VVVF) 제어를 주로 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-223",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "VVVF(Variable Voltage Variable Frequency)는 어떤 전동기의 속도 제어에 사용되는가?",
+    "options": [
+      "동기 전동기",
+      "유도 전동기",
+      "직류 복권 전동기",
+      "직류 타여자 전동기"
+    ],
+    "answer": 2,
+    "explanation": "VVVF는 유도 전동기의 인버터 주파수 속도 제어 방식이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-224",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "권선형 유도 전동기 저항 제어법의 단점 중 틀린 것은?",
+    "options": [
+      "운전 효율이 낮다.",
+      "부하에 대한 속도 변동이 작다.",
+      "제어용 저항기는 가격이 비싸다.",
+      "부하가 적을 때는 광범위한 속도 조정이 곤란하다."
+    ],
+    "answer": 2,
+    "explanation": "2차 저항이 커지면 부하 변동에 따른 속도 변동률이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-225",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 2차 여자 제어법에 대한 설명으로 틀린 것은?",
+    "options": [
+      "역률을 개선할 수 있다.",
+      "권선형 전동기에 한하여 이용된다.",
+      "동기 속도 이하로 광범위하게 제어할 수 있다.",
+      "2차 저항손이 매우 커지며 효율이 저하된다."
+    ],
+    "answer": 4,
+    "explanation": "2차 여자 제어는 2차 전력을 회수·이용하므로 효율이 양호하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-226",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 1차 전압 제어 시 SCR을 사용하여 변화시키는 것은?",
+    "options": [
+      "토크",
+      "전류",
+      "주파수",
+      "위상각"
+    ],
+    "answer": 4,
+    "explanation": "SCR은 점호각(위상각)을 제어해 평균 전압을 조절한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-227",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "인버터 방식으로 유도 전동기 속도 제어 시 주파수에 비례하여 전압을 공급하는 이유는?",
+    "options": [
+      "역률을 제어하기 위해",
+      "슬립을 증가시키기 위해",
+      "자속을 일정하게 하기 위해",
+      "발생 토크를 증가시키기 위해"
+    ],
+    "answer": 3,
+    "explanation": "$V/f$ 비를 일정하게 유지하여 철심 내 자속을 일정하게(정토크) 유지하기 위함이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-228",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "60[Hz], 8극 및 2극 유도 전동기를 차동 종속 접속할 때 무부하 속도[rpm]는?",
+    "options": [
+      "720",
+      "900",
+      "1,000",
+      "1,200"
+    ],
+    "answer": 4,
+    "explanation": "$N = \\frac{120 \\times 60}{8 - 2} = 1,200[\\mathrm{rpm}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-229",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "50[Hz], 4극, 2차 저항 0.02[Ω]인 권선형 유도 전동기의 속도를 1,440[rpm]에서 1,000[rpm]으로 낮출 때 2차 삽입 저항[Ω]은?",
+    "options": [
+      "0.147",
+      "0.18",
+      "0.02",
+      "0.024"
+    ],
+    "answer": 1,
+    "explanation": "$s_1 = 0.04, s_2 = 1/3$. $R = 0.02(\\frac{1/3}{0.04} - 1) \\approx 0.147[\\Omega]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-230",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "60[Hz], 600[rpm] 동기 전동기에 직결된 기동용 유도 전동기의 극수는?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "동기 전동기 극수 12극에서 2극 적은 10극을 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-231",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "유도 전동기의 순방향 회전 자계 슬립이 $s$일 때 역방향 회전 자계에 대한 슬립은?",
+    "options": [
+      "$s-1$",
+      "$1-s$",
+      "$s-2$",
+      "$2-s$"
+    ],
+    "answer": 4,
+    "explanation": "역방향 회전 자계에 대한 슬립은 $2 - s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-232",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 부하를 증가시키면 역률은?",
+    "options": [
+      "좋아진다.",
+      "나빠진다.",
+      "변함이 없다.",
+      "1이 된다."
+    ],
+    "answer": 1,
+    "explanation": "무부하 시 지상 여자 전류 비중이 크지만, 부하가 늘면 유효 전류가 커져 역률이 좋아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-233",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "공급 전압이 일정하고 주파수만 낮아질 때 유도 전동기에 나타나는 현상은?",
+    "options": [
+      "철손이 감소한다.",
+      "온도 상승이 커진다.",
+      "여자 전류가 감소한다.",
+      "회전 속도가 증가한다."
+    ],
+    "answer": 2,
+    "explanation": "주파수가 낮아지면 자속과 여자 전류가 커져 철손이 증가하고 온도가 상승한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-234",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전동기의 슬립이 $s < 0$인 경우의 설명으로 틀린 것은?",
+    "options": [
+      "동기 속도 이상이다.",
+      "유도 발전기로 사용된다.",
+      "유도 전동기 단독으로 동작이 가능하다.",
+      "속도를 증가시키면 출력이 증가한다."
+    ],
+    "answer": 3,
+    "explanation": "유도 발전기는 계통 전원으로부터 여자 전류를 공급받아야 하며 단독 운전이 어렵다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-235",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "그림과 같은 유도 전동기에서 안정 운전 조건은? ($T_m$: 전동기, $T_L$: 부하)",
+    "options": [
+      "$\\frac{dT_m}{dn} < \\frac{dT_L}{dn}$",
+      "$\\frac{dT_m}{dn} = \\frac{dT_L^2}{dn}$",
+      "$\\frac{dT_m}{dn} > \\frac{dT_L}{dn}$",
+      "$\\frac{dT_m}{dn} \\neq \\frac{dT_L^2}{dn}$"
+    ],
+    "answer": 1,
+    "explanation": "속도가 빨라질 때 부하 토크 기울기가 전동기 토크 기울기보다 커야 안정하다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-235.webp"
+  },
+  {
+    "id": "MA-236",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전동기에서 기본파와 역방향 회전 자계를 만드는 고조파는?",
+    "options": [
+      "제3고조파",
+      "제5고조파",
+      "제7고조파",
+      "제13고조파"
+    ],
+    "answer": 2,
+    "explanation": "제5, 11, 17고조파는 역방향, 제7, 13, 19고조파는 정방향 회전 자계를 만든다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-237",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기의 슬립 측정법이 아닌 것은?",
+    "options": [
+      "수화기법",
+      "직류 밀리볼트계법",
+      "스트로보스코프법",
+      "프로니 브레이크법"
+    ],
+    "answer": 4,
+    "explanation": "프로니 브레이크법은 소형 전동기의 토크·출력 측정법이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-238",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기 운전 중 전압이 10[%] 상승할 때 틀린 것은? (일정 토크 부하)",
+    "options": [
+      "슬립이 작아진다.",
+      "역률이 떨어진다.",
+      "속도가 감소한다.",
+      "철손이 증가한다."
+    ],
+    "answer": 3,
+    "explanation": "슬립이 작아지므로 회전 속도 $N = N_s(1-s)$는 오히려 상승한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-239",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "10[kW], 3상 380[V], 효율 85[%], 역률 85[%] 유도 전동기의 전부하 전류[A]는?",
+    "options": [
+      "15",
+      "21",
+      "26",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "$I = \\frac{10000}{\\sqrt{3} \\times 380 \\times 0.85 \\times 0.85} \\approx 21[\\mathrm{A}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-240",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "보통 농형에 비해 2중 농형 유도 전동기의 특징은?",
+    "options": [
+      "손실이 적다.",
+      "슬립이 크다.",
+      "최대 토크가 크다.",
+      "기동 토크가 크다."
+    ],
+    "answer": 4,
+    "explanation": "2중 농형은 기동 시 외측 고저항 권선에 전류가 집중되어 기동 토크가 크고 기동 전류가 작다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-241",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 전동기에서 게르게스 현상이 나타나는 슬립은 대략 얼마인가?",
+    "options": [
+      "0.25",
+      "0.50",
+      "0.70",
+      "0.80"
+    ],
+    "answer": 2,
+    "explanation": "권선형 회전자 1상 단선 시 슬립 $s=0.5$ 부근에서 정속 운전하는 현상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-242",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단상 유도 전동기에서 정방향 슬립이 0.2일 때 역방향 슬립은?",
+    "options": [
+      "0.2",
+      "0.8",
+      "1.8",
+      "2.0"
+    ],
+    "answer": 3,
+    "explanation": "$s' = 2 - 0.2 = 1.8$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-243",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 유도 전동기 중 기동 토크가 가장 큰 것은?",
+    "options": [
+      "반발 기동형",
+      "분상 기동형",
+      "셰이딩 코일형",
+      "콘덴서 기동형"
+    ],
+    "answer": 1,
+    "explanation": "기동 토크 크기 순: 반발 기동형 > 콘덴서 기동형 > 분상 기동형 > 셰이딩 코일형.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-244",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "브러시의 위치를 이동시켜 역회전시킬 수 있는 단상 유도 전동기는?",
+    "options": [
+      "반발 기동형 전동기",
+      "셰이딩 코일형 전동기",
+      "분상 기동형 전동기",
+      "콘덴서 전동기"
+    ],
+    "answer": 1,
+    "explanation": "반발 기동형은 브러시 위치를 이동하면 회전 방향을 바꿀 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-245",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 유도 전압 조정기에서 1차 전압 $V_1$, 2차 유도 전압 $E_2$일 때 조정 범위는?",
+    "options": [
+      "$0 \\sim V_1$",
+      "$V_1 + E_2$까지",
+      "$V_1 - E_2$까지",
+      "$V_1 + E_2 \\sim V_1 - E_2$"
+    ],
+    "answer": 4,
+    "explanation": "회전각 조정에 따라 $V_1 \\pm E_2$ 범위에서 연속 조정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-246",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 유도 전압 조정기에서 단락 권선의 역할은?",
+    "options": [
+      "철손 경감",
+      "절연 보호",
+      "전압강하 경감",
+      "전압 조정 용이"
+    ],
+    "answer": 3,
+    "explanation": "단락 권선은 누설 리액턴스를 줄여 전압강하를 경감한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-247",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 유도 전압 조정기의 동작 원리는?",
+    "options": [
+      "두 전류 사이 힘",
+      "교번 자계 유도",
+      "정전 유도",
+      "회전 자계에 의한 2차 전압 위상 조정"
+    ],
+    "answer": 4,
+    "explanation": "회전 자계를 이용해 2차 전압의 위상을 조정하여 합성 선간전압을 바꾼다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-248",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "유도 발전기의 동작 특성으로 틀린 것은?",
+    "options": [
+      "병렬 동기 발전기에서 여자를 취한다.",
+      "효율과 역률이 낮다.",
+      "주파수를 증가하려면 회전 속도를 동기 속도 이상으로 높인다.",
+      "단락 시 여자가 상실되어 단락 전류가 작다."
+    ],
+    "answer": 3,
+    "explanation": "유도 발전기의 주파수는 계통 전원 주파수에 의해 결정된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-249",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "수은 정류기의 역호 발생의 주된 원인은?",
+    "options": [
+      "내부 저항 저하",
+      "전원 주파수 저하",
+      "전원 전압 상승",
+      "과부하 전류"
+    ],
+    "answer": 4,
+    "explanation": "과부하 전류, 과열, 과냉, 화성 불충분 등이 역호의 원인이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-250",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단상 반파 정류 회로에서 직류 평균 전압 210[V]를 얻기 위한 2차 전압 실효값[V]은? (전압강하 15[V], 순저항)",
+    "options": [
+      "400",
+      "433",
+      "500",
+      "566"
+    ],
+    "answer": 3,
+    "explanation": "$E_d = 0.45 E - 15 = 210 \\Rightarrow E = \\frac{225}{0.45} = 500[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-251",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단상 전파 브리지 정류에서 공급 전압이 $E$일 때 무부하 직류 평균 전압은?",
+    "options": [
+      "0.90E",
+      "0.45E",
+      "0.75E",
+      "1.17E"
+    ],
+    "answer": 1,
+    "explanation": "$E_{d0} = \\frac{2\\sqrt{2}}{\\pi} E \\approx 0.90E$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-252",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "다이오드 2개 단상 전파 정류 회로에서 직류분 전압이 90[V]일 때 최대 역전압(PIV)[V]은?",
+    "options": [
+      "90",
+      "242.8",
+      "254.5",
+      "282.8"
+    ],
+    "answer": 4,
+    "explanation": "$E = 90/0.9 = 100[\\mathrm{V}]$, $PIV = 2\\sqrt{2}E \\approx 282.8[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-253",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "브리지 정류 회로에서 순저항 부하측에 나타나는 출력 파형은?",
+    "options": [
+      "반파 파형",
+      "역방향 반파 파형",
+      "전파 파형",
+      "직류 평활 파형"
+    ],
+    "answer": 3,
+    "explanation": "다이오드 브리지 정류기는 교류의 양(+)·음(-) 반주기 모두 정류하는 전파 파형을 출력한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-254",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "직류 평균 전압 2,000[V], 리플률 3[%]인 정류기의 리플 전압 실효값[V]은?",
+    "options": [
+      "20",
+      "30",
+      "50",
+      "60"
+    ],
+    "answer": 4,
+    "explanation": "$E_r = 2000 \\times 0.03 = 60[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-255",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "반도체 정류기 중 첨두 역방향 내전압이 가장 큰 것은?",
+    "options": [
+      "셀렌 정류기",
+      "게르마늄 정류기",
+      "실리콘 정류기",
+      "아산화동 정류기"
+    ],
+    "answer": 3,
+    "explanation": "실리콘(Si) 정류기가 역내압과 내열성이 가장 우수하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-256",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "3상 전파 정류 회로(선간전압 $E$)에서 저항 $R$ 부하의 직류 전류 평균값은?",
+    "options": [
+      "$\\frac{6\\sqrt{2}}{2\\pi}\\frac{E}{R}$",
+      "$\\frac{3\\sqrt{6}}{2\\pi}\\frac{E}{R}$",
+      "$\\frac{3\\sqrt{6}}{\\pi}\\frac{E}{R}$",
+      "$\\frac{6\\sqrt{2}}{\\pi}\\frac{E}{R}$"
+    ],
+    "answer": 1,
+    "explanation": "$E_d = \\frac{3\\sqrt{2}}{\\pi} E = 1.35E$이므로 $I_d = \\frac{6\\sqrt{2}}{2\\pi}\\frac{E}{R}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-257",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "평형 6상 반파(3상 전파) 정류 회로에서 297[V] 직류 전압을 얻기 위한 입력 선간전압[V]은?",
+    "options": [
+      "110",
+      "220",
+      "380",
+      "440"
+    ],
+    "answer": 2,
+    "explanation": "$E = 297 / 1.35 = 220[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-258",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단상 반파 정류 회로(저항 부하)의 맥동률(리플률)은?",
+    "options": [
+      "0.48",
+      "1.11",
+      "1.21",
+      "1.41"
+    ],
+    "answer": 3,
+    "explanation": "단상 반파 맥동률 $= \\sqrt{\\pi^2/4 - 1} \\approx 1.21$ (121[%])이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-259",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단상 전파 정류 회로(저항 부하)의 맥동률[%]은?",
+    "options": [
+      "17",
+      "48",
+      "52",
+      "83"
+    ],
+    "answer": 2,
+    "explanation": "단상 전파 맥동률 $= \\sqrt{\\pi^2/8 - 1} \\approx 0.48$ (48[%])이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-260",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "단상 반파 정류 회로의 최대 정류 효율[%]은?",
+    "options": [
+      "12.6",
+      "40.6",
+      "60.6",
+      "81.2"
+    ],
+    "answer": 2,
+    "explanation": "$\\eta = \\frac{4}{\\pi^2} \\times 100 \\approx 40.6[\\%]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-261",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "정류 회로에서 상의 수를 크게 할 때 나타나는 현상은?",
+    "options": [
+      "맥동 주파수와 맥동률 증가",
+      "맥동률과 맥동 주파수 감소",
+      "맥동 주파수는 증가하고 맥동률은 감소",
+      "모두 감소하고 출력 증가"
+    ],
+    "answer": 3,
+    "explanation": "상수가 커질수록 맥동 주파수는 증가하고 리플(맥동률)은 감소해 직류에 가까워진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-262",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "그림의 회로 기호가 나타내는 반도체 전력 소자는?",
+    "options": [
+      "다이오드",
+      "DIAC",
+      "TRIAC",
+      "SCR"
+    ],
+    "answer": 4,
+    "explanation": "애노드(A), 캐소드(K), P-게이트(G)를 가진 단방향 3단자 소자인 SCR이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "MA/images/MA-262.webp"
+  },
+  {
+    "id": "MA-263",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "사이리스터에서 게이트 전류가 증가하면?",
+    "options": [
+      "순방향 저지 전압 증가",
+      "순방향 저지 전압 감소",
+      "역방향 저지 전압 증가",
+      "역방향 저지 전압 감소"
+    ],
+    "answer": 2,
+    "explanation": "게이트 전류가 커질수록 더 낮은 순방향 전압(브레이크오버 전압)에서 턴온된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-264",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "SCR(실리콘 제어 정류기)에 대한 설명 중 틀린 것은?",
+    "options": [
+      "P-N-P-N 구조이다.",
+      "인버터 회로에 이용된다.",
+      "고속 스위치 작용을 한다.",
+      "게이트에 (+)와 (-) 펄스를 모두 인가해 제어한다."
+    ],
+    "answer": 4,
+    "explanation": "SCR은 게이트에 (+) 펄스로 턴온만 가능하며, 게이트 신호로는 턴오프할 수 없다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-265",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "SCR과 관계없는 설명은?",
+    "options": [
+      "교류 부하에서만 제어가 가능하다.",
+      "아크가 생기지 않아 열 발생이 적다.",
+      "래칭 전류로 확실히 턴온시킨다.",
+      "도통 응답 시간이 짧다."
+    ],
+    "answer": 1,
+    "explanation": "SCR은 직류와 교류 부하 모두 제어할 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-266",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "사이리스터의 래칭(latching) 전류란?",
+    "options": [
+      "게이트 개방 상태에서 도통 유지 최소 전류",
+      "턴온 직후 게이트 제거 시 도통이 유지되는 최소 순전류",
+      "전압 상승 시 급증하는 전류",
+      "게이트 차단 시 흐르는 누설 전류"
+    ],
+    "answer": 2,
+    "explanation": "턴온을 확실히 유지하기 위해 필요한 최소 순전류를 래칭 전류라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-267",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "전원 전압 100[V] 단상 전파 정류 제어(저항 부하)에서 점호각 30°일 때 직류 평균 전압[V]은?",
+    "options": [
+      "54",
+      "64",
+      "84",
+      "94"
+    ],
+    "answer": 3,
+    "explanation": "$E_{d\\alpha} = 0.9 \\times 100 \\times \\frac{1 + \\cos 30^\\circ}{2} \\approx 84[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-268",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "유도성 부하($L=\\infty$) 단상 전파 정류 제어에서 $V=100[\\mathrm{V}]$, 점호각 30°일 때 직류 전압[V]은?",
+    "options": [
+      "90",
+      "86",
+      "77.9",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "$E_{d\\alpha} = 0.9 \\times 100 \\times \\cos 30^\\circ \\approx 77.9[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-269",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "반도체 사이리스터 제어는 주로 어느 값을 변화시키는가?",
+    "options": [
+      "전류",
+      "주파수",
+      "토크",
+      "위상각"
+    ],
+    "answer": 4,
+    "explanation": "사이리스터는 점호각(위상각)을 변화시켜 출력 전압을 제어한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-270",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "SCR 교류 전력 제어에서 전압 제어가 가능한 범위는? ($\\alpha$: 제어각, $\\gamma$: 부하 임피던스각)",
+    "options": [
+      "$\\alpha > \\gamma$",
+      "$\\alpha = \\gamma$",
+      "$\\alpha < \\gamma$",
+      "무관하다"
+    ],
+    "answer": 1,
+    "explanation": "제어각 $\\alpha$가 부하 임피던스각 $\\gamma$보다 클 때 전압 제어가 가능하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-271",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3단자 사이리스터가 아닌 것은?",
+    "options": [
+      "SCR",
+      "GTO",
+      "SCS",
+      "TRIAC"
+    ],
+    "answer": 3,
+    "explanation": "SCS는 4단자 사이리스터이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-272",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "2방향성 3단자 사이리스터는?",
+    "options": [
+      "SCR",
+      "SSS",
+      "SCS",
+      "TRIAC"
+    ],
+    "answer": 4,
+    "explanation": "TRIAC은 교류 쌍방향 제어용 3단자 사이리스터이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-273",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "게이트 조작으로 턴온과 턴오프가 모두 가능한 사이리스터는?",
+    "options": [
+      "SCR",
+      "GTO",
+      "LASCR",
+      "TRIAC"
+    ],
+    "answer": 2,
+    "explanation": "GTO는 게이트에 역전류를 흘려 턴오프할 수 있는 소자이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-274",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "GTO 사이리스터의 특징으로 틀린 것은?",
+    "options": [
+      "단자 명칭이 SCR과 같다.",
+      "온 상태에서 양방향 전류 특성을 보인다.",
+      "온 드롭이 SCR보다 약간 크다.",
+      "오프 상태에서 양방향 전압 저지 능력을 갖는다."
+    ],
+    "answer": 2,
+    "explanation": "GTO는 단일 방향 전류 소자이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-275",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "BJT에 대한 설명으로 틀린 것은?",
+    "options": [
+      "Bipolar Junction Thyristor의 약자이다.",
+      "베이스 전류로 컬렉터 전류를 제어한다.",
+      "MOSFET/IGBT보다 큰 구동 전력이 필요하다.",
+      "단자는 B, E, C로 구성된다."
+    ],
+    "answer": 1,
+    "explanation": "BJT는 Bipolar Junction Transistor의 약자이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-276",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "IGBT에 대한 설명으로 틀린 것은?",
+    "options": [
+      "MOSFET와 같은 전압 제어 소자이다.",
+      "역방향 전압 저지 특성을 갖는다.",
+      "게이트 입력 임피던스가 매우 낮다.",
+      "온 드롭이 낮고 대전류 처리가 가능하다."
+    ],
+    "answer": 3,
+    "explanation": "IGBT는 게이트-이미터 간 입력 임피던스가 매우 높아 구동이 쉽다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-277",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "사이클로 컨버터에 대한 설명으로 틀린 것은?",
+    "options": [
+      "DC-DC buck 컨버터와 동일하다.",
+      "저주파 영역에서 유리하다.",
+      "대용량 저속 교류 전동기 구동에 쓰인다.",
+      "교류를 직접 다른 주파수 교류로 변환한다."
+    ],
+    "answer": 1,
+    "explanation": "사이클로 컨버터는 AC-AC 직접 변환 장치이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-278",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "직류를 다른 전압의 직류로 변환하는 전력 변환 기기는?",
+    "options": [
+      "초퍼",
+      "인버터",
+      "사이클로 컨버터",
+      "브리지형 인버터"
+    ],
+    "answer": 1,
+    "explanation": "초퍼(DC-DC 컨버터)는 직류 전압을 변환한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-279",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "입력 전압 45[V], 듀티비 0.6인 부스트(boost) 컨버터의 출력 전압[V]은?",
+    "options": [
+      "27",
+      "67.5",
+      "75",
+      "112.5"
+    ],
+    "answer": 4,
+    "explanation": "$V_o = \\frac{45}{1 - 0.6} = 112.5[\\mathrm{V}]$",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-280",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "정류 회로에서 다이오드를 여러 개 직렬 연결하는 목적은?",
+    "options": [
+      "전력 공급 증대",
+      "맥동률 감소",
+      "과전류 보호",
+      "과전압 보호"
+    ],
+    "answer": 4,
+    "explanation": "직렬 연결은 역내압(과전압)을 분담해 소자를 보호하기 위함이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-281",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "과대한 부하 전류로 다이오드 소손이 우려될 때의 조치는?",
+    "options": [
+      "다이오드를 병렬 추가",
+      "다이오드를 직렬 추가",
+      "양단에 저항 추가",
+      "양단에 콘덴서 추가"
+    ],
+    "answer": 1,
+    "explanation": "병렬 연결은 전류를 분담하여 과전류로부터 다이오드를 보호한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-282",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 직권 정류자 전동기에 대한 설명으로 틀린 것은?",
+    "options": [
+      "계자 권선 권수를 적게 한다.",
+      "전기자 권선 권수를 크게 한다.",
+      "변압기 기전력을 작게 한다.",
+      "단락 전류를 많게 한다."
+    ],
+    "answer": 4,
+    "explanation": "정류를 개선하기 위해 브러시 단락 코일의 단락 전류를 작게 해야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-283",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "소출력 단상 직권 정류자 전동기의 용도로 적합하지 않은 것은?",
+    "options": [
+      "소형 공구",
+      "치과 의료용",
+      "믹서",
+      "공작 기계"
+    ],
+    "answer": 4,
+    "explanation": "일정 속도가 필요한 공작 기계에는 적합하지 않다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-284",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 직권 정류자 전동기에서 전기자 기자력을 상쇄해 역률 저하를 막는 권선은?",
+    "options": [
+      "제어 권선",
+      "보상 권선",
+      "보극 권선",
+      "단층 권선"
+    ],
+    "answer": 2,
+    "explanation": "보상 권선이 전기자 반작용을 상쇄해 역률을 개선한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-285",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 직권 정류자 전동기의 속도 기전력 실효값 $E_r$은?",
+    "options": [
+      "$\\sqrt{2}\\frac{P}{a}Z\\frac{N}{60}\\phi_m$",
+      "$\\frac{1}{\\sqrt{2}}\\frac{P}{a}ZN\\phi_m$",
+      "$\\frac{P}{a}Z\\frac{N}{60}\\phi_m$",
+      "$\\frac{1}{\\sqrt{2}}\\frac{P}{a}Z\\frac{N}{60}\\phi_m$"
+    ],
+    "answer": 4,
+    "explanation": "실효값이므로 최대값에 $1/\\sqrt{2}$을 곱한 식이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-286",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 직권 정류자 전동기에서 보상 권선과 저항 도선의 작용으로 틀린 것은?",
+    "options": [
+      "역률을 좋게 한다.",
+      "변압기 기전력을 크게 한다.",
+      "전기자 반작용을 감소시킨다.",
+      "단락 전류를 적게 한다."
+    ],
+    "answer": 2,
+    "explanation": "변압기 기전력은 작게 만들어야 정류가 개선된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-287",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 직권 정류자 전동기의 종류가 아닌 것은?",
+    "options": [
+      "직권형",
+      "아트킨손형",
+      "보상 직권형",
+      "유도 보상 직권형"
+    ],
+    "answer": 2,
+    "explanation": "아트킨손형은 단상 반발 전동기의 한 종류이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-288",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "단상 반발 전동기에 해당되는 것은?",
+    "options": [
+      "시라게 전동기",
+      "반발 유도 전동기",
+      "아트킨손형 전동기",
+      "단상 직권 정류자 전동기"
+    ],
+    "answer": 3,
+    "explanation": "아트킨손형, 톰슨형, 데리형은 단상 반발 전동기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-289",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 직권 정류자 전동기에 중간 변압기를 사용하는 이유가 아닌 것은?",
+    "options": [
+      "속도 상승 억제",
+      "회전자 전압 선정",
+      "누설 리액턴스 감소",
+      "전동기 특성 조정"
+    ],
+    "answer": 3,
+    "explanation": "중간 변압기는 누설 리액턴스 감소와는 무관하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-290",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "3상 분권 정류자 전동기에 속하는 것은?",
+    "options": [
+      "톰슨 전동기",
+      "데리 전동기",
+      "시라게 전동기",
+      "아트킨손 전동기"
+    ],
+    "answer": 3,
+    "explanation": "시라게 전동기는 대표적인 3상 분권 정류자 전동기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-291",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "스텝 모터에 대한 설명으로 틀린 것은?",
+    "options": [
+      "가속과 감속이 용이하다.",
+      "정·역 및 변속이 용이하다.",
+      "위치 제어 시 각도 오차가 작다.",
+      "브러시 등 부품수가 많아 유지 보수 필요성이 크다."
+    ],
+    "answer": 4,
+    "explanation": "스텝 모터는 브러시가 없는 무접점 구조로 유지 보수가 쉽다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-292",
+    "subject": "전기기기",
+    "q_type": "계산",
+    "question": "스텝각 2°, 스테핑 주파수 1,800[pps]인 스테핑 모터의 축속도[rps]는?",
+    "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "$n = \\frac{2 \\times 1800}{360} = 10[\\mathrm{rps}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-293",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "리니어 전동기의 장점이 아닌 것은?",
+    "options": [
+      "구조가 간단해 신뢰성이 높다.",
+      "마찰 없이 추진력을 얻는다.",
+      "원심력에 의한 가속 제한이 없다.",
+      "기어 없이 직접 원운동이 얻어진다."
+    ],
+    "answer": 4,
+    "explanation": "리니어 모터는 직접 직선 운동을 얻는 전동기이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-294",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "회전형과 선형 전동기를 비교한 설명 중 틀린 것은?",
+    "options": [
+      "선형의 경우 공극이 작다.",
+      "직접 직선 운동을 얻을 수 있다.",
+      "부하 관성의 영향이 크다.",
+      "상 순서를 바꾸어 방향을 변경한다."
+    ],
+    "answer": 1,
+    "explanation": "선형 전동기는 구조상 회전형에 비해 공극이 크다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-295",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "서보 모터의 특징으로 틀린 것은?",
+    "options": [
+      "발생 토크가 입력 신호에 비례한다.",
+      "DC 서보보다 AC 서보의 시동 토크가 매우 크다.",
+      "관성 모멘트가 작고 시정수가 짧다.",
+      "빈번한 시동·정지·역전에 견뎌야 한다."
+    ],
+    "answer": 2,
+    "explanation": "시동 토크는 AC 서보보다 DC 서보 모터가 더 크다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-296",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "2상 교류 서보 모터의 2상 전압을 얻는 방법으로 널리 쓰이는 것은?",
+    "options": [
+      "2상 전원 직접 이용",
+      "환상 결선 변압기 이용",
+      "여자 권선에 리액터 삽입",
+      "증폭기 내에서 위상 조정"
+    ],
+    "answer": 4,
+    "explanation": "제어 권선에는 증폭기 내에서 위상을 90° 조정한 제어 전압을 공급한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-297",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "일반적인 DC 서보 모터의 제어에 속하지 않는 것은?",
+    "options": [
+      "역률 제어",
+      "토크 제어",
+      "속도 제어",
+      "위치 제어"
+    ],
+    "answer": 1,
+    "explanation": "직류(DC)에는 역률 개념이 없으므로 역률 제어는 해당하지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-298",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "스텝 모터의 장점으로 틀린 것은?",
+    "options": [
+      "오픈 루프 위치 제어가 가능하다.",
+      "디지털 인터페이스가 쉽다.",
+      "가감속 및 정역전이 쉽다.",
+      "위치 제어 시 각도 오차가 크고 누적된다."
+    ],
+    "answer": 4,
+    "explanation": "스텝 모터는 각도 오차가 작고 누적되지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-299",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "정류자형 주파수 변환기의 특성이 아닌 것은?",
+    "options": [
+      "유도 전동기 2차 교류 여자기로 사용된다.",
+      "정류자와 3개 슬립링으로 구성된다.",
+      "전기각 $\\pi/3$ 간격으로 3조의 브러시를 둔다.",
+      "3상 회전 변류기 전기자와 구조가 유사하다."
+    ],
+    "answer": 3,
+    "explanation": "3상 브러시 간격은 전기각 $2\\pi/3$ (120°)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "MA-300",
+    "subject": "전기기기",
+    "q_type": "이론",
+    "question": "브러시리스 DC 서보 모터의 특징으로 틀린 것은?",
+    "options": [
+      "단위 전류당 토크가 크고 효율이 좋다.",
+      "토크 맥동이 작고 제어가 안정적이다.",
+      "기계적 시간 상수가 크고 응답이 느리다.",
+      "기계적 접점이 없어 신뢰성이 높다."
+    ],
+    "answer": 3,
+    "explanation": "서보 모터는 기계적 시정수가 작고 응답이 빨라야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+]

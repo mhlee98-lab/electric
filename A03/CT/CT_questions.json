@@ -1,0 +1,5104 @@
+[
+  {
+    "id": "CT-001",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-002",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-003",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-004",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-005",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-006",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-007",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-008",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-009",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-010",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-011",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-012",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-013",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-014",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-015",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-016",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-017",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-018",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-019",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-020",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-021",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-022",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-023",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-024",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-025",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-026",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-027",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-028",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-029",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-030",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-031",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-032",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-033",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-034",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-035",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-036",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-037",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-038",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-039",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-040",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-041",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-042",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-043",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-044",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-045",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-046",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-047",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-048",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-049",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-050",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "CT/images/CT-050.webp"
+  },
+  {
+    "id": "CT-051",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-052",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-053",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-054",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-055",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-056",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-057",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-058",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-059",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-060",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-061",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-062",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-063",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-064",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-065",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-066",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-067",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-068",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-069",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-070",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-071",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-072",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-073",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-074",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-075",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-076",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-077",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-078",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-079",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-080",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-081",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-082",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-083",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-084",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-085",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-086",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-087",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-088",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-089",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-090",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-091",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-092",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-093",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-094",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-095",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-096",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-097",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-098",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-099",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-100",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "CT/images/CT-100.webp"
+  }
+][
+  {
+    "id": "CT-101",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-102",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-103",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-104",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-105",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-106",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-107",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-108",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-109",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-110",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-111",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-112",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-113",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-114",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-115",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-116",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-117",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-118",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-119",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-120",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-121",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-122",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-123",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-124",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-125",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-126",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-127",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-128",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-129",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-130",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-131",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-132",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-133",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-134",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-135",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-136",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-137",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-138",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-139",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-140",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-141",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-142",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-143",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-144",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-145",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-146",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-147",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-148",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-149",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-150",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "CT/images/CT-150.webp"
+  },
+  {
+    "id": "CT-151",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-152",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-153",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-154",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-155",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-156",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-157",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-158",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-159",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-160",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-161",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-162",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-163",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-164",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-165",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-166",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-167",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-168",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-169",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-170",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-171",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-172",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-173",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-174",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-175",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-176",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-177",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-178",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-179",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-180",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-181",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-182",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-183",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-184",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-185",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-186",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-187",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-188",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-189",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-190",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-191",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-192",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-193",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-194",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-195",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-196",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-197",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-198",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-199",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-200",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "CT/images/CT-200.webp"
+  }
+][
+  {
+    "id": "CT-201",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-202",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-203",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-204",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-205",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-206",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-207",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-208",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-209",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-210",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-211",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-212",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-213",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-214",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-215",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-216",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-217",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-218",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-219",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-220",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-221",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-222",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-223",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-224",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-225",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-226",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-227",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-228",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-229",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-230",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-231",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-232",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-233",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-234",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-235",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-236",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-237",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-238",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-239",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-240",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-241",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-242",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-243",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-244",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-245",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-246",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-247",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-248",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-249",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-250",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "CT/images/CT-250.webp"
+  },
+  {
+    "id": "CT-251",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-252",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-253",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-254",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-255",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-256",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-257",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-258",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-259",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-260",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-261",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-262",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-263",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-264",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-265",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-266",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-267",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-268",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-269",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-270",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-271",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-272",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-273",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-274",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-275",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-276",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-277",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-278",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-279",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-280",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-281",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-282",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-283",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-284",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-285",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-286",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-287",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-288",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-289",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-290",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-291",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "RLC 직렬공진 회로에서 공진 시의 특성으로 틀린 것은?",
+    "options": [
+      "회로의 임피던스가 최대가 된다.",
+      "공진 주파수 $f_0 = \\frac{1}{2\\pi\\sqrt{LC}}$이다.",
+      "역률은 1이다.",
+      "전압과 전류의 위상차는 0°이다."
+    ],
+    "answer": 1,
+    "explanation": "RLC 직렬공진 시 $\\omega L = 1/\\omega C$가 되어 임피던스 $Z = R$로 최소가 되고 전류가 최대가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-292",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "계산",
+    "question": "저항 $3[\\Omega]$과 유도성 리액턴스 $4[\\Omega]$이 직렬 연결된 회로의 임피던스 크기[$\\Omega$]는?",
+    "options": [
+      "5",
+      "7",
+      "1",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{3^2 + 4^2} = 5[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-293",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "단위 계단 함수 $u(t)$의 라플라스 변환 $L\\{u(t)\\}$는?",
+    "options": [
+      "$1/s$",
+      "$1$",
+      "$1/s^2$",
+      "$s$"
+    ],
+    "answer": 1,
+    "explanation": "단위 계단 함수의 라플라스 변환은 $1/s$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-294",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "4단자 회로망에서 전송 파라미터 $A, B, C, D$가 대칭 회로일 때 성립하는 조건은?",
+    "options": [
+      "$A = D$",
+      "$B = C$",
+      "$AD - BC = 0$",
+      "$A = B$"
+    ],
+    "answer": 1,
+    "explanation": "대칭 회로 조건은 $A = D$, 가역 회로 조건은 $AD - BC = 1$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-295",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "자동제어계에서 특성방정식의 모든 근이 $s$-평면의 좌반평면에 존재할 때 이 제어계는?",
+    "options": [
+      "안정하다.",
+      "불안정하다.",
+      "임계 안정이다.",
+      "판별할 수 없다."
+    ],
+    "answer": 1,
+    "explanation": "모든 특성근의 실수부가 음수(-)이면 시간이 지남에 따라 응답이 수렴하여 안정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-296",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "PID 제어기에서 정상 상태 오차를 제거하는 데 가장 효과적인 제어 동작은?",
+    "options": [
+      "I(적분) 동작",
+      "P(비례) 동작",
+      "D(미분) 동작",
+      "ON-OFF 동작"
+    ],
+    "answer": 1,
+    "explanation": "적분(I) 제어는 오차를 누적하여 정상 편차(오차)를 0으로 줄여준다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-297",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "대칭 3상 Y결선에서 선간전압 $V_L$과 상전압 $V_P$의 관계는?",
+    "options": [
+      "$V_L = \\sqrt{3} V_P$",
+      "$V_L = V_P$",
+      "$V_L = V_P / \\sqrt{3}$",
+      "$V_L = 3 V_P$"
+    ],
+    "answer": 1,
+    "explanation": "Y결선에서 선간전압은 상전압의 $\\sqrt{3}$배이며 위상은 30° 앞선다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-298",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "비정현파 교류에서 실효값을 구하는 원리는?",
+    "options": [
+      "각 고조파 실효값 제곱합의 제곱근",
+      "각 고조파 실효값의 단순 합",
+      "기본파와 최대값의 평균",
+      "평균값의 1.11배"
+    ],
+    "answer": 1,
+    "explanation": "실효값 $I = \\sqrt{I_0^2 + I_1^2 + I_2^2 + \\cdots}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-299",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "라플라스 변환의 최종값 정리는 $\\lim_{t\\to\\infty} f(t) = $?",
+    "options": [
+      "$\\lim_{s\\to 0} sF(s)$",
+      "$\\lim_{s\\to\\infty} sF(s)$",
+      "$\\lim_{s\\to 0} F(s)$",
+      "$\\lim_{s\\to\\infty} F(s)$"
+    ],
+    "answer": 1,
+    "explanation": "최종값 정리는 $\\lim_{s\\to 0} sF(s)$, 초기값 정리는 $\\lim_{s\\to\\infty} sF(s)$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "CT-300",
+    "subject": "회로이론 및 제어공학",
+    "q_type": "이론",
+    "question": "나이퀴스트 안정도 판별법에서 폐루프계가 안정하기 위한 임계점은?",
+    "options": [
+      "$(-1, j0)$",
+      "$(0, j0)$",
+      "$(+1, j0)$",
+      "$(0, j1)$"
+    ],
+    "answer": 1,
+    "explanation": "특성방정식 $1 + G(s)H(s) = 0$에서 임계점은 $G(s)H(s) = -1 + j0$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "CT/images/CT-300.webp"
+  }
+]

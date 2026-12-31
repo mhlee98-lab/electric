@@ -1,0 +1,5104 @@
+[
+  {
+    "id": "EM-001",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중에서 두 점전하 사이에 작용하는 쿨롱의 힘에 대한 설명으로 옳은 것은?",
+    "options": [
+      "두 전하량의 합에 비례한다.",
+      "두 전하 사이 거리의 제곱에 반비례한다.",
+      "매질의 유전율에 비례한다.",
+      "두 전하 사이 거리에 비례한다."
+    ],
+    "answer": 2,
+    "explanation": "쿨롱의 법칙 $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Q_1 Q_2}{r^2}$에 의해 두 전하량의 곱에 비례하고 거리의 제곱에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-002",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "벡터 해석에서 스칼라 함수 $V$의 기울기(gradient)의 회전(curl) 값은 항상 얼마인가?",
+    "options": [
+      "0",
+      "1",
+      "$\\nabla^2 V$",
+      "$\\nabla \\cdot V$"
+    ],
+    "answer": 1,
+    "explanation": "벡터 항등식에 의해 $\\nabla \\times (\\nabla V) = 0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-003",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "벡터 함수 $A$의 회전(curl)의 발산(divergence) 값은 항상 얼마인가?",
+    "options": [
+      "0",
+      "1",
+      "$\\nabla^2 A$",
+      "$\\nabla A$"
+    ],
+    "answer": 1,
+    "explanation": "벡터 항등식에 의해 $\\nabla \\cdot (\\nabla \\times A) = 0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-004",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "두 벡터 $\\vec{A} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$와 $\\vec{B} = \\hat{i} - 2\\hat{j} + 4\\hat{k}$의 내적($\\vec{A}\\cdot\\vec{B}$) 값은?",
+    "options": [
+      "-8",
+      "-4",
+      "0",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{A}\\cdot\\vec{B} = (2)(1) + (3)(-2) + (-1)(4) = 2 - 6 - 4 = -8$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-005",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "진공 중에서 $10^{-6}[\\mathrm{C}]$의 점전하가 3[m] 떨어진 곳에 만드는 전계의 세기[V/m]는?",
+    "options": [
+      "1,000",
+      "2,000",
+      "3,000",
+      "9,000"
+    ],
+    "answer": 1,
+    "explanation": "$E = 9\\times 10^9 \\times \\frac{10^{-6}}{3^2} = 1,000[\\mathrm{V/m}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-006",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기력선의 성질로 틀린 것은?",
+    "options": [
+      "양(+)전하에서 시작하여 음(-)전하에서 끝난다.",
+      "도체 내부에는 전기력선이 존재하지 않는다.",
+      "전기력선은 서로 교차할 수 있다.",
+      "등전위면과 직교한다."
+    ],
+    "answer": 3,
+    "explanation": "전기력선은 절대 서로 교차하지 않는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-007",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "가우스 법칙의 미분형으로 옳은 것은?",
+    "options": [
+      "$\\nabla \\cdot \\vec{D} = \\rho$",
+      "$\\nabla \\times \\vec{E} = 0$",
+      "$\\nabla \\cdot \\vec{B} = 0$",
+      "$\\nabla \\times \\vec{H} = \\vec{J}$"
+    ],
+    "answer": 1,
+    "explanation": "정전계의 가우스 법칙 미분형은 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-008",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "무한장 직선 도체에 선전하 밀도 $\\lambda[\\mathrm{C/m}]$가 분포할 때 거리 $r[\\mathrm{m}]$ 떨어진 점의 전계 세기[V/m]는?",
+    "options": [
+      "$\\frac{\\lambda}{2\\pi\\varepsilon_0 r}$",
+      "$\\frac{\\lambda}{4\\pi\\varepsilon_0 r}$",
+      "$\\frac{\\lambda}{2\\pi\\varepsilon_0 r^2}$",
+      "$\\frac{\\lambda}{4\\pi\\varepsilon_0 r^2}$"
+    ],
+    "answer": 1,
+    "explanation": "무한장 직선 전하의 전계는 $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-009",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "무한 평면에 면전하 밀도 $\\sigma[\\mathrm{C/m^2}]$가 균일하게 분포할 때 진공 중 전계의 세기[V/m]는?",
+    "options": [
+      "$\\frac{\\sigma}{\\varepsilon_0}$",
+      "$\\frac{\\sigma}{2\\varepsilon_0}$",
+      "$\\frac{\\sigma}{4\\varepsilon_0}$",
+      "$\\frac{2\\sigma}{\\varepsilon_0}$"
+    ],
+    "answer": 2,
+    "explanation": "무한 평면 전하의 전계는 거리에 무관하게 $E = \\frac{\\sigma}{2\\varepsilon_0}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-010",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전위 $V$와 전계 $\\vec{E}$의 관계식으로 옳은 것은?",
+    "options": [
+      "$\\vec{E} = \\nabla V$",
+      "$\\vec{E} = -\\nabla V$",
+      "$\\vec{E} = \\nabla \\cdot V$",
+      "$\\vec{E} = \\nabla \\times V$"
+    ],
+    "answer": 2,
+    "explanation": "전계는 전위의 기울기에 음(-)의 부호를 붙인 값($\\vec{E} = -\\nabla V$)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-011",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "진공 중 반지름 $a[\\mathrm{m}]$인 도체구에 전하 $Q[\\mathrm{C}]$가 대전될 때 표면 전위[V]는?",
+    "options": [
+      "$\\frac{Q}{2\\pi\\varepsilon_0 a}$",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 a}$",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 a^2}$",
+      "$\\frac{Q}{\\varepsilon_0 a}$"
+    ],
+    "answer": 2,
+    "explanation": "도체구 표면 및 내부의 전위는 $V = \\frac{Q}{4\\pi\\varepsilon_0 a}[\\mathrm{V}]$로 일정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-012",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "라플라스 방정식으로 옳은 것은?",
+    "options": [
+      "$\\nabla^2 V = 0$",
+      "$\\nabla^2 V = -\\frac{\\rho}{\\varepsilon}$",
+      "$\\nabla \\cdot \\vec{D} = 0$",
+      "$\\nabla \\times \\vec{E} = 0$"
+    ],
+    "answer": 1,
+    "explanation": "공간 전하가 없는($\\rho=0$) 영역의 포아송 방정식을 라플라스 방정식($\\nabla^2 V = 0$)이라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-013",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "포아송 방정식으로 옳은 것은?",
+    "options": [
+      "$\\nabla^2 V = 0$",
+      "$\\nabla^2 V = -\\frac{\\rho}{\\varepsilon}$",
+      "$\\nabla^2 V = \\frac{\\rho}{\\varepsilon}$",
+      "$\\nabla \\cdot \\vec{E} = \\rho$"
+    ],
+    "answer": 2,
+    "explanation": "공간 전하 밀도 $\\rho$가 존재하는 영역의 포아송 방정식은 $\\nabla^2 V = -\\frac{\\rho}{\\varepsilon}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-014",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전기 쌍극자에 의한 전위 $V$는 거리 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r$"
+    ],
+    "answer": 2,
+    "explanation": "전기 쌍극자의 전위는 $1/r^2$에 비례하고, 전계는 $1/r^3$에 비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-015",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "그림과 같이 내구 반지름 $a$, 외구 반지름 $b$인 동심구 도체에서 $a < r < b$ 영역의 전계 세기는?",
+    "options": [
+      "0",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 r^2}$",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 r}$",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 b^2}$"
+    ],
+    "answer": 2,
+    "explanation": "가우스 법칙에 의해 내부 반지름 $r$ 내에 포함된 전하량이 $Q$이므로 $E = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-015.webp"
+  },
+  {
+    "id": "EM-016",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전율 $\\varepsilon$, 전계 $E$일 때 단위 체적당 정전 에너지 밀도[$\\mathrm{J/m^3}$]는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E$",
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2} D^2$"
+    ],
+    "answer": 2,
+    "explanation": "정전 에너지 밀도 $w = \\frac{1}{2}\\varepsilon E^2 = \\frac{1}{2}ED = \\frac{D^2}{2\\varepsilon}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-017",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 내에 전계 $E$를 가했을 때 분극의 세기 $P$와 전속밀도 $D$의 관계는?",
+    "options": [
+      "$D = \\varepsilon_0 E + P$",
+      "$D = \\varepsilon_0 E - P$",
+      "$D = \\varepsilon_0 P + E$",
+      "$D = E / \\varepsilon_0 + P$"
+    ],
+    "answer": 1,
+    "explanation": "전속밀도 $D = \\varepsilon_0 E + P = \\varepsilon E$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-018",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공의 유전율 $\\varepsilon_0$[F/m]의 값은 약 얼마인가?",
+    "options": [
+      "$8.855 \\times 10^{-12}$",
+      "$4\\pi \\times 10^{-7}$",
+      "$9 \\times 10^9$",
+      "$3 \\times 10^8$"
+    ],
+    "answer": 1,
+    "explanation": "진공 유전율 $\\varepsilon_0 \\approx 8.855 \\times 10^{-12}[\\mathrm{F/m}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-019",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "서로 다른 두 유전체 경계면에서 만족해야 하는 경계 조건으로 옳은 것은?",
+    "options": [
+      "전계 접선 성분 연속",
+      "전계 법선 성분 연속",
+      "전속밀도 접선 성분 연속",
+      "전위 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계면에서는 전계의 접선 성분($E_{1t}=E_{2t}$)과 전속밀도의 법선 성분($D_{1n}=D_{2n}$)이 연속이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-020",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 고립 도체구의 진공 중 정전용량[F]은?",
+    "options": [
+      "$4\\pi\\varepsilon_0 a$",
+      "$2\\pi\\varepsilon_0 a$",
+      "$\\varepsilon_0 a$",
+      "$\\frac{a}{4\\pi\\varepsilon_0}$"
+    ],
+    "answer": 1,
+    "explanation": "$C = \\frac{Q}{V} = 4\\pi\\varepsilon_0 a[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-021",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "평행판 콘덴서의 극판 면적이 $S$, 간격이 $d$, 유전율이 $\\varepsilon$일 때 정전용량[F]은?",
+    "options": [
+      "$\\frac{\\varepsilon d}{S}$",
+      "$\\frac{\\varepsilon S}{d}$",
+      "$\\frac{S}{\\varepsilon d}$",
+      "$\\frac{d}{\\varepsilon S}$"
+    ],
+    "answer": 2,
+    "explanation": "평행판 콘덴서 정전용량 $C = \\frac{\\varepsilon S}{d}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-022",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "3[μF]과 6[μF] 콘덴서를 직렬 연결했을 때 합성 정전용량[μF]은?",
+    "options": [
+      "2",
+      "3",
+      "4.5",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "$C = \\frac{3 \\times 6}{3 + 6} = 2[\\mu\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-023",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "정전용량 $C=10[\\mu\\mathrm{F}]$인 콘덴서에 전압 $V=100[\\mathrm{V}]$를 충전했을 때 축적 에너지[J]는?",
+    "options": [
+      "0.01",
+      "0.05",
+      "0.1",
+      "0.5"
+    ],
+    "answer": 2,
+    "explanation": "$W = \\frac{1}{2}CV^2 = \\frac{1}{2}(10\\times 10^{-6})(100^2) = 0.05[\\mathrm{J}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-024",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "접지된 무한 평면 도체로부터 거리 $d$인 곳에 점전하 $+Q$가 있을 때, 전하에 작용하는 힘은?",
+    "options": [
+      "$\\frac{Q^2}{16\\pi\\varepsilon_0 d^2}$ (흡인력)",
+      "$\\frac{Q^2}{16\\pi\\varepsilon_0 d^2}$ (반발력)",
+      "$\\frac{Q^2}{4\\pi\\varepsilon_0 d^2}$ (흡인력)",
+      "$\\frac{Q^2}{4\\pi\\varepsilon_0 d^2}$ (반발력)"
+    ],
+    "answer": 1,
+    "explanation": "전기 영상법에 의해 거리 $2d$ 떨어진 $-Q$ 영상 전하와의 흡인력 $F = \\frac{Q^2}{16\\pi\\varepsilon_0 d^2}$이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-025",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하의 보존 법칙을 나타내는 연속 방정식으로 옳은 것은?",
+    "options": [
+      "$\\nabla \\cdot \\vec{J} = -\\frac{\\partial\\rho}{\\partial t}$",
+      "$\\nabla \\cdot \\vec{J} = \\frac{\\partial\\rho}{\\partial t}$",
+      "$\\nabla \\times \\vec{J} = 0$",
+      "$\\nabla \\cdot \\vec{E} = 0$"
+    ],
+    "answer": 1,
+    "explanation": "전류 밀도의 발산은 전하 밀도의 시간 감소율과 같다($\\nabla \\cdot \\vec{J} = -\\frac{\\partial\\rho}{\\partial t}$).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-026",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 내 전류 밀도 $\\vec{J}$, 도전율 $\\sigma$, 전계 $\\vec{E}$ 사이의 옴의 법칙 미분형은?",
+    "options": [
+      "$\\vec{J} = \\sigma \\vec{E}$",
+      "$\\vec{E} = \\sigma \\vec{J}$",
+      "$\\vec{J} = \\sigma / \\vec{E}$",
+      "$\\vec{J} = \\vec{E} / \\sigma^2$"
+    ],
+    "answer": 1,
+    "explanation": "옴의 법칙의 미분형은 $\\vec{J} = \\sigma \\vec{E}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-027",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 내부의 정전계 세기는 항상 얼마인가?",
+    "options": [
+      "0",
+      "무한대",
+      "표면과 같다",
+      "반지름에 비례한다"
+    ],
+    "answer": 1,
+    "explanation": "정전 평형 상태의 도체 내부에는 전계가 존재하지 않는다($E=0$).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-028",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "그림과 같이 유전율 $\\varepsilon_1, \\varepsilon_2$인 두 유전체 경계면에서 전기력선의 입사각 $\\theta_1$, 굴절각 $\\theta_2$의 관계는?",
+    "options": [
+      "$\\frac{\\tan\\theta_1}{\\tan\\theta_2} = \\frac{\\varepsilon_1}{\\varepsilon_2}$",
+      "$\\frac{\\tan\\theta_1}{\\tan\\theta_2} = \\frac{\\varepsilon_2}{\\varepsilon_1}$",
+      "$\\frac{\\sin\\theta_1}{\\sin\\theta_2} = \\frac{\\varepsilon_1}{\\varepsilon_2}$",
+      "$\\frac{\\cos\\theta_1}{\\cos\\theta_2} = \\frac{\\varepsilon_1}{\\varepsilon_2}$"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건으로부터 굴절 법칙 $\\frac{\\tan\\theta_1}{\\tan\\theta_2} = \\frac{\\varepsilon_1}{\\varepsilon_2}$이 성립한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-028.webp"
+  },
+  {
+    "id": "EM-029",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기용량 $C$와 누설저항 $R$ 사이의 관계식은? (유전율 $\\varepsilon$, 고유저항 $\\rho$)",
+    "options": [
+      "$CR = \\varepsilon \\rho$",
+      "$CR = \\varepsilon / \\rho$",
+      "$C/R = \\varepsilon \\rho$",
+      "$CR = \\rho / \\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "정전용량과 누설저항의 곱은 기하학적 형상과 무관하게 $CR = \\varepsilon \\rho$로 일정하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-030",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "강유전체가 가지는 고유한 성질이 아닌 것은?",
+    "options": [
+      "이력 현상(히스테리시스)을 보인다.",
+      "퀴리 온도 이상에서 강유전성을 잃는다.",
+      "자발 분극을 가진다.",
+      "유전율이 항상 1이다."
+    ],
+    "answer": 4,
+    "explanation": "강유전체는 비유전율이 매우 크며 자발 분극과 히스테리시스 특성을 갖는다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-031",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공의 투자율 $\\mu_0$[H/m]의 값은?",
+    "options": [
+      "$4\\pi \\times 10^{-7}$",
+      "$8.855 \\times 10^{-12}$",
+      "$6.33 \\times 10^4$",
+      "$9 \\times 10^9$"
+    ],
+    "answer": 1,
+    "explanation": "진공의 투자율 $\\mu_0 = 4\\pi \\times 10^{-7}[\\mathrm{H/m}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-032",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자속밀도 $\\vec{B}$의 발산(divergence) 값은 항상 얼마인가?",
+    "options": [
+      "0",
+      "$\\rho$",
+      "$\\mu_0 J$",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "단독 자극이 존재하지 않으므로 $\\nabla \\cdot \\vec{B} = 0$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-033",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "비오-사바르의 법칙은 무엇을 구하는 법칙인가?",
+    "options": [
+      "전류에 의해 발생하는 자계의 세기",
+      "전하에 의해 발생하는 전계의 세기",
+      "자기력선의 굴절각",
+      "유도기전력의 크기"
+    ],
+    "answer": 1,
+    "explanation": "전류소가 공간의 임의의 점에 만드는 자계의 세기 $dH$를 구하는 법칙이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-034",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "무한장 직선 전류 $I=10[\\mathrm{A}]$로부터 2[m] 떨어진 점의 자계 세기[AT/m]는?",
+    "options": [
+      "$\\frac{5}{2\\pi}$",
+      "$\\frac{10}{2\\pi}$",
+      "$\\frac{5}{\\pi}$",
+      "$\\frac{20}{\\pi}$"
+    ],
+    "answer": 1,
+    "explanation": "$H = \\frac{I}{2\\pi r} = \\frac{10}{2\\pi \\times 2} = \\frac{5}{2\\pi}[\\mathrm{AT/m}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-035",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 원형 코일(권수 $N$, 전류 $I$) 중심의 자계 세기[AT/m]는?",
+    "options": [
+      "$\\frac{NI}{2a}$",
+      "$\\frac{NI}{2\\pi a}$",
+      "$\\frac{NI}{4\\pi a}$",
+      "$\\frac{NI}{a}$"
+    ],
+    "answer": 1,
+    "explanation": "원형 코일 중심 자계는 $H = \\frac{NI}{2a}[\\mathrm{AT/m}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-036",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "암페어의 주회적분 법칙(정자계 미분형)으로 옳은 것은?",
+    "options": [
+      "$\\nabla \\times \\vec{H} = \\vec{J}$",
+      "$\\nabla \\cdot \\vec{H} = \\vec{J}$",
+      "$\\nabla \\times \\vec{E} = \\vec{J}$",
+      "$\\nabla \\cdot \\vec{B} = \\vec{J}$"
+    ],
+    "answer": 1,
+    "explanation": "정자계에서 암페어의 주회적분 법칙 미분형은 $\\nabla \\times \\vec{H} = \\vec{J}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-037",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "무한장 솔레노이드(단위 길이당 권수 $n$, 전류 $I$) 내부의 자계 세기[AT/m]는?",
+    "options": [
+      "$nI$",
+      "$\\frac{nI}{2}$",
+      "$2nI$",
+      "$\\frac{nI}{2\\pi}$"
+    ],
+    "answer": 1,
+    "explanation": "무한장 솔레노이드 내부의 자계는 균일하며 $H = nI[\\mathrm{AT/m}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-038",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자속밀도 $B$, 전류 $I$, 도체 길이 $l$이 수직일 때 도체가 받는 전자력 $F$[N]는?",
+    "options": [
+      "$F = BIl$",
+      "$F = BI/l$",
+      "$F = Bl/I$",
+      "$F = B^2 I l$"
+    ],
+    "answer": 1,
+    "explanation": "플레밍의 왼손 법칙에 의해 $F = BIl\\sin\\theta$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-039",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 $q$가 속도 $\\vec{v}$로 자속밀도 $\\vec{B}$인 자계 내를 운동할 때 받는 로렌츠 힘은?",
+    "options": [
+      "$q(\\vec{v} \\times \\vec{B})$",
+      "$q(\\vec{B} \\cdot \\vec{v})$",
+      "$q(\\vec{v} + \\vec{B})$",
+      "$q\\vec{v}/\\vec{B}$"
+    ],
+    "answer": 1,
+    "explanation": "로렌츠 힘 중 자기력은 $\\vec{F} = q(\\vec{v} \\times \\vec{B})$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-040",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 같은 방향의 전류가 흐를 때 작용하는 힘은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 작용하지 않는다"
+    ],
+    "answer": 1,
+    "explanation": "같은 방향이면 흡인력, 반대 방향이면 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-041",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 회로의 자기 저항 $R_m$의 단위는?",
+    "options": [
+      "AT/Wb",
+      "Wb/AT",
+      "H/m",
+      "AT/m"
+    ],
+    "answer": 1,
+    "explanation": "자기 저항 $R_m = \\frac{NI}{\\Phi}$이므로 단위는 [AT/Wb]이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-042",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 회로의 옴의 법칙에 해당하는 식은?",
+    "options": [
+      "$\\Phi = \\frac{NI}{R_m}$",
+      "$\\Phi = NI \\cdot R_m$",
+      "$R_m = NI \\cdot \\Phi$",
+      "$NI = \\frac{\\Phi}{R_m}$"
+    ],
+    "answer": 1,
+    "explanation": "자속은 기자력($NI$)을 자기 저항($R_m$)으로 나눈 값이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-043",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자성체 중 비투자율이 1보다 아주 큰 강자성체에 해당하는 것은?",
+    "options": [
+      "철, 니켈, 코발트",
+      "구리, 은, 금",
+      "알루미늄, 백금",
+      "공기, 물"
+    ],
+    "answer": 1,
+    "explanation": "철(Fe), 니켈(Ni), 코발트(Co)는 대표적인 강자성체이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-044",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "강자성체의 자기 구역이 외부 자계에 의해 자화되는 현상과 관련 없는 것은?",
+    "options": [
+      "자기 포화",
+      "히스테리시스 현상",
+      "보자력",
+      "표피 효과"
+    ],
+    "answer": 4,
+    "explanation": "표피 효과는 고주파 교류 전류가 도체 표면에 집중되는 현상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-045",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "그림과 같이 내도체 반지름 $a$, 외도체 내반지름 $b$인 동축 케이블의 단위 길이당 정전용량[F/m]은?",
+    "options": [
+      "$\\frac{2\\pi\\varepsilon}{\\ln(b/a)}$",
+      "$\\frac{\\varepsilon}{2\\pi}\\ln(b/a)$",
+      "$\\frac{4\\pi\\varepsilon}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon}{b/a}$"
+    ],
+    "answer": 1,
+    "explanation": "동축 원통의 단위 길이당 정전용량은 $C = \\frac{2\\pi\\varepsilon}{\\ln(b/a)}[\\mathrm{F/m}]$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-045.webp"
+  },
+  {
+    "id": "EM-046",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 회로의 누설 계수(leakage factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1보다 크다.",
+      "항상 1보다 작다.",
+      "항상 0이다.",
+      "항상 1이다."
+    ],
+    "answer": 1,
+    "explanation": "누설 계수는 총자속/유효자속이므로 항상 1보다 크다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-047",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자계 내 단위 체적당 자기 에너지 밀도[$\\mathrm{J/m^3}$]는?",
+    "options": [
+      "$\\frac{1}{2}\\mu H^2$",
+      "$\\frac{1}{2}\\mu H$",
+      "$\\mu H^2$",
+      "$\\frac{1}{2} B^2$"
+    ],
+    "answer": 1,
+    "explanation": "자기 에너지 밀도 $w_m = \\frac{1}{2}\\mu H^2 = \\frac{1}{2}BH = \\frac{B^2}{2\\mu}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-048",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자석의 세기를 나타내는 자기 쌍극자 모멘트 $M$에 대한 자계 내 회전력(토크)은?",
+    "options": [
+      "$\\vec{T} = \\vec{M} \\times \\vec{H}$",
+      "$\\vec{T} = \\vec{M} \\cdot \\vec{H}$",
+      "$\\vec{T} = \\vec{H} / \\vec{M}$",
+      "$\\vec{T} = \\vec{M} + \\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "토크 $T = MH\\sin\\theta = \\vec{M} \\times \\vec{H}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-049",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자성체 경계면에서 만족하는 경계 조건은?",
+    "options": [
+      "자속밀도의 법선 성분과 자계의 접선 성분 연속",
+      "자속밀도의 접선 성분과 자계의 법선 성분 연속",
+      "자속밀도의 모든 성분 불연속",
+      "자계의 모든 성분 연속"
+    ],
+    "answer": 1,
+    "explanation": "$B_{1n} = B_{2n}$, $H_{1t} = H_{2t}$가 성립한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-050",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "패러데이의 전자유도 법칙 미분형으로 옳은 것은?",
+    "options": [
+      "$\\nabla \\times \\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\nabla \\times \\vec{E} = \\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\nabla \\cdot \\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\nabla \\times \\vec{H} = -\\frac{\\partial\\vec{B}}{\\partial t}$"
+    ],
+    "answer": 1,
+    "explanation": "시변 자계가 전계를 유도하는 패러데이 법칙은 $\\nabla \\times \\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-051",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "권수 $N=100$인 코일에 0.1초 동안 자속이 0.02[Wb] 변화할 때 유도기전력 크기[V]는?",
+    "options": [
+      "10",
+      "20",
+      "50",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "$e = N\\frac{\\Delta\\Phi}{\\Delta t} = 100 \\times \\frac{0.02}{0.1} = 20[\\mathrm{V}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-052",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "렌츠의 법칙에 의해 유도기전력의 방향을 결정하는 부호는?",
+    "options": [
+      "자속 변화를 방해하는 방향(-)",
+      "자속 변화를 돕는 방향(+)",
+      "자계와 수직 방향",
+      "무관하다"
+    ],
+    "answer": 1,
+    "explanation": "유도기전력은 원인이 되는 자속 변화를 방해하는 방향(-)으로 발생한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-053",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자체 인덕턴스 $L$의 단위는?",
+    "options": [
+      "H (헨리)",
+      "F (패럿)",
+      "Wb (웨버)",
+      "T (테슬라)"
+    ],
+    "answer": 1,
+    "explanation": "인덕턴스의 단위는 헨리[H]이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-054",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 코일의 자체 인덕턴스가 $L_1, L_2$이고 결합 계수가 $k$일 때 상호 인덕턴스 $M$은?",
+    "options": [
+      "$k\\sqrt{L_1 L_2}$",
+      "$k L_1 L_2$",
+      "$\\frac{\\sqrt{L_1 L_2}}{k}$",
+      "$k^2 \\sqrt{L_1 L_2}$"
+    ],
+    "answer": 1,
+    "explanation": "$M = k\\sqrt{L_1 L_2}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-055",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "$L=4[\\mathrm{H}]$인 코일에 $I=5[\\mathrm{A}]$의 전류가 흐를 때 축적되는 자기 에너지[J]는?",
+    "options": [
+      "10",
+      "20",
+      "50",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "$W = \\frac{1}{2}LI^2 = \\frac{1}{2}(4)(25) = 50[\\mathrm{J}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-056",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "코일의 자체 인덕턴스를 증가시키는 방법으로 틀린 것은?",
+    "options": [
+      "권수를 늘린다.",
+      "투자율이 큰 철심을 넣는다.",
+      "단면적을 크게 한다.",
+      "자속의 길이를 길게 한다."
+    ],
+    "answer": 4,
+    "explanation": "$L = \\frac{\\mu N^2 S}{l}$이므로 길이 $l$이 길어지면 인덕턴스는 감소한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-057",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체가 자속을 끊고 운동할 때 발생하는 기전력은?",
+    "options": [
+      "속도 기전력",
+      "변압기 기전력",
+      "정전기력",
+      "화학 기전력"
+    ],
+    "answer": 1,
+    "explanation": "도체가 자계 내에서 운동하여 발생하는 기전력을 속도 기전력($e = vBl$)이라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-058",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "맥스웰 방정식에서 암페어의 법칙에 추가된 '변위 전류' 밀도는?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{E}}{\\partial t}$",
+      "$\\sigma \\vec{E}$"
+    ],
+    "answer": 1,
+    "explanation": "변위 전류 밀도는 전속밀도의 시간 변화율($\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-059",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자유 공간(진공)에서 전자파의 전파 속도[m/s]는?",
+    "options": [
+      "$3 \\times 10^8$",
+      "$3 \\times 10^6$",
+      "$3 \\times 10^5$",
+      "$3 \\times 10^{10}$"
+    ],
+    "answer": 1,
+    "explanation": "$c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}} \\approx 3 \\times 10^8[\\mathrm{m/s}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-060",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자유 공간의 고유 임피던스(파동 임피던스)[Ω]는 약 얼마인가?",
+    "options": [
+      "120π (약 377Ω)",
+      "60π (약 188Ω)",
+      "50Ω",
+      "75Ω"
+    ],
+    "answer": 1,
+    "explanation": "$\\eta_0 = \\sqrt{\\mu_0 / \\varepsilon_0} = 120\\pi \\approx 377[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-061",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전자파의 에너지 흐름 방향과 단위 면적당 전력을 나타내는 벡터는?",
+    "options": [
+      "포인팅 벡터",
+      "전계 벡터",
+      "자계 벡터",
+      "라플라시안 벡터"
+    ],
+    "answer": 1,
+    "explanation": "포인팅 벡터 $\\vec{P} = \\vec{E} \\times \\vec{H}[\\mathrm{W/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-062",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 내로 침투한 전자파의 세기가 표면 값의 $1/e$(약 36.8%)로 감소하는 깊이는?",
+    "options": [
+      "표피 깊이",
+      "임계 깊이",
+      "침투 한계",
+      "파장"
+    ],
+    "answer": 1,
+    "explanation": "전자파가 $1/e$로 감쇠하는 깊이를 표피 깊이(skin depth)라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-063",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "표피 깊이 $\\delta$와 주파수 $f$의 관계는?",
+    "options": [
+      "$\\frac{1}{\\sqrt{f}}$에 비례",
+      "$\\sqrt{f}$에 비례",
+      "$f$에 비례",
+      "$f^2$에 반비례"
+    ],
+    "answer": 1,
+    "explanation": "$\\delta = \\sqrt{\\frac{2}{\\omega\\mu\\sigma}}$이므로 주파수의 제곱근에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-064",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전자파에서 전계 벡터와 자계 벡터, 진행 방향 사이의 각도는?",
+    "options": [
+      "서로 직교(90°)",
+      "서로 평행(0°)",
+      "45°",
+      "60°"
+    ],
+    "answer": 1,
+    "explanation": "평면파는 횡파(TEM파)로 $\\vec{E}, \\vec{H}$, 진행 방향이 서로 직교한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-065",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "그림과 같은 자성체의 B-H 히스테리시스 루프에서 내부 면적이 의미하는 것은?",
+    "options": [
+      "단위 체적당 1주기 히스테리시스 손실",
+      "잔류 자속밀도",
+      "보자력",
+      "최대 투자율"
+    ],
+    "answer": 1,
+    "explanation": "B-H 곡선의 폐곡선 면적은 단위 체적당 1사이클에 소비되는 히스테리시스 손실 에너지이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-065.webp"
+  },
+  {
+    "id": "EM-066",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "벡터 포텐셜 $\\vec{A}$와 자속밀도 $\\vec{B}$의 관계식은?",
+    "options": [
+      "$\\vec{B} = \\nabla \\times \\vec{A}$",
+      "$\\vec{B} = \\nabla \\cdot \\vec{A}$",
+      "$\\vec{B} = -\\nabla \\vec{A}$",
+      "$\\vec{B} = \\nabla^2 \\vec{A}$"
+    ],
+    "answer": 1,
+    "explanation": "자기 벡터 포텐셜의 회전이 자속밀도($\\vec{B} = \\nabla \\times \\vec{A}$)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-067",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "스토크스 정리(Stokes' theorem)는 어떤 적분 관계를 나타내는가?",
+    "options": [
+      "선적분과 면적분의 관계",
+      "면적분과 체적분의 관계",
+      "선적분과 체적분의 관계",
+      "미분과 적분의 관계"
+    ],
+    "answer": 1,
+    "explanation": "스토크스 정리는 폐곡선 선적분과 곡면 면적분 사이의 변환 정리이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-068",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "가우스 발산 정리(Divergence theorem)는 어떤 적분 관계를 나타내는가?",
+    "options": [
+      "면적분과 체적분의 관계",
+      "선적분과 면적분의 관계",
+      "선적분과 체적분의 관계",
+      "시간 적분과 공간 적분"
+    ],
+    "answer": 1,
+    "explanation": "폐곡면 면적분을 내부 체적분으로 변환하는 정리이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-069",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하의 이동 속도를 나타내는 이동도(mobility)의 단위는?",
+    "options": [
+      "$\\mathrm{m^2/(V\\cdot s)}$",
+      "$\\mathrm{m/s}$",
+      "$\\mathrm{V/m}$",
+      "$\\mathrm{C/m^3}$"
+    ],
+    "answer": 1,
+    "explanation": "유동 속도 $v = \\mu E$이므로 이동도 $\\mu$의 단위는 $\\mathrm{m^2/(V\\cdot s)}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-070",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체에 교류 전압을 가했을 때 발생하는 손실을 무엇이라 하는가?",
+    "options": [
+      "유전체 손실",
+      "철손",
+      "동손",
+      "풍손"
+    ],
+    "answer": 1,
+    "explanation": "유전체의 분극 지연 등으로 발생하는 열손실을 유전체 손실이라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-071",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체의 손실각을 $\\delta$라 할 때 유전 역률과 근사적으로 같은 값은?",
+    "options": [
+      "$\\tan\\delta$",
+      "$\\sin(90^\\circ - \\delta)$",
+      "$\\cos\\delta$",
+      "$1/\\tan\\delta$"
+    ],
+    "answer": 1,
+    "explanation": "손실각 $\\delta$가 매우 작을 때 유전 손실률 $\\sin\\delta \\approx \\tan\\delta$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-072",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전 차폐를 하기 위한 가장 좋은 방법은?",
+    "options": [
+      "도체 상자로 감싸고 접지한다.",
+      "절연체로 감싼다.",
+      "자성체로 감싼다.",
+      "공기 중에 노출한다."
+    ],
+    "answer": 1,
+    "explanation": "도체 상자(패러데이 케이지)로 감싸고 접지하면 외부 전계 영향을 완전히 차단할 수 있다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-073",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 차폐를 하기 위해 주로 사용하는 재료는?",
+    "options": [
+      "투자율이 큰 강자성체",
+      "도전율이 큰 도체",
+      "절연체",
+      "유전체"
+    ],
+    "answer": 1,
+    "explanation": "고투자율 강자성체로 감싸 자속이 차폐체 내부로 우회하도록 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-074",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "평행 왕복 도선에 전류가 흐를 때 단위 길이당 인덕턴스에 영향을 주지 않는 것은?",
+    "options": [
+      "전류의 크기",
+      "도선 반지름",
+      "도선 간격",
+      "주변 매질의 투자율"
+    ],
+    "answer": 1,
+    "explanation": "인덕턴스는 기하학적 구조와 매질의 투자율로 결정되며 전류 크기와는 무관하다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-075",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 코일을 차동 접속했을 때 합성 인덕턴스 $L$은?",
+    "options": [
+      "$L_1 + L_2 - 2M$",
+      "$L_1 + L_2 + 2M$",
+      "$L_1 + L_2 - M$",
+      "$L_1 + L_2 + M$"
+    ],
+    "answer": 1,
+    "explanation": "화동 접속은 $L_1 + L_2 + 2M$, 차동 접속은 $L_1 + L_2 - 2M$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-076",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "결합 계수 $k=0.5$, $L_1=4[\\mathrm{H}]$, $L_2=9[\\mathrm{H}]$일 때 상호 인덕턴스 $M$[H]은?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "$M = 0.5 \\sqrt{4 \\times 9} = 0.5 \\times 6 = 3[\\mathrm{H}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-077",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "대전된 도체 표면에 작용하는 정전 흡인력(단위 면적당 힘)은?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2} E$",
+      "$\\frac{D}{\\varepsilon}$"
+    ],
+    "answer": 1,
+    "explanation": "도체 표면의 정전 응력은 단위 체적당 에너지 밀도와 같은 $\\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-078",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자극 간에 작용하는 자기력에 대한 쿨롱의 법칙 상수는?",
+    "options": [
+      "$\\frac{1}{4\\pi\\mu_0}$",
+      "$\\frac{1}{4\\pi\\varepsilon_0}$",
+      "$4\\pi\\mu_0$",
+      "$\\frac{\\mu_0}{4\\pi}$"
+    ],
+    "answer": 1,
+    "explanation": "자기 쿨롱 법칙 $F = \\frac{1}{4\\pi\\mu_0}\\frac{m_1 m_2}{r^2}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-079",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자속밀도 $B$[T]와 자계의 세기 $H$[AT/m]의 관계식은?",
+    "options": [
+      "$B = \\mu H$",
+      "$B = H / \\mu$",
+      "$B = \\varepsilon H$",
+      "$B = \\mu^2 H$"
+    ],
+    "answer": 1,
+    "explanation": "$B = \\mu H = \\mu_0 \\mu_s H$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-080",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자화율 $\\chi_m$과 비투자율 $\\mu_s$의 관계식은?",
+    "options": [
+      "$\\mu_s = 1 + \\chi_m$",
+      "$\\mu_s = 1 - \\chi_m$",
+      "$\\mu_s = \\chi_m$",
+      "$\\mu_s = 1/\\chi_m$"
+    ],
+    "answer": 1,
+    "explanation": "$B = \\mu_0(H + M) = \\mu_0(1 + \\chi_m)H$이므로 $\\mu_s = 1 + \\chi_m$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-081",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자화 곡선에서 외부 자계를 0으로 만들었을 때 남아 있는 자속밀도를 무엇이라 하는가?",
+    "options": [
+      "잔류 자속밀도",
+      "보자력",
+      "포화 자속밀도",
+      "누설 자속"
+    ],
+    "answer": 1,
+    "explanation": "H=0일 때 남아 있는 자속밀도가 잔류 자속밀도($B_r$)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-082",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자화 곡선에서 잔류 자속밀도를 0으로 만들기 위해 필요한 역방향 자계의 세기는?",
+    "options": [
+      "보자력",
+      "잔류 자기",
+      "투자율",
+      "자기 저항"
+    ],
+    "answer": 1,
+    "explanation": "B=0으로 되돌리는 데 필요한 자계의 세기가 보자력($H_c$)이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-083",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "영구 자석 재료로 적합한 자성체의 특성은?",
+    "options": [
+      "잔류 자속밀도와 보자력이 모두 클 것",
+      "모두 작을 것",
+      "보자력만 작을 것",
+      "잔류 자속밀도만 작을 것"
+    ],
+    "answer": 1,
+    "explanation": "영구 자석은 자성이 쉽게 사라지지 않도록 $B_r$과 $H_c$가 모두 커야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-084",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변압기 철심 재료로 적합한 자성체의 특성은?",
+    "options": [
+      "히스테리시스 루프 면적이 작고 투자율이 클 것",
+      "루프 면적이 클 것",
+      "보자력이 매우 클 것",
+      "투자율이 작을 것"
+    ],
+    "answer": 1,
+    "explanation": "철손을 줄이고 자속을 잘 통과시키려면 루프 면적이 좁고 투자율이 커야 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-085",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "그림과 같은 환상 솔레노이드(평균 반지름 $r$, 권수 $N$, 전류 $I$) 내부의 자계 세기는?",
+    "options": [
+      "$\\frac{NI}{2\\pi r}$",
+      "$\\frac{NI}{r}$",
+      "$\\frac{NI}{4\\pi r}$",
+      "$2\\pi r NI$"
+    ],
+    "answer": 1,
+    "explanation": "암페어 주회적분 법칙에 의해 $H(2\\pi r) = NI \\Rightarrow H = \\frac{NI}{2\\pi r}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-085.webp"
+  },
+  {
+    "id": "EM-086",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "무한 솔레노이드 외부의 자계 세기는 얼마인가?",
+    "options": [
+      "0",
+      "$nI$",
+      "$nI/2$",
+      "$2nI$"
+    ],
+    "answer": 1,
+    "explanation": "이상적인 무한 솔레노이드 외부 자계는 0이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-087",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "원자 내 전자의 궤도 운동과 스핀에 의해 나타나는 성질로, 투자율이 1보다 아주 약간 작은 자성체는?",
+    "options": [
+      "반자성체",
+      "상자성체",
+      "강자성체",
+      "페리자성체"
+    ],
+    "answer": 1,
+    "explanation": "비투자율이 1보다 약간 작은 물질을 반자성체(구리, 은, 금 등)라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-088",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "비투자율이 1보다 약간 큰 물질은?",
+    "options": [
+      "상자성체",
+      "반자성체",
+      "강자성체",
+      "초전도체"
+    ],
+    "answer": 1,
+    "explanation": "알루미늄, 백금, 공기 등은 비투자율이 1보다 약간 큰 상자성체이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-089",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "초전도체 내부에서 자속밀도 $B=0$이 되는 완전 반자성 현상은?",
+    "options": [
+      "마이스너 효과",
+      "홀 효과",
+      "표피 효과",
+      "제백 효과"
+    ],
+    "answer": 1,
+    "explanation": "초전도체가 임계 온도 이하에서 내부 자속을 완전히 밀어내는 현상을 마이스너 효과라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-090",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전류가 흐르는 도체에 수직으로 자계를 가하면 전류·자계와 모두 수직 방향으로 전위차가 생기는 현상은?",
+    "options": [
+      "홀 효과",
+      "펠티어 효과",
+      "톰슨 효과",
+      "코로나 현상"
+    ],
+    "answer": 1,
+    "explanation": "전류와 자계에 수직인 방향으로 기전력이 발생하는 현상을 홀(Hall) 효과라 한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-091",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "와전류(맴돌이 전류) 손실이 비례하는 것은?",
+    "options": [
+      "주파수의 제곱과 두께의 제곱",
+      "주파수의 1승",
+      "두께의 1승",
+      "최대 자속밀도의 1.6승"
+    ],
+    "answer": 1,
+    "explanation": "$P_e \\propto t^2 f^2 B_m^2$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-092",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "히스테리시스 손실이 비례하는 것은?",
+    "options": [
+      "주파수의 1승과 최대 자속밀도의 1.6승",
+      "주파수의 제곱",
+      "두께의 제곱",
+      "자속밀도의 3승"
+    ],
+    "answer": 1,
+    "explanation": "$P_h \\propto f B_m^{1.6}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-093",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전자파가 유전체 A에서 유전체 B로 수직 입사할 때 반사 계수 $\\Gamma$는?",
+    "options": [
+      "$\\frac{\\eta_B - \\eta_A}{\\eta_B + \\eta_A}$",
+      "$\\frac{\\eta_B + \\eta_A}{\\eta_B - \\eta_A}$",
+      "$\\frac{2\\eta_B}{\\eta_B + \\eta_A}$",
+      "$\\frac{\\eta_A}{\\eta_B}$"
+    ],
+    "answer": 1,
+    "explanation": "수직 입사 시 반사 계수는 $\\Gamma = \\frac{\\eta_2 - \\eta_1}{\\eta_2 + \\eta_1}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-094",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전자파의 투과 계수 $T$와 반사 계수 $\\Gamma$ 사이의 관계는?",
+    "options": [
+      "$T = 1 + \\Gamma$",
+      "$T = 1 - \\Gamma$",
+      "$T = \\Gamma - 1$",
+      "$T = 1/\\Gamma$"
+    ],
+    "answer": 1,
+    "explanation": "경계면 연속 조건에 의해 $T = 1 + \\Gamma$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-095",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체의 비유전율이 $\\varepsilon_s$, 비투자율이 $\\mu_s$일 때 굴절률 $n$은?",
+    "options": [
+      "$\\sqrt{\\mu_s \\varepsilon_s}$",
+      "$\\mu_s \\varepsilon_s$",
+      "$\\sqrt{\\varepsilon_s / \\mu_s}$",
+      "$1/\\sqrt{\\mu_s \\varepsilon_s}$"
+    ],
+    "answer": 1,
+    "explanation": "광학적 굴절률 $n = \\frac{c}{v} = \\sqrt{\\mu_s \\varepsilon_s}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-096",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도전율이 매우 큰 양도체 내에서 전자파의 위상 상수 $\\beta$와 감쇠 상수 $\\alpha$의 관계는?",
+    "options": [
+      "$\\alpha = \\beta$",
+      "$\\alpha = 2\\beta$",
+      "$\\alpha = 0$",
+      "$\\beta = 0$"
+    ],
+    "answer": 1,
+    "explanation": "양도체($\\sigma \\gg \\omega\\varepsilon$)에서는 $\\alpha = \\beta = \\sqrt{\\pi f \\mu \\sigma}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-097",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "맥스웰 방정식 중 자기 홀극(단독 자극)이 존재하지 않음을 나타내는 식은?",
+    "options": [
+      "$\\nabla \\cdot \\vec{B} = 0$",
+      "$\\nabla \\cdot \\vec{D} = \\rho$",
+      "$\\nabla \\times \\vec{E} = -\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\nabla \\times \\vec{H} = \\vec{J} + \\frac{\\partial\\vec{D}}{\\partial t}$"
+    ],
+    "answer": 1,
+    "explanation": "자속은 항상 폐곡선을 이루므로 발산이 0이다($\\nabla \\cdot \\vec{B} = 0$).",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-098",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전자파의 편파 중 전계 벡터의 끝점이 시간에 따라 원을 그리는 편파는?",
+    "options": [
+      "원편파",
+      "직선편파",
+      "타원편파",
+      "평면편파"
+    ],
+    "answer": 1,
+    "explanation": "전계 진폭이 같고 위상차가 90°인 두 직교 성분이 합성되면 원편파가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-099",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "시간에 따라 변하는 전류와 전압이 전송 선로를 따라 이동할 때의 전파 속도는?",
+    "options": [
+      "$v = \\frac{1}{\\sqrt{LC}}$",
+      "$v = \\sqrt{LC}$",
+      "$v = \\frac{L}{C}$",
+      "$v = \\frac{1}{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 위상 속도는 $v = \\frac{1}{\\sqrt{LC}}[\\mathrm{m/s}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-100",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "무손실 전송 선로의 특성 임피던스 $Z_0$는?",
+    "options": [
+      "$\\sqrt{\\frac{L}{C}}$",
+      "$\\sqrt{LC}$",
+      "$\\frac{L}{C}$",
+      "$\\sqrt{\\frac{C}{L}}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  }
+][
+  {
+    "id": "EM-101",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-102",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-103",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-104",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-105",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-106",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-107",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-108",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-109",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-110",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-111",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-112",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-113",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-114",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-115",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-116",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-117",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-118",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-119",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-120",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-120.webp"
+  },
+  {
+    "id": "EM-121",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-122",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-123",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-124",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-125",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-126",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-127",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-128",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-129",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-130",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-131",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-132",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-133",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-134",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-135",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-136",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-137",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-138",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-139",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-140",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-140.webp"
+  },
+  {
+    "id": "EM-141",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-142",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-143",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-144",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-145",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-146",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-147",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-148",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-149",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-150",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-151",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-152",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-153",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-154",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-155",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-156",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-157",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-158",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-159",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-160",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-160.webp"
+  },
+  {
+    "id": "EM-161",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-162",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-163",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-164",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-165",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-166",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-167",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-168",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-169",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-170",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-171",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-172",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-173",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-174",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-175",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-176",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-177",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-178",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-179",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-180",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-180.webp"
+  },
+  {
+    "id": "EM-181",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-182",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-183",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-184",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-185",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-186",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-187",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-188",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-189",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-190",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-191",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-192",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-193",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-194",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-195",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-196",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-197",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-198",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-199",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-200",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-200.webp"
+  }
+][
+  {
+    "id": "EM-201",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-202",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-203",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-204",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-205",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-206",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-207",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-208",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-209",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-210",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-211",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-212",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-213",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-214",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-215",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-216",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-217",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-218",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-219",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-220",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-220.webp"
+  },
+  {
+    "id": "EM-221",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-222",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-223",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-224",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-225",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-226",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-227",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-228",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-229",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-230",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-231",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-232",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-233",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-234",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-235",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-236",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-237",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-238",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-239",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-240",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-240.webp"
+  },
+  {
+    "id": "EM-241",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-242",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-243",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-244",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-245",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-246",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-247",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-248",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-249",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-250",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-251",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-252",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-253",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-254",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-255",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-256",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-257",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-258",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-259",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-260",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-260.webp"
+  },
+  {
+    "id": "EM-261",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-262",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-263",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-264",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-265",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-266",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-267",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-268",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-269",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-270",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-271",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-272",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-273",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-274",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-275",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-276",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-277",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-278",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-279",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-280",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-280.webp"
+  },
+  {
+    "id": "EM-281",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-282",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-283",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-284",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-285",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-286",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-287",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-288",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-289",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-290",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-291",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "진공 중 정전용량 $C_0$인 평행판 콘덴서 극판 사이에 비유전율 $\\varepsilon_s$인 유전체를 완전히 채우면 정전용량은?",
+    "options": [
+      "$\\varepsilon_s C_0$",
+      "$C_0 / \\varepsilon_s$",
+      "$\\varepsilon_s^2 C_0$",
+      "$C_0$"
+    ],
+    "answer": 1,
+    "explanation": "유전체를 채우면 정전용량은 비유전율 $\\varepsilon_s$배만큼 증가하여 $C = \\varepsilon_s C_0$가 된다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-292",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전기쌍극자의 중심에서 거리 $r$ 떨어진 곳의 전계 세기는 $r$에 어떻게 비례하는가?",
+    "options": [
+      "$1/r$",
+      "$1/r^2$",
+      "$1/r^3$",
+      "$r^2$"
+    ],
+    "answer": 3,
+    "explanation": "전기쌍극자의 전위는 $1/r^2$, 전계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-293",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "정전계에서 전위 $V$가 일정한 면을 등전위면이라 한다. 등전위면과 전기력선이 이루는 각도는?",
+    "options": [
+      "0°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "answer": 4,
+    "explanation": "전기력선은 항상 등전위면에 수직(90°)으로 교차한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-294",
+    "subject": "전기자기학",
+    "q_type": "계산",
+    "question": "반지름 $a$[m]인 도체구와 반지름 $b$[m]인 외구($b>a$)로 구성된 동심구 콘덴서의 정전용량[F]은?",
+    "options": [
+      "$\\frac{4\\pi\\varepsilon_0 ab}{b-a}$",
+      "$\\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$",
+      "$\\frac{4\\pi\\varepsilon_0 (b-a)}{ab}$",
+      "$4\\pi\\varepsilon_0 a$"
+    ],
+    "answer": 1,
+    "explanation": "동심구 콘덴서의 정전용량은 $C = \\frac{4\\pi\\varepsilon_0 ab}{b-a}[\\mathrm{F}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-295",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "도체 표면에 작용하는 단위 면적당 정전 응력(흡인력)의 크기는?",
+    "options": [
+      "$\\frac{1}{2}\\varepsilon E^2$",
+      "$\\varepsilon E^2$",
+      "$\\frac{1}{2}D^2$",
+      "$\\varepsilon E$"
+    ],
+    "answer": 1,
+    "explanation": "정전 응력은 단위 체적당 에너지 밀도와 같은 $f = \\frac{1}{2}\\varepsilon E^2[\\mathrm{N/m^2}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-296",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "전하 밀도가 $\\rho$이고 유전율이 $\\varepsilon$일 때 전속밀도 $\\vec{D}$의 발산은?",
+    "options": [
+      "$\\rho$",
+      "$-\\rho$",
+      "0",
+      "$\\rho/\\varepsilon$"
+    ],
+    "answer": 1,
+    "explanation": "가우스 법칙 미분형에 의해 $\\nabla \\cdot \\vec{D} = \\rho$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-297",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "두 평행 도선에 서로 반대 방향의 전류가 흐를 때 작용하는 전자력은?",
+    "options": [
+      "흡인력",
+      "반발력",
+      "회전력",
+      "힘이 없다"
+    ],
+    "answer": 2,
+    "explanation": "반대 방향 전류 사이에는 반발력이 작용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-298",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "자기 쌍극자(막대자석)에 의한 자계의 세기는 거리 $r$의 몇 승에 반비례하는가?",
+    "options": [
+      "1승",
+      "2승",
+      "3승",
+      "4승"
+    ],
+    "answer": 3,
+    "explanation": "자기 쌍극자의 자위(자위차)는 $1/r^2$, 자계는 $1/r^3$에 반비례한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-299",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "유전체 경계면에서 분극 전하가 존재하지 않을 때 연속인 성분은?",
+    "options": [
+      "전계의 접선 성분과 전속밀도의 법선 성분",
+      "전계의 법선 성분과 전속밀도의 접선 성분",
+      "전위차만 연속",
+      "모두 불연속"
+    ],
+    "answer": 1,
+    "explanation": "경계 조건: $E_{1t} = E_{2t}$, $D_{1n} = D_{2n}$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "EM-300",
+    "subject": "전기자기학",
+    "q_type": "이론",
+    "question": "변위 전류 밀도 $\\vec{J}_d$를 바르게 나타낸 것은?",
+    "options": [
+      "$\\frac{\\partial\\vec{D}}{\\partial t}$",
+      "$\\frac{\\partial\\vec{B}}{\\partial t}$",
+      "$\\sigma\\vec{E}$",
+      "$\\nabla\\times\\vec{H}$"
+    ],
+    "answer": 1,
+    "explanation": "맥스웰이 도입한 변위 전류 밀도는 $\\vec{J}_d = \\frac{\\partial\\vec{D}}{\\partial t}$이다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "EM/images/EM-300.webp"
+  }
+]

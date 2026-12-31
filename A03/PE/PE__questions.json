@@ -1,0 +1,5104 @@
+[
+  {
+    "id": "PE-001",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-002",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-003",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-004",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-005",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-006",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-007",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-008",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-009",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-010",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-011",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-012",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-013",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-014",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-015",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-016",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-017",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-018",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-019",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-020",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-021",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-022",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-023",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-024",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-025",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-026",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-027",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-028",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-029",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-030",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-031",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-032",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-033",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-034",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-035",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-036",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-037",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-038",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-039",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-040",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-041",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-042",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-043",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-044",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-045",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-046",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-047",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-048",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-049",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-050",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "PE/images/PE-050.webp"
+  },
+  {
+    "id": "PE-051",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-052",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-053",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-054",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-055",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-056",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-057",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-058",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-059",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-060",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-061",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-062",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-063",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-064",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-065",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-066",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-067",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-068",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-069",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-070",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-071",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-072",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-073",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-074",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-075",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-076",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-077",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-078",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-079",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-080",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-081",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-082",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-083",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-084",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-085",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-086",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-087",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-088",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-089",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-090",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-091",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-092",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-093",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-094",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-095",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-096",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-097",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-098",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-099",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-100",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "PE/images/PE-100.webp"
+  }
+][
+  {
+    "id": "PE-101",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-102",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-103",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-104",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-105",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-106",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-107",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-108",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-109",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-110",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-111",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-112",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-113",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-114",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-115",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-116",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-117",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-118",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-119",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-120",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-121",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-122",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-123",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-124",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-125",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-126",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-127",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-128",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-129",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-130",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-131",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-132",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-133",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-134",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-135",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-136",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-137",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-138",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-139",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-140",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-141",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-142",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-143",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-144",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-145",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-146",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-147",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-148",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-149",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-150",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "PE/images/PE-150.webp"
+  },
+  {
+    "id": "PE-151",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-152",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-153",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-154",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-155",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-156",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-157",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-158",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-159",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-160",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-161",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-162",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-163",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-164",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-165",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-166",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-167",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-168",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-169",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-170",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-171",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-172",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-173",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-174",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-175",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-176",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-177",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-178",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-179",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-180",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-181",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-182",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-183",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-184",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-185",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-186",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-187",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-188",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-189",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-190",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-191",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-192",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-193",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-194",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-195",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-196",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-197",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-198",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-199",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-200",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "PE/images/PE-200.webp"
+  }
+][
+  {
+    "id": "PE-201",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-202",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-203",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-204",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-205",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-206",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-207",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-208",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-209",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-210",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-211",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-212",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-213",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-214",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-215",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-216",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-217",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-218",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-219",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-220",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-221",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-222",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-223",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-224",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-225",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-226",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-227",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-228",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-229",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-230",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-231",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-232",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-233",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-234",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-235",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-236",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-237",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-238",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-239",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-240",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-241",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-242",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-243",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-244",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-245",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-246",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-247",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-248",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-249",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-250",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "PE/images/PE-250.webp"
+  },
+  {
+    "id": "PE-251",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-252",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-253",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-254",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-255",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-256",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-257",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-258",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-259",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-260",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-261",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-262",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-263",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-264",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-265",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-266",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-267",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-268",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-269",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-270",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-271",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-272",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-273",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-274",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-275",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-276",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-277",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-278",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-279",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-280",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-281",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-282",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-283",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-284",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-285",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-286",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-287",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-288",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-289",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-290",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-291",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 송전선로에서 복도체(다도체)를 사용하는 주된 목적이 아닌 것은?",
+    "options": [
+      "코로나 발생 촉진",
+      "송전용량 증대",
+      "선로 리액턴스 감소",
+      "표피효과 감소"
+    ],
+    "answer": 1,
+    "explanation": "복도체는 등가 반지름을 크게 하여 코로나 임계전압을 높이고 코로나 손실 및 장해를 방지하기 위해 사용한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-292",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로에서 페란티(Ferranti) 현상이 가장 발생하기 쉬운 조건은?",
+    "options": [
+      "무부하 또는 경부하의 장거리 송전선로",
+      "중부하의 단거리 송전선로",
+      "지상 부하가 큰 선로",
+      "직류 송전선로"
+    ],
+    "answer": 1,
+    "explanation": "장거리 선로의 정전용량 충전전류(진상)로 인해 경부하·무부하 시 수전단 전압이 송전단 전압보다 높아진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-293",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 특성 임피던스 $Z_0$가 무손실 선로일 때 바른 식은?",
+    "options": [
+      "$\\sqrt{L/C}$",
+      "$\\sqrt{LC}$",
+      "$L/C$",
+      "$1/\\sqrt{LC}$"
+    ],
+    "answer": 1,
+    "explanation": "무손실 선로의 특성 임피던스는 $Z_0 = \\sqrt{L/C}[\\Omega]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-294",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "고장 전류 계산에서 3상 단락 사고 시 단락 전류는 어느 리액턴스 성분에 의해 제한되는가?",
+    "options": [
+      "정상 리액턴스",
+      "역상 리액턴스",
+      "영상 리액턴스",
+      "접지 저항"
+    ],
+    "answer": 1,
+    "explanation": "3상 단락은 대칭 고장이므로 정상 임피던스(정상 리액턴스)만 존재한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-295",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "송전선로의 애자련에서 전압 분포가 불균일해지는 주된 원인은?",
+    "options": [
+      "애자의 대지 정전용량",
+      "전선의 저항",
+      "철탑의 높이",
+      "주파수의 변동"
+    ],
+    "answer": 1,
+    "explanation": "각 애자 금구와 철탑 사이의 대지 정전용량 때문에 전선에 가까운 애자일수록 전압 분담이 커진다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-296",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "가공 지선을 설치하는 가장 주된 목적은?",
+    "options": [
+      "직격뢰 차폐",
+      "송전 효율 향상",
+      "코로나 방지",
+      "전압 강하 보상"
+    ],
+    "answer": 1,
+    "explanation": "가공 지선은 전력선 상부에 설치하여 직격뢰로부터 전선을 보호하고 차폐한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-297",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "수력 발전소의 낙차 $H$[m], 유량 $Q$[$\\mathrm{m^3/s}$], 효율 $\\eta$일 때 이론 수력 출력[kW]은?",
+    "options": [
+      "$9.8 Q H \\eta$",
+      "$0.98 Q H \\eta$",
+      "$98 Q H \\eta$",
+      "$9.8 Q / H$"
+    ],
+    "answer": 1,
+    "explanation": "수력 발전 출력 공식은 $P = 9.8 Q H \\eta [\\mathrm{kW}]$이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-298",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "화력 발전소에서 급수를 예열하여 열효율을 높이기 위해 배기가스 여열을 이용하는 장치는?",
+    "options": [
+      "절탄기(Economizer)",
+      "과열기",
+      "재열기",
+      "복수기"
+    ],
+    "answer": 1,
+    "explanation": "절탄기는 연돌로 나가는 배기가스의 폐열로 보일러 급수를 예열한다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-299",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "배전선로에서 부등률(Diversity factor)에 대한 설명으로 옳은 것은?",
+    "options": [
+      "항상 1 이상이다.",
+      "항상 1 이하이다.",
+      "항상 0이다.",
+      "수용률과 같다."
+    ],
+    "answer": 1,
+    "explanation": "부등률 = 각 최대수용전력의 합 / 합성 최대수용전력 이므로 항상 1 이상이다.",
+    "has_diagram": false,
+    "bbox": null,
+    "image": ""
+  },
+  {
+    "id": "PE-300",
+    "subject": "전력공학",
+    "q_type": "이론",
+    "question": "지중 케이블의 고장점을 탐지하는 방법 중 1선 지락 사고 시 가장 많이 쓰이는 브리지법은?",
+    "options": [
+      "머레이 루프법",
+      "펄스 레이더법",
+      "절연저항 측정법",
+      "정전용량법"
+    ],
+    "answer": 1,
+    "explanation": "머레이 루프법은 휘트스톤 브리지 원리를 이용해 케이블의 1선 지락 및 선간 단락 고장점을 탐지한다.",
+    "has_diagram": true,
+    "bbox": null,
+    "image": "PE/images/PE-300.webp"
+  }
+]
