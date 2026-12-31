@@ -38,16 +38,27 @@
     .btn.sm { padding:5px 9px; font-size:12px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:14px; margin-bottom:12px; }
 
+    /* 미로그인 안내 화면 */
+    .login-gate { text-align:center; padding:36px 18px; }
+    .login-gate h3 { margin:0 0 8px; font-size:17px; }
+    .login-gate p { margin:0 0 18px; font-size:13px; color:var(--muted); line-height:1.5; }
+
     /* 학습선택 드롭다운 */
     .prog-select-wrap { display:flex; align-items:center; gap:8px; margin-bottom:10px; background:var(--card); padding:9px 12px; border-radius:12px; border:1px solid var(--border); }
     .prog-select-wrap label { font-size:13px; font-weight:700; color:var(--muted); white-space:nowrap; }
     .prog-select { flex:1; min-width:0; padding:8px 10px; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:#f8fafc; font-size:14px; font-weight:700; cursor:pointer; outline:none; }
     .prog-select:focus { border-color:var(--blue); }
 
-    .grid-subjects { display:grid; grid-template-columns:repeat(auto-fill,minmax(145px,1fr)); gap:8px; margin:10px 0; }
-    .subj-btn { padding:12px; border-radius:10px; border:1px solid var(--border); background:#0f172a; color:#fff; cursor:pointer; text-align:left; }
+    /* 과목 카드 및 진도율 그래프 */
+    .grid-subjects { display:grid; grid-template-columns:repeat(auto-fill,minmax(155px,1fr)); gap:8px; margin:10px 0; }
+    .subj-btn { display:flex; flex-direction:column; gap:2px; padding:12px; border-radius:10px; border:1px solid var(--border); background:#0f172a; color:#fff; cursor:pointer; text-align:left; }
     .subj-btn:hover { border-color:var(--blue); }
     .subj-btn.disabled { opacity:.35; cursor:not-allowed; }
+    .subj-prog-wrap { margin-top:8px; width:100%; }
+    .subj-prog-meta { display:flex; justify-content:space-between; align-items:center; font-size:11px; color:#cbd5e1; margin-bottom:4px; gap:4px; }
+    .subj-prog-track { width:100%; height:7px; border-radius:999px; background:rgba(148,163,184,0.22); overflow:hidden; }
+    .subj-prog-fill { height:100%; border-radius:999px; background:linear-gradient(90deg, #38bdf8, #4ade80); transition:width 0.35s ease; }
+
     .chip-row { display:flex; gap:6px; flex-wrap:wrap; margin:8px 0; }
     .chip { padding:7px 11px; border-radius:999px; border:1px solid var(--border); background:#0f172a; color:var(--muted); font-size:12px; font-weight:700; cursor:pointer; }
     .chip.active { background:var(--blue); color:#fff; border-color:var(--blue); }
@@ -78,26 +89,47 @@
     .nav-mini-btn:disabled { opacity:.38; cursor:not-allowed; }
 
     .q-text { font-size:16px; line-height:1.6; margin-bottom:12px; white-space:pre-line; }
-    .q-img { max-width: 100%; max-height: 280px; width: auto; height: auto; object-fit: contain; border-radius: 8px; margin: 10px 0; cursor: zoom-in; background: #fff; padding: 4px; }
+
+    /* 도면 영역 + 투명/고대비 모드 */
+    .q-img-wrap { display:none; flex-direction:column; align-items:flex-start; gap:5px; margin:10px 0; position:relative; z-index:12; }
+    .q-img-tools { display:flex; align-items:center; gap:6px; }
+    .q-img { max-width:100%; max-height:280px; width:auto; height:auto; object-fit:contain; border-radius:8px; cursor:zoom-in; background:#fff; padding:4px; }
+    .q-img.transparent-mode {
+      background:transparent !important;
+      padding:0;
+      filter:invert(1) hue-rotate(180deg) contrast(1.25) brightness(1.08);
+      mix-blend-mode:screen;
+    }
+
     .hint-box { display:none; background:rgba(245,158,11,.12); border:1px solid rgba(245,158,11,.4); color:#fde68a; padding:10px 12px; border-radius:10px; font-size:13px; margin-bottom:12px; white-space:pre-line; }
 
+    /* 보기 및 내 선택 표시 */
     .opt-list { display:flex; flex-direction:column; gap:8px; }
-    .opt-btn { width:100%; text-align:left; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:#0f172a; color:#f8fafc; font-size:15px; line-height:1.45; cursor:pointer; }
+    .opt-btn { width:100%; text-align:left; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:#0f172a; color:#f8fafc; font-size:15px; line-height:1.45; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:8px; }
+    .opt-text { flex:1; min-width:0; }
     .opt-btn.correct { border-color:var(--green); background:rgba(16,185,129,.22); }
     .opt-btn.wrong { border-color:var(--red); background:rgba(239,68,68,.22); }
+    .opt-btn.user-picked { outline:2px solid #facc15; outline-offset:1px; }
+    .picked-badge { font-size:11px; font-weight:800; padding:2px 7px; border-radius:999px; background:#facc15; color:#0f172a; white-space:nowrap; flex-shrink:0; }
 
-    .feedback-box { margin-top:38px; padding:14px; border-radius:12px; background:#0f172a; border:1px solid var(--border); display:none; }
-    .exp-content { font-size:14px; line-height:1.65; white-space:pre-line; margin-top:8px; }
+    .feedback-box { margin-top:38px; padding:14px; border-radius:12px; background:#0f172a; border:1px solid var(--border); display:none; position:relative; z-index:12; }
+    .fb-summary { display:flex; flex-wrap:wrap; align-items:center; gap:10px; font-weight:800; font-size:14px; padding:8px 10px; border-radius:8px; background:rgba(30,41,59,0.75); }
+    .exp-content { font-size:14px; line-height:1.65; white-space:pre-line; margin-top:10px; }
     .exp-content table { width:100%; border-collapse:collapse; margin:8px 0; font-size:13px; }
     .exp-content th, .exp-content td { border:1px solid var(--border); padding:6px 8px; text-align:left; }
     .exp-content th { background:#1e293b; }
     .memo-input { width:100%; padding:9px; border-radius:8px; border:1px solid var(--border); background:#1e293b; color:#fff; margin-top:8px; font-size:13px; }
 
-    .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.72); display:none; justify-content:center; align-items:center; z-index:99; padding:16px; }
+    .modal-bg { position:fixed; inset:0; background:rgba(0,0,0,.78); display:none; justify-content:center; align-items:center; z-index:99; padding:16px; }
     .modal-card { width:100%; max-width:380px; background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
     .modal-card input { width:100%; padding:10px; margin:6px 0; border-radius:8px; border:1px solid var(--border); background:#0f172a; color:#fff; }
-    .img-modal { position:fixed; inset:0; background:rgba(0,0,0,.9); display:none; justify-content:center; align-items:center; z-index:100; padding:12px; }
+    .img-modal { position:fixed; inset:0; background:rgba(0,0,0,.92); display:none; justify-content:center; align-items:center; z-index:100; padding:12px; }
     .img-modal img { max-width:96%; max-height:92%; background:#fff; border-radius:8px; }
+    .img-modal img.transparent-mode {
+      background:transparent !important;
+      filter:invert(1) hue-rotate(180deg) contrast(1.25) brightness(1.08);
+      mix-blend-mode:screen;
+    }
     .muted { color:var(--muted); font-size:12px; }
 
     /* 모바일 좁은 화면(430px 이하) 한 줄 맞춤 미세 조정 */
@@ -115,7 +147,7 @@
       .pad-btn { height:30px; padding:0 6px; font-size:11px; }
       .admin-find-input { width:92px; font-size:11px; padding:3px 6px; }
       .nav-mini-btn { padding:3px 7px; font-size:11px; }
-	  .q-img { max-height: 220px; }
+      .q-img { max-height:220px; }
     }
   </style>
 </head>
@@ -132,13 +164,20 @@
     </div>
   </div>
 
+  <!-- 미로그인 시 안내 카드 -->
+  <div id="login-gate" class="card login-gate" style="display:none;">
+    <h3>🔒 로그인이 필요합니다</h3>
+    <p>문제 풀이 및 개인별 진도·오답 관리를 위해<br/>먼저 로그인해 주세요.</p>
+    <button id="btn-gate-login" class="btn" type="button">로그인 / 회원가입</button>
+  </div>
+
   <!-- 다중 학습 선택 드롭다운 -->
-  <div class="prog-select-wrap">
+  <div id="prog-select-wrap" class="prog-select-wrap" style="display:none;">
     <label for="prog-select">📚 학습선택</label>
     <select id="prog-select" class="prog-select"></select>
   </div>
 
-  <div id="view-dashboard" class="card">
+  <div id="view-dashboard" class="card" style="display:none;">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
       <h3 id="dash-title" style="margin:0;">과목 선택</h3>
       <span id="dash-status" class="muted">로딩 중...</span>
@@ -246,16 +285,26 @@
       </div>
 
       <div id="q-text" class="q-text"></div>
-      <img id="q-img" class="q-img" style="display:none;" alt="도면" />
+
+      <!-- 도면 + 투명/원본 전환 토글 -->
+      <div id="q-img-wrap" class="q-img-wrap">
+        <div class="q-img-tools">
+          <button id="btn-img-theme" class="nav-mini-btn" type="button">🎨 원본 색상</button>
+          <span class="muted">터치하면 확대됩니다</span>
+        </div>
+        <img id="q-img" class="q-img transparent-mode" alt="도면" />
+      </div>
+
       <div id="hint-box" class="hint-box"></div>
       <div id="opt-list" class="opt-list"></div>
 
       <div id="feedback-box" class="feedback-box">
-        <div id="fb-title" style="font-weight:800;font-size:15px;"></div>
+        <div id="fb-title" class="fb-summary"></div>
         <div id="exp-content" class="exp-content"></div>
         <textarea id="memo-input" class="memo-input" rows="2" placeholder="나만의 암기 메모를 입력하세요 (자동 저장)"></textarea>
-        <div style="margin-top:12px;display:flex;justify-content:flex-end;">
-          <button id="btn-next" class="btn green">다음 문제 →</button>
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <button id="btn-retry-q" class="btn gray" type="button">🔄 다시풀기</button>
+          <button id="btn-next" class="btn green" type="button">다음 문제 →</button>
         </div>
       </div>
       <div id="extra-pad" style="height:20px;"></div>
@@ -267,7 +316,7 @@
   <div class="modal-card">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
       <h3 id="auth-title" style="margin:0;">로그인</h3>
-      <button id="btn-close-auth" class="btn gray sm">✕</button>
+      <button id="btn-close-auth" class="btn gray sm" type="button">✕</button>
     </div>
     <button id="btn-google-login" class="btn" style="width:100%;margin-bottom:10px;">Google 계정으로 시작하기</button>
     <hr style="border:0;border-top:1px solid var(--border);margin:12px 0;">
@@ -283,7 +332,7 @@
 </div>
 
 <div id="img-modal" class="img-modal" onclick="this.style.display='none'">
-  <img id="img-modal-src" src="" alt="확대 도면" />
+  <img id="img-modal-src" class="transparent-mode" src="" alt="확대 도면" />
 </div>
 
 <script type="module">
@@ -341,6 +390,7 @@
   let qHistoryIdx = -1;
   let currentQ = null;
   let answered = false;
+  let imgTransparentMode = true;
 
   let inkEnabled = false;
   let inkTool = "red";
@@ -423,11 +473,12 @@
   }
 
   function canAccessProgram(progCode) {
+    if (!currentUser) return false;
     const p = PROGRAMS[progCode];
     if (!p) return false;
     if (p.isPublic) return true;
     if (isAdmin()) return true;
-    if (!currentUser || !memberDoc) return false;
+    if (!memberDoc) return false;
     return memberDoc.approved === true && Array.isArray(memberDoc.allowedPrograms) && memberDoc.allowedPrograms.includes(progCode);
   }
 
@@ -440,8 +491,17 @@
   const authModal = document.getElementById("auth-modal");
   const authMsg = document.getElementById("auth-msg");
 
-  document.getElementById("btn-open-auth").onclick = () => { authMsg.textContent = ""; authModal.style.display = "flex"; };
-  document.getElementById("btn-close-auth").onclick = () => { authModal.style.display = "none"; };
+  function openAuthModal() {
+    authMsg.textContent = "";
+    authModal.style.display = "flex";
+  }
+
+  document.getElementById("btn-open-auth").onclick = openAuthModal;
+  document.getElementById("btn-gate-login").onclick = openAuthModal;
+  document.getElementById("btn-close-auth").onclick = () => {
+    if (!currentUser) return;
+    authModal.style.display = "none";
+  };
   document.getElementById("btn-logout").onclick = () => signOut(auth);
 
   document.getElementById("toggle-signup").onclick = (e) => {
@@ -521,35 +581,62 @@
 
   onAuthStateChanged(auth, async (user) => {
     currentUser = user;
-    await loadProgramConfig();
-
     const badge = document.getElementById("user-badge");
     const adminFindWrap = document.getElementById("admin-find-wrap");
-    if (user) {
-      const pType = user.providerData[0]?.providerId === "password" ? "password" : "google";
-      try { memberDoc = await ensureMemberDoc(user, pType); } catch { memberDoc = null; }
-      const shortName = user.displayName || (user.email ? user.email.split("@")[0] : "회원");
-      badge.textContent = shortName;
-      badge.title = `${shortName} (${user.email})`;
-      document.getElementById("btn-open-auth").style.display = "none";
-      document.getElementById("btn-logout").style.display = "inline-block";
-      document.getElementById("btn-admin-link").style.display = isAdmin() ? "inline-block" : "none";
-      if (adminFindWrap) adminFindWrap.style.display = isAdmin() ? "flex" : "none";
-      await loadUserProgress(user.uid);
-    } else {
+    const loginGate = document.getElementById("login-gate");
+    const progWrap = document.getElementById("prog-select-wrap");
+    const dashView = document.getElementById("view-dashboard");
+    const quizView = document.getElementById("view-quiz");
+    const closeAuthBtn = document.getElementById("btn-close-auth");
+
+    if (!user) {
       memberDoc = null;
       progressMap = {};
+      loadedSubjects = {};
+      activePool = [];
+      currentQ = null;
+      setInkMode(false);
+
       badge.textContent = "비로그인";
       badge.title = "";
       document.getElementById("btn-open-auth").style.display = "inline-block";
       document.getElementById("btn-logout").style.display = "none";
       document.getElementById("btn-admin-link").style.display = "none";
       if (adminFindWrap) adminFindWrap.style.display = "none";
+
+      // 미로그인 시 모든 문제·대시보드 숨기고 로그인 창 강제 표시
+      progWrap.style.display = "none";
+      dashView.style.display = "none";
+      quizView.style.display = "none";
+      loginGate.style.display = "block";
+      closeAuthBtn.style.display = "none";
+      openAuthModal();
+      return;
     }
 
+    // 로그인 성공 시 학습 화면 활성화
+    loginGate.style.display = "none";
+    closeAuthBtn.style.display = "inline-block";
+    authModal.style.display = "none";
+    progWrap.style.display = "flex";
+    dashView.style.display = "block";
+    quizView.style.display = "none";
+
+    await loadProgramConfig();
+    const pType = user.providerData[0]?.providerId === "password" ? "password" : "google";
+    try { memberDoc = await ensureMemberDoc(user, pType); } catch { memberDoc = null; }
+    const shortName = user.displayName || (user.email ? user.email.split("@")[0] : "회원");
+    badge.textContent = shortName;
+    badge.title = `${shortName} (${user.email})`;
+    document.getElementById("btn-open-auth").style.display = "none";
+    document.getElementById("btn-logout").style.display = "inline-block";
+    document.getElementById("btn-admin-link").style.display = isAdmin() ? "inline-block" : "none";
+    if (adminFindWrap) adminFindWrap.style.display = isAdmin() ? "flex" : "none";
+    await loadUserProgress(user.uid);
+
     if (!canAccessProgram(currentProg)) {
-      const firstPublic = programOrder.find(code => canAccessProgram(code));
-      if (firstPublic) currentProg = firstPublic;
+      const firstAllowed = programOrder.find(code => canAccessProgram(code));
+      if (firstAllowed) currentProg = firstAllowed;
     }
     renderProgramSelect();
     await loadProgramData(currentProg);
@@ -578,14 +665,15 @@
     sel.value = currentProg;
 
     sel.onchange = async () => {
+      if (!currentUser) {
+        openAuthModal();
+        return;
+      }
       const nextCode = sel.value;
       const info = PROGRAMS[nextCode];
       if (!canAccessProgram(nextCode)) {
-        alert(currentUser
-          ? `[${info.name}] 접근 권한이 없습니다. 관리자에게 승인을 요청해 주세요.`
-          : `[${info.name}]은(는) 승인된 회원 전용입니다. 먼저 로그인해 주세요.`);
+        alert(`[${info.name}] 접근 권한이 없습니다. 관리자에게 승인을 요청해 주세요.`);
         sel.value = currentProg;
-        if (!currentUser) authModal.style.display = "flex";
         return;
       }
       currentProg = nextCode;
@@ -597,6 +685,7 @@
   }
 
   async function loadProgramData(progCode) {
+    if (!currentUser) return;
     const prog = PROGRAMS[progCode];
     if (!prog) return;
     document.getElementById("dash-title").textContent = prog.name;
@@ -652,19 +741,55 @@
     });
   }
 
+  // ---------- 과목별 진도율 그래프 포함 카드 렌더링 ----------
   function renderSubjectGrid() {
     const grid = document.getElementById("subject-grid");
     grid.innerHTML = "";
     const prog = PROGRAMS[currentProg];
     if (!prog) return;
+
     (prog.subjects || []).forEach(s => {
       const raw = loadedSubjects[s.code] || [];
       const filtered = filterByMode(raw);
+      const totalCnt = filtered.length;
+
+      let solvedCnt = 0;
+      let totalAttempts = 0;
+      let totalCorrect = 0;
+      filtered.forEach(q => {
+        const p = progressMap[getProgressKey(currentProg, q.id)];
+        if (p && (p.attempts || 0) > 0) {
+          solvedCnt += 1;
+          totalAttempts += (p.attempts || 0);
+          totalCorrect += (p.correct || 0);
+        }
+      });
+
+      const progPct = totalCnt > 0 ? Math.round((solvedCnt / totalCnt) * 100) : 0;
+      const accPct = totalAttempts > 0 ? Math.round((totalCorrect / totalAttempts) * 100) : 0;
+      const accColor = totalAttempts > 0 && accPct < 40 ? "#f87171" : "#38bdf8";
+
       const btn = document.createElement("button");
-      btn.className = `subj-btn ${filtered.length === 0 ? "disabled" : ""}`;
-      btn.innerHTML = `<div style="font-weight:800;">${s.name}</div><div class="muted">${s.code} · ${filtered.length}문제</div>`;
+      btn.className = `subj-btn ${totalCnt === 0 ? "disabled" : ""}`;
+      btn.innerHTML = `
+        <div style="font-weight:800;">${s.name}</div>
+        <div class="muted">${s.code} · ${totalCnt}문제</div>
+        <div class="subj-prog-wrap">
+          <div class="subj-prog-meta">
+            <span>진도 ${progPct}% (${solvedCnt}/${totalCnt})</span>
+            <span style="color:${accColor};font-weight:700;">정답 ${accPct}%</span>
+          </div>
+          <div class="subj-prog-track">
+            <div class="subj-prog-fill" style="width:${progPct}%;"></div>
+          </div>
+        </div>
+      `;
       btn.onclick = () => {
-        if (filtered.length === 0) return;
+        if (!currentUser) {
+          openAuthModal();
+          return;
+        }
+        if (totalCnt === 0) return;
         activeSubjectCode = s.code;
         activePool = filtered;
         currentSeqPos = -1;
@@ -704,6 +829,23 @@
     renderSubjectGrid();
   };
 
+  // ---------- 도면 투명/원본 전환 토글 ----------
+  function syncImageThemeUI() {
+    const imgEl = document.getElementById("q-img");
+    const modalImgEl = document.getElementById("img-modal-src");
+    const toggleBtn = document.getElementById("btn-img-theme");
+    imgEl.classList.toggle("transparent-mode", imgTransparentMode);
+    modalImgEl.classList.toggle("transparent-mode", imgTransparentMode);
+    if (toggleBtn) {
+      toggleBtn.textContent = imgTransparentMode ? "🎨 원본 색상" : "🌙 투명 도면";
+    }
+  }
+
+  document.getElementById("btn-img-theme").onclick = () => {
+    imgTransparentMode = !imgTransparentMode;
+    syncImageThemeUI();
+  };
+
   // ---------- 문제 출제, 이전/다음 이동 및 관리자 검색 ----------
   function pickWeightedQuestion(pool) {
     const weights = pool.map(q => {
@@ -725,13 +867,24 @@
     prevBtn.disabled = currentOrder === "sequential" ? currentSeqPos <= 0 : qHistoryIdx <= 0;
   }
 
+  function preloadNextImage() {
+    if (currentOrder !== "sequential" || activePool.length < 2) return;
+    const nextQ = activePool[(currentSeqPos + 1) % activePool.length];
+    if (nextQ && nextQ.image) {
+      const pre = new Image();
+      pre.src = resolveImgPath(currentProg, activeSubjectCode, nextQ.image);
+    }
+  }
+
   function nextQuestion() {
+    if (!currentUser) { openAuthModal(); return; }
     if (activePool.length === 0) return;
     if (currentOrder === "sequential") {
       currentSeqPos = (currentSeqPos + 1) % activePool.length;
       currentQ = activePool[currentSeqPos];
       document.getElementById("q-pos").textContent = `${currentSeqPos + 1} / ${activePool.length}`;
       showQuestion(currentQ);
+      preloadNextImage();
     } else {
       if (qHistoryIdx < qHistory.length - 1) {
         qHistoryIdx += 1;
@@ -780,16 +933,13 @@
     const padded = isNumOnly ? raw.padStart(3, "0") : "";
 
     const searchInList = (list) => {
-      // 1순위: ID 정확 일치 (예: EM-180)
       let idx = list.findIndex(q => String(q.id || "").toLowerCase() === keyword);
-      // 2순위: 숫자만 입력 시 뒷번호 일치 (예: 180 -> EM-180)
       if (idx === -1 && isNumOnly) {
         idx = list.findIndex(q => {
           const id = String(q.id || "");
           return id.endsWith(`-${padded}`) || id.endsWith(`-${raw}`);
         });
       }
-      // 3순위: ID 부분 일치 또는 문제 본문 키워드 포함
       if (idx === -1) {
         idx = list.findIndex(q =>
           String(q.id || "").toLowerCase().includes(keyword) ||
@@ -799,7 +949,6 @@
       return idx;
     };
 
-    // 현재 출제 풀 우선 검색
     let idx = searchInList(activePool);
     if (idx !== -1) {
       currentSeqPos = idx;
@@ -812,7 +961,6 @@
       return;
     }
 
-    // 현재 풀에 없으면 현재 프로그램의 전체 로드된 과목에서 검색
     for (const [subjCode, list] of Object.entries(loadedSubjects)) {
       const foundIdx = searchInList(list);
       if (foundIdx !== -1) {
@@ -882,16 +1030,23 @@
     document.getElementById("q-header").textContent = `${q.id} | ${q.subject || activeSubjectCode} ${q.exam_info ? "· " + q.exam_info : ""}`;
     document.getElementById("q-text").textContent = q.question || "";
 
+    const imgWrap = document.getElementById("q-img-wrap");
     const imgEl = document.getElementById("q-img");
     if (q.image) {
+      imgEl.src = "";
+      imgEl.onload = () => resizeAndRedrawCanvas();
       imgEl.src = resolveImgPath(currentProg, activeSubjectCode, q.image);
-      imgEl.style.display = "block";
+      syncImageThemeUI();
+      imgWrap.style.display = "flex";
       imgEl.onclick = () => {
-        document.getElementById("img-modal-src").src = imgEl.src;
+        const modalImg = document.getElementById("img-modal-src");
+        modalImg.src = imgEl.src;
+        modalImg.classList.toggle("transparent-mode", imgTransparentMode);
         document.getElementById("img-modal").style.display = "flex";
       };
     } else {
-      imgEl.style.display = "none";
+      imgEl.src = "";
+      imgWrap.style.display = "none";
     }
 
     const hintBox = document.getElementById("hint-box");
@@ -921,7 +1076,8 @@
       );
       const btn = document.createElement("button");
       btn.className = "opt-btn";
-      btn.innerHTML = `<strong>${nums[idx]}</strong> ${clean}`;
+      btn.type = "button";
+      btn.innerHTML = `<span class="opt-text"><strong>${nums[idx]}</strong> ${clean}</span>`;
       btn.onclick = () => handleAnswer(idx + 1, btn);
       optList.appendChild(btn);
     });
@@ -937,14 +1093,32 @@
   async function handleAnswer(selected, btnEl) {
     if (answered) return;
     answered = true;
-    const isCorrect = Number(selected) === Number(currentQ.answer);
+    const ansNum = Number(currentQ.answer);
+    const selNum = Number(selected);
+    const isCorrect = selNum === ansNum;
+    const circles = ["①", "②", "③", "④", "⑤"];
+
     const allBtns = document.querySelectorAll("#opt-list .opt-btn");
-    allBtns[Number(currentQ.answer) - 1]?.classList.add("correct");
+    allBtns[ansNum - 1]?.classList.add("correct");
     if (!isCorrect) btnEl.classList.add("wrong");
 
-    document.getElementById("fb-title").innerHTML = isCorrect
-      ? `<span style="color:#34d399;">✅ 정답입니다!</span>`
-      : `<span style="color:#f87171;">❌ 오답입니다. (정답: ${currentQ.answer}번)</span>`;
+    // 내가 선택한 보기 강조 및 배지 부착
+    btnEl.classList.add("user-picked");
+    if (!btnEl.querySelector(".picked-badge")) {
+      const badge = document.createElement("span");
+      badge.className = "picked-badge";
+      badge.textContent = "내 선택";
+      btnEl.appendChild(badge);
+    }
+
+    // 해설창 상단에 결과 · 내 선택 · 정답 함께 표시
+    document.getElementById("fb-title").innerHTML = `
+      <span style="color:${isCorrect ? "#34d399" : "#f87171"};">
+        ${isCorrect ? "✅ 정답입니다!" : "❌ 오답입니다"}
+      </span>
+      <span style="color:#facc15;">내 선택: ${circles[selNum - 1] || selNum + "번"}</span>
+      <span style="color:#38bdf8;">정답: ${circles[ansNum - 1] || ansNum + "번"}</span>
+    `;
     document.getElementById("exp-content").innerHTML = mdTableToHtml(currentQ.explanation || "해설 없음");
     document.getElementById("feedback-box").style.display = "block";
 
@@ -970,6 +1144,19 @@
     progressMap[pKey] = prev;
     await saveProgressToCloud(pKey, prev);
   }
+
+  // ---------- 해당 문제 다시풀기 ----------
+  document.getElementById("btn-retry-q").onclick = () => {
+    if (!currentQ) return;
+    answered = false;
+    document.querySelectorAll("#opt-list .opt-btn").forEach(btn => {
+      btn.classList.remove("correct", "wrong", "user-picked");
+      const badge = btn.querySelector(".picked-badge");
+      if (badge) badge.remove();
+    });
+    document.getElementById("feedback-box").style.display = "none";
+    resizeAndRedrawCanvas();
+  };
 
   async function saveProgressToCloud(pKey, data) {
     if (!currentUser) return;
