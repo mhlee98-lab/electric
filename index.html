@@ -38,11 +38,6 @@
     .btn.sm { padding:5px 9px; font-size:12px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:14px; margin-bottom:12px; }
 
-    /* 미로그인 안내 화면 */
-    .login-gate { text-align:center; padding:36px 18px; }
-    .login-gate h3 { margin:0 0 8px; font-size:17px; }
-    .login-gate p { margin:0 0 18px; font-size:13px; color:var(--muted); line-height:1.5; }
-
     /* 학습선택 드롭다운 */
     .prog-select-wrap { display:flex; align-items:center; gap:8px; margin-bottom:10px; background:var(--card); padding:9px 12px; border-radius:12px; border:1px solid var(--border); }
     .prog-select-wrap label { font-size:13px; font-weight:700; color:var(--muted); white-space:nowrap; }
@@ -103,14 +98,20 @@
 
     .hint-box { display:none; background:rgba(245,158,11,.12); border:1px solid rgba(245,158,11,.4); color:#fde68a; padding:10px 12px; border-radius:10px; font-size:13px; margin-bottom:12px; white-space:pre-line; }
 
-    /* 보기 및 내 선택 표시 */
+    /* 보기 및 정답(녹색 형광펜) / 오답(주황색 형광펜) 표시 */
     .opt-list { display:flex; flex-direction:column; gap:8px; }
     .opt-btn { width:100%; text-align:left; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:#0f172a; color:#f8fafc; font-size:15px; line-height:1.45; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:8px; }
     .opt-text { flex:1; min-width:0; }
-    .opt-btn.correct { border-color:var(--green); background:rgba(16,185,129,.22); }
-    .opt-btn.wrong { border-color:var(--red); background:rgba(239,68,68,.22); }
-    .opt-btn.user-picked { outline:2px solid #facc15; outline-offset:1px; }
-    .picked-badge { font-size:11px; font-weight:800; padding:2px 7px; border-radius:999px; background:#facc15; color:#0f172a; white-space:nowrap; flex-shrink:0; }
+    .opt-btn.correct {
+      border:2px solid #4ade80;
+      background:rgba(74, 222, 128, 0.32);
+      box-shadow:inset 0 0 0 1px rgba(134, 239, 172, 0.25);
+    }
+    .opt-btn.wrong {
+      border:2px solid #fb923c;
+      background:rgba(251, 146, 60, 0.34);
+      box-shadow:inset 0 0 0 1px rgba(253, 186, 116, 0.25);
+    }
 
     .feedback-box { margin-top:38px; padding:14px; border-radius:12px; background:#0f172a; border:1px solid var(--border); display:none; position:relative; z-index:12; }
     .fb-summary { display:flex; flex-wrap:wrap; align-items:center; gap:10px; font-weight:800; font-size:14px; padding:8px 10px; border-radius:8px; background:rgba(30,41,59,0.75); }
@@ -164,20 +165,13 @@
     </div>
   </div>
 
-  <!-- 미로그인 시 안내 카드 -->
-  <div id="login-gate" class="card login-gate" style="display:none;">
-    <h3>🔒 로그인이 필요합니다</h3>
-    <p>문제 풀이 및 개인별 진도·오답 관리를 위해<br/>먼저 로그인해 주세요.</p>
-    <button id="btn-gate-login" class="btn" type="button">로그인 / 회원가입</button>
-  </div>
-
   <!-- 다중 학습 선택 드롭다운 -->
-  <div id="prog-select-wrap" class="prog-select-wrap" style="display:none;">
+  <div class="prog-select-wrap">
     <label for="prog-select">📚 학습선택</label>
     <select id="prog-select" class="prog-select"></select>
   </div>
 
-  <div id="view-dashboard" class="card" style="display:none;">
+  <div id="view-dashboard" class="card">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
       <h3 id="dash-title" style="margin:0;">과목 선택</h3>
       <span id="dash-status" class="muted">로딩 중...</span>
@@ -342,6 +336,7 @@
 
   const ADMIN_EMAILS = ["mhlee98@gmail.com"];
   const ADMIN_NOTIFY_EMAIL = "mhlee98@gmail.com";
+  const GUEST_LIMIT = 5; // 비로그인 맛보기 최대 문제 수
 
   const FALLBACK_PROGRAMS = {
     A01: {
@@ -403,6 +398,34 @@
   const ctx = canvas.getContext("2d");
   const inkToolbar = document.getElementById("ink-toolbar");
   const inkToggleBtn = document.getElementById("btn-ink-toggle");
+
+  // ---------- 비로그인 맛보기(5문제) 관리 ----------
+  function getGuestSolvedKeys() {
+    try {
+      const arr = JSON.parse(localStorage.getItem("smart_quiz_guest_solved") || "[]");
+      return Array.isArray(arr) ? arr : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function addGuestSolvedKey(pKey) {
+    const keys = getGuestSolvedKeys();
+    if (!keys.includes(pKey)) {
+      keys.push(pKey);
+      try { localStorage.setItem("smart_quiz_guest_solved", JSON.stringify(keys)); } catch {}
+    }
+    return keys.length;
+  }
+
+  function isGuestLimitReached() {
+    return !currentUser && getGuestSolvedKeys().length >= GUEST_LIMIT;
+  }
+
+  function promptGuestLogin() {
+    alert(`비로그인 맛보기(${GUEST_LIMIT}문제)를 모두 풀었습니다.\n계속 학습하고 진도·오답 기록을 저장하려면 로그인해 주세요.`);
+    openAuthModal();
+  }
 
   // ---------- 신규 회원 가입 시 관리자 이메일로 알림 발송 ----------
   async function notifyAdminNewMember(member) {
@@ -473,12 +496,11 @@
   }
 
   function canAccessProgram(progCode) {
-    if (!currentUser) return false;
     const p = PROGRAMS[progCode];
     if (!p) return false;
     if (p.isPublic) return true;
     if (isAdmin()) return true;
-    if (!memberDoc) return false;
+    if (!currentUser || !memberDoc) return false;
     return memberDoc.approved === true && Array.isArray(memberDoc.allowedPrograms) && memberDoc.allowedPrograms.includes(progCode);
   }
 
@@ -497,11 +519,7 @@
   }
 
   document.getElementById("btn-open-auth").onclick = openAuthModal;
-  document.getElementById("btn-gate-login").onclick = openAuthModal;
-  document.getElementById("btn-close-auth").onclick = () => {
-    if (!currentUser) return;
-    authModal.style.display = "none";
-  };
+  document.getElementById("btn-close-auth").onclick = () => { authModal.style.display = "none"; };
   document.getElementById("btn-logout").onclick = () => signOut(auth);
 
   document.getElementById("toggle-signup").onclick = (e) => {
@@ -581,62 +599,35 @@
 
   onAuthStateChanged(auth, async (user) => {
     currentUser = user;
+    await loadProgramConfig();
+
     const badge = document.getElementById("user-badge");
     const adminFindWrap = document.getElementById("admin-find-wrap");
-    const loginGate = document.getElementById("login-gate");
-    const progWrap = document.getElementById("prog-select-wrap");
-    const dashView = document.getElementById("view-dashboard");
-    const quizView = document.getElementById("view-quiz");
-    const closeAuthBtn = document.getElementById("btn-close-auth");
-
-    if (!user) {
+    if (user) {
+      const pType = user.providerData[0]?.providerId === "password" ? "password" : "google";
+      try { memberDoc = await ensureMemberDoc(user, pType); } catch { memberDoc = null; }
+      const shortName = user.displayName || (user.email ? user.email.split("@")[0] : "회원");
+      badge.textContent = shortName;
+      badge.title = `${shortName} (${user.email})`;
+      document.getElementById("btn-open-auth").style.display = "none";
+      document.getElementById("btn-logout").style.display = "inline-block";
+      document.getElementById("btn-admin-link").style.display = isAdmin() ? "inline-block" : "none";
+      if (adminFindWrap) adminFindWrap.style.display = isAdmin() ? "flex" : "none";
+      await loadUserProgress(user.uid);
+    } else {
       memberDoc = null;
       progressMap = {};
-      loadedSubjects = {};
-      activePool = [];
-      currentQ = null;
-      setInkMode(false);
-
       badge.textContent = "비로그인";
       badge.title = "";
       document.getElementById("btn-open-auth").style.display = "inline-block";
       document.getElementById("btn-logout").style.display = "none";
       document.getElementById("btn-admin-link").style.display = "none";
       if (adminFindWrap) adminFindWrap.style.display = "none";
-
-      // 미로그인 시 모든 문제·대시보드 숨기고 로그인 창 강제 표시
-      progWrap.style.display = "none";
-      dashView.style.display = "none";
-      quizView.style.display = "none";
-      loginGate.style.display = "block";
-      closeAuthBtn.style.display = "none";
-      openAuthModal();
-      return;
     }
 
-    // 로그인 성공 시 학습 화면 활성화
-    loginGate.style.display = "none";
-    closeAuthBtn.style.display = "inline-block";
-    authModal.style.display = "none";
-    progWrap.style.display = "flex";
-    dashView.style.display = "block";
-    quizView.style.display = "none";
-
-    await loadProgramConfig();
-    const pType = user.providerData[0]?.providerId === "password" ? "password" : "google";
-    try { memberDoc = await ensureMemberDoc(user, pType); } catch { memberDoc = null; }
-    const shortName = user.displayName || (user.email ? user.email.split("@")[0] : "회원");
-    badge.textContent = shortName;
-    badge.title = `${shortName} (${user.email})`;
-    document.getElementById("btn-open-auth").style.display = "none";
-    document.getElementById("btn-logout").style.display = "inline-block";
-    document.getElementById("btn-admin-link").style.display = isAdmin() ? "inline-block" : "none";
-    if (adminFindWrap) adminFindWrap.style.display = isAdmin() ? "flex" : "none";
-    await loadUserProgress(user.uid);
-
     if (!canAccessProgram(currentProg)) {
-      const firstAllowed = programOrder.find(code => canAccessProgram(code));
-      if (firstAllowed) currentProg = firstAllowed;
+      const firstPublic = programOrder.find(code => canAccessProgram(code));
+      if (firstPublic) currentProg = firstPublic;
     }
     renderProgramSelect();
     await loadProgramData(currentProg);
@@ -665,15 +656,14 @@
     sel.value = currentProg;
 
     sel.onchange = async () => {
-      if (!currentUser) {
-        openAuthModal();
-        return;
-      }
       const nextCode = sel.value;
       const info = PROGRAMS[nextCode];
       if (!canAccessProgram(nextCode)) {
-        alert(`[${info.name}] 접근 권한이 없습니다. 관리자에게 승인을 요청해 주세요.`);
+        alert(currentUser
+          ? `[${info.name}] 접근 권한이 없습니다. 관리자에게 승인을 요청해 주세요.`
+          : `[${info.name}]은(는) 승인된 회원 전용입니다. 먼저 로그인해 주세요.`);
         sel.value = currentProg;
+        if (!currentUser) openAuthModal();
         return;
       }
       currentProg = nextCode;
@@ -684,8 +674,18 @@
     };
   }
 
+  function updateDashStatus(totalLoaded) {
+    const statusEl = document.getElementById("dash-status");
+    if (!statusEl) return;
+    if (!currentUser) {
+      const used = Math.min(getGuestSolvedKeys().length, GUEST_LIMIT);
+      statusEl.textContent = `총 ${totalLoaded}문제 · 맛보기 ${used}/${GUEST_LIMIT}`;
+    } else {
+      statusEl.textContent = `총 ${totalLoaded}문제 로드됨`;
+    }
+  }
+
   async function loadProgramData(progCode) {
-    if (!currentUser) return;
     const prog = PROGRAMS[progCode];
     if (!prog) return;
     document.getElementById("dash-title").textContent = prog.name;
@@ -706,7 +706,7 @@
       } catch {}
     }));
 
-    document.getElementById("dash-status").textContent = `총 ${totalLoaded}문제 로드됨`;
+    updateDashStatus(totalLoaded);
     updateModeCounts();
     renderSubjectGrid();
   }
@@ -785,11 +785,11 @@
         </div>
       `;
       btn.onclick = () => {
-        if (!currentUser) {
-          openAuthModal();
+        if (totalCnt === 0) return;
+        if (isGuestLimitReached()) {
+          promptGuestLogin();
           return;
         }
-        if (totalCnt === 0) return;
         activeSubjectCode = s.code;
         activePool = filtered;
         currentSeqPos = -1;
@@ -825,6 +825,8 @@
     setInkMode(false);
     document.getElementById("view-quiz").style.display = "none";
     document.getElementById("view-dashboard").style.display = "block";
+    const totalLoaded = Object.values(loadedSubjects).reduce((sum, arr) => sum + arr.length, 0);
+    updateDashStatus(totalLoaded);
     updateModeCounts();
     renderSubjectGrid();
   };
@@ -877,8 +879,11 @@
   }
 
   function nextQuestion() {
-    if (!currentUser) { openAuthModal(); return; }
     if (activePool.length === 0) return;
+    if (isGuestLimitReached()) {
+      promptGuestLogin();
+      return;
+    }
     if (currentOrder === "sequential") {
       currentSeqPos = (currentSeqPos + 1) % activePool.length;
       currentQ = activePool[currentSeqPos];
@@ -1011,6 +1016,20 @@
     return out.join("\n");
   }
 
+  // 정답 값 파싱 (숫자, "3번", "③", correct_answer 등 모두 자동 인식)
+  function parseAnswerNum(q) {
+    if (!q) return NaN;
+    const raw = q.answer ?? q.correct_answer ?? q.ans ?? q.correct ?? q["정답"];
+    if (typeof raw === "number" && Number.isFinite(raw)) return raw;
+    const str = String(raw ?? "").trim();
+    const circleMap = { "①": 1, "②": 2, "③": 3, "④": 4, "⑤": 5 };
+    for (const [sym, num] of Object.entries(circleMap)) {
+      if (str.includes(sym)) return num;
+    }
+    const m = str.match(/[1-5]/);
+    return m ? Number(m[0]) : NaN;
+  }
+
   function showQuestion(q, fromHistory = false) {
     if (!fromHistory && q) {
       if (qHistory[qHistoryIdx]?.q?.id !== q.id) {
@@ -1092,33 +1111,34 @@
 
   async function handleAnswer(selected, btnEl) {
     if (answered) return;
+    const pKey = getProgressKey(currentProg, currentQ.id);
+
+    // 비로그인 5문제 맛보기 한도 체크 (이미 맛본 문제 재풀이는 허용)
+    if (!currentUser) {
+      const solvedKeys = getGuestSolvedKeys();
+      if (!solvedKeys.includes(pKey) && solvedKeys.length >= GUEST_LIMIT) {
+        promptGuestLogin();
+        return;
+      }
+      addGuestSolvedKey(pKey);
+    }
+
     answered = true;
-    const ansNum = Number(currentQ.answer);
+    const ansNum = parseAnswerNum(currentQ);
     const selNum = Number(selected);
-    const isCorrect = selNum === ansNum;
+    const isCorrect = Number.isFinite(ansNum) && selNum === ansNum;
     const circles = ["①", "②", "③", "④", "⑤"];
 
     const allBtns = document.querySelectorAll("#opt-list .opt-btn");
-    allBtns[ansNum - 1]?.classList.add("correct");
+    if (Number.isFinite(ansNum)) {
+      allBtns[ansNum - 1]?.classList.add("correct");
+    }
     if (!isCorrect) btnEl.classList.add("wrong");
 
-    // 내가 선택한 보기 강조 및 배지 부착
-    btnEl.classList.add("user-picked");
-    if (!btnEl.querySelector(".picked-badge")) {
-      const badge = document.createElement("span");
-      badge.className = "picked-badge";
-      badge.textContent = "내 선택";
-      btnEl.appendChild(badge);
-    }
-
-    // 해설창 상단에 결과 · 내 선택 · 정답 함께 표시
-    document.getElementById("fb-title").innerHTML = `
-      <span style="color:${isCorrect ? "#34d399" : "#f87171"};">
-        ${isCorrect ? "✅ 정답입니다!" : "❌ 오답입니다"}
-      </span>
-      <span style="color:#facc15;">내 선택: ${circles[selNum - 1] || selNum + "번"}</span>
-      <span style="color:#38bdf8;">정답: ${circles[ansNum - 1] || ansNum + "번"}</span>
-    `;
+    const ansLabel = Number.isFinite(ansNum) ? (circles[ansNum - 1] || `${ansNum}번`) : "정답 미등록";
+    document.getElementById("fb-title").innerHTML = isCorrect
+      ? `<span style="color:#4ade80;">✅ 정답입니다!</span>`
+      : `<span style="color:#fb923c;">❌ 오답입니다</span><span style="color:#4ade80;">정답: ${ansLabel}</span>`;
     document.getElementById("exp-content").innerHTML = mdTableToHtml(currentQ.explanation || "해설 없음");
     document.getElementById("feedback-box").style.display = "block";
 
@@ -1128,7 +1148,6 @@
       resizeAndRedrawCanvas();
     }
 
-    const pKey = getProgressKey(currentProg, currentQ.id);
     const prev = progressMap[pKey] || { attempts: 0, correct: 0, wrong: 0, streak: 0, weight: 10, is_starred: false, memo: "", ink: [] };
     prev.attempts = (prev.attempts || 0) + 1;
     if (isCorrect) {
@@ -1150,9 +1169,7 @@
     if (!currentQ) return;
     answered = false;
     document.querySelectorAll("#opt-list .opt-btn").forEach(btn => {
-      btn.classList.remove("correct", "wrong", "user-picked");
-      const badge = btn.querySelector(".picked-badge");
-      if (badge) badge.remove();
+      btn.classList.remove("correct", "wrong");
     });
     document.getElementById("feedback-box").style.display = "none";
     resizeAndRedrawCanvas();
